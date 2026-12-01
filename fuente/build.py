@@ -36,7 +36,7 @@ META={
  'ga1':dict(slug='geometria-analitica-1',area='geo',ico='△',tag='Geometría',level='Licenciatura · Facultad de Ciencias, UNAM',by='Arilín Haro',
    intro='Material separado en cinco unidades. Para cada tema hay notas, videos y cuestionario, y al final de cada unidad una lista de ejercicios y actividades con GeoGebra y Python. Útil para estudiar o para dar clase 😊.',
    src=SRC+'geometría-analítica-1',
-   credits=['Cuestionarios: Sergio Arturo Armendariz Trejo','Listas de ejercicios: Antonio Romero Téllez','Actividades de autoevaluación: Nidia Elizabeth Gómez Ortega','Actividades, preguntas y retos: Sabino Cano']),
+   credits=['Cuestionarios: Sergio Arturo Armendariz Trejo','Listas de ejercicios: Antonio Romero Téllez','Actividades de autoevaluación: Nidia Elizabeth Gómez Ortega','Autoevaluación por unidad (guías, ejercicios y respuestas): Vanessa Álvarez Navarro','Actividades, preguntas y retos: Sabino Cano']),
  'grupos':dict(slug='teoria-de-grupos',area='alg',ico='G',tag='Álgebra moderna',level='Álgebra Moderna I · En colaboración con el Dr. Luis Jorge Sánchez Saldaña',by='',
    intro='Introducción a la teoría de grupos: permutaciones, grupos, teoremas de isomorfismo, acciones de grupos y teoremas de Sylow. Bibliografía: <em>An Introduction to the Theory of Groups</em>, de Joseph J. Rotman.',
    src='https://sites.google.com/im.unam.mx/luisjorgesanchezsaldana/teaching/teoría-de-grupos',
@@ -60,7 +60,7 @@ EN={
    credits=['Videos and notes by Arilín Haro and Luis Jorge Sánchez Saldaña.','Quizzes by Samuel Restoy Berganza, Pablo Adrian Hernandez Munguia and Arilín Haro.','Practice exercise sheets written by Antonio Romero Tellez, Brenda Navarro Flores and Arilín Haro.','Worked examples written by Arilín Haro, Luis Jorge Sánchez Saldaña, Brenda Navarro Flores, Luis Fernando García Mora, Antonio Romero Téllez, Porfirio León Álvarez and Samuel Restoy Berganza.']),
  'ga1':dict(title='Analytic Geometry I',tag='Geometry',level='Undergraduate · Faculty of Sciences, UNAM',by='Arilín Haro',
    intro='Materials organized into five units. Each topic has notes, videos and a quiz, and each unit ends with an exercise sheet and activities in GeoGebra and Python. Useful for studying or for teaching 😊.',
-   credits=['Quizzes: Sergio Arturo Armendariz Trejo','Exercise sheets: Antonio Romero Téllez','Self-assessment activities: Nidia Elizabeth Gómez Ortega','Activities, questions and challenges: Sabino Cano']),
+   credits=['Quizzes: Sergio Arturo Armendariz Trejo','Exercise sheets: Antonio Romero Téllez','Self-assessment activities: Nidia Elizabeth Gómez Ortega','Self-assessment by unit (guides, exercises and answers): Vanessa Álvarez Navarro','Activities, questions and challenges: Sabino Cano']),
  'grupos':dict(title='Group Theory',tag='Modern algebra',level='Modern Algebra I · In collaboration with Dr. Luis Jorge Sánchez Saldaña',by='',
    intro='Introduction to group theory: permutations, groups, isomorphism theorems, group actions and the Sylow theorems. Bibliography: <em>An Introduction to the Theory of Groups</em> by Joseph J. Rotman.',
    credits=['Videos: Luis Jorge Sánchez Saldaña','Notes and supplementary videos: Daniel Guardado Cabral','Quizzes: Víctor Eduardo San Martín Macías']),
@@ -114,7 +114,13 @@ for c in d:
     units=[]
     for u in c['units']:
         notes=[md(n) for n in u['notes'] if not (c['id']=='ed1')]
-        units.append({'title':re.sub(r'^Unidad \d+\.\s*','',u['title']),'topics':u['topics'],'mat':u['material'],'act':u['activities'],'notes':notes})
+        auto=[]
+        if c['id']=='as1':
+            n=len(units)+1;ruta='recursos/autoevaluacion-algebra-superior-1/unidad-%d/U%d_'%(n,n)
+            for f,lab,k in (('1_Guia','Autoevaluación: guía','a'),('2_Ejercicios','Autoevaluación: ejercicios','e'),('3_Respuestas','Autoevaluación: respuestas','q')):
+                if not os.path.exists(P('../'+ruta+f+'.pdf')):raise SystemExit('Falta '+ruta+f+'.pdf')
+                auto.append({'t':lab,'u':ruta+f+'.pdf','k':k})
+        units.append({'title':re.sub(r'^Unidad \d+\.\s*','',u['title']),'topics':u['topics'],'mat':u['material'],'act':u['activities'],'notes':notes,'auto':auto})
     out.append({'id':m['slug'],'title':TITLES.get(c['id'],c['title']),'area':m['area'],'ico':m['ico'],'tag':m['tag'],'level':m['level'],'by':m['by'],
       'intro':m['intro'],'video':c['video'],'src':m['src'],'credits':m.get('credits') or [md(x) for x in c['credits']],'units':units,'en':EN[c['id']]})
 js=json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')

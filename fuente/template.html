@@ -1009,7 +1009,7 @@ const activeMain=()=>document.querySelector(`main[data-lang="${L}"]`);
 // ===== Cursos =====
 const COURSES=__DATA__;
 const F=(c,k)=>(L==='en'&&c.en&&c.en[k]!==undefined)?c.en[k]:c[k];
-const CHIP_EN=[[/^Notas \(versión alternativa\)/,'Notes (alt. version)'],[/^Notas/,'Notes'],[/^Cuestionario de la unidad/,'Unit quiz'],[/^Cuestionario/,'Quiz'],[/^Más ejercicios/,'More exercises'],[/^Ejercicios de práctica/,'Practice exercises'],[/^Ejercicios de repaso/,'Review exercises'],[/^Ejercicios/,'Exercises'],[/^Más ejemplos/,'More examples'],[/^Más notas/,'More notes'],[/^Video complementario/,'Supplementary video'],[/^Video alternativo/,'Alternative video'],[/^Video de Arilín/,"Arilín's video"],[/^Erratas videos y notas/,'Errata (videos and notes)'],[/^Ver video/,'Watch video'],[/^Video y Actividad/,'Video and activity'],[/^Actividad de autoevaluación/,'Self-assessment activity'],[/^Dem\. Teo\. del Binomio/,'Proof of the Binomial Theorem'],[/^Triángulo de Pascal/,"Pascal's triangle"],[/^Graficador online coordenadas polares/,'Online polar graphing tool']];
+const CHIP_EN=[[/^Autoevaluación: guía/,'Self-assessment: guide'],[/^Autoevaluación: ejercicios/,'Self-assessment: exercises'],[/^Autoevaluación: respuestas/,'Self-assessment: answers'],[/^Notas \(versión alternativa\)/,'Notes (alt. version)'],[/^Notas/,'Notes'],[/^Cuestionario de la unidad/,'Unit quiz'],[/^Cuestionario/,'Quiz'],[/^Más ejercicios/,'More exercises'],[/^Ejercicios de práctica/,'Practice exercises'],[/^Ejercicios de repaso/,'Review exercises'],[/^Ejercicios/,'Exercises'],[/^Más ejemplos/,'More examples'],[/^Más notas/,'More notes'],[/^Video complementario/,'Supplementary video'],[/^Video alternativo/,'Alternative video'],[/^Video de Arilín/,"Arilín's video"],[/^Erratas videos y notas/,'Errata (videos and notes)'],[/^Ver video/,'Watch video'],[/^Video y Actividad/,'Video and activity'],[/^Actividad de autoevaluación/,'Self-assessment activity'],[/^Dem\. Teo\. del Binomio/,'Proof of the Binomial Theorem'],[/^Triángulo de Pascal/,"Pascal's triangle"],[/^Graficador online coordenadas polares/,'Online polar graphing tool']];
 function chipText(s){if(L!=='en')return s;for(const [re,en] of CHIP_EN){if(re.test(s))return s.replace(re,en)}return s}
 const SOON=()=>[];
 const AREA={alg:'c-alg',geo:'c-geo',an:'c-an',tool:'c-tool'};
@@ -1075,6 +1075,7 @@ function renderCourse(id,tab){
       u.notes.forEach(n=>inner+=`<p class="unote">${n}</p>`);
       if(u.mat.length)inner+=`<div class="ubox"><div class="lab">${tr('Material de la unidad','Unit materials')}</div><div class="chips">${u.mat.map(chip).join('')}</div></div>`;
       if(u.act.length)inner+=`<div class="ubox"><div class="lab">${tr('Actividades, preguntas y retos','Activities, questions and challenges')}</div><div class="chips">${u.act.map(chip).join('')}</div></div>`;
+      if(u.auto&&u.auto.length)inner+=`<div class="ubox"><div class="lab">${tr('Autoevaluación de la unidad (por Vanessa Álvarez Navarro)','Unit self-assessment (by Vanessa Álvarez Navarro)')}</div><div class="chips">${u.auto.map(chip).join('')}<a class="chip2 k-n" href="#recurso-autoevaluacion-as1">${tr('Ver todo el material →','See all the material →')}</a></div></div>`;
       h+=unitBlock(c,u,i,inner,`${plural(u.topics.length,tr('tema','topic'),tr('temas','topics'))}${nv?` · ${nv} videos`:''}`);
     });
   } else {
