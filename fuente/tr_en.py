@@ -492,7 +492,7 @@ TR = {
 'Catálogo completo':'Full catalog',
 'Todos mis libros están registrados con su ISBN ante el Instituto Nacional del Derecho de Autor (INDAUTOR).':'All my books are registered with their ISBN at Mexico’s National Copyright Institute (INDAUTOR).',
 'Ver mis publicaciones en el INDAUTOR ↗':'See my publications at INDAUTOR ↗',
-'Selección actual (3 de 12), publicados con Editorial Patria y Editorial Hachette.':'Current selection (3 of 12), published by Editorial Patria and Editorial Hachette.',
+'Selección actual (4 de 12), publicados con Editorial Patria, Editorial Hachette y SM de Ediciones.':'Current selection (4 of 12), published by Editorial Patria, Editorial Hachette and SM de Ediciones.',
 'Publicaciones':'Publications',
 '12 libros de texto para':'12 textbooks for',
 'bachillerato':'high school',
@@ -658,4 +658,7 @@ TR = {
 'PDF · 13 páginas':'PDF · 13 pages',
 'PDF · 17 páginas':'PDF · 17 pages',
 'PDF · 23 páginas':'PDF · 23 pages',
+'Pensamiento Matemático I. Semestre 1. Lógica y aritmética':'Pensamiento Matemático I. Semester 1. Logic and arithmetic',
+'Bachillerato · coautoría con Tetis Gisela Camacho Espinoza, Juan Ramón González Rubio y Gustavo Arciniega · SM de Ediciones · ISBN 9786072454972':'High school · co-authored with Tetis Gisela Camacho Espinoza, Juan Ramón González Rubio and Gustavo Arciniega · SM de Ediciones · ISBN 9786072454972',
+'ficha en INDAUTOR ↗':'INDAUTOR record ↗',
 }
