@@ -18,11 +18,23 @@
      },
      {
       "title": "Evaluación para el aprendizaje",
-      "res": []
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=ErqnMvfSWIA",
+        "k": "v"
+       }
+      ]
      },
      {
       "title": "Evaluación auténtica y basada en desempeño",
-      "res": []
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=iBtPVYEOOKk&t=1134s",
+        "k": "v"
+       }
+      ]
      }
     ],
     "material": [],
@@ -38,7 +50,13 @@
      },
      {
       "title": "Taxonomía MATH para niveles de comprensión matemática",
-      "res": []
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=DlEiyQPyT50&t=72s",
+        "k": "v"
+       }
+      ]
      },
      {
       "title": "Teoría APOE: acción, proceso, objeto y esquema en evaluación",
@@ -54,7 +72,13 @@
     "topics": [
      {
       "title": "Principios de la autoevaluación",
-      "res": []
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=XTaXPuNN5OE",
+        "k": "v"
+       }
+      ]
      },
      {
       "title": "Diseño de instrumentos para la autorreflexión matemática",
@@ -62,11 +86,23 @@
      },
      {
       "title": "Autoevaluación en la resolución de problemas",
-      "res": []
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=by8HI9H4JG0&t=1231s",
+        "k": "v"
+       }
+      ]
      },
      {
       "title": "Vínculos con la autonomía y agencia estudiantil",
-      "res": []
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=aiIB4RlZvoA&t=503s",
+        "k": "v"
+       }
+      ]
      }
     ],
     "material": [],
@@ -80,11 +116,23 @@
     "topics": [
      {
       "title": "Criterios para diseñar instrumentos coherentes con aprendizajes esperados",
-      "res": []
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=OI9_rmX7CAk&t=175s",
+        "k": "v"
+       }
+      ]
      },
      {
       "title": "Integración de evaluación en secuencias didácticas",
-      "res": []
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=6Sd8HiqBqG0&t=4s",
+        "k": "v"
+       }
+      ]
      },
      {
       "title": "Vinculación con los ejes articuladores de la Nueva Escuela Mexicana",
