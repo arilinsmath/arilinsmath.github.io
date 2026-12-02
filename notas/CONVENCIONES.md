@@ -18,6 +18,8 @@ Un mismo video puede aparecer en dos cursos (por ejemplo, Álgebra Superior I y 
 
 El curso `evaluacion` no tiene videos: las notas se escriben desde el temario, con explicaciones y ejemplos, y las ideas son de la autora (no se marcan «Comentario» ni hay erratas). `crear` sin `--video-id` (pero con `--unidad`) usa las plantillas `nota-sin-video.*`; `enganchar` sin `\videoid` exige `--tema` y registra la nota con `"video": 0` (en la página: botón «Notas del tema»). Las referencias bibliográficas van al final de la nota.
 
+**Ejemplos y fuentes.** Cada nota procura incluir todas las definiciones y referencias pertinentes (verificadas en la web cuando se puede). Los ejemplos pueden venir de los temas y materiales de Arilín o de las propias fuentes citadas, aunque sean de otro grado escolar o de otra materia. Siempre que se pueda, la nota lleva al menos un ejemplo de matemáticas, además de los de otras materias.
+
 ## Cómo se engancha una nota a la página
 
 La página se genera con `fuente/build.py` a partir de `fuente/courses.json`. Las notas publicadas se registran en `notas/notas.json`:
@@ -47,7 +49,7 @@ Tabla generada por `crear` y `enganchar` (no editar a mano; las notas sin enganc
 <!-- tabla-numeracion -->
 | Curso | Unidad | Notas (en orden) | Siguiente libre |
 |---|---|---|---|
-| Evaluación | 1. Tipos de evaluación | `evaluacion-diagnostica` (Video 0; 1.1 a 1.3), `evaluacion-formativa-sumativa` (Video 0; 1.4 a 1.8), `evaluacion-para-el-aprendizaje` (Video 0; 1.9 a 1.13) | 1.14 |
+| Evaluación | 1. Tipos de evaluación | `evaluacion-diagnostica` (Video 0; 1.1 a 1.3), `evaluacion-formativa-sumativa` (Video 0; 1.4 a 1.8), `evaluacion-para-el-aprendizaje` (Video 0; 1.9 a 1.13), `evaluacion-autentica-desempeno` (Video 0; 1.14 a 1.19) | 1.20 |
 <!-- /tabla-numeracion -->
 
 ## Notación

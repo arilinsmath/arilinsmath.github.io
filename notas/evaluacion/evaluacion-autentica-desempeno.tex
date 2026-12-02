@@ -1,0 +1,162 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{evaluacion}
+\unidad{1}{14} % unidad 1 del curso; primer enunciado: 1.14
+
+\title{Evaluación auténtica y basada en desempeño}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Evaluación (tema 1.4). Qué es la evaluación auténtica y la evaluación del desempeño, cómo se diseña una tarea auténtica y cómo se valora con una rúbrica, con ejemplos de matemáticas.
+\normalsize
+
+Hasta aquí vimos \emph{cuándo} se evalúa y \emph{para qué}. Ahora nos preguntamos \emph{qué le pedimos hacer} al estudiante. Un examen de ejercicios sueltos puede decirnos poco sobre si una persona sabe usar las matemáticas; la evaluación auténtica y la del desempeño proponen pedirle que haga algo con lo que sabe.
+
+\section*{1. Origen y significado de los términos}
+
+Grant Wiggins popularizó la expresión \emph{evaluación auténtica} en su artículo de 1989, \guillemotleft{}A true test\guillemotright{}, donde sostiene que una prueba verdadera de la capacidad intelectual requiere que el estudiante realice tareas ejemplares. En 1990 resumió la idea así: la evaluación es auténtica cuando se examina directamente el desempeño de los estudiantes en tareas intelectuales que valen la pena.
+
+\begin{defn}[Evaluación auténtica]
+La \emph{evaluación auténtica} es la que valora el aprendizaje mediante tareas que representan los retos propios de una disciplina o de la vida fuera de la escuela, con una complejidad realista y que exigen juicio, construcción de respuestas y justificación, no solo recordar o reproducir.
+\end{defn}
+
+\begin{defn}[Evaluación del desempeño]
+La \emph{evaluación del desempeño} (\emph{performance assessment}) es la que pide al estudiante que \emph{haga} algo observable (resolver un problema, demostrar, explicar, construir, exponer) y valora tanto el proceso como el producto con criterios explícitos.
+\end{defn}
+
+Los dos términos se usan a veces como sinónimos y a veces no. Palm (2008) revisó la literatura y encontró que cada uno recibe muchos significados distintos, de modo que conviene decir qué se entiende por cada uno al usarlos. Aquí tomamos la distinción más común: toda evaluación auténtica es una evaluación del desempeño, pero no toda evaluación del desempeño es auténtica.
+
+\begin{ejem}[Desempeño sin autenticidad]
+Pedir que una estudiante demuestre en el pizarrón que $\sqrt{2}$ es irracional es una evaluación del desempeño: ella hace algo observable y se valora cómo argumenta. Pero no necesariamente es auténtica, porque es un ejercicio de un tema ya visto y fuera de cualquier situación en la que la demostración sirva para algo.
+\end{ejem}
+
+\section*{2. Qué hace auténtica a una tarea}
+
+\begin{defn}[Tarea auténtica]
+Una \emph{tarea auténtica} es una tarea de evaluación con un propósito reconocible fuera del examen, con más de un camino de solución, que requiere seleccionar y combinar conocimientos y que se resuelve con los recursos con que contaría una persona que se enfrenta a esa situación.
+\end{defn}
+
+En matemáticas, \emph{auténtico} no quiere decir \guillemotleft{}aplicado\guillemotright{}: una tarea de matemáticas puras también puede ser auténtica si representa el trabajo real de quien hace matemáticas (conjeturar, generalizar, demostrar, comunicar). Lo que hace falta es que la tarea tenga sentido para quien la resuelve y que exija más que aplicar un procedimiento memorizado.
+
+\medskip
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{5.9cm}>{\raggedright\arraybackslash}p{5.9cm}@{}}
+\hline
+ & \textbf{Examen tradicional} & \textbf{Tarea auténtica}\\
+\hline
+Qué se pide & Resolver ejercicios aislados. & Resolver un problema o producir algo en una situación con sentido.\\
+\hline
+Respuestas & Una respuesta correcta. & Varios caminos, y la justificación cuenta.\\
+\hline
+Recursos & Sin apuntes ni ayuda. & Los que usaría quien resuelve esa situación.\\
+\hline
+Valoración & Clave de respuestas. & Criterios y rúbrica.\\
+\hline
+\end{tabular}
+
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small,align=center}]
+  \draw[-{Stealth[length=2.5mm]},thick,tinta] (0,0) -- (13.5,0);
+  \fill[verdeazul] (1.2,0) circle (3pt);
+  \fill[oro] (6.5,0) circle (3pt);
+  \fill[rosa] (11.8,0) circle (3pt);
+  \node[verdeazul,text width=3.4cm] at (1.2,0.9) {Ejercicio\\aislado};
+  \node[oro,text width=3.4cm] at (6.5,0.9) {Tarea de\\desempeño};
+  \node[rosa,text width=3.4cm] at (11.8,0.9) {Tarea\\auténtica};
+  \node[tinta] at (6.75,-0.7) {más contexto, más complejidad, más juicio del estudiante};
+\end{tikzpicture}
+\end{center}
+
+\begin{ejem}[De un ejercicio a una tarea]
+Ejercicio tradicional: \guillemotleft{}Resuelve el sistema $2x+y=7$, $x-y=-1$\guillemotright{}. Tarea auténtica: \guillemotleft{}Dos planes de datos para el celular cobran, el primero, una cuota fija de 100 pesos más 2 pesos por gigabyte, y el segundo, 160 pesos fijos más 1 peso por gigabyte. Decide cuál le conviene a una persona que consume 40 gigabytes al mes y a otra que consume 90, y explica tu decisión con una gráfica y con ecuaciones.\guillemotright{} La segunda necesita el mismo sistema de ecuaciones, pero también exige modelar, decidir y justificar.
+\end{ejem}
+
+\section*{3. Cómo diseñar la tarea: el esquema GRASPS}
+
+Wiggins y McTighe (2005) proponen un esquema para armar tareas de desempeño en seis elementos, cuyas iniciales dan el nombre GRASPS.
+
+\begin{defn}[Esquema GRASPS]
+El esquema \emph{GRASPS} describe una tarea de desempeño mediante seis elementos: \textbf{G}oal (la meta), \textbf{R}ole (el rol que asume el estudiante), \textbf{A}udience (la audiencia), \textbf{S}ituation (la situación), \textbf{P}roduct o performance (el producto o la actuación) y \textbf{S}tandards (los criterios con que se valorará).
+\end{defn}
+
+\begin{ejem}[Una tarea GRASPS en Álgebra Superior I]
+Al terminar la unidad de conjuntos:
+\begin{itemize}
+  \item \textbf{Meta:} explicar por qué $A\cap(B\cup C)=(A\cap B)\cup(A\cap C)$.
+  \item \textbf{Rol:} tutor o tutora de un estudiante de bachillerato.
+  \item \textbf{Audiencia:} un estudiante que no cree que la igualdad sea cierta.
+  \item \textbf{Situación:} una asesoría de cinco minutos en la que el estudiante hace preguntas.
+  \item \textbf{Producto:} una explicación con diagramas de Venn y una demostración por doble contención.
+  \item \textbf{Criterios:} corrección de la demostración, claridad de la explicación y uso adecuado de la notación.
+\end{itemize}
+Es una tarea de matemáticas puras que sigue siendo auténtica, porque pide comunicar y argumentar ante alguien.
+\end{ejem}
+
+\section*{4. Valorar con rúbricas}
+
+Una tarea abierta no se corrige con una clave de respuestas; hace falta explicitar con qué se valorará.
+
+\begin{defn}[Rúbrica]
+Una \emph{rúbrica} es un instrumento de valoración que describe, para una tarea, los \emph{criterios} que se evalúan, los \emph{niveles de calidad} de cada criterio y una \emph{estrategia de puntuación}.
+\end{defn}
+
+\begin{defn}[Rúbrica analítica y holística]
+Una rúbrica es \emph{analítica} cuando valora cada criterio por separado, y \emph{holística} cuando da una sola valoración global del trabajo. La analítica ofrece más información para retroalimentar; la holística es más rápida de aplicar.
+\end{defn}
+
+\begin{ejem}[Rúbrica analítica para la tarea anterior]
+\leavevmode\par\smallskip
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{4.0cm}>{\raggedright\arraybackslash}p{4.0cm}>{\raggedright\arraybackslash}p{3.6cm}@{}}
+\hline
+\textbf{Criterio} & \textbf{Logrado (3)} & \textbf{En desarrollo (2)} & \textbf{Inicial (1)}\\
+\hline
+Demostración & Prueba las dos contenciones y justifica cada paso. & Prueba una contención completa y la otra con huecos. & Solo verifica con un ejemplo.\\
+\hline
+Explicación & Usa diagramas y adapta el lenguaje a su interlocutor. & Explica correctamente, pero sin atender a la audiencia. & La explicación es confusa o incompleta.\\
+\hline
+Notación & Usa correctamente $\cap$, $\cup$, $\subseteq$. & Comete errores menores. & Confunde los símbolos.\\
+\hline
+\end{tabular}
+\end{ejem}
+
+Jonsson y Svingby (2007) revisaron la investigación sobre rúbricas y concluyen que pueden mejorar la confiabilidad al calificar tareas de desempeño, sobre todo si son analíticas, específicas del tema y se acompañan de ejemplos de trabajos, y que además pueden favorecer el aprendizaje al hacer explícitos los criterios. Por eso conectan con lo que vimos en la nota anterior: compartir la rúbrica con los estudiantes antes de la tarea es una forma de evaluar para el aprendizaje.
+
+\section*{5. Qué cuidar}
+
+\begin{itemize}
+  \item Que la tarea mida lo que se quiere medir: una tarea muy rica en contexto puede terminar evaluando comprensión de lectura o conocimientos ajenos a las matemáticas.
+  \item Que los criterios se conozcan de antemano y se apliquen igual a todas y todos.
+  \item Que el tiempo alcance: las tareas auténticas son más costosas de preparar y de calificar, así que conviene usarlas en pocos momentos bien elegidos y combinarlas con otros instrumentos.
+\end{itemize}
+
+\section*{6. Errores frecuentes}
+
+\begin{itemize}
+  \item Creer que \guillemotleft{}auténtico\guillemotright{} significa \guillemotleft{}con contexto cotidiano\guillemotright{}: un contexto pegado a un ejercicio rutinario no lo vuelve auténtico.
+  \item Usar una rúbrica sin compartirla: pierde su valor formativo.
+  \item Escribir niveles de calidad vagos (\guillemotleft{}bien\guillemotright{}, \guillemotleft{}regular\guillemotright{}, \guillemotleft{}mal\guillemotright{}) en lugar de describir lo que se observa en cada nivel.
+  \item Evaluar solo el producto final: el proceso también da evidencia del aprendizaje.
+\end{itemize}
+
+\section*{7. Para reflexionar}
+
+\begin{enumerate}
+  \item Toma un ejercicio de un examen tuyo y transfórmalo en una tarea con el esquema GRASPS.
+  \item Escribe una rúbrica analítica de tres criterios para esa tarea y describe lo que se observaría en cada nivel.
+  \item ?`Qué tema de matemáticas puras se prestaría más a una tarea auténtica? ?`Quién sería la audiencia?
+\end{enumerate}
+
+\section*{Referencias}
+
+\begin{itemize}
+  \item Jonsson, A. y Svingby, G. (2007). The use of scoring rubrics: Reliability, validity and educational consequences. \emph{Educational Research Review, 2}(2), 130--144.
+  \item Palm, T. (2008). Performance assessment and authentic assessment: A conceptual analysis of the literature. \emph{Practical Assessment, Research \& Evaluation, 13}(4). \url{https://doi.org/10.7275/0qpc-ws45}
+  \item Reddy, Y. M. y Andrade, H. (2010). A review of rubric use in higher education. \emph{Assessment \& Evaluation in Higher Education, 35}(4), 435--448.
+  \item Wiggins, G. (1989). A true test: Toward more authentic and equitable assessment. \emph{Phi Delta Kappan, 70}(9), 703--713.
+  \item Wiggins, G. (1990). The case for authentic assessment. \emph{Practical Assessment, Research \& Evaluation, 2}(2). \url{https://doi.org/10.7275/ffb1-mm19}
+  \item Wiggins, G. y McTighe, J. (2005). \emph{Understanding by design} (ed. ampliada, 2.\textordfeminine{} ed.). Association for Supervision and Curriculum Development.
+\end{itemize}
+
+\end{document}
