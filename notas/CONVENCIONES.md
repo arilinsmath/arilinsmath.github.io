@@ -1,10 +1,10 @@
 # Convenciones de las notas de los videos
 
-Notas escritas de los videos de los cursos de Arilín Haro que aparecen en su página personal (https://arilinsmath.github.io/#cursos): Álgebra Superior I y II, Álgebra para Física, Geometría Analítica I, Teoría de grupos y LaTeX en Overleaf. Este archivo es la referencia para que todas las notas sean consistentes; léelo, y lee las notas ya hechas del mismo curso, antes de escribir una nueva.
+Notas escritas de los videos de los cursos de Arilín Haro que aparecen en su página personal (https://arilinsmath.github.io/#cursos): Álgebra Superior I y II, Álgebra para Física, Geometría Analítica I, Teoría de grupos, LaTeX en Overleaf y Evaluación (curso de matemática educativa, sin videos: sus notas parten del temario y llevan explicaciones y ejemplos). Este archivo es la referencia para que todas las notas sean consistentes; léelo, y lee las notas ya hechas del mismo curso, antes de escribir una nueva.
 
 ## Archivos de cada nota
 
-Cada nota vive en `notas/<curso>/`, donde `<curso>` es el identificador del curso en la página (`algebra-superior-1`, `algebra-superior-2`, `algebra-fisica`, `geometria-analitica-1`, `teoria-de-grupos`, `latex-en-overleaf`; `python3 tools/nueva-nota.py cursos` los lista con sus unidades, temas y videos). Todos los archivos de una nota comparten el nombre base (el *slug*: minúsculas, sin acentos, con guiones):
+Cada nota vive en `notas/<curso>/`, donde `<curso>` es el identificador del curso en la página (`algebra-superior-1`, `algebra-superior-2`, `algebra-fisica`, `geometria-analitica-1`, `teoria-de-grupos`, `latex-en-overleaf`, `evaluacion`; `python3 tools/nueva-nota.py cursos` los lista con sus unidades, temas y videos). Todos los archivos de una nota comparten el nombre base (el *slug*: minúsculas, sin acentos, con guiones):
 
 - `<slug>.tex`: fuente en LaTeX. Empieza con `\documentclass[11pt]{article}`, define `\videoid{...}` (identificador del video de YouTube), hace `\input{../preambulo}` y declara `\curso{<curso>}` y `\unidad{u}{n}`.
 - `<slug>.pdf`: PDF compilado con LuaLaTeX (`latexmk -lualatex <slug>.tex`, desde `notas/<curso>/`).

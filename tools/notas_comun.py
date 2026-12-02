@@ -32,7 +32,11 @@ def cursos():
     excluidos = set(re.findall(r"c\['id'\]!='(\w+)'", b))
     titulos = dict(re.findall(r"'(\w+)':'([^']+)'", re.search(r"TITLES=\{([^}]*)\}", b).group(1)))
     out = {}
-    for c in json.loads(leer(os.path.join(FUENTE, "courses.json"))):
+    todos = json.loads(leer(os.path.join(FUENTE, "courses.json")))
+    extra = os.path.join(FUENTE, "extra_courses.json")
+    if os.path.exists(extra):
+        todos += json.loads(leer(extra))
+    for c in todos:
         if c["id"] in excluidos or c["id"] not in ids:
             continue
         unidades = []

@@ -102,6 +102,7 @@ section.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom
 .c-geo .ico{background:var(--tealsoft);color:var(--teal)}
 .c-an .ico{background:var(--rosesoft);color:var(--rose)}
 .c-tool .ico{background:#ebe8f3;color:#4b4470}
+.c-edu .ico{background:#d8f1f8;color:#0e86a5}
 .course.hidden{display:none}
 .course.soon{background:transparent;border-style:dashed;box-shadow:none}
 .course.soon:hover{transform:none;border-color:var(--line)}
@@ -607,6 +608,7 @@ body{position:relative;z-index:0}
       <button data-f="alg">Álgebra</button>
       <button data-f="geo">Geometría y topología</button>
       <button data-f="tool">Herramientas</button>
+      <button data-f="edu">Matemática educativa</button>
     </div>
 
     <div class="grid js-grid" id="courseGrid"></div>
@@ -1012,7 +1014,7 @@ const F=(c,k)=>(L==='en'&&c.en&&c.en[k]!==undefined)?c.en[k]:c[k];
 const CHIP_EN=[[/^Autoevaluación: guía/,'Self-assessment: guide'],[/^Autoevaluación: ejercicios/,'Self-assessment: exercises'],[/^Autoevaluación: respuestas/,'Self-assessment: answers'],[/^Notas \(versión alternativa\)/,'Notes (alt. version)'],[/^Notas/,'Notes'],[/^Cuestionario de la unidad/,'Unit quiz'],[/^Cuestionario/,'Quiz'],[/^Más ejercicios/,'More exercises'],[/^Ejercicios de práctica/,'Practice exercises'],[/^Ejercicios de repaso/,'Review exercises'],[/^Ejercicios/,'Exercises'],[/^Más ejemplos/,'More examples'],[/^Más notas/,'More notes'],[/^Video complementario/,'Supplementary video'],[/^Video alternativo/,'Alternative video'],[/^Video de Arilín/,"Arilín's video"],[/^Erratas videos y notas/,'Errata (videos and notes)'],[/^Ver video/,'Watch video'],[/^Video y Actividad/,'Video and activity'],[/^Actividad de autoevaluación/,'Self-assessment activity'],[/^Dem\. Teo\. del Binomio/,'Proof of the Binomial Theorem'],[/^Triángulo de Pascal/,"Pascal's triangle"],[/^Graficador online coordenadas polares/,'Online polar graphing tool']];
 function chipText(s){if(L!=='en')return s;for(const [re,en] of CHIP_EN){if(re.test(s))return s.replace(re,en)}return s}
 const SOON=()=>[];
-const AREA={alg:'c-alg',geo:'c-geo',an:'c-an',tool:'c-tool'};
+const AREA={alg:'c-alg',geo:'c-geo',an:'c-an',tool:'c-tool',edu:'c-edu'};
 const KIND={v:['▶','k-v'],n:['📄','k-n'],q:['✎','k-q'],a:['◆','k-a'],e:['✍','k-e']};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function stats(c){const s={u:c.units.length,t:0,v:0,n:0,q:0};c.units.forEach(u=>{s.t+=u.topics.length;u.topics.forEach(t=>t.res.forEach(r=>{if(s[r.k]!==undefined)s[r.k]++}));[...u.mat,...u.act].forEach(r=>{if(r.k==='q')s.q++})});return s}
@@ -1033,7 +1035,7 @@ document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('clic
   M.querySelectorAll('.js-grid .course').forEach(c=>c.classList.toggle('hidden',f!=='all'&&c.dataset.c!==f));
 }));
 function nbHTML(t){if(!t.nb||!t.nb.length)return '';const nv=t.res.filter(r=>r.k==='v').length;
-  return `<div class="nbw">${t.nb.map(n=>`<div class="nbrow"><button type="button" class="nbt" aria-expanded="false" data-src="${esc(n.src)}">📝 ${nv>1?tr('Notas del video','Notes for video')+' '+n.video:tr('Notas del video','Notes for the video')}</button><a class="nbpdf" href="${esc(n.pdf)}" target="_blank" rel="noopener">⬇ ${tr('Descargar PDF','Download PDF')}</a></div><div class="nbp" hidden></div>`).join('')}${L==='en'?'<small class="langnote">The notes are in Spanish.</small>':''}</div>`}
+  return `<div class="nbw">${t.nb.map(n=>`<div class="nbrow"><button type="button" class="nbt" aria-expanded="false" data-src="${esc(n.src)}">📝 ${nv>1?tr('Notas del video','Notes for video')+' '+n.video:nv===1?tr('Notas del video','Notes for the video'):tr('Notas del tema','Notes for the topic')}</button><a class="nbpdf" href="${esc(n.pdf)}" target="_blank" rel="noopener">⬇ ${tr('Descargar PDF','Download PDF')}</a></div><div class="nbp" hidden></div>`).join('')}${L==='en'?'<small class="langnote">The notes are in Spanish.</small>':''}</div>`}
 let KX=null;function katexReady(){if(KX)return KX;const B='https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/';
   const ld=s=>new Promise((ok,ko)=>{const e=document.createElement('script');e.src=s;e.onload=ok;e.onerror=ko;document.head.appendChild(e)});
   const l=document.createElement('link');l.rel='stylesheet';l.href=B+'katex.min.css';document.head.appendChild(l);
@@ -1060,7 +1062,7 @@ function renderCourse(id,tab){
     <div class="eyebrow" style="position:relative">${esc(F(c,'tag'))}</div><h1>${esc(F(c,'title'))}</h1>
     <div class="lvl">${esc(F(c,'level'))}${c.by?` · ${tr('Por','By')} ${esc(F(c,'by'))}`:''}</div>
     <p>${F(c,'intro')}</p>
-    <div class="btns">${c.video?`<a class="btn primary" href="${esc(c.video)}" target="_blank" rel="noopener">▶ ${tr('Video de presentación','Intro video')}</a>`:''}<a class="btn ghost" href="${esc(c.src)}" target="_blank" rel="noopener">${tr('Página original del curso ↗','Original course page ↗')}</a></div>
+    <div class="btns">${c.video?`<a class="btn primary" href="${esc(c.video)}" target="_blank" rel="noopener">▶ ${tr('Video de presentación','Intro video')}</a>`:''}${c.src?`<a class="btn ghost" href="${esc(c.src)}" target="_blank" rel="noopener">${tr('Página original del curso ↗','Original course page ↗')}</a>`:''}</div>
     <div class="kpis"><div class="kpi"><b>${s.u}</b><span>${tr('unidades','units')}</span></div><div class="kpi"><b>${s.t}</b><span>${tr('temas','topics')}</span></div>${s.v?`<div class="kpi"><b>${s.v}</b><span>videos</span></div>`:''}${s.n?`<div class="kpi"><b>${s.n}</b><span>${tr('notas','notes')}</span></div>`:''}${s.q?`<div class="kpi"><b>${s.q}</b><span>${tr('cuestionarios','quizzes')}</span></div>`:''}</div>
   </div>
   <div class="cv-grid"><nav class="toc" aria-label="${tr('Unidades','Units')}"><div class="ttl">${tr('Unidades','Units')}</div>${c.units.map((u,i)=>`<a href="#curso-${c.id}" data-u="${i}"><i>${String(i+1).padStart(2,'0')}</i><span>${esc(u.title)}</span></a>`).join('')}</nav>

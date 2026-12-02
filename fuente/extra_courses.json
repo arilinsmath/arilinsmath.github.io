@@ -1,0 +1,103 @@
+[
+ {
+  "id": "eval",
+  "title": "Evaluación",
+  "intro": [],
+  "video": null,
+  "units": [
+   {
+    "title": "Tipos de evaluación",
+    "topics": [
+     {
+      "title": "Evaluación diagnóstica",
+      "res": []
+     },
+     {
+      "title": "Evaluación formativa y sumativa",
+      "res": []
+     },
+     {
+      "title": "Evaluación para el aprendizaje",
+      "res": []
+     },
+     {
+      "title": "Evaluación auténtica y basada en desempeño",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Teorías para identificar niveles de aprendizaje en matemáticas",
+    "topics": [
+     {
+      "title": "Taxonomía de Bloom (revisada) y su aplicación en preguntas matemáticas",
+      "res": []
+     },
+     {
+      "title": "Taxonomía MATH para niveles de comprensión matemática",
+      "res": []
+     },
+     {
+      "title": "Teoría APOE: acción, proceso, objeto y esquema en evaluación",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Autoevaluación como herramienta metacognitiva",
+    "topics": [
+     {
+      "title": "Principios de la autoevaluación",
+      "res": []
+     },
+     {
+      "title": "Diseño de instrumentos para la autorreflexión matemática",
+      "res": []
+     },
+     {
+      "title": "Autoevaluación en la resolución de problemas",
+      "res": []
+     },
+     {
+      "title": "Vínculos con la autonomía y agencia estudiantil",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": [
+     "<strong>Importancia de la unidad:</strong> promover la autorreflexión fortalece la autonomía, el pensamiento crítico y la metacognición, competencias clave para una ciudadanía activa y comprometida."
+    ]
+   },
+   {
+    "title": "Diseño de actividades evaluativas alineadas al currículo y contexto",
+    "topics": [
+     {
+      "title": "Criterios para diseñar instrumentos coherentes con aprendizajes esperados",
+      "res": []
+     },
+     {
+      "title": "Integración de evaluación en secuencias didácticas",
+      "res": []
+     },
+     {
+      "title": "Vinculación con los ejes articuladores de la Nueva Escuela Mexicana",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": [
+     "<strong>Importancia de la unidad:</strong> diseñar evaluaciones contextualizadas y significativas fortalece el vínculo entre la escuela y la realidad del estudiante, favoreciendo una educación pertinente, situada y transformadora."
+    ]
+   }
+  ],
+  "credits": []
+ }
+]

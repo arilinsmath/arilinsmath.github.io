@@ -661,4 +661,6 @@ TR = {
 'Pensamiento Matemático I. Semestre 1. Lógica y aritmética':'Pensamiento Matemático I. Semester 1. Logic and arithmetic',
 'Bachillerato · coautoría con Tetis Gisela Camacho Espinoza, Juan Ramón González Rubio y Gustavo Arciniega · SM de Ediciones · ISBN 9786072454972':'High school · co-authored with Tetis Gisela Camacho Espinoza, Juan Ramón González Rubio and Gustavo Arciniega · SM de Ediciones · ISBN 9786072454972',
 'ficha en INDAUTOR ↗':'INDAUTOR record ↗',
+'Matemática educativa':'Mathematics education',
+'Notas del tema':'Notes for the topic',
 }

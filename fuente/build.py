@@ -44,7 +44,10 @@ META={
  'ed1':dict(slug='ecuaciones-diferenciales-1',area='an',ico='∂',tag='Análisis',level='Licenciatura · Facultad de Ciencias, UNAM',by='',
    intro='Material de clase de Ecuaciones Diferenciales I, hecho en tiempo real: notas de clase y ejercicios.',
    src=SRC+'ecuaciones-diferenciales-1',credits=['Material realizado por Alejandro Legaspe']),
- 'latex':dict(slug='latex-en-overleaf',area='tool',ico='TeX',tag='Herramientas',level='Para quien empieza a escribir matemáticas',by='Arilín Haro, Luis Jorge Sánchez Saldaña y Leonardo (Nekomath)',
+  'eval':dict(slug='evaluacion',area='edu',ico='✓',tag='Matemática educativa',level='Facultad de Ciencias, UNAM',by='Arilín Haro',
+   intro='Tipos de evaluación, teorías para identificar niveles de aprendizaje en matemáticas, la autoevaluación como herramienta metacognitiva y el diseño de actividades evaluativas alineadas al currículo y al contexto. Las notas, con explicaciones y ejemplos, se irán agregando poco a poco.',
+   src=''),
+'latex':dict(slug='latex-en-overleaf',area='tool',ico='TeX',tag='Herramientas',level='Para quien empieza a escribir matemáticas',by='Arilín Haro, Luis Jorge Sánchez Saldaña y Leonardo (Nekomath)',
    intro='Más que un curso completo, una ayuda para quienes están aprendiendo a escribir en LaTeX. Los dos primeros videos son un minicurso con lo básico para escribir una tarea bonita; los demás explican cada tema con más detalle.',
    src=SRC+'latex-en-overleaf'),
 }
@@ -64,10 +67,13 @@ EN={
  'grupos':dict(title='Group Theory',tag='Modern algebra',level='Modern Algebra I · In collaboration with Dr. Luis Jorge Sánchez Saldaña',by='',
    intro='Introduction to group theory: permutations, groups, isomorphism theorems, group actions and the Sylow theorems. Bibliography: <em>An Introduction to the Theory of Groups</em> by Joseph J. Rotman.',
    credits=['Videos: Luis Jorge Sánchez Saldaña','Notes and supplementary videos: Daniel Guardado Cabral','Quizzes: Víctor Eduardo San Martín Macías']),
+ 'eval':dict(title='Assessment',tag='Mathematics education',level='Faculty of Sciences, UNAM',by='Arilín Haro',
+   intro='Types of assessment, theories for identifying levels of learning in mathematics, self-assessment as a metacognitive tool and the design of assessment activities aligned with the curriculum and its context. Notes with explanations and examples will be added little by little.'),
  'latex':dict(title='LaTeX in Overleaf',tag='Tools',level='For anyone starting to write mathematics',by='Arilín Haro, Luis Jorge Sánchez Saldaña and Leonardo (Nekomath)',
    intro='More than a full course, this is a helping hand for anyone learning to write in LaTeX. The first two videos are a mini course with the basics for writing a nice-looking homework assignment; the rest explain each topic in more detail.',credits=[]),
 }
 d=[c for c in d if c['id']!='ed1']
+if os.path.exists(P('extra_courses.json')):d+=json.load(open(P('extra_courses.json'),encoding='utf-8'))  # cursos sin fuente en raw/ (se editan a mano)
 # Enlaces de Drive que ya no existen o no son públicos (revisados con el conector de Google Drive).
 # Se eliminan de los cursos; ver enlaces_rotos.txt
 BROKEN=set(l.strip() for l in open(P('enlaces_rotos.txt'),encoding='utf-8') if l.strip() and not l.startswith('#'))
