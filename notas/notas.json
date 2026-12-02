@@ -5,5 +5,12 @@
   "tema": "Evaluación diagnóstica",
   "video": 0,
   "slug": "evaluacion-diagnostica"
+ },
+ {
+  "curso": "evaluacion",
+  "unidad": 1,
+  "tema": "Evaluación formativa y sumativa",
+  "video": 0,
+  "slug": "evaluacion-formativa-sumativa"
  }
 ]
