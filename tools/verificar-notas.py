@@ -35,8 +35,8 @@ for curso, slug in todas_las_notas():
         if ch in t:
             errores.append("%s.tex: contiene %s escrito directamente; usar %s" % (nom, ch, macro))
     mv = re.search(r"\\newcommand\{\\videoid\}\{([\w-]+)\}", t)
-    if not mv:
-        errores.append("%s.tex: no define \\videoid" % nom)
+    if not mv and "\\begin{erratas}" in t:
+        errores.append("%s.tex: erratas sin \\videoid" % nom)
     mc = re.search(r"\\curso\{([\w-]+)\}", t)
     if not mc or mc.group(1) != curso:
         errores.append("%s.tex: debe declarar \\curso{%s}" % (nom, curso))
@@ -83,7 +83,10 @@ for e in registro():
         errores.append("notas.json: el tema %r no está (o está repetido) en la unidad %d de %s" % (e["tema"], u, e["curso"]))
         continue
     vids = temas[0]["videos"]
-    if not (1 <= e["video"] <= max(1, len(vids))):
+    if e["video"] == 0:
+        if vid:
+            errores.append("notas.json: %s/%s tiene \\videoid pero está registrada como nota del tema (video 0)" % key)
+    elif not (1 <= e["video"] <= max(1, len(vids))):
         errores.append("notas.json: %s/%s apunta al video %d pero el tema tiene %d" % (key + (e["video"], len(vids))))
     elif vids and vid and vids[e["video"] - 1] != vid:
         errores.append("notas.json: %s/%s tiene \\videoid %s pero el video %d del tema es %s" % (key + (vid, e["video"], vids[e["video"] - 1])))

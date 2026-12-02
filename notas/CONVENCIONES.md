@@ -14,6 +14,10 @@ Cada nota vive en `notas/<curso>/`, donde `<curso>` es el identificador del curs
 
 Un mismo video puede aparecer en dos cursos (por ejemplo, Álgebra Superior I y Álgebra para Física comparten videos). La nota se escribe una vez, en el curso donde se pidió; si se quiere también en el otro, se copia a la otra carpeta con su propia numeración.
 
+## Notas de temas sin video (curso Evaluación)
+
+El curso `evaluacion` no tiene videos: las notas se escriben desde el temario, con explicaciones y ejemplos, y las ideas son de la autora (no se marcan «Comentario» ni hay erratas). `crear` sin `--video-id` (pero con `--unidad`) usa las plantillas `nota-sin-video.*`; `enganchar` sin `\videoid` exige `--tema` y registra la nota con `"video": 0` (en la página: botón «Notas del tema»). Las referencias bibliográficas van al final de la nota.
+
 ## Cómo se engancha una nota a la página
 
 La página se genera con `fuente/build.py` a partir de `fuente/courses.json`. Las notas publicadas se registran en `notas/notas.json`:

@@ -43,10 +43,12 @@ def cmd_crear(a):
     C = cursos()
     if a.curso not in C:
         sys.exit("Curso desconocido %r. Cursos: %s" % (a.curso, ", ".join(C)))
+    if not a.video_id and a.unidad is None:
+        sys.exit("Sin --video-id hay que dar --unidad")
     if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", a.slug):
         sys.exit("El slug debe ir en minúsculas, sin acentos, con guiones")
     u = a.unidad
-    if u is None:
+    if u is None and a.video_id:
         r = [x for x in buscar_video(a.video_id) if x[0] == a.curso]
         if not r:
             sys.exit("El video no está en el curso %s; da --unidad a mano" % a.curso)
@@ -55,14 +57,14 @@ def cmd_crear(a):
     d = os.path.join(NOTAS, a.curso)
     os.makedirs(d, exist_ok=True)
     sub = {"@SLUG@": a.slug, "@CURSO@": a.curso, "@UNIDAD@": str(u), "@N@": str(n), "@TITULO@": a.titulo,
-           "@VIDEOID@": a.video_id, "@TITULOVIDEO@": a.titulo_video or a.titulo,
+           "@VIDEOID@": a.video_id or "", "@TITULOVIDEO@": a.titulo_video or a.titulo,
            "@NOMBRECURSO@": C[a.curso]["titulo"], "@CREDITO@": a.credito or "",
            "@RESUMEN@": a.resumen or "Preparan ..."}
     for ext in ("tex", "html"):
         dest = os.path.join(d, a.slug + "." + ext)
         if os.path.exists(dest):
             sys.exit("Ya existe " + dest)
-        s = leer(os.path.join(PLANT, "nota." + ext))
+        s = leer(os.path.join(PLANT, ("nota-sin-video." if not a.video_id else "nota.") + ext))
         for k, v in sub.items():
             s = s.replace(k, v)
         escribir(dest, s)
@@ -83,9 +85,14 @@ def cmd_enganchar(a):
     if not d:
         sys.exit("El .tex no declara \\unidad{u}{n}")
     u = d[0]
-    vid = re.search(r"\\newcommand\{\\videoid\}\{([\w-]+)\}", d[3]).group(1)
+    mv = re.search(r"\\newcommand\{\\videoid\}\{([\w-]+)\}", d[3])
+    vid = mv.group(1) if mv else None
     tema, video = a.tema, a.video
-    if not tema:
+    if not vid:
+        if not tema:
+            sys.exit("La nota no tiene \\videoid: da --tema (título exacto del tema)")
+        video = 0
+    elif not tema:
         r = [x for x in buscar_video(vid) if x[0] == a.curso]
         if len(r) != 1:
             sys.exit("No pude deducir el tema del video %s en %s (%d coincidencias); da --tema y --video" % (vid, a.curso, len(r)))
@@ -96,8 +103,8 @@ def cmd_enganchar(a):
     ui, t = temas[0]
     if ui != u:
         sys.exit("El tema está en la unidad %d pero la nota declara la unidad %d" % (ui, u))
-    video = video or 1
-    if video < 1 or video > max(1, len(t["videos"])):
+    video = video if video == 0 else (video or 1)
+    if video != 0 and (video < 1 or video > max(1, len(t["videos"]))):
         sys.exit("El tema tiene %d video(s); --video fuera de rango" % len(t["videos"]))
     reg = [x for x in registro() if not (x["curso"] == a.curso and x["slug"] == a.slug)]
     reg = [x for x in reg if not (x["curso"] == a.curso and x["tema"] == tema and x["video"] == video)]
@@ -114,7 +121,7 @@ sp.add_parser("cursos").set_defaults(f=cmd_cursos)
 b = sp.add_parser("buscar"); b.set_defaults(f=cmd_buscar); b.add_argument("--video-id", required=True)
 c = sp.add_parser("crear"); c.set_defaults(f=cmd_crear)
 c.add_argument("--curso", required=True); c.add_argument("--slug", required=True)
-c.add_argument("--titulo", required=True); c.add_argument("--video-id", required=True)
+c.add_argument("--titulo", required=True); c.add_argument("--video-id", help="omitir si el tema no tiene video (cursos como Evaluación); entonces --unidad es obligatoria")
 c.add_argument("--unidad", type=int); c.add_argument("--titulo-video"); c.add_argument("--resumen")
 c.add_argument("--credito", help='p. ej. "video de Luis Jorge Sánchez Saldaña, " cuando el video no es de Arilín')
 e = sp.add_parser("enganchar"); e.set_defaults(f=cmd_enganchar)

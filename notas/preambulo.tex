@@ -3,22 +3,24 @@
 % define \videoid{...} (identificador del video de YouTube) y hace \input{../preambulo}.
 % Compilar con LuaLaTeX desde la carpeta del curso:  latexmk -lualatex <slug>.tex
 \usepackage[spanish,provide=*]{babel}
+\usepackage{enumitem}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage[a4paper,margin=2.6cm]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{xcolor}
 \usepackage{tikz}
+\usepackage{array}
 \usetikzlibrary{arrows.meta,babel}
 \usepackage[colorlinks=true,urlcolor=verdeazul,linkcolor=verdeazul]{hyperref}
 
 \hyphenpenalty=10000 \exhyphenpenalty=10000 \emergencystretch=3em
 
 % Colores de las figuras: los mismos de la página (arilinsmath.github.io)
-\definecolor{tinta}{RGB}{28,26,39}
-\definecolor{oro}{RGB}{168,118,28}
-\definecolor{verdeazul}{RGB}{44,133,124}
-\definecolor{rosa}{RGB}{185,77,96}
+\definecolor{tinta}{RGB}{28,27,34}
+\definecolor{oro}{RGB}{217,96,26}      % naranja
+\definecolor{verdeazul}{RGB}{14,134,165} % turquesa
+\definecolor{rosa}{RGB}{211,33,124}
 
 % Enunciados numerados: definiciones, proposiciones, teoremas, lemas y corolarios
 % comparten UN solo contador por unidad del curso (u.n). Entornos: defn, prop, teo, lema, cor.
