@@ -47,7 +47,7 @@ Tabla generada por `crear` y `enganchar` (no editar a mano; las notas sin enganc
 <!-- tabla-numeracion -->
 | Curso | Unidad | Notas (en orden) | Siguiente libre |
 |---|---|---|---|
-| Evaluación | 1. Tipos de evaluación | `evaluacion-diagnostica` (Video 0; 1.1 a 1.3), `evaluacion-formativa-sumativa` (Video 0; 1.4 a 1.8) | 1.9 |
+| Evaluación | 1. Tipos de evaluación | `evaluacion-diagnostica` (Video 0; 1.1 a 1.3), `evaluacion-formativa-sumativa` (Video 0; 1.4 a 1.8), `evaluacion-para-el-aprendizaje` (Video 0; 1.9 a 1.13) | 1.14 |
 <!-- /tabla-numeracion -->
 
 ## Notación

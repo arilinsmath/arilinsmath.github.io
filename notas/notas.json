@@ -12,5 +12,12 @@
   "tema": "Evaluación formativa y sumativa",
   "video": 0,
   "slug": "evaluacion-formativa-sumativa"
+ },
+ {
+  "curso": "evaluacion",
+  "unidad": 1,
+  "tema": "Evaluación para el aprendizaje",
+  "video": 0,
+  "slug": "evaluacion-para-el-aprendizaje"
  }
 ]
