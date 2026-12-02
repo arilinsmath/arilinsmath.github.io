@@ -47,7 +47,7 @@ Tabla generada por `crear` y `enganchar` (no editar a mano; las notas sin enganc
 <!-- tabla-numeracion -->
 | Curso | Unidad | Notas (en orden) | Siguiente libre |
 |---|---|---|---|
-| (aún no hay notas) | | | |
+| Evaluación | 1. Tipos de evaluación | `evaluacion-diagnostica` (Video 0; 1.1 a 1.3) | 1.4 |
 <!-- /tabla-numeracion -->
 
 ## Notación

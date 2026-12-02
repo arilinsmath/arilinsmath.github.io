@@ -1075,7 +1075,7 @@ function renderCourse(id,tab){
     c.units.forEach((u,i)=>{
       const nv=u.topics.reduce((a,t)=>a+t.res.filter(r=>r.k==='v').length,0);
       let inner='';
-      u.topics.forEach((t,j)=>{inner+=`<div class="topic" data-s="${esc(t.title.toLowerCase())}"><span class="tn">${i+1}.${j+1}</span><h3>${esc(t.title)}</h3><div class="chips">${t.res.length?t.res.map(chip).join(''):`<span class="soonx">${tr('Material en preparación','Material in preparation')}</span>`}</div>${nbHTML(t)}</div>`});
+      u.topics.forEach((t,j)=>{inner+=`<div class="topic" data-s="${esc(t.title.toLowerCase())}"><span class="tn">${i+1}.${j+1}</span><h3>${esc(t.title)}</h3><div class="chips">${t.res.length?t.res.map(chip).join(''):(t.nb&&t.nb.length)?'':`<span class="soonx">${tr('Material en preparación','Material in preparation')}</span>`}</div>${nbHTML(t)}</div>`});
       u.notes.forEach(n=>inner+=`<p class="unote">${n}</p>`);
       if(u.mat.length)inner+=`<div class="ubox"><div class="lab">${tr('Material de la unidad','Unit materials')}</div><div class="chips">${u.mat.map(chip).join('')}</div></div>`;
       if(u.act.length)inner+=`<div class="ubox"><div class="lab">${tr('Actividades, preguntas y retos','Activities, questions and challenges')}</div><div class="chips">${u.act.map(chip).join('')}</div></div>`;
