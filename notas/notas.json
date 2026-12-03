@@ -40,5 +40,12 @@
   "tema": "Taxonomía MATH para niveles de comprensión matemática",
   "video": 0,
   "slug": "taxonomia-math"
+ },
+ {
+  "curso": "evaluacion",
+  "unidad": 2,
+  "tema": "Teoría APOE: acción, proceso, objeto y esquema en evaluación",
+  "video": 0,
+  "slug": "teoria-apoe"
  }
 ]

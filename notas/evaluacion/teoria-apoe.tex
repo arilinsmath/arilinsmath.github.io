@@ -1,0 +1,141 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{evaluacion}
+\unidad{2}{10} % unidad 2 del curso; primer enunciado: 2.10
+
+\title{Teoría APOE: acción, proceso, objeto y esquema en evaluación}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Evaluación (tema 2.3). La teoría APOE (acción, proceso, objeto, esquema) como marco para saber qué construcciones mentales muestra un estudiante sobre un concepto matemático y cómo usarlo para diseñar tareas y retroalimentar.
+\normalsize
+
+Las dos taxonomías anteriores clasifican \emph{tareas}. La teoría APOE mira del otro lado: describe cómo una persona \emph{construye} un concepto matemático y, con eso, ayuda a interpretar lo que el estudiante muestra en sus respuestas.
+
+\section*{1. Qué es la teoría APOE}
+
+\begin{defn}[Teoría APOE]
+La \emph{teoría APOE} (en inglés, \emph{APOS Theory}: \emph{Action, Process, Object, Schema}) es una teoría constructivista sobre cómo se aprenden los conceptos matemáticos. Sostiene que una persona construye un concepto mediante cuatro tipos de estructuras mentales, acciones, procesos, objetos y esquemas, y mediante mecanismos mentales que las transforman.
+\end{defn}
+
+Ed Dubinsky la desarrolló a partir de la abstracción reflexiva de Piaget, junto con el grupo RUMEC (\emph{Research in Undergraduate Mathematics Education Community}); su descripción más completa es el libro de Arnon, Cottrill, Dubinsky, Oktaç, Roa-Fuentes, Trigueros y Weller (2014). En español se ha trabajado mucho en Latinoamérica, por ejemplo en el Cinvestav y en el ITAM de México (Trigueros, 2005).
+
+\section*{2. Las cuatro construcciones}
+
+\begin{defn}[Acción]
+Una \emph{acción} es una transformación de objetos que el estudiante percibe como externa: necesita instrucciones explícitas, paso a paso, y las ejecuta una por una.
+\end{defn}
+
+\begin{defn}[Proceso]
+Un \emph{proceso} es una acción que se repitió y se reflexionó hasta \emph{interiorizarla}: el estudiante la realiza sin instrucciones externas, puede imaginarla sin ejecutarla, saltar pasos e incluso invertirla.
+\end{defn}
+
+\begin{defn}[Objeto]
+Un \emph{objeto} se construye cuando el estudiante toma conciencia del proceso como una totalidad y puede realizar acciones sobre él. El mecanismo que convierte un proceso en objeto se llama \emph{encapsulación}; su inverso, que permite regresar del objeto al proceso que lo originó, es la \emph{desencapsulación}.
+\end{defn}
+
+\begin{defn}[Esquema]
+Un \emph{esquema} es una colección coherente de acciones, procesos, objetos y otros esquemas relacionados con un concepto. Es coherente cuando el estudiante puede decidir qué elementos del esquema usar ante una situación dada.
+\end{defn}
+
+Además de la interiorización y la encapsulación, la teoría reconoce otros mecanismos: la \emph{coordinación} (combinar dos o más procesos para construir uno nuevo), la \emph{reversión} (invertir un proceso) y la \emph{generalización}.
+
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small,align=center,text width=2.4cm,inner sep=4pt}]
+  \node[draw=verdeazul,rounded corners,thick] (a) at (0,0) {\textbf{Acción}};
+  \node[draw=oro,rounded corners,thick] (p) at (5.4,0) {\textbf{Proceso}};
+  \node[draw=rosa,rounded corners,thick] (o) at (10.8,0) {\textbf{Objeto}};
+  \node[draw=tinta,rounded corners,thick] (e) at (5.4,-2.2) {\textbf{Esquema}};
+  \draw[-{Stealth[length=2.5mm]},thick] (a) -- node[above,text width=2.6cm,inner sep=1pt,font=\footnotesize] {interiorización} (p);
+  \draw[-{Stealth[length=2.5mm]},thick] (p) -- node[above,text width=2.6cm,inner sep=1pt,font=\footnotesize] {encapsulación} (o);
+  \draw[-{Stealth[length=2.5mm]},thick] (a) |- (e);
+  \draw[-{Stealth[length=2.5mm]},thick] (p) -- (e);
+  \draw[-{Stealth[length=2.5mm]},thick] (o) |- (e);
+\end{tikzpicture}
+\end{center}
+
+\begin{ejem}[El concepto de función]
+\leavevmode\par\smallskip
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{12.4cm}@{}}
+\hline
+\textbf{Acción} & Dada $f(x)=x^2+1$, el estudiante calcula $f(3)$ sustituyendo y operando; solo puede hacerlo si se le da el valor y la fórmula.\\
+\hline
+\textbf{Proceso} & Piensa en $f$ como algo que transforma \emph{cualquier} $x$ en $x^2+1$ sin calcular casos; puede preguntarse para qué $x$ vale 10 (reversión) y componer $g\circ f$ (coordinación).\\
+\hline
+\textbf{Objeto} & Trata a $f$ como una cosa a la que se le puede hacer algo: sumar $f+g$, derivar $f$, preguntar si $h=f+g$ es inyectiva.\\
+\hline
+\textbf{Esquema} & Relaciona función, dominio, gráfica, ecuación, inversa y composición, y elige la representación adecuada para resolver un problema.\\
+\hline
+\end{tabular}
+\end{ejem}
+
+\begin{ejem}[Relaciones de equivalencia]
+Con la relación en $\mathbb{Z}$ dada por $a\sim b$ cuando $3\mid a-b$: \emph{acción}, hallar la clase $[5]=\{b : b\sim 5\}$ buscando uno por uno los enteros relacionados; \emph{proceso}, imaginar la clase de cualquier entero $a$ sin listar sus elementos y saber que $[a]=[b]$ equivale a $a\sim b$; \emph{objeto}, considerar el conjunto de las clases $\{[0],[1],[2]\}$ como un conjunto y contarlo o definir una suma en él; \emph{esquema}, relacionar relación de equivalencia, clase y partición y decidir cuál usar. Dubinsky ilustra la teoría con el tema de clase lateral de un grupo. La misma lógica sirve para ese tema: de calcular $aH$ para un elemento $a$ (acción) a tratar al conjunto de clases laterales como un grupo (objeto).
+\end{ejem}
+
+\section*{3. La descomposición genética}
+
+\begin{defn}[Descomposición genética]
+Una \emph{descomposición genética} es un modelo, formulado con los términos de la teoría, de las construcciones y mecanismos mentales que un estudiante genérico podría realizar para aprender un concepto matemático específico. Se obtiene a partir de la investigación y se revisa con los datos.
+\end{defn}
+
+\section*{4. APOE en la evaluación}
+
+\begin{itemize}
+  \item \textbf{Diseñar tareas} que exijan cada construcción: una para ejecutar (acción), otra para explicar o invertir sin datos (proceso) y otra que opere sobre el concepto como un todo (objeto).
+  \item \textbf{Interpretar respuestas:} lo que el estudiante escribe y explica da indicios de la construcción que ha hecho.
+  \item \textbf{Retroalimentar:} saber qué construcción falta orienta la ayuda; por ejemplo, ante un estudiante en la acción, conviene proponer más ejemplos y que describa lo que hace en general, para interiorizar.
+\end{itemize}
+
+\begin{ejem}[Tres respuestas a una misma pregunta]
+Pregunta: \guillemotleft{}Sean $f(x)=x^2+1$ y $g(x)=2x$. ?`Qué puedes decir de $g\circ f$?\guillemotright{}
+\begin{itemize}
+  \item Ana calcula $g(f(2))=10$ y $g(f(3))=20$ y no sabe qué decir de $g\circ f$ en general: \emph{acción}.
+  \item Beto responde: \guillemotleft{}primero elevo al cuadrado y sumo uno, y luego duplico; entonces $g\circ f(x)=2x^2+2$ y es lo mismo para cualquier $x$\guillemotright{}: \emph{proceso} (coordina dos procesos).
+  \item Carla agrega: \guillemotleft{}$g\circ f$ es una función par, no es inyectiva y su gráfica es una parábola que sube más rápido que la de $f$\guillemotright{}: la trata como \emph{objeto}.
+\end{itemize}
+\end{ejem}
+
+\begin{ejem}[De una descomposición genética a reactivos]
+Para la composición de funciones se propone esta descomposición genética: (1) calcular $g(f(a))$ para valores dados (acción); (2) coordinar los procesos $f$ y $g$ en un proceso nuevo, $g\circ f$, sin calcular casos (proceso); (3) considerar $g\circ f$ como una función a la que se le pueden hacer preguntas, por ejemplo, si es inyectiva (objeto). Reactivos asociados: (1) \guillemotleft{}Calcula $g(f(4))$\guillemotright{}; (2) \guillemotleft{}Escribe una fórmula para $g\circ f$ y explica cómo la obtuviste\guillemotright{}; (3) \guillemotleft{}Decide si $g\circ f$ es inyectiva y justifica\guillemotright{}.
+\end{ejem}
+
+\section*{5. Qué cuidar}
+
+\begin{itemize}
+  \item La teoría describe construcciones, no etiquetas para personas: un mismo estudiante puede estar en la acción para un concepto y en el objeto para otro.
+  \item La clasificación de una respuesta es una inferencia a partir de la evidencia disponible y puede cambiar con más evidencia: conviene pedir explicaciones, no solo resultados.
+  \item Las construcciones no se enseñan con una sola actividad: requieren repetición y reflexión.
+\end{itemize}
+
+\section*{6. Errores frecuentes}
+
+\begin{itemize}
+  \item Creer que \guillemotleft{}acción\guillemotright{} es algo malo: es el comienzo necesario de toda construcción.
+  \item Confundir proceso con rapidez: un estudiante rápido puede estar aplicando una regla memorizada, sin haber interiorizado la acción.
+  \item Evaluar solo con ejercicios de la forma ya practicada, que se resuelven con acciones.
+  \item Aplicar la teoría sin una descomposición genética que diga qué construcciones se esperan para el concepto.
+\end{itemize}
+
+\section*{7. Para reflexionar}
+
+\begin{enumerate}
+  \item Elige un concepto de tu curso y escribe una descomposición genética tentativa en tres o cuatro pasos.
+  \item Diseña un reactivo por construcción (acción, proceso y objeto) para ese concepto.
+  \item ?`Qué respuesta de un estudiante te hizo pensar que tenía un proceso y no solo una acción?
+\end{enumerate}
+
+\section*{Referencias}
+
+\begin{itemize}
+  \item Arnon, I., Cottrill, J., Dubinsky, E., Oktaç, A., Roa-Fuentes, S., Trigueros, M. y Weller, K. (2014). \emph{APOS theory: A framework for research and curriculum development in mathematics education}. Springer. \url{https://doi.org/10.1007/978-1-4614-7966-6}
+  \item Asiala, M., Brown, A., DeVries, D., Dubinsky, E., Mathews, D. y Thomas, K. (1996). A framework for research and curriculum development in undergraduate mathematics education. \emph{Research in Collegiate Mathematics Education II, CBMS Issues in Mathematics Education, 6}, 1--32.
+  \item Dubinsky, E. y McDonald, M. A. (2001). APOS: A constructivist theory of learning in undergraduate mathematics education research. En D. Holton (Ed.), \emph{The teaching and learning of mathematics at university level: An ICMI study} (pp. 275--282). Kluwer. \url{https://doi.org/10.1007/0-306-47231-7_25}
+  \item Franco Carzolio, G. D. y Olave Baggi, M. I. (2021). La descomposición genética como marco de referencia para el análisis a priori de actividades. \emph{Educación Matemática, 33}(3). \url{https://doi.org/10.24844/EM3303.02}
+  \item Trigueros, M. (2005). La noción de esquema en la investigación en matemática educativa a nivel superior. \emph{Educación Matemática, 17}(1), 5--31.
+\end{itemize}
+
+\end{document}
