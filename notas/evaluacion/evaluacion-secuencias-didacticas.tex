@@ -1,0 +1,145 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{evaluacion}
+\unidad{4}{8} % unidad 4 del curso; primer enunciado: 4.8
+
+\title{Integración de evaluación en secuencias didácticas}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Evaluación (tema 4.2). Cómo integrar la evaluación en el inicio, el desarrollo y el cierre de una secuencia didáctica, y qué papel juegan las cinco estrategias clave de la evaluación formativa. Incluye ejemplos de matemáticas.
+\normalsize
+
+La nota 4.1 trató de que el instrumento sea coherente con el aprendizaje esperado. Ahora pasamos a otra pregunta de diseño: \emph{cuándo} y \emph{con qué función} se evalúa dentro de una secuencia didáctica, de modo que la evaluación forme parte del proceso y no sea un examen que llega después.
+
+\section*{1. La secuencia didáctica y sus momentos}
+
+\begin{defn}[Secuencia didáctica]
+Una \emph{secuencia didáctica} es una organización de actividades de aprendizaje que se realizan con los estudiantes y con el docente, estructurada en momentos de \emph{inicio} (o apertura), \emph{desarrollo} y \emph{cierre} (Díaz Barriga). En una secuencia bien diseñada los procesos de enseñanza, de aprendizaje y de evaluación convergen para acercar al estudiante al logro de los aprendizajes.
+\end{defn}
+
+\begin{defn}[Evaluación al inicio]
+La \emph{evaluación al inicio} de la secuencia es diagnóstica: permite conocer en qué grado se dominan ciertos conocimientos y rescatar los conocimientos previos. En esta fase conviene además que los estudiantes conozcan los criterios con los que serán evaluados.
+\end{defn}
+
+\begin{defn}[Evaluación durante el desarrollo]
+La \emph{evaluación durante el desarrollo} es formativa: recoge evidencia mientras se aprende para retroalimentar y ajustar la enseñanza. Es el momento natural de la autoevaluación, de la coevaluación y de las preguntas de monitoreo que vimos en la unidad 3.
+\end{defn}
+
+\begin{defn}[Evaluación al cierre]
+La \emph{evaluación al cierre} suele corresponder a la valoración sumativa: valorar lo logrado y, cuando se requiere, asignar una calificación. Aun así, el cierre también puede ser formativo si sus resultados orientan lo que sigue.
+\end{defn}
+
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small,align=center,text width=3.4cm,inner sep=4pt}]
+  \node[draw=verdeazul,rounded corners,thick] (a) at (0,0) {\textbf{Inicio}\\Diagnóstica\\{\footnotesize conocimientos previos}};
+  \node[draw=oro,rounded corners,thick] (b) at (4.6,0) {\textbf{Desarrollo}\\Formativa\\{\footnotesize retroalimentar y ajustar}};
+  \node[draw=rosa,rounded corners,thick] (c) at (9.2,0) {\textbf{Cierre}\\Sumativa (y formativa)\\{\footnotesize valorar y decidir}};
+  \draw[-{Stealth[length=2.5mm]},thick] (a) -- (b);
+  \draw[-{Stealth[length=2.5mm]},thick] (b) -- (c);
+  \draw[-{Stealth[length=2.5mm]},thick,dashed] (c.south) -- ++(0,-0.8) -| (a.south);
+  \node[font=\footnotesize,text width=9cm] at (4.6,-1.9) {el resultado del cierre alimenta el diagnóstico de la siguiente secuencia};
+\end{tikzpicture}
+\end{center}
+
+Una advertencia: esta correspondencia (inicio--diagnóstica, desarrollo--formativa, cierre--sumativa) es una simplificación útil, no una regla. Un estudio de planeaciones de educación básica presentado en un congreso del COMIE encontró que los docentes suelen enlistar en el apartado de evaluación las mismas actividades ya descritas en el desarrollo, o proponer evaluar un producto con una actividad que se asocia más con otro propósito. La coherencia entre lo que se propone evaluar y cómo se evalúa hay que revisarla en cada caso.
+
+\section*{2. Cinco estrategias clave de la evaluación formativa}
+
+\begin{defn}[Procesos y estrategias clave de Wiliam y Thompson]
+Wiliam y Thompson (2007) plantean que la evaluación formativa descansa en tres procesos centrales: establecer \emph{a dónde van} los estudiantes, \emph{dónde están} ahora y \emph{cómo llegar}. Considerando por separado el papel del docente, de los compañeros y del propio estudiante, derivan cinco estrategias: (1) clarificar y compartir las intenciones de aprendizaje y los criterios de logro; (2) organizar discusiones y tareas que generen evidencia de lo que entienden; (3) dar retroalimentación que haga avanzar; (4) activar a los estudiantes como recursos de aprendizaje unos para otros; (5) activarlos como dueños de su propio aprendizaje.
+\end{defn}
+
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{3.2cm}@{}}
+\hline
+ & \textbf{?`A dónde voy?} & \textbf{?`Dónde estoy?} & \textbf{?`Cómo llego?}\\
+\hline
+Docente & (1) Intenciones y criterios & (2) Evidencia con discusiones y tareas & (3) Retroalimentación\\
+\hline
+Compañeros & Entender los criterios & (4) Recurso mutuo & (4) Recurso mutuo\\
+\hline
+Estudiante & Entender la meta & (5) Dueño de su aprendizaje & (5) Dueño de su aprendizaje\\
+\hline
+\end{tabular}
+\end{center}
+
+\smallskip
+\noindent La tabla es un esquema resumido nuestro a partir de los tres procesos y las cinco estrategias; la figura original de Wiliam y Thompson puede consultarse en su capítulo.
+
+\section*{3. Ejemplos}
+
+\begin{ejem}[Una secuencia de tres sesiones (matemáticas)]
+\leavevmode\par\smallskip
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{5.8cm}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{2.7cm}@{}}
+\hline
+\textbf{Momento} & \textbf{Actividad (tema: conjuntos)} & \textbf{Evaluación} & \textbf{?`Califica?}\\
+\hline
+Inicio & Problema abierto sobre agrupar objetos; lluvia de ideas & Diagnóstica informal & No\\
+\hline
+Desarrollo & Ejercicios en parejas con pausas de revisión; ejercicios con respuestas modelo & Formativa: autoevaluación y coevaluación & No\\
+\hline
+Cierre & Demostración de una propiedad y pregunta de salida & Sumativa breve y formativa & Sí, con poco peso\\
+\hline
+\end{tabular}
+\smallskip
+
+Cada fila cumple una función distinta. Al diagnosticar al inicio, el docente decide con qué problema empezar; en el desarrollo, qué repasar.
+\end{ejem}
+
+\begin{ejem}[Evidencia para decidir en clase (matemáticas)]
+Estrategia 2 de Wiliam y Thompson: el docente plantea una tarea que genere evidencia, como la que recoge el resumen del NCTM: dar una lista de resultados y pedir \guillemotleft{}hay 5 respuestas incorrectas; encuéntralas y corrígelas\guillemotright{}. Con una lista de factorizaciones, por ejemplo, el docente ve rápidamente quién detecta el error en $(x+2)^2=x^2+4$ y decide si regresa a ese punto o avanza.
+\end{ejem}
+
+\begin{ejem}[Cierre que alimenta la siguiente secuencia (matemáticas)]
+Al cierre de conjuntos, la pregunta de salida es \guillemotleft{}?`qué parte de las demostraciones todavía no me queda clara?\guillemotright{}. El docente clasifica las respuestas en tres grupos y las usa como diagnóstico para abrir la siguiente secuencia, de relaciones y funciones. Así el cierre es formativo hacia adelante aunque también haya valorado el logro.
+\end{ejem}
+
+\begin{ejem}[Evaluación en una secuencia de inglés (otra materia)]
+Una secuencia didáctica de Inglés III del CCH UNAM, de Mónica Monroy, organiza su evaluación por fases. En la fase de inicio hace un diagnóstico informal de los conocimientos previos del tema, sin evaluación formal; en el desarrollo incluye actividades con autoevaluación. Muestra cómo cada fase tiene un propósito de evaluación propio sin que toda actividad se califique.
+\end{ejem}
+
+\section*{4. Cómo integrar la evaluación en el diseño}
+
+\begin{enumerate}
+  \item \textbf{Parte del aprendizaje esperado} y decide qué evidencia aceptarás (nota 4.1).
+  \item \textbf{Ubica los puntos de recogida de evidencia} en las tres fases y qué decisión tomarás con cada uno.
+  \item \textbf{Elige el instrumento} para cada punto, de los vistos en las unidades 1 a 3.
+  \item \textbf{Decide qué se califica} y qué no, y avísalo desde el inicio.
+  \item \textbf{Prevé la respuesta}: qué harás si la mayoría no entiende, y qué si solo unos pocos.
+  \item \textbf{Cierra el ciclo}: usa el resultado para planear la siguiente secuencia.
+\end{enumerate}
+
+\section*{5. Errores frecuentes}
+
+\begin{itemize}
+  \item Poner en el apartado de evaluación solo una lista de actividades, sin decir qué se observa ni con qué criterio.
+  \item Evaluar solo al cierre, cuando ya no hay tiempo de ajustar.
+  \item Calificar todo lo que se hace, lo que quita al estudiante la libertad de equivocarse.
+  \item Recoger evidencia y no usarla para decidir nada.
+  \item Cargar la secuencia de instrumentos: más puntos de evaluación no siempre son mejor evaluación.
+\end{itemize}
+
+\section*{6. Para reflexionar}
+
+\begin{enumerate}
+  \item Toma una secuencia que hayas dado y escribe, para cada fase, qué evidencia recogías y qué decisión tomabas con ella.
+  \item ?`Qué parte de tu secuencia se califica y cuál no? ?`Lo saben tus estudiantes desde el principio?
+  \item ?`Cómo usas el cierre de una unidad para planear la siguiente?
+\end{enumerate}
+
+\section*{Referencias}
+
+\begin{itemize}
+  \item Black, P. y Wiliam, D. (2009). Developing the theory of formative assessment. \emph{Educational Assessment, Evaluation and Accountability, 21}, 5--31.
+  \item Díaz Barriga, Á. \emph{Guía para la elaboración de una secuencia didáctica}. (Documento de trabajo; año y datos de edición por completar.)
+  \item Monroy, M. \emph{Secuencia didáctica de Inglés III}. Portal Académico del CCH, UNAM. \url{https://portalacademico.cch.unam.mx/sites/default/files/2023-09/Ingl\%C3\%A9s\%20III\%20M\%C3\%B3nica\%20Monroy\%20SD.pdf}
+  \item National Council of Teachers of Mathematics (2007). \emph{Five \guillemotleft{}key strategies\guillemotright{} for effective formative assessment} (Research Brief). NCTM.
+  \item Wiliam, D. y Thompson, M. (2007). Integrating assessment with learning: What will it take to make it work? En C. A. Dwyer (Ed.), \emph{The future of assessment: Shaping teaching and learning}. Lawrence Erlbaum.
+  \item Ponencia sobre el apartado de evaluación en planeaciones didácticas de educación básica. Memoria electrónica del Congreso del COMIE, vol. 17. \url{https://www.comie.org.mx/congreso/memoriaelectronica/v17/doc/1351.pdf} (autoría por completar.)
+\end{itemize}
+
+\end{document}
