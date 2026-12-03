@@ -1,0 +1,151 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{evaluacion}
+\unidad{2}{1} % unidad 2 del curso; primer enunciado: 2.1
+
+\title{Taxonomía de Bloom (revisada) y su aplicación en preguntas matemáticas}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Evaluación (tema 2.1). La taxonomía de Bloom revisada: sus dos dimensiones, los seis procesos cognitivos y cómo se usa para escribir objetivos, revisar un examen y formular preguntas de matemáticas de distinto nivel.
+\normalsize
+
+La unidad 1 trató de \emph{cuándo} y \emph{para qué} evaluar. La unidad 2 se pregunta \emph{qué nivel de aprendizaje} revela lo que un estudiante hace. La primera herramienta para responder es la taxonomía de Bloom, en su versión revisada.
+
+\section*{1. De Bloom (1956) a la revisión (2001)}
+
+\begin{defn}[Taxonomía de objetivos educativos]
+Una \emph{taxonomía de objetivos educativos} es un marco para clasificar los enunciados de lo que se espera que los estudiantes aprendan como resultado de la enseñanza.
+\end{defn}
+
+Krathwohl (2002) la describe así. La versión original se publicó en 1956 (Bloom, Engelhart, Furst, Hill y Krathwohl) y su dominio cognitivo tenía seis categorías: conocimiento, comprensión, aplicación, análisis, síntesis y evaluación. La revisión, publicada en 2001 por Anderson, Krathwohl y colaboradores, conserva seis categorías, pero cambia sus nombres de sustantivos a verbos, intercambia el orden de las dos últimas (ahora \emph{evaluar} va antes de \emph{crear}) y, sobre todo, describe el aprendizaje en \emph{dos} dimensiones: el tipo de conocimiento (el sustantivo del objetivo) y el proceso cognitivo (el verbo).
+
+\section*{2. Las dos dimensiones}
+
+\begin{defn}[Dimensión del proceso cognitivo]
+La \emph{dimensión del proceso cognitivo} clasifica lo que el estudiante hace con el conocimiento en seis categorías de complejidad creciente: \emph{recordar}, \emph{comprender}, \emph{aplicar}, \emph{analizar}, \emph{evaluar} y \emph{crear}. Anderson y Krathwohl las precisan en 19 procesos específicos.
+\end{defn}
+
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small,align=center}]
+  \foreach \i/\t/\c in {0/Recordar/verdeazul,1/Comprender/verdeazul,2/Aplicar/oro,3/Analizar/oro,4/Evaluar/rosa,5/Crear/rosa}{
+    \draw[\c,thick,fill=\c!10] (\i*2.4,0) rectangle (\i*2.4+2.3,0.6+\i*0.45);
+    \node[\c] at (\i*2.4+1.15,0.3) {\t};
+  }
+  \node at (7.2,-0.6) {complejidad cognitiva creciente};
+  \draw[-{Stealth[length=2.5mm]},thick,tinta] (0,-0.25) -- (14.2,-0.25);
+\end{tikzpicture}
+\end{center}
+
+\begin{defn}[Dimensión del conocimiento]
+La \emph{dimensión del conocimiento} clasifica el contenido que se aprende en cuatro tipos: \emph{conocimiento factual} (terminología y datos específicos), \emph{conceptual} (clasificaciones, principios y generalizaciones, teorías, modelos y estructuras), \emph{procedimental} (cómo hacer algo: habilidades, técnicas, métodos y criterios para saber cuándo usarlos) y \emph{metacognitivo} (conocimiento sobre la cognición en general y sobre la propia).
+\end{defn}
+
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{7.1cm}>{\raggedright\arraybackslash}p{5.0cm}@{}}
+\hline
+\textbf{Proceso} & \textbf{Qué hace el estudiante} & \textbf{Procesos específicos}\\
+\hline
+Recordar & Recupera conocimiento de la memoria. & Reconocer, evocar.\\
+\hline
+Comprender & Construye significado a partir de lo que se le presenta. & Interpretar, ejemplificar, clasificar, resumir, inferir, comparar, explicar.\\
+\hline
+Aplicar & Usa un procedimiento en una situación dada. & Ejecutar, implementar.\\
+\hline
+Analizar & Descompone el material en partes y ve cómo se relacionan. & Diferenciar, organizar, atribuir.\\
+\hline
+Evaluar & Emite juicios con base en criterios. & Verificar, criticar.\\
+\hline
+Crear & Reúne elementos para formar algo nuevo y coherente. & Generar, planear, producir.\\
+\hline
+\end{tabular}
+
+\section*{3. Objetivos y tabla de taxonomía}
+
+\begin{defn}[Objetivo de aprendizaje]
+Un \emph{objetivo de aprendizaje} se enuncia con un verbo, que indica el proceso cognitivo, y un sustantivo, que indica el conocimiento sobre el que se actúa: \guillemotleft{}el estudiante será capaz de \emph{verbo} + \emph{sustantivo}\guillemotright{}.
+\end{defn}
+
+\begin{defn}[Tabla de taxonomía]
+La \emph{tabla de taxonomía} es una tabla de doble entrada cuyas filas son los cuatro tipos de conocimiento y cuyas columnas son los seis procesos cognitivos. Cada objetivo, o cada pregunta de un examen, se ubica en una celda. Las filas y columnas vacías muestran qué no se está enseñando o evaluando.
+\end{defn}
+
+\begin{ejem}[Ubicar objetivos en la tabla]
+Tres objetivos de Álgebra Superior I:
+\begin{itemize}
+  \item \guillemotleft{}Distinguir la contrapositiva de la recíproca de una implicación\guillemotright{}: analizar (diferenciar) + conocimiento \emph{conceptual}.
+  \item \guillemotleft{}Escribir la tabla de verdad de una proposición compuesta\guillemotright{}: aplicar (ejecutar) + conocimiento \emph{procedimental}.
+  \item \guillemotleft{}Reconocer en qué paso de una demostración suele equivocarse uno mismo\guillemotright{}: comprender o recordar + conocimiento \emph{metacognitivo}.
+\end{itemize}
+\end{ejem}
+
+\begin{ejem}[Ejemplos de otra materia]
+En los ejemplos del Centro de Enseñanza y Aprendizaje de Iowa State, recordar conocimiento procedimental es evocar cómo realizar una reanimación cardiopulmonar (RCP), mientras que aplicar conocimiento procedimental es realizar pruebas de pH a muestras de agua. Con el mismo tipo de conocimiento, el proceso cognitivo cambia: en el primer caso basta con evocar los pasos; en el segundo hay que llevarlos a cabo en una situación real.
+\end{ejem}
+
+\section*{4. Preguntas matemáticas de los seis niveles}
+
+Tomemos un solo tema, la contrapositiva, y formulemos una pregunta por nivel.
+
+\begin{ejem}[Seis preguntas sobre la contrapositiva]
+\leavevmode\par\smallskip
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{12.4cm}@{}}
+\hline
+\textbf{Recordar} & ?`Cuál es la contrapositiva de $p\Rightarrow q$?\\
+\hline
+\textbf{Comprender} & Explica con tus palabras por qué $p\Rightarrow q$ y su contrapositiva dicen lo mismo.\\
+\hline
+\textbf{Aplicar} & Demuestra por contrapositiva que si $n^2$ es par, entonces $n$ es par.\\
+\hline
+\textbf{Analizar} & Compara una demostración directa y una por contrapositiva de la misma afirmación: ?`qué suponen, qué buscan y en qué se distinguen?\\
+\hline
+\textbf{Evaluar} & Una compañera \guillemotleft{}demuestra\guillemotright{} que $n^2$ es par $\Rightarrow$ $n$ es par probando que $n$ par $\Rightarrow$ $n^2$ par. Juzga si su argumento es válido y justifica.\\
+\hline
+\textbf{Crear} & Propón una afirmación sobre números enteros cuya demostración natural sea por contrapositiva y demuéstrala.\\
+\hline
+\end{tabular}
+\end{ejem}
+
+\begin{ejem}[Revisar un examen con la tabla]
+Un examen parcial tiene 10 reactivos: 4 piden recordar definiciones, 5 piden aplicar procedimientos y 1 pide analizar. Ninguno pide evaluar o crear. Con la tabla vemos que el examen no puede decir si los estudiantes son capaces de juzgar o producir argumentos. Si el objetivo de la unidad incluye \guillemotleft{}construir demostraciones\guillemotright{}, conviene sustituir un reactivo de aplicar por uno de evaluar y otro por uno de crear.
+\end{ejem}
+
+\section*{5. Cómo usarla y qué cuidar}
+
+\begin{itemize}
+  \item \textbf{Para planear:} escribir los objetivos con verbo y sustantivo, y revisar que el curso cubra varios niveles.
+  \item \textbf{Para evaluar:} ubicar cada reactivo en la tabla y comprobar que lo que se pregunta corresponde con lo que se quiere saber.
+  \item \textbf{Para retroalimentar:} indicar al estudiante qué nivel falta, por ejemplo: \guillemotleft{}ya aplicas bien el método; ahora explica por qué funciona\guillemotright{}.
+\end{itemize}
+
+Krathwohl (2002) señala que, en la versión original, se suponía una jerarquía acumulativa. En la práctica, los niveles no son compartimentos estancos y una misma tarea puede involucrar varios. Por eso hay que atender a lo que el estudiante \emph{hace} y no solo al verbo que usa el enunciado.
+
+\section*{6. Errores frecuentes}
+
+\begin{itemize}
+  \item Confundir nivel con dificultad: un reactivo de recordar puede ser muy difícil (una definición larga) y uno de analizar puede ser fácil para quien ya lo practicó.
+  \item Clasificar solo por el verbo: \guillemotleft{}explica\guillemotright{} puede pedir repetir un procedimiento memorizado (recordar) o justificarlo (comprender).
+  \item Creer que los niveles bajos no sirven: recordar y aplicar son la base de los demás.
+  \item Preguntar solo en los niveles bajos porque son más fáciles de calificar.
+\end{itemize}
+
+\section*{7. Para reflexionar}
+
+\begin{enumerate}
+  \item Toma un examen tuyo y ubica cada reactivo en la tabla de taxonomía. ?`Qué celdas quedan vacías?
+  \item Escribe seis preguntas, una por nivel, sobre un tema que enseñes.
+  \item Elige una pregunta que parezca de nivel alto y piensa en qué circunstancias un estudiante la resolvería solo recordando.
+\end{enumerate}
+
+\section*{Referencias}
+
+\begin{itemize}
+  \item Anderson, L. W. y Krathwohl, D. R. (Eds.). (2001). \emph{A taxonomy for learning, teaching, and assessing: A revision of Bloom's taxonomy of educational objectives}. Longman.
+  \item Bloom, B. S., Engelhart, M. D., Furst, E. J., Hill, W. H. y Krathwohl, D. R. (1956). \emph{Taxonomy of educational objectives: The classification of educational goals. Handbook I: Cognitive domain}. David McKay.
+  \item Heer, R. (2012). \emph{A model of learning objectives, based on A taxonomy for learning, teaching, and assessing}. Center for Excellence in Learning and Teaching, Iowa State University. \url{https://www.celt.iastate.edu/teaching/effective-practice/revised-blooms-taxonomy/}
+  \item Krathwohl, D. R. (2002). A revision of Bloom's taxonomy: An overview. \emph{Theory Into Practice, 41}(4), 212--218. \url{https://doi.org/10.1207/s15430421tip4104_2}
+\end{itemize}
+
+\end{document}

@@ -50,6 +50,7 @@ Tabla generada por `crear` y `enganchar` (no editar a mano; las notas sin enganc
 | Curso | Unidad | Notas (en orden) | Siguiente libre |
 |---|---|---|---|
 | Evaluación | 1. Tipos de evaluación | `evaluacion-diagnostica` (Video 0; 1.1 a 1.3), `evaluacion-formativa-sumativa` (Video 0; 1.4 a 1.8), `evaluacion-para-el-aprendizaje` (Video 0; 1.9 a 1.13), `evaluacion-autentica-desempeno` (Video 0; 1.14 a 1.19) | 1.20 |
+| Evaluación | 2. Teorías para identificar niveles de aprendizaje en matemáticas | `taxonomia-bloom-revisada` (Video 0; 2.1 a 2.5) | 2.6 |
 <!-- /tabla-numeracion -->
 
 ## Notación
