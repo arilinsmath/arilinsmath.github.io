@@ -20,7 +20,8 @@ def md(s):
     out='';pos=0
     for m in LINK.finditer(s):
         out+=html.escape(s[pos:m.start()])+f'<a href="{html.escape(url(m.group(2)))}" target="_blank" rel="noopener">{html.escape(m.group(1))}</a>';pos=m.end()
-    return out+html.escape(s[pos:])
+    out+=html.escape(s[pos:])
+    return re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',out)  # **énfasis**
 SRC='https://sites.google.com/view/arilinsmathworld/cursos/'
 META={
  'as1':dict(slug='algebra-superior-1',area='alg',ico='ℤ',tag='Álgebra',level='Licenciatura en Matemáticas · Facultad de Ciencias, UNAM',
