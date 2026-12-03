@@ -56,7 +56,7 @@ Tabla generada por `crear` y `enganchar` (no editar a mano; las notas sin enganc
 | Teorías y fundamentos de la matemática educativa | 1. Fundamentos epistemológicos | `epistemologia-matematica-educativa` (Video 0; 1.1 a 1.6), `epistemologia-genetica-piaget` (Video 0; 1.7 a 1.11), `socioepistemologia` (Video 0; 1.12 a 1.14) | 1.15 |
 | Teorías y fundamentos de la matemática educativa | 2. Teorías del aprendizaje | `conductismo` (Video 0; 2.1 a 2.5), `constructivismo` (Video 0; 2.6 a 2.9), `aprendizaje-significativo` (Video 0; 2.10 a 2.13) | 2.14 |
 | Teorías y fundamentos de la matemática educativa | 3. Representación y visualización | `representaciones-registros-duval` (Video 0; 3.1 a 3.5), `visualizacion` (Video 0; 3.6 a 3.7), `imagen-conceptual` (Video 0; 3.8 a 3.11) | 3.12 |
-| Teorías y fundamentos de la matemática educativa | 4. Dificultades en el aprendizaje | `obstaculos-epistemologicos-didacticos` (Video 0; 4.1 a 4.4) | 4.5 |
+| Teorías y fundamentos de la matemática educativa | 4. Dificultades en el aprendizaje | `obstaculos-epistemologicos-didacticos` (Video 0; 4.1 a 4.4), `errores-concepciones-erroneas` (Video 0; 4.5 a 4.6) | 4.7 |
 <!-- /tabla-numeracion -->
 
 ## Notación
