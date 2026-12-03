@@ -54,7 +54,7 @@ Tabla generada por `crear` y `enganchar` (no editar a mano; las notas sin enganc
 | Evaluación en la enseñanza de las matemáticas | 3. Autoevaluación como herramienta metacognitiva | `principios-autoevaluacion` (Video 0; 3.1 a 3.5), `instrumentos-autorreflexion` (Video 0; 3.6 a 3.11), `autoevaluacion-resolucion-problemas` (Video 0; 3.12 a 3.16), `autonomia-agencia-estudiantil` (Video 0; 3.17 a 3.22) | 3.23 |
 | Evaluación en la enseñanza de las matemáticas | 4. Diseño de actividades evaluativas alineadas al currículo y contexto | `criterios-instrumentos-coherentes` (Video 0; 4.1 a 4.7), `evaluacion-secuencias-didacticas` (Video 0; 4.8 a 4.12), `evaluacion-ejes-articuladores-nem` (Video 0; 4.13 a 4.18) | 4.19 |
 | Teorías y fundamentos de la matemática educativa | 1. Fundamentos epistemológicos | `epistemologia-matematica-educativa` (Video 0; 1.1 a 1.6), `epistemologia-genetica-piaget` (Video 0; 1.7 a 1.11), `socioepistemologia` (Video 0; 1.12 a 1.14) | 1.15 |
-| Teorías y fundamentos de la matemática educativa | 2. Teorías del aprendizaje | `conductismo` (Video 0; 2.1 a 2.5) | 2.6 |
+| Teorías y fundamentos de la matemática educativa | 2. Teorías del aprendizaje | `conductismo` (Video 0; 2.1 a 2.5), `constructivismo` (Video 0; 2.6 a 2.9) | 2.10 |
 <!-- /tabla-numeracion -->
 
 ## Notación

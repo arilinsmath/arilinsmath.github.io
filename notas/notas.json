@@ -124,5 +124,12 @@
   "tema": "Conductismo",
   "video": 0,
   "slug": "conductismo"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 2,
+  "tema": "Constructivismo (Piaget y Vygotsky)",
+  "video": 0,
+  "slug": "constructivismo"
  }
 ]
