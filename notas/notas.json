@@ -201,5 +201,19 @@
   "tema": "Contrato didáctico",
   "video": 0,
   "slug": "contrato-didactico"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 5,
+  "tema": "Semiótica en la educación matemática",
+  "video": 0,
+  "slug": "semiotica-educacion-matematica"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 5,
+  "tema": "Enfoque ontosemiótico",
+  "video": 0,
+  "slug": "enfoque-ontosemiotico"
  }
 ]
