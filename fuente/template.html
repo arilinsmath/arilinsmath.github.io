@@ -368,6 +368,17 @@ footer a{color:var(--gold);text-decoration:none}
 .nbp .thm{background:#ffe8f1;border-left:3px solid #d3217c}
 .nbp .ej{background:#f6f4f8;border-left:3px solid #8a8697}
 .nbp .com{color:#5b5868;font-style:italic}
+.qzw{grid-column:2;margin-top:6px}
+.qzt{font:500 .8rem var(--sans);border:1px solid var(--gold,#ff4fa3);color:var(--gold,#d3217c);background:#fff;border-radius:999px;padding:4px 12px;cursor:pointer}
+.qzt[aria-expanded="true"]{background:var(--gold,#d3217c);color:#fff}.qzt:hover{border-color:var(--teal,#0e86a5)}
+.qzp{margin-top:8px;border:1px solid var(--line);border-left:3px solid var(--teal,#0e86a5);border-radius:10px;background:#fffef8;padding:14px 18px;font-size:.95rem;line-height:1.55}
+.qzq{margin:0 0 16px}.qzq p{margin:0 0 6px;font-weight:600}
+.qzo{display:block;width:100%;text-align:left;font:inherit;border:1px solid var(--line);border-radius:8px;background:#fff;padding:7px 10px;margin:4px 0;cursor:pointer;color:inherit}
+.qzo:hover:not(:disabled){border-color:var(--teal,#0e86a5)}.qzo:disabled{cursor:default}
+.qzo.ok{background:#e3f4e8;border-color:#2e8b57}.qzo.bad{background:#fde7ea;border-color:#c0394f}
+.qze{margin:6px 0 0;font-size:.9rem;color:var(--muted);font-weight:400}
+.qzs{font-weight:600;margin:4px 0 8px}.qzr{font:500 .85rem var(--sans);border:1px solid var(--teal,#0e86a5);background:#fff;color:var(--teal,#0e86a5);border-radius:999px;padding:4px 14px;cursor:pointer}
+
 .nbp figure{margin:12px 0;text-align:center}.nbp figure svg{max-width:100%;height:auto}.nbp figcaption{font-size:.85rem;color:var(--muted)}
 .nbp .s-tinta{stroke:#1c1a27}.nbp .s-oro{stroke:#d9601a}.nbp .s-verdeazul{stroke:#0e86a5}.nbp .s-rosa{stroke:#d3217c}
 .nbp .t-tinta{fill:#1c1a27}.nbp .t-oro{fill:#d9601a}.nbp .t-verdeazul{fill:#0e86a5}.nbp .t-rosa{fill:#d3217c}
@@ -1048,6 +1059,21 @@ document.addEventListener('click',async e=>{const b=e.target.closest('.nbt');if(
   try{const r=await fetch(b.dataset.src);if(!r.ok)throw 0;p.innerHTML=await r.text();p.dataset.ok=1;
     try{await katexReady();renderMathInElement(p,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})}catch(_){}}
   catch(_){p.textContent=tr('No se pudieron cargar las notas. Puedes descargar el PDF.','The notes could not be loaded. You can download the PDF.')}});
+const QZS=[];
+function qzHTML(t){if(!t.qz||!t.qz.length)return '';QZS.push(t.qz);
+  return `<div class="qzw"><button type="button" class="qzt" aria-expanded="false" data-k="${QZS.length-1}">✎ ${tr('Cuestionario','Quiz')} <small>(${t.qz.length})</small></button><div class="qzp" hidden></div>${L==='en'?'<small class="langnote">The quiz is in Spanish.</small>':''}</div>`}
+function qzRender(p,qs){let n=0;
+  p.innerHTML=`<div class="qzs" aria-live="polite"></div>`+qs.map((q,i)=>`<div class="qzq" data-i="${i}"><p>${i+1}. ${q.q}</p>${q.o.map((o,j)=>`<button type="button" class="qzo" data-j="${j}">${o}</button>`).join('')}<div class="qze" hidden></div></div>`).join('')+`<button type="button" class="qzr" hidden>${tr('Intentar de nuevo','Try again')}</button>`;
+  const sc=p.querySelector('.qzs');const upd=()=>{sc.textContent=tr('Aciertos','Correct')+': '+n+'/'+qs.length+(p.querySelectorAll('.qze:not([hidden])').length===qs.length?' — '+(n===qs.length?tr('¡Excelente!','Excellent!'):tr('Revisa las explicaciones y vuelve a intentarlo.','Review the explanations and try again.')):'')};upd();
+  p.querySelectorAll('.qzq').forEach(b=>b.addEventListener('click',e=>{const o=e.target.closest('.qzo');if(!o||o.disabled)return;const q=qs[+b.dataset.i],j=+o.dataset.j;
+    b.querySelectorAll('.qzo').forEach(x=>{x.disabled=true;if(+x.dataset.j===q.a)x.classList.add('ok')});if(j===q.a)n++;else o.classList.add('bad');
+    const ex=b.querySelector('.qze');ex.hidden=false;ex.innerHTML=(j===q.a?'✓ ':'✗ ')+q.e;upd();
+    if(p.querySelectorAll('.qze:not([hidden])').length===qs.length)p.querySelector('.qzr').hidden=false;
+    katexReady().then(()=>renderMathInElement(ex,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false})).catch(()=>{})}));
+  p.querySelector('.qzr').addEventListener('click',()=>qzRender(p,qs));
+  katexReady().then(()=>renderMathInElement(p,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false})).catch(()=>{})}
+document.addEventListener('click',e=>{const b=e.target.closest('.qzt');if(!b)return;const p=b.nextElementSibling;
+  const open=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',open);p.hidden=!open;if(open&&!p.dataset.ok){p.dataset.ok=1;qzRender(p,QZS[+b.dataset.k])}});
 function chip(r){const [i,k]=KIND[r.k]||KIND.n;return `<a class="chip2 ${k}" href="${esc(r.u)}" target="_blank" rel="noopener">${i} ${esc(chipText(r.t))}</a>`}
 const TABS0=[['tema','Por tema','By topic',null],['videos','Videos','Videos','v'],['notas','Notas','Notes','n'],['cuestionarios','Cuestionarios','Quizzes','q'],['ejercicios','Ejercicios y actividades','Exercises and activities','ea']];
 const TABSf=()=>TABS0.map(([k,es,en,kk])=>[k,tr(es,en),kk]);
@@ -1075,7 +1101,7 @@ function renderCourse(id,tab){
     c.units.forEach((u,i)=>{
       const nv=u.topics.reduce((a,t)=>a+t.res.filter(r=>r.k==='v').length,0);
       let inner='';
-      u.topics.forEach((t,j)=>{inner+=`<div class="topic" data-s="${esc(t.title.toLowerCase())}"><span class="tn">${i+1}.${j+1}</span><h3>${esc(t.title)}</h3><div class="chips">${t.res.length?t.res.map(chip).join(''):(t.nb&&t.nb.length)?'':`<span class="soonx">${tr('Material en preparación','Material in preparation')}</span>`}</div>${nbHTML(t)}</div>`});
+      u.topics.forEach((t,j)=>{inner+=`<div class="topic" data-s="${esc(t.title.toLowerCase())}"><span class="tn">${i+1}.${j+1}</span><h3>${esc(t.title)}</h3><div class="chips">${t.res.length?t.res.map(chip).join(''):(t.nb&&t.nb.length)?'':`<span class="soonx">${tr('Material en preparación','Material in preparation')}</span>`}</div>${nbHTML(t)}${qzHTML(t)}</div>`});
       u.notes.forEach(n=>inner+=`<p class="unote">${n}</p>`);
       if(u.mat.length)inner+=`<div class="ubox"><div class="lab">${tr('Material de la unidad','Unit materials')}</div><div class="chips">${u.mat.map(chip).join('')}</div></div>`;
       if(u.act.length)inner+=`<div class="ubox"><div class="lab">${tr('Actividades, preguntas y retos','Activities, questions and challenges')}</div><div class="chips">${u.act.map(chip).join('')}</div></div>`;

@@ -1,0 +1,800 @@
+{
+ "Evaluación diagnóstica": [
+  {
+   "q": "¿Cuál es el propósito principal de una evaluación diagnóstica?",
+   "o": [
+    "Asignar la calificación final del curso a cada estudiante",
+    "Certificar que el grupo domina los temas de la unidad anterior",
+    "Decidir cómo planear y ajustar la enseñanza a partir de lo que ya saben los estudiantes",
+    "Ordenar a los estudiantes de mayor a menor desempeño"
+   ],
+   "a": 2,
+   "e": "La diagnóstica se hace antes de enseñar para tomar decisiones sobre la planeación; no es para calificar ni para certificar."
+  },
+  {
+   "q": "¿Qué son los saberes previos?",
+   "o": [
+    "Los conocimientos, ideas y experiencias que la persona ya tiene al llegar a una situación de aprendizaje, sean correctos o no",
+    "Solo los conocimientos correctos que el estudiante aprendió en cursos anteriores",
+    "Las calificaciones que el estudiante obtuvo en el ciclo anterior",
+    "Los prerrequisitos que marca oficialmente el programa de estudios"
+   ],
+   "a": 0,
+   "e": "Según la nota, los saberes previos incluyen ideas correctas e incorrectas, porque desde ellos se construye lo nuevo."
+  },
+  {
+   "q": "Antes de iniciar el tema de congruencias, el docente pregunta a su grupo por la división con residuo. ¿Qué tipo de diagnóstica es?",
+   "o": [
+    "Sumativa, porque verifica lo aprendido en el tema anterior",
+    "Formal, porque siempre debe tener calificación",
+    "Inicial, porque se aplica una sola vez al comenzar el semestre",
+    "Puntual, porque se hace antes de una unidad o tema durante el curso"
+   ],
+   "a": 3,
+   "e": "Díaz Barriga y Hernández distinguen la inicial (al comenzar un proceso amplio) de la puntual (antes de una unidad o tema)."
+  },
+  {
+   "q": "¿Cuál es la negación de la afirmación «todos los números primos son impares»?",
+   "o": [
+    "Todos los números primos son pares",
+    "Existe un número primo par",
+    "Existe un número primo impar",
+    "Ningún número primo es impar"
+   ],
+   "a": 1,
+   "e": "La negación de un enunciado universal es uno existencial con el predicado negado: existe un primo que no es impar. El 2 es un testigo. Elegir «ninguno es impar» o «todos son pares» conserva el cuantificador universal."
+  },
+  {
+   "q": "¿Cuál de estos es un rasgo de una buena evaluación diagnóstica?",
+   "o": [
+    "Se analiza solo con el promedio del grupo",
+    "Es breve, se enfoca en lo que se necesita para el tema que sigue y no cambia la calificación",
+    "Se califica para que los estudiantes la tomen en serio",
+    "Es larga para cubrir todo el curso anterior"
+   ],
+   "a": 1,
+   "e": "Si se califica, las respuestas dejan de ser honestas; y conviene analizar reactivo por reactivo, no solo con un promedio."
+  }
+ ],
+ "Evaluación formativa y sumativa": [
+  {
+   "q": "¿Quién propuso en 1967 los términos «formativa» y «sumativa» para distinguir dos papeles de la evaluación de un currículo?",
+   "o": [
+    "Michael Scriven",
+    "Paul Black",
+    "Rick Stiggins",
+    "Benjamin Bloom"
+   ],
+   "a": 0,
+   "e": "Scriven los propuso para la evaluación de currículos; Bloom los llevó al aprendizaje de los estudiantes un año después."
+  },
+  {
+   "q": "Según la nota, ¿qué hace que una evaluación sea formativa?",
+   "o": [
+    "Que la aplique el propio estudiante",
+    "Lo que se hace con la información: si se usa para mejorar el aprendizaje mientras hay tiempo",
+    "El instrumento que se usa, por ejemplo un cuestionario corto",
+    "Que no tenga ninguna calificación de ningún tipo"
+   ],
+   "a": 1,
+   "e": "Lo formativo no está en el instrumento sino en el uso de la información; si no cambia nada, no fue formativa."
+  },
+  {
+   "q": "Según Hattie y Timperley, una buena retroalimentación responde tres preguntas. ¿Cuáles son?",
+   "o": [
+    "¿Qué es correcto?, ¿qué es incorrecto? y ¿cuál es la respuesta?",
+    "¿Qué calificación saqué?, ¿quién sacó más? y ¿qué repetiré?",
+    "¿A dónde voy?, ¿cómo voy? y ¿qué sigue?",
+    "¿Qué aprendí?, ¿cuánto me falta? y ¿quién me ayuda?"
+   ],
+   "a": 2,
+   "e": "Meta, avance y siguiente paso: por eso una retroalimentación útil es oportuna, específica y orientada a una acción."
+  },
+  {
+   "q": "Un examen parcial se califica, se devuelve con comentarios, se analizan los errores en clase y se permiten correcciones. ¿Qué funciones cumple?",
+   "o": [
+    "Solo sumativa, porque tiene calificación",
+    "Solo formativa, porque hay comentarios",
+    "Sumativa y también formativa",
+    "Diagnóstica, porque revela los errores del grupo"
+   ],
+   "a": 2,
+   "e": "Formativo y sumativo describen funciones, no instrumentos: el mismo examen puede cumplir ambas."
+  },
+  {
+   "q": "Según las investigaciones que revisan Black y Wiliam (1998), ¿qué suele pasar cuando se entregan juntos calificación y comentario?",
+   "o": [
+    "La calificación se vuelve más justa",
+    "Los estudiantes mejoran más rápido en el siguiente examen",
+    "Los estudiantes leen con más cuidado el comentario",
+    "La atención se va a la calificación"
+   ],
+   "a": 3,
+   "e": "Por eso la nota señala como error frecuente poner calificación y comentario juntos."
+  }
+ ],
+ "Evaluación para el aprendizaje": [
+  {
+   "q": "En la distinción de Lorna Earl, ¿qué es la evaluación «como» aprendizaje?",
+   "o": [
+    "La que certifica lo logrado y se reporta a las familias",
+    "La que solo hace el docente para ajustar la clase",
+    "Aquella en la que cada estudiante monitorea su propio aprendizaje y decide qué hará para avanzar",
+    "La que se aplica al inicio para conocer saberes previos"
+   ],
+   "a": 2,
+   "e": "En la evaluación como aprendizaje el estudiante es quien interpreta la evidencia y toma decisiones."
+  },
+  {
+   "q": "Según el Assessment Reform Group (2002), la evaluación para el aprendizaje es el proceso de buscar e interpretar evidencia para decidir…",
+   "o": [
+    "qué estudiantes necesitan estar en otro grupo",
+    "qué contenidos del programa se pueden eliminar",
+    "en qué punto del aprendizaje están los estudiantes, a dónde necesitan llegar y cuál es la mejor manera de llegar",
+    "cuántos estudiantes aprobarán el curso y con qué calificación"
+   ],
+   "a": 2,
+   "e": "Es la definición del Assessment Reform Group citada en la nota."
+  },
+  {
+   "q": "¿Cuál de estas NO es una de las cinco estrategias clave de Wiliam y Thompson?",
+   "o": [
+    "Activar a los estudiantes como dueños de su propio aprendizaje",
+    "Dar retroalimentación que impulse a avanzar",
+    "Aplicar un examen final más largo para tener más datos",
+    "Aclarar y compartir las intenciones de aprendizaje y los criterios"
+   ],
+   "a": 2,
+   "e": "Las cinco estrategias son: intenciones y criterios, evidencia en clase, retroalimentación, pares como recurso y estudiantes como dueños de su aprendizaje."
+  },
+  {
+   "q": "Si \\(A\\subseteq B\\), ¿cuál afirmación es siempre verdadera?",
+   "o": [
+    "\\(A\\cup B=\\emptyset\\)",
+    "\\(A\\cap B=A\\)",
+    "\\(A\\cap B=B\\)",
+    "\\(A\\cup B=A\\)"
+   ],
+   "a": 1,
+   "e": "Si todo elemento de \\(A\\) está en \\(B\\), la intersección es \\(A\\). Elegir \\(A\\cup B=A\\) o \\(A\\cap B=B\\) suele indicar que se intercambian los papeles de \\(A\\) y \\(B\\) o se confunde unión con intersección."
+  },
+  {
+   "q": "Según Stiggins (2002), ¿qué ocurre en los sistemas escolares?",
+   "o": [
+    "Las dos se practican por igual",
+    "Solo se necesita la evaluación para el aprendizaje",
+    "La evaluación del aprendizaje domina y la evaluación para el aprendizaje casi no se practica",
+    "La evaluación para el aprendizaje domina sobre la sumativa"
+   ],
+   "a": 2,
+   "e": "Stiggins insistió en que ambas son necesarias, pero la primera es la que predomina."
+  }
+ ],
+ "Evaluación auténtica y basada en desempeño": [
+  {
+   "q": "¿Cuál es un rasgo de una tarea auténtica?",
+   "o": [
+    "Siempre se hace en equipo",
+    "Tiene un propósito reconocible fuera del examen y más de un camino de solución",
+    "Se resuelve de memoria, sin consultar recursos",
+    "Tiene una sola respuesta correcta y un solo procedimiento"
+   ],
+   "a": 1,
+   "e": "Una tarea auténtica se parece a lo que haría una persona en esa situación: propósito real, varios caminos y recursos reales."
+  },
+  {
+   "q": "Una estudiante demuestra en el pizarrón que \\(\\sqrt{2}\\) es irracional y se valora cómo argumenta. ¿Qué es esta evaluación según la nota?",
+   "o": [
+    "Ni desempeño ni auténtica, porque es un ejercicio de matemáticas",
+    "Evaluación del desempeño, pero no necesariamente auténtica",
+    "Evaluación diagnóstica, porque se hace al inicio",
+    "Evaluación auténtica, porque la estudiante hace algo"
+   ],
+   "a": 1,
+   "e": "Hay desempeño porque se observa algo que ella hace; no necesariamente es auténtica porque es un ejercicio de la disciplina sin propósito fuera del aula."
+  },
+  {
+   "q": "En el esquema GRASPS, ¿qué describe la letra S de Standards?",
+   "o": [
+    "La situación en la que se ubica el estudiante",
+    "Los criterios con los que se valorará el producto o la actuación",
+    "El número de sesiones disponibles",
+    "El sujeto que realiza la tarea"
+   ],
+   "a": 1,
+   "e": "GRASPS: Goal, Role, Audience, Situation, Product o performance y Standards. La situación es la S de Situation."
+  },
+  {
+   "q": "¿Cuál es la diferencia entre una rúbrica analítica y una holística?",
+   "o": [
+    "La analítica valora cada criterio por separado y la holística da una sola valoración global",
+    "La analítica da una sola calificación y la holística varias",
+    "La analítica solo se usa en matemáticas y la holística en las demás materias",
+    "La analítica no tiene niveles de calidad"
+   ],
+   "a": 0,
+   "e": "La analítica ofrece más información para retroalimentar; la holística es más rápida de aplicar."
+  },
+  {
+   "q": "¿Cuál de estas es una versión más auténtica de «resuelve el sistema \\(2x+y=7\\), \\(x-y=-1\\)»?",
+   "o": [
+    "Escribir la definición de sistema de ecuaciones",
+    "Recordar el método de eliminación y escribirlo",
+    "Resolver tres sistemas más del mismo tipo",
+    "Decidir cuál de dos planes de datos de celular conviene según el consumo y justificar la decisión"
+   ],
+   "a": 3,
+   "e": "La tarea auténtica parte de una situación real y exige elegir, combinar conocimientos y justificar."
+  }
+ ],
+ "Taxonomía de Bloom (revisada) y su aplicación en preguntas matemáticas": [
+  {
+   "q": "¿Cuáles son, en orden de complejidad creciente, las seis categorías de la dimensión del proceso cognitivo de la taxonomía revisada?",
+   "o": [
+    "Recordar, aplicar, comprender, evaluar, analizar y crear",
+    "Conocer, comprender, aplicar, analizar, sintetizar y evaluar",
+    "Memorizar, calcular, demostrar, interpretar, juzgar y proponer",
+    "Recordar, comprender, aplicar, analizar, evaluar y crear"
+   ],
+   "a": 3,
+   "e": "Anderson y Krathwohl reemplazaron «sintetizar» y «conocer» y colocaron «crear» en el nivel más alto."
+  },
+  {
+   "q": "¿Cuáles son los cuatro tipos de conocimiento de la dimensión del conocimiento?",
+   "o": [
+    "Factual, teórico, práctico y social",
+    "Declarativo, procedimental, lógico y creativo",
+    "Factual, conceptual, procedimental y metacognitivo",
+    "Conceptual, algorítmico, heurístico y metacognitivo"
+   ],
+   "a": 2,
+   "e": "La nota los define así según Anderson y Krathwohl."
+  },
+  {
+   "q": "El objetivo «distinguir la contrapositiva de la recíproca de una implicación» se ubica en…",
+   "o": [
+    "aplicar conocimiento procedimental",
+    "recordar conocimiento factual",
+    "crear conocimiento metacognitivo",
+    "analizar (diferenciar) sobre conocimiento conceptual"
+   ],
+   "a": 3,
+   "e": "Distinguir es analizar; el contenido son conceptos (contrapositiva y recíproca)."
+  },
+  {
+   "q": "¿Qué muestran las filas y columnas vacías de una tabla de taxonomía?",
+   "o": [
+    "Los objetivos que ya se lograron",
+    "Los temas que el docente domina menos",
+    "Los estudiantes que no participaron",
+    "Lo que no se está enseñando o evaluando"
+   ],
+   "a": 3,
+   "e": "Por eso la tabla sirve para revisar objetivos y exámenes."
+  },
+  {
+   "q": "Un examen de 10 reactivos tiene 4 de recordar, 5 de aplicar y 1 de analizar. ¿Qué se concluye con la tabla?",
+   "o": [
+    "Que debe quitarse el reactivo de analizar",
+    "Es un examen equilibrado porque usa tres procesos",
+    "No puede decir si los estudiantes saben evaluar o crear, porque ningún reactivo lo pide",
+    "Que los estudiantes ya dominan evaluar y crear"
+   ],
+   "a": 2,
+   "e": "Un examen solo informa de los procesos que sus reactivos piden."
+  }
+ ],
+ "Taxonomía MATH para niveles de comprensión matemática": [
+  {
+   "q": "¿Quiénes propusieron la taxonomía MATH y para qué se creó?",
+   "o": [
+    "Smith y colaboradores (1996), para ayudar a elaborar exámenes de matemáticas universitarias que evalúen un rango amplio de conocimientos y habilidades",
+    "Wiggins y McTighe, para diseñar unidades hacia atrás",
+    "Pólya, para ordenar las fases de resolución de problemas",
+    "Anderson y Krathwohl (2001), para clasificar objetivos de todas las materias"
+   ],
+   "a": 0,
+   "e": "MATH significa Mathematical Assessment Task Hierarchy."
+  },
+  {
+   "q": "¿Cuál de estas tareas pertenece al grupo A de la taxonomía MATH?",
+   "o": [
+    "Calcular el máximo común divisor de 84 y 36 con el algoritmo de Euclides",
+    "Pasar una situación a una gráfica y a una expresión simbólica",
+    "Formular y poner a prueba una conjetura",
+    "Explicar por qué un algoritmo es mejor que otro para un propósito"
+   ],
+   "a": 0,
+   "e": "Aplicar un algoritmo conocido a un caso como los ya vistos es uso rutinario de procedimientos (grupo A)."
+  },
+  {
+   "q": "¿Qué caracteriza al grupo B?",
+   "o": [
+    "Resolver problemas con un solo procedimiento rutinario",
+    "Recordar definiciones y fórmulas",
+    "Demostrar resultados y evaluar métodos",
+    "Llevar lo que se sabe a otra forma o a otro contexto: transferir información y aplicar en situaciones nuevas"
+   ],
+   "a": 3,
+   "e": "El grupo B incluye transferencia de información y aplicación en situaciones nuevas."
+  },
+  {
+   "q": "¿Cuál es una tarea del grupo C?",
+   "o": [
+    "Dar un ejemplo de función",
+    "Demostrar un resultado y decir qué significa",
+    "Enunciar la definición de número primo",
+    "Aplicar la fórmula de la ecuación cuadrática"
+   ],
+   "a": 1,
+   "e": "El grupo C reúne justificar e interpretar, implicaciones y conjeturas, y evaluación."
+  },
+  {
+   "q": "Un examen de Álgebra Superior I tiene reactivos solo de los grupos A y B. ¿Qué no se está evaluando?",
+   "o": [
+    "La aplicación en situaciones nuevas",
+    "El uso rutinario de procedimientos",
+    "El conocimiento de definiciones",
+    "Justificar, hacer conjeturas y evaluar métodos, que son tareas del grupo C"
+   ],
+   "a": 3,
+   "e": "Sin reactivos del grupo C el examen no informa sobre el razonamiento matemático."
+  }
+ ],
+ "Teoría APOE: acción, proceso, objeto y esquema en evaluación": [
+  {
+   "q": "¿Qué significan las siglas APOE?",
+   "o": [
+    "Acción, proceso, objeto y esquema",
+    "Acción, prueba, objetivo y estructura",
+    "Aplicación, práctica, observación y evaluación",
+    "Análisis, procedimiento, operación y ejemplo"
+   ],
+   "a": 0,
+   "e": "Son los cuatro tipos de estructuras mentales de la teoría."
+  },
+  {
+   "q": "En la teoría APOE, ¿qué es una acción?",
+   "o": [
+    "Una transformación que el estudiante percibe como externa y ejecuta con instrucciones paso a paso",
+    "Un proceso visto como totalidad",
+    "Una colección coherente de procesos y objetos",
+    "Una transformación que se imagina sin ejecutarla"
+   ],
+   "a": 0,
+   "e": "Cuando el estudiante ya no necesita instrucciones externas y puede imaginar la transformación, se habla de proceso."
+  },
+  {
+   "q": "¿Cómo se llama el mecanismo que convierte un proceso en objeto?",
+   "o": [
+    "Interiorización",
+    "Desencapsulación",
+    "Encapsulación",
+    "Coordinación"
+   ],
+   "a": 2,
+   "e": "La desencapsulación es el inverso: regresar del objeto al proceso que lo originó."
+  },
+  {
+   "q": "Sean \\(f(x)=x^2+1\\) y \\(g(x)=2x\\). Ana calcula \\(g(f(2))=10\\) y \\(g(f(3))=20\\) y no sabe qué decir de \\(g\\circ f\\) en general. ¿Qué concepción muestra?",
+   "o": [
+    "De objeto",
+    "De proceso",
+    "De esquema",
+    "De acción"
+   ],
+   "a": 3,
+   "e": "Solo puede evaluar con valores dados; para decir algo general tendría que coordinar \\(f\\) y \\(g\\) en un proceso nuevo."
+  },
+  {
+   "q": "¿Qué es una descomposición genética?",
+   "o": [
+    "El análisis de errores de un examen concreto",
+    "Una lista de contenidos del tema en orden alfabético",
+    "El proceso por el que se forman los esquemas en cualquier persona",
+    "Un modelo de las construcciones mentales que un estudiante genérico podría realizar para aprender un concepto, que se revisa con datos"
+   ],
+   "a": 3,
+   "e": "Se obtiene de la investigación y se usa, por ejemplo, para diseñar reactivos que distingan acción, proceso y objeto."
+  }
+ ],
+ "Principios de la autoevaluación": [
+  {
+   "q": "Según Andrade (2019), la autoevaluación es un proceso en el que el estudiante…",
+   "o": [
+    "califica el trabajo de otro estudiante",
+    "compara su calificación con la de sus compañeros",
+    "se asigna la calificación que cree merecer",
+    "reflexiona sobre la calidad de su trabajo, lo juzga frente a criterios y hace ajustes"
+   ],
+   "a": 3,
+   "e": "La autoevaluación formativa busca generar información para ajustar procesos y productos."
+  },
+  {
+   "q": "¿En qué se diferencia la autoevaluación formativa de la autocalificación?",
+   "o": [
+    "La formativa solo se usa en matemáticas",
+    "La autocalificación es más precisa que la formativa",
+    "La formativa orienta lo que el estudiante hará después y no califica; la autocalificación sí tiene efecto en la acreditación",
+    "Son lo mismo con distinto nombre"
+   ],
+   "a": 2,
+   "e": "Son dos usos distintos, con propósitos y efectos distintos."
+  },
+  {
+   "q": "¿Qué es la calibración?",
+   "o": [
+    "La cantidad de ejercicios que resuelve por semana",
+    "La diferencia de calificaciones entre dos grupos",
+    "La correspondencia entre lo que el estudiante cree que sabe y lo que indica un criterio externo",
+    "El ajuste de la dificultad de un examen"
+   ],
+   "a": 2,
+   "e": "Registrar la confianza y compararla con los resultados mejora la calibración."
+  },
+  {
+   "q": "¿Qué encontraron Panadero, Jonsson y Botella (2017) en sus cuatro metaanálisis?",
+   "o": [
+    "Efectos positivos de la autoevaluación sobre el aprendizaje autorregulado y la autoeficacia",
+    "Que la autoevaluación no tiene efecto sobre el aprendizaje",
+    "Que solo funciona con estudiantes universitarios",
+    "Que reduce la autoeficacia"
+   ],
+   "a": 0,
+   "e": "Reunieron 19 estudios con 2 305 estudiantes."
+  },
+  {
+   "q": "¿Cuál NO es uno de los cinco principios de la nota?",
+   "o": [
+    "Termina en una acción",
+    "Se apoya en criterios explícitos",
+    "Tiene un propósito formativo",
+    "Se hace solo al final del curso para calificar"
+   ],
+   "a": 3,
+   "e": "El primer principio dice lo contrario: se autoevalúa para decidir qué hacer a continuación, no para calificar."
+  }
+ ],
+ "Diseño de instrumentos para la autorreflexión matemática": [
+  {
+   "q": "¿Qué caracteriza a una lista de cotejo?",
+   "o": [
+    "Es una pregunta única al terminar la clase",
+    "Describe varios niveles de calidad para cada criterio",
+    "El estudiante marca si cada característica se cumple o no; no distingue grados de calidad",
+    "Es un diario escrito de varios párrafos"
+   ],
+   "a": 2,
+   "e": "Si se quiere distinguir niveles, se usa una rúbrica."
+  },
+  {
+   "q": "Al usar una rúbrica para autoevaluarse, el estudiante…",
+   "o": [
+    "escribe una calificación final",
+    "ubica su trabajo en el nivel de cada criterio y cita evidencia",
+    "solo marca sí o no",
+    "compara su trabajo con el de otro estudiante"
+   ],
+   "a": 1,
+   "e": "Citar evidencia, por ejemplo el renglón donde comprobó el resultado, hace la autoevaluación más honesta y útil."
+  },
+  {
+   "q": "¿Qué es un boleto de salida?",
+   "o": [
+    "Un examen que se entrega al salir del curso",
+    "Un permiso para faltar a clase",
+    "Una pregunta o conjunto muy corto de preguntas que se responde al terminar la clase",
+    "Un resumen del tema que escribe el docente"
+   ],
+   "a": 2,
+   "e": "Sirve para valorar lo que se entendió y lo que quedó pendiente."
+  },
+  {
+   "q": "Según la guía de diseño de la nota, ¿cuántos criterios conviene incluir en un instrumento?",
+   "o": [
+    "Pocos, entre tres y cinco",
+    "Más de diez, para ser exhaustivo",
+    "Uno solo, para simplificar",
+    "Todos los posibles, para no dejar nada fuera"
+   ],
+   "a": 0,
+   "e": "Con más criterios se desanima al estudiante y se diluye la reflexión."
+  },
+  {
+   "q": "Jonsson, Panadero, Pinedo y Fernández-Castilla (2025) encontraron que el uso formativo de rúbricas funciona mejor cuando…",
+   "o": [
+    "los estudiantes no la conocen de antemano",
+    "se usa solo para asignar la calificación final",
+    "el docente explica el contenido y la aplicación de la rúbrica, y la secuencia es producir, recibir retroalimentación o autoevaluarse y revisar",
+    "la rúbrica se entrega después de calificar"
+   ],
+   "a": 2,
+   "e": "La rúbrica explicada y usada antes de revisar el trabajo es la que mejor funciona para fines formativos."
+  }
+ ],
+ "Autoevaluación en la resolución de problemas": [
+  {
+   "q": "¿Cuáles son las cuatro fases de Pólya, en orden?",
+   "o": [
+    "Leer, calcular, revisar y copiar",
+    "Ejecutar, comprender, planear y calificar",
+    "Planear, ejecutar, verificar y entregar",
+    "Comprender el problema, concebir un plan, ejecutar el plan y mirar hacia atrás"
+   ],
+   "a": 3,
+   "e": "Pólya subrayó que las fases no son rígidas."
+  },
+  {
+   "q": "¿Cuál de estas preguntas corresponde a la fase de «mirar hacia atrás»?",
+   "o": [
+    "¿Conoces un problema relacionado?",
+    "¿Puedo ejecutar el primer paso?",
+    "¿Puedes obtener la solución de otra manera?",
+    "¿Cuál es la incógnita?"
+   ],
+   "a": 2,
+   "e": "Mirar hacia atrás incluye verificar el resultado y el argumento, buscar otra solución y usar el método en otro problema."
+  },
+  {
+   "q": "¿Qué observó Schoenfeld en estudiantes que resolvían problemas desconocidos?",
+   "o": [
+    "Que la mayoría cambiaba de estrategia varias veces",
+    "Que resolvían mejor cuando trabajaban con prisa",
+    "Que casi todos verificaban su solución",
+    "Que en alrededor del 60 % de los intentos leían, decidían rápido una dirección y la seguían sin evaluar su progreso"
+   ],
+   "a": 3,
+   "e": "Por eso se enseña a autoevaluarse durante el proceso."
+  },
+  {
+   "q": "En el método IMPROVE, la pregunta «¿tiene sentido mi solución?» es una pregunta…",
+   "o": [
+    "de comprensión",
+    "de conexión",
+    "estratégica",
+    "de reflexión"
+   ],
+   "a": 3,
+   "e": "Los cuatro tipos son comprensión, conexión, estratégicas y reflexión."
+  },
+  {
+   "q": "Un estudiante escribe \\((a+b)^2=a^2+b^2\\). ¿Qué comprobación sencilla muestra que es falso?",
+   "o": [
+    "Elevar solo el primer término al cuadrado",
+    "Tomar \\(a=0\\): ambos lados valen \\(b^2\\)",
+    "Tomar \\(a=b=1\\): el lado izquierdo vale 4 y el derecho vale 2",
+    "Tomar \\(a=b=0\\): ambos lados valen 0"
+   ],
+   "a": 2,
+   "e": "Un contraejemplo numérico basta; con \\(a=0\\) o \\(a=b=0\\) la igualdad se cumple y no sirve para refutar."
+  }
+ ],
+ "Vínculos con la autonomía y agencia estudiantil": [
+  {
+   "q": "Según la OCDE, ¿cómo se define la agencia estudiantil?",
+   "o": [
+    "Como la autoridad del estudiante para calificarse",
+    "Como la capacidad de fijarse una meta, reflexionar y actuar con responsabilidad para provocar un cambio",
+    "Como la capacidad de obedecer instrucciones con rapidez",
+    "Como el número de decisiones que toma el docente"
+   ],
+   "a": 1,
+   "e": "Está en el centro del marco Learning Compass 2030."
+  },
+  {
+   "q": "¿Qué es la coagencia?",
+   "o": [
+    "Cuando el docente decide todo y los estudiantes obedecen",
+    "Cuando los estudiantes aprenden sin docente",
+    "Cuando docentes y estudiantes son cocreadores del proceso de enseñanza y aprendizaje",
+    "Cuando dos docentes comparten un grupo"
+   ],
+   "a": 2,
+   "e": "También involucra a familias y comunidades que trabajan hacia metas compartidas."
+  },
+  {
+   "q": "¿Cuáles son las tres necesidades psicológicas básicas de la teoría de la autodeterminación?",
+   "o": [
+    "Atención, memoria y motivación",
+    "Autonomía, competencia y vinculación",
+    "Libertad, igualdad y justicia",
+    "Autoestima, éxito y reconocimiento"
+   ],
+   "a": 1,
+   "e": "Ryan y Deci las proponen como base de la motivación autodeterminada."
+  },
+  {
+   "q": "Según Bandura (1977), ¿qué es la autoeficacia?",
+   "o": [
+    "La capacidad real de resolver cualquier problema",
+    "La creencia en la propia capacidad para ejecutar las conductas necesarias para lograr un resultado específico",
+    "La calificación esperada en un examen",
+    "La eficiencia de un método de enseñanza"
+   ],
+   "a": 1,
+   "e": "Es una creencia, no una capacidad medida."
+  },
+  {
+   "q": "¿Cuál afirmación es cierta sobre apoyar la autonomía?",
+   "o": [
+    "Significa eliminar los criterios de evaluación",
+    "Significa que el estudiante decide qué se enseña",
+    "Es incompatible con dar retroalimentación",
+    "Ofrece opciones dentro de una estructura clara; no significa dejar al estudiante sin guía"
+   ],
+   "a": 3,
+   "e": "La nota entiende apoyo a la autonomía y estructura como complementarios."
+  }
+ ],
+ "Criterios para diseñar instrumentos coherentes con aprendizajes esperados": [
+  {
+   "q": "¿Cuáles son las tres etapas del diseño inverso de Wiggins y McTighe, en orden?",
+   "o": [
+    "Planear actividades, aplicar un examen y definir objetivos",
+    "Identificar resultados deseados, determinar la evidencia aceptable y planear experiencias de aprendizaje",
+    "Definir la calificación, planear la clase y evaluar",
+    "Elegir contenidos, enseñar y evaluar"
+   ],
+   "a": 1,
+   "e": "Se empieza por los resultados y no por las actividades."
+  },
+  {
+   "q": "La alineación constructiva de Biggs y Tang busca que…",
+   "o": [
+    "los contenidos se enseñen en orden alfabético",
+    "la evaluación sea más difícil que las actividades",
+    "los resultados de aprendizaje, las actividades y la evaluación se apoyen mutuamente",
+    "el docente use un solo método de enseñanza"
+   ],
+   "a": 2,
+   "e": "Así se aumenta la probabilidad de que los estudiantes aprendan."
+  },
+  {
+   "q": "El aprendizaje esperado es «demostrar propiedades de las operaciones entre conjuntos», pero el examen solo pide calcular uniones e intersecciones. ¿Qué falla?",
+   "o": [
+    "El examen es demasiado difícil",
+    "El contenido no coincide con el aprendizaje",
+    "Falta un reactivo de recordar definiciones",
+    "El contenido coincide, pero el nivel no: calcular es aplicar y el aprendizaje pide justificar"
+   ],
+   "a": 3,
+   "e": "La alineación incluye contenido y nivel cognitivo."
+  },
+  {
+   "q": "¿Qué es una tabla de especificaciones?",
+   "o": [
+    "Un calendario de exámenes del curso",
+    "Una lista de los estudiantes y sus calificaciones",
+    "Una matriz que cruza los aprendizajes esperados con el nivel cognitivo e indica cuántos reactivos o puntos corresponden a cada celda",
+    "Una rúbrica con cuatro niveles"
+   ],
+   "a": 2,
+   "e": "Sirve para planear un instrumento antes de redactarlo y para revisarlo."
+  },
+  {
+   "q": "En los criterios de alineación de Webb, la concurrencia categórica pide que…",
+   "o": [
+    "todos los reactivos tengan el mismo nivel de dificultad",
+    "las categorías de contenido de la evaluación correspondan a las de los estándares",
+    "la evaluación dure lo mismo que la clase",
+    "los estudiantes conozcan las respuestas"
+   ],
+   "a": 1,
+   "e": "Los otros criterios son consistencia en la profundidad de conocimiento, amplitud de conocimiento y balance de representación."
+  }
+ ],
+ "Integración de evaluación en secuencias didácticas": [
+  {
+   "q": "¿Qué función suele tener la evaluación al inicio de una secuencia didáctica?",
+   "o": [
+    "Sumativa: certificar el aprendizaje",
+    "Ninguna: no se evalúa al inicio",
+    "Diagnóstica: conocer saberes previos",
+    "Evaluativa: rendir cuentas a la institución"
+   ],
+   "a": 2,
+   "e": "Además conviene que los estudiantes conozcan los criterios de evaluación."
+  },
+  {
+   "q": "Durante el desarrollo de la secuencia, ¿qué tipo de evaluación es natural?",
+   "o": [
+    "Ninguna, para no interrumpir",
+    "Formativa, con autoevaluación, coevaluación y preguntas de monitoreo",
+    "Sumativa con calificación en cada actividad",
+    "Solo diagnóstica"
+   ],
+   "a": 1,
+   "e": "Recoge evidencia mientras se aprende para retroalimentar y ajustar."
+  },
+  {
+   "q": "El cierre de una secuencia suele ser sumativo. ¿Qué más puede ser?",
+   "o": [
+    "Diagnóstico, nunca formativo",
+    "Siempre una calificación sin comentarios",
+    "Formativo, si sus resultados orientan lo que sigue",
+    "Solo evaluativo"
+   ],
+   "a": 2,
+   "e": "El resultado del cierre puede alimentar el diagnóstico de la siguiente secuencia."
+  },
+  {
+   "q": "Según Wiliam y Thompson, ¿cuáles son los tres procesos centrales de la evaluación formativa?",
+   "o": [
+    "Observar, registrar y reportar",
+    "Planear, ejecutar y calificar",
+    "Diagnosticar, enseñar y certificar",
+    "Establecer a dónde van los estudiantes, dónde están y cómo llegar"
+   ],
+   "a": 3,
+   "e": "De cruzar estos procesos con docente, compañeros y estudiante salen las cinco estrategias."
+  },
+  {
+   "q": "¿Cuál es un error frecuente al integrar la evaluación en una secuencia?",
+   "o": [
+    "Recoger evidencia en las tres fases",
+    "Decidir qué se califica y qué no desde el inicio",
+    "Usar el cierre para planear la siguiente secuencia",
+    "Evaluar solo al cierre, cuando ya no hay tiempo de ajustar"
+   ],
+   "a": 3,
+   "e": "Sin evidencia durante el desarrollo no hay forma de retroalimentar a tiempo."
+  }
+ ],
+ "Vinculación con los ejes articuladores de la Nueva Escuela Mexicana": [
+  {
+   "q": "¿Cuántos campos formativos y cuántos ejes articuladores tiene el Plan de Estudio 2022?",
+   "o": [
+    "Cuatro campos formativos y siete ejes articuladores",
+    "Cuatro campos formativos y cuatro ejes articuladores",
+    "Doce campos formativos y siete ejes articuladores",
+    "Siete campos formativos y cuatro ejes articuladores"
+   ],
+   "a": 0,
+   "e": "Los ejes atraviesan todos los campos y todas las fases."
+  },
+  {
+   "q": "¿Cuál de estos es uno de los siete ejes articuladores?",
+   "o": [
+    "Gestión escolar",
+    "Cálculo mental",
+    "Educación financiera",
+    "Pensamiento crítico"
+   ],
+   "a": 3,
+   "e": "Los siete son: inclusión, pensamiento crítico, interculturalidad crítica, igualdad de género, vida saludable, apropiación de las culturas a través de la lectura y la escritura, y artes y experiencias estéticas."
+  },
+  {
+   "q": "Según el Plan de Estudio 2022, ¿cuál es la función principal de la evaluación formativa?",
+   "o": [
+    "Asignar la calificación para la promoción",
+    "Comparar escuelas entre sí",
+    "Retroalimentar el proceso educativo mediante el diálogo",
+    "Contar las tareas entregadas y las asistencias"
+   ],
+   "a": 2,
+   "e": "Además, trabajar con el error es un aspecto central."
+  },
+  {
+   "q": "¿Qué dice el Acuerdo 10/09/23 sobre los ejes y la evaluación?",
+   "o": [
+    "Fija un criterio de evaluación para cada eje",
+    "Dice que los ejes se califican con una escala numérica",
+    "Prohíbe evaluar los ejes",
+    "Enlista los ejes como componentes curriculares, pero no los vincula con criterios de evaluación específicos"
+   ],
+   "a": 3,
+   "e": "Por eso la tabla de ejes y preguntas guía de la nota es una propuesta de trabajo y no una norma."
+  },
+  {
+   "q": "Según el Plan, ¿qué es cierto de la calificación?",
+   "o": [
+    "Debe reemplazar a la evaluación formativa",
+    "Sirve para determinar la promoción, pero no da cuenta del proceso de aprendizaje",
+    "Mide con objetividad todo lo que el estudiante aprendió",
+    "Sustituye la retroalimentación"
+   ],
+   "a": 1,
+   "e": "El Plan distingue la evaluación formativa de la acreditación, que sustenta las calificaciones."
+  }
+ ]
+}

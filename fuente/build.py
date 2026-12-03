@@ -104,6 +104,9 @@ for c in d:
 # Notas de los videos (../notas/notas.json, ver ../notas/CONVENCIONES.md): se agregan como t['nb'] al tema
 NB=json.load(open(P('../notas/notas.json'),encoding='utf-8')) if os.path.exists(P('../notas/notas.json')) else []
 NB_USADAS=0
+# Cuestionarios propios (fuente/cuestionarios_evaluacion.json): se agregan como t['qz'] a los temas del curso Evaluación (5 preguntas por tema)
+QZ=json.load(open(P('cuestionarios_evaluacion.json'),encoding='utf-8')) if os.path.exists(P('cuestionarios_evaluacion.json')) else {}
+QZ_USADOS=0
 out=[]
 for c in d:
     m=META[c['id']]
@@ -117,6 +120,11 @@ for c in d:
             if not os.path.exists(P('../'+ruta+'.'+ext)):raise SystemExit('Falta '+ruta+'.'+ext)
         ts[0].setdefault('nb',[]).append({'video':e['video'],'src':ruta+'.html','pdf':ruta+'.pdf'})
         ts[0]['nb'].sort(key=lambda x:x['video']);NB_USADAS+=1
+    if c['id']=='eval':
+        for u in c['units']:
+            for t in u['topics']:
+                if t['title'] in QZ:t['qz']=QZ[t['title']];QZ_USADOS+=1
+        if QZ_USADOS!=len(QZ):raise SystemExit('cuestionarios_evaluacion.json: hay temas que no existen en el curso')
     units=[]
     for u in c['units']:
         notes=[md(n) for n in u['notes'] if not (c['id']=='ed1')]
