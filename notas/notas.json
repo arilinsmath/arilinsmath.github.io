@@ -138,5 +138,12 @@
   "tema": "Aprendizaje significativo",
   "video": 0,
   "slug": "aprendizaje-significativo"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 3,
+  "tema": "Representaciones matemáticas y registros semióticos (Duval)",
+  "video": 0,
+  "slug": "representaciones-registros-duval"
  }
 ]
