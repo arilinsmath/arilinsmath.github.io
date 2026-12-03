@@ -1,0 +1,140 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{evaluacion}
+\unidad{4}{13} % unidad 4 del curso; primer enunciado: 4.13
+
+\title{Vinculación con los ejes articuladores de la Nueva Escuela Mexicana}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Evaluación (tema 4.3). Qué son los ejes articuladores del Plan de Estudio 2022 de la educación básica, qué dice el Plan sobre la evaluación formativa y cómo llevar los ejes a la evaluación en matemáticas sin perder rigor. Incluye ejemplos de matemáticas.
+\normalsize
+
+Este es el último tema del curso. Retoma lo anterior para ubicarlo en el marco curricular mexicano de la educación básica: la evaluación formativa (unidad 1), la autoevaluación (unidad 3) y el diseño coherente con los aprendizajes (4.1 y 4.2). Las páginas que se citan del Plan corresponden a la segunda edición de 2024; la SEP ha vuelto a publicar el documento en distintas ediciones, así que conviene verificar la paginación en la edición que se use.
+
+\section*{1. El marco: Plan de Estudio 2022}
+
+\begin{defn}[Plan de Estudio 2022 de la educación básica]
+El \emph{Plan de Estudio para la educación preescolar, primaria y secundaria 2022} se estableció con el Acuerdo 14/08/22 (DOF, 19 de agosto de 2022), y fue modificado en sus transitorios por el Acuerdo 06/08/23. Organiza el currículo en \emph{cuatro campos formativos} y \emph{siete ejes articuladores}, por fases de aprendizaje (el Acuerdo 08/08/23 publicó los programas sintéticos de las fases 2 a 6). Se enmarca en la Nueva Escuela Mexicana, de vocación humanista.
+\end{defn}
+
+\begin{defn}[Campos formativos]
+Los \emph{campos formativos} son la forma en que el Plan reorganiza los contenidos fundamentales de la educación básica a partir de los aportes de varias disciplinas, en lugar de asignaturas aisladas. Son cuatro: Lenguajes; Saberes y pensamiento crítico; Ética, naturaleza y sociedades; y De lo humano y lo comunitario. (Las matemáticas se ubican en Saberes y pensamiento crítico; este dato lo recordamos del Plan y conviene confirmarlo en la edición vigente.)
+\end{defn}
+
+\begin{defn}[Ejes articuladores]
+Los \emph{ejes articuladores} son siete temáticas de relevancia social que conectan los contenidos de distintas disciplinas dentro de un campo formativo y los vinculan con la vida cotidiana de los estudiantes. Están presentes en los cuatro campos y en los rasgos del perfil de egreso. Los siete son: inclusión; pensamiento crítico; interculturalidad crítica; igualdad de género; vida saludable; apropiación de las culturas a través de la lectura y la escritura; y artes y experiencias estéticas.
+\end{defn}
+
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small,align=center,text width=12.5cm,inner sep=5pt}]
+  \node[draw=verdeazul,rounded corners,thick] (a) at (0,2.6) {\textbf{Cuatro campos formativos}\\{\footnotesize Lenguajes · Saberes y pensamiento crítico · Ética, naturaleza y sociedades · De lo humano y lo comunitario}};
+  \node[draw=oro,rounded corners,thick] (b) at (0,1.1) {\textbf{Siete ejes articuladores}\\{\footnotesize atraviesan todos los campos y todas las fases}};
+  \node[draw=rosa,rounded corners,thick] (c) at (0,-0.4) {\textbf{Evaluación formativa}\\{\footnotesize evidencias, error, diálogo, autorreflexión; después, acreditación}};
+  \draw[{Stealth[length=2.5mm]}-{Stealth[length=2.5mm]},thick] (a) -- (b);
+  \draw[{Stealth[length=2.5mm]}-{Stealth[length=2.5mm]},thick] (b) -- (c);
+\end{tikzpicture}
+\end{center}
+
+\section*{2. Qué dice el Plan sobre evaluar}
+
+\begin{defn}[Evaluación formativa en el Plan 2022]
+Según el Plan de Estudio 2022 (apartado 6.3), la evaluación de los aprendizajes forma parte del proceso formativo y descansa en la relación pedagógica entre estudiantes y docentes; su función principal es retroalimentar el proceso educativo mediante el diálogo, para que ambos reflexionen sobre avances y obstáculos. Los juicios de la evaluación formativa son provisionales, y trabajar con el error es un aspecto central: se busca entender por qué algo está mal y acordar qué hacer, no contar tareas, asistencias o exámenes.
+\end{defn}
+
+\begin{defn}[Acreditación]
+La \emph{acreditación} es el segundo momento que el Plan distingue de la evaluación formativa: sustenta las calificaciones y los certificados. El Acuerdo 10/09/23 (DOF, 27 de septiembre de 2023) define la evaluación del aprendizaje con fines de acreditación como un juicio del personal docente basado en el análisis del conjunto de evidencias del proceso de aprendizaje. El Plan señala que la calificación sirve para determinar la promoción, pero no da cuenta del proceso de aprendizaje.
+\end{defn}
+
+\begin{defn}[Participación del estudiante]
+El Plan describe una reflexión compartida, individual y colectiva, en la que el estudiante reflexiona sobre su proyecto de aprendizaje. Las orientaciones para el Consejo Técnico Escolar que retoman el Plan piden que los estudiantes conozcan los aprendizajes que se espera que desarrollen y sus criterios de evaluación, para \guillemotleft{}participar en prácticas de autoevaluación y de coevaluación\guillemotright{}.
+\end{defn}
+
+Esto enlaza directamente con la unidad 3: lo que vimos sobre autoevaluación, autonomía y agencia es parte de lo que el Plan pide a la evaluación formativa. Y enlaza con la nota 4.2: el Plan separa la evaluación formativa de la acreditación, como lo hicimos al ubicar cada instrumento en una secuencia.
+
+\section*{3. Los ejes en las matemáticas y en su evaluación}
+
+Una precisión importante: el Acuerdo 10/09/23 enlista los siete ejes como componentes curriculares, pero no los vincula con criterios de evaluación específicos. Por eso lo que sigue es una propuesta de trabajo nuestra, no una norma: para cada eje, una pregunta que sirve de guía al diseñar tareas e instrumentos de matemáticas.
+
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.9cm}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{5.6cm}@{}}
+\hline
+\textbf{Eje} & \textbf{Pregunta guía} & \textbf{Ejemplo matemático}\\
+\hline
+Inclusión & ?`Todos pueden entrar a la tarea y mostrar lo que saben? & Varias formas de resolver (tabla, dibujo, ecuación) y una rúbrica que las acepta.\\
+\hline
+Pensamiento crítico & ?`El estudiante cuestiona la información con herramientas matemáticas? & Revisar una gráfica o un porcentaje de una nota periodística.\\
+\hline
+Interculturalidad crítica & ?`Se reconocen otras formas de organizar lo numérico y espacial? & Comparar sistemas de numeración de distintas culturas.\\
+\hline
+Igualdad de género & ?`Los datos y los contextos evitan reproducir estereotipos? & Analizar estadísticas de participación por sexo en un oficio.\\
+\hline
+Vida saludable & ?`Se usan datos de la vida cotidiana relacionados con la salud? & Porcentajes y proporciones en etiquetas nutrimentales.\\
+\hline
+Lectura y escritura & ?`El estudiante lee y escribe matemáticas para comunicar? & Justificar por escrito un procedimiento; diario de errores.\\
+\hline
+Artes y experiencias estéticas & ?`Se exploran patrones, formas y simetrías de manera sensible? & Teselaciones y simetrías en un diseño propio.\\
+\hline
+\end{tabular}
+\end{center}
+
+\section*{4. Ejemplos}
+
+\begin{ejem}[Pensamiento crítico: un porcentaje engañoso (matemáticas)]
+Una nota dice \guillemotleft{}las ventas bajaron 50\,\% y luego subieron 50\,\%, así que se recuperaron\guillemotright{}. El estudiante comprueba con 100 pesos: baja a 50 y después sube a 75. El instrumento de autoevaluación pregunta: ?`qué hice para comprobar la afirmación?, ?`qué haría con otra afirmación como esta? Se evalúa el razonamiento matemático, no la opinión del estudiante sobre la nota.
+\end{ejem}
+
+\begin{ejem}[Inclusión: varias vías de acceso (matemáticas)]
+Problema: \guillemotleft{}Una receta para 4 personas usa 6 huevos; ?`cuántos huevos para 10?\guillemotright{} La rúbrica valora el razonamiento proporcional y no el método: acepta una tabla de valores, una regla de tres, un dibujo o una razón unitaria (1.5 huevos por persona). Así los estudiantes pueden mostrar lo que saben por la vía que dominan, y el docente ve cuáles vías usan para decidir qué retroalimentar.
+\end{ejem}
+
+\begin{ejem}[Error como motor, según el Plan (matemáticas)]
+El Plan pide trabajar con el error para entender por qué algo está mal. En clase de factorización, el docente pone en el pizarrón una solución incorrecta, $x^2-9=(x-3)^2$, y pide a las parejas explicar el error y comprobarlo con $x=5$. Cada pareja escribe en su diario de errores (nota 3.3) qué cree que hizo el estudiante, por qué falla y cómo lo evitará. No se califica: es evaluación formativa.
+\end{ejem}
+
+\begin{ejem}[Calificación y formativa, sin mezclarlas (matemáticas)]
+Al final de la unidad, la calificación de acreditación se construye con evidencias reunidas en el proceso: un problema de modelación, dos tareas con retroalimentación y una prueba corta. Las autoevaluaciones y los diarios de errores no se califican, pero se usan para decidir qué retroalimentar. Es la distinción que hace el Plan entre evaluación formativa y acreditación.
+\end{ejem}
+
+\section*{5. Qué cuidar}
+
+\begin{itemize}
+  \item No calificar creencias ni actitudes: se valoran evidencias de lo que el estudiante hace, dice o escribe, y los criterios se comparten.
+  \item Evitar que el eje quede como decoración del contexto (un problema con tema social que se resuelve igual que sin él).
+  \item Mantener el rigor matemático: un buen contexto no sustituye al contenido.
+  \item Cuidar contextos y datos sensibles: que no estigmaticen a ningún grupo ni expongan al estudiante.
+  \item Revisar siempre el texto vigente del Plan y de los programas: los documentos se han editado más de una vez.
+\end{itemize}
+
+\section*{6. Errores frecuentes}
+
+\begin{itemize}
+  \item Entender los ejes como temas aparte y no como perspectivas que atraviesan los contenidos.
+  \item Convertir la evaluación formativa en más calificaciones.
+  \item Pedir autoevaluación sin criterios claros ni acción posterior.
+  \item Ignorar el error, o castigarlo, en lugar de usarlo para aprender.
+\end{itemize}
+
+\section*{7. Para reflexionar}
+
+\begin{enumerate}
+  \item Elige un eje y diseña una tarea de matemáticas de tu nivel. ?`Qué evidencia matemática aceptarías?
+  \item ?`Cómo separarías, en una misma unidad, lo que se califica de lo que solo retroalimenta?
+  \item ?`Qué haría falta para que la autoevaluación de tus estudiantes sea una práctica regular y no un evento?
+\end{enumerate}
+
+\section*{Referencias}
+
+\begin{itemize}
+  \item Secretaría de Educación Pública (2022). \emph{Acuerdo número 14/08/22 por el que se establece el Plan de Estudio para la educación preescolar, primaria y secundaria}. Diario Oficial de la Federación, 19 de agosto de 2022. \url{https://sidof.segob.gob.mx/notas/docFuente/5661845}
+  \item Secretaría de Educación Pública (2023). \emph{Acuerdo número 06/08/23 por el que se modifica el diverso número 14/08/22}. Diario Oficial de la Federación, 15 de agosto de 2023. \url{https://sidof.segob.gob.mx/notas/docFuente/5698663}
+  \item Secretaría de Educación Pública (2023). \emph{Acuerdo número 08/08/23 por el que se establecen los Programas de Estudio para la educación preescolar, primaria y secundaria: Programas sintéticos de las fases 2 a 6}. Diario Oficial de la Federación, 15 de agosto de 2023. \url{https://sidof.segob.gob.mx/notas/docFuente/5698665}
+  \item Secretaría de Educación Pública (2023). \emph{Acuerdo número 10/09/23 por el que se establecen las normas generales para la evaluación del aprendizaje, acreditación, promoción, regularización y certificación de las alumnas y los alumnos de educación preescolar, primaria y secundaria}. Diario Oficial de la Federación, 27 de septiembre de 2023. \url{https://sidof.segob.gob.mx/notas/docFuente/5703099}
+  \item Secretaría de Educación Pública (2024). \emph{Plan de Estudio para la educación preescolar, primaria y secundaria 2022} (2.\textsuperscript{a} ed.). Dirección General de Materiales Educativos. \url{https://educacionbasica.sep.gob.mx/wp-content/uploads/2024/07/Plan-de-Estudios-Educacion-Basica_digital-2024.pdf}
+  \item Secretaría de Educación Pública (2023). \emph{Orientaciones para la octava sesión ordinaria del Consejo Técnico Escolar} (evaluación formativa y acreditación). Copia consultada en \url{https://www.tamaulipas.gob.mx/educacion/wp-content/uploads/sites/3/2023/06/orientaciones_octava_sesion_ordinaria_de_cte.pdf}
+\end{itemize}
+
+\end{document}
