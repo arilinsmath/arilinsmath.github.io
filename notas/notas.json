@@ -103,5 +103,12 @@
   "tema": "Epistemología y matemática educativa",
   "video": 0,
   "slug": "epistemologia-matematica-educativa"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 1,
+  "tema": "Epistemología genética (Piaget)",
+  "video": 0,
+  "slug": "epistemologia-genetica-piaget"
  }
 ]
