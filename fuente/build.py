@@ -120,7 +120,9 @@ for c in d:
             if not os.path.exists(P('../'+ruta+'.'+ext)):raise SystemExit('Falta '+ruta+'.'+ext)
         ts[0].setdefault('nb',[]).append({'video':e['video'],'src':ruta+'.html','pdf':ruta+'.pdf'})
         ts[0]['nb'].sort(key=lambda x:x['video']);NB_USADAS+=1
+    GL=None
     if c['id']=='eval':
+        GL=json.load(open(P('glosario_evaluacion.json'),encoding='utf-8'))  # glosario y mapa del curso
         for u in c['units']:
             for t in u['topics']:
                 if t['title'] in QZ:t['qz']=QZ[t['title']];QZ_USADOS+=1
@@ -136,7 +138,7 @@ for c in d:
                 auto.append({'t':lab,'u':ruta+f+'.pdf','k':k})
         units.append({'title':re.sub(r'^Unidad \d+\.\s*','',u['title']),'topics':u['topics'],'mat':u['material'],'act':u['activities'],'notes':notes,'auto':auto})
     out.append({'id':m['slug'],'title':TITLES.get(c['id'],c['title']),'area':m['area'],'ico':m['ico'],'tag':m['tag'],'level':m['level'],'by':m['by'],
-      'intro':m['intro'],'video':c['video'],'src':m['src'],'credits':m.get('credits') or [md(x) for x in c['credits']],'units':units,'en':EN[c['id']]})
+      'intro':m['intro'],'video':c['video'],'src':m['src'],'credits':m.get('credits') or [md(x) for x in c['credits']],'units':units,'en':EN[c['id']],**({'gl':GL} if GL else {})})
 js=json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 img='data:image/webp;base64,'+base64.b64encode(open(P('retrato.webp'),'rb').read()).decode()
 t=open(P('template.html'),encoding='utf-8').read()

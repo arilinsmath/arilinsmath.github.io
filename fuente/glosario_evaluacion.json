@@ -1,0 +1,306 @@
+{
+ "terms": [
+  {
+   "t": "Acción (APOE)",
+   "d": "Transformación que el estudiante percibe como externa y ejecuta siguiendo instrucciones paso a paso.",
+   "u": "2.3"
+  },
+  {
+   "t": "Agencia estudiantil",
+   "d": "Capacidad de fijarse una meta, reflexionar y actuar con responsabilidad para provocar un cambio (OCDE).",
+   "u": "3.4"
+  },
+  {
+   "t": "Alineación constructiva",
+   "d": "Principio de Biggs y Tang: los resultados de aprendizaje, las actividades y la evaluación se diseñan para apoyarse mutuamente.",
+   "u": "4.1"
+  },
+  {
+   "t": "Aprendizaje esperado",
+   "d": "Enunciado de lo que se espera que el estudiante sepa o sepa hacer al terminar una situación de aprendizaje; es el punto de partida para diseñar la evaluación.",
+   "u": "4.1"
+  },
+  {
+   "t": "Autocalificación",
+   "d": "Uso de la autoevaluación para asignar una calificación que sí tiene efecto en la acreditación; es distinta de la autoevaluación formativa.",
+   "u": "3.1"
+  },
+  {
+   "t": "Autoeficacia",
+   "d": "Creencia en la propia capacidad para ejecutar las conductas necesarias para lograr un resultado específico (Bandura, 1977).",
+   "u": "3.4"
+  },
+  {
+   "t": "Autoevaluación formativa",
+   "d": "Proceso en el que el estudiante reflexiona sobre la calidad de su trabajo, lo juzga frente a criterios y hace ajustes; no cambia la calificación.",
+   "u": "3.1"
+  },
+  {
+   "t": "Autorregulación del aprendizaje",
+   "d": "Proceso por el que el estudiante planea, monitorea y ajusta sus propias estrategias para alcanzar metas de aprendizaje.",
+   "u": "3.1"
+  },
+  {
+   "t": "Boleto de salida",
+   "d": "Pregunta o conjunto muy breve de preguntas que se responde al terminar la clase para valorar lo comprendido.",
+   "u": "3.2"
+  },
+  {
+   "t": "Calibración",
+   "d": "Correspondencia entre lo que el estudiante cree que sabe y lo que indica un criterio externo.",
+   "u": "3.1"
+  },
+  {
+   "t": "Calificación",
+   "d": "Número o letra que resume el desempeño y sirve para determinar la promoción; no da cuenta por sí sola del proceso de aprendizaje.",
+   "u": "1.2"
+  },
+  {
+   "t": "Coagencia",
+   "d": "Situación en la que docentes y estudiantes son cocreadores del proceso de enseñanza y aprendizaje.",
+   "u": "3.4"
+  },
+  {
+   "t": "Concepción errónea",
+   "d": "Idea previa del estudiante que difiere de la aceptada en la disciplina y que conviene identificar antes de enseñar.",
+   "u": "1.1"
+  },
+  {
+   "t": "Criterios de Webb",
+   "d": "Cuatro criterios para valorar la alineación entre estándares y evaluación: concurrencia categórica, consistencia en la profundidad de conocimiento, amplitud de conocimiento y balance de representación.",
+   "u": "4.1"
+  },
+  {
+   "t": "Descomposición genética",
+   "d": "Modelo de las construcciones mentales que un estudiante podría realizar para aprender un concepto; se revisa con datos.",
+   "u": "2.3"
+  },
+  {
+   "t": "Desempeño (evaluación del)",
+   "d": "Evaluación en la que se observa lo que el estudiante hace o produce, no solo lo que dice saber.",
+   "u": "1.4"
+  },
+  {
+   "t": "Diario de aprendizaje",
+   "d": "Instrumento de autorreflexión en el que el estudiante escribe lo que aprendió, sus dificultades y lo que hará a continuación.",
+   "u": "3.2"
+  },
+  {
+   "t": "Diseño inverso",
+   "d": "Planeación en tres etapas (Wiggins y McTighe): identificar resultados deseados, determinar la evidencia aceptable y planear las experiencias de aprendizaje.",
+   "u": "4.1"
+  },
+  {
+   "t": "Ejes articuladores",
+   "d": "Siete ejes del Plan de Estudio 2022 que atraviesan los campos formativos: inclusión, pensamiento crítico, interculturalidad crítica, igualdad de género, vida saludable, apropiación de las culturas a través de la lectura y la escritura, y artes y experiencias estéticas.",
+   "u": "4.3"
+  },
+  {
+   "t": "Encapsulación",
+   "d": "Mecanismo mental que convierte un proceso en un objeto sobre el que se pueden realizar acciones.",
+   "u": "2.3"
+  },
+  {
+   "t": "Esquema (APOE)",
+   "d": "Colección coherente de acciones, procesos, objetos y otros esquemas que el estudiante relaciona para resolver situaciones.",
+   "u": "2.3"
+  },
+  {
+   "t": "Evaluación auténtica",
+   "d": "Evaluación mediante tareas con propósito reconocible fuera del examen, más de un camino de solución y recursos reales.",
+   "u": "1.4"
+  },
+  {
+   "t": "Evaluación como aprendizaje",
+   "d": "Evaluación en la que el estudiante monitorea su propio aprendizaje y decide qué hará para avanzar (Earl).",
+   "u": "1.3"
+  },
+  {
+   "t": "Evaluación diagnóstica",
+   "d": "Evaluación que se hace antes de enseñar para decidir cómo planear y ajustar la enseñanza a partir de lo que los estudiantes ya saben.",
+   "u": "1.1"
+  },
+  {
+   "t": "Evaluación formativa",
+   "d": "Uso de la información de la evaluación para mejorar el aprendizaje mientras todavía hay tiempo de hacerlo.",
+   "u": "1.2"
+  },
+  {
+   "t": "Evaluación para el aprendizaje",
+   "d": "Proceso de buscar e interpretar evidencia para decidir en qué punto está el estudiante, a dónde necesita llegar y cómo llegar (Assessment Reform Group, 2002).",
+   "u": "1.3"
+  },
+  {
+   "t": "Evaluación sumativa",
+   "d": "Evaluación que resume lo aprendido al terminar un periodo, con fines de acreditación o certificación.",
+   "u": "1.2"
+  },
+  {
+   "t": "Evidencia aceptable",
+   "d": "Lo que el docente aceptará como prueba de que se logró el aprendizaje esperado; se define antes de planear las actividades.",
+   "u": "4.1"
+  },
+  {
+   "t": "GRASPS",
+   "d": "Esquema para diseñar tareas de desempeño: meta, rol, audiencia, situación, producto o actuación, y criterios (Standards).",
+   "u": "1.4"
+  },
+  {
+   "t": "Heurística IMPROVE",
+   "d": "Método de preguntas de metacognición (Mevarech y Kramarski): comprensión, conexión, estratégicas y reflexión.",
+   "u": "3.3"
+  },
+  {
+   "t": "Lista de cotejo",
+   "d": "Instrumento donde se marca si cada característica se cumple o no; no distingue grados de calidad.",
+   "u": "3.2"
+  },
+  {
+   "t": "Metacognición",
+   "d": "Conocimiento y regulación que una persona tiene de sus propios procesos de pensamiento y aprendizaje.",
+   "u": "3.1"
+  },
+  {
+   "t": "Mirar hacia atrás",
+   "d": "Cuarta fase de Pólya: verificar el resultado y el argumento, buscar otra solución y usar el método en otros problemas.",
+   "u": "3.3"
+  },
+  {
+   "t": "Objeto (APOE)",
+   "d": "Proceso visto como una totalidad sobre la que se pueden realizar transformaciones.",
+   "u": "2.3"
+  },
+  {
+   "t": "Proceso (APOE)",
+   "d": "Transformación que el estudiante imagina sin necesidad de ejecutarla paso a paso con instrucciones externas.",
+   "u": "2.3"
+  },
+  {
+   "t": "Retroalimentación",
+   "d": "Información sobre el desempeño que ayuda a responder: ¿a dónde voy?, ¿cómo voy? y ¿qué sigue? (Hattie y Timperley).",
+   "u": "1.2"
+  },
+  {
+   "t": "Rúbrica analítica",
+   "d": "Rúbrica que valora cada criterio por separado y permite una retroalimentación más detallada.",
+   "u": "1.4"
+  },
+  {
+   "t": "Rúbrica holística",
+   "d": "Rúbrica que da una sola valoración global del trabajo; es más rápida de aplicar.",
+   "u": "1.4"
+  },
+  {
+   "t": "Saberes previos",
+   "d": "Conocimientos, ideas y experiencias, correctos o no, que la persona ya tiene al llegar a una situación de aprendizaje.",
+   "u": "1.1"
+  },
+  {
+   "t": "Secuencia didáctica",
+   "d": "Conjunto articulado de actividades de inicio, desarrollo y cierre para lograr un aprendizaje esperado.",
+   "u": "4.2"
+  },
+  {
+   "t": "Tabla de especificaciones",
+   "d": "Matriz que cruza los aprendizajes esperados con el nivel cognitivo e indica cuántos reactivos o puntos corresponden a cada celda.",
+   "u": "4.1"
+  },
+  {
+   "t": "Tabla de taxonomía",
+   "d": "Matriz de Bloom revisada que cruza los procesos cognitivos con los tipos de conocimiento para ubicar objetivos y reactivos.",
+   "u": "2.1"
+  },
+  {
+   "t": "Tarea auténtica",
+   "d": "Tarea que se parece a lo que haría una persona en una situación real de la disciplina.",
+   "u": "1.4"
+  },
+  {
+   "t": "Taxonomía de Bloom revisada",
+   "d": "Marco de Anderson y Krathwohl con dos dimensiones: seis procesos cognitivos (recordar, comprender, aplicar, analizar, evaluar y crear) y cuatro tipos de conocimiento (factual, conceptual, procedimental y metacognitivo).",
+   "u": "2.1"
+  },
+  {
+   "t": "Taxonomía MATH",
+   "d": "Jerarquía de tareas matemáticas (Smith y colaboradores, 1996) en tres grupos: A (uso rutinario de procedimientos), B (transferir y aplicar en situaciones nuevas) y C (justificar, interpretar, conjeturar y evaluar).",
+   "u": "2.2"
+  }
+ ],
+ "edges": [
+  {
+   "a": "1.1",
+   "b": "1.2",
+   "l": "La diagnóstica va antes; la formativa, durante el proceso"
+  },
+  {
+   "a": "1.2",
+   "b": "1.3",
+   "l": "La formativa se vuelve evaluación para el aprendizaje"
+  },
+  {
+   "a": "1.3",
+   "b": "3.1",
+   "l": "La evaluación como aprendizaje lleva a la autoevaluación"
+  },
+  {
+   "a": "1.4",
+   "b": "4.1",
+   "l": "Las tareas auténticas necesitan criterios y rúbricas coherentes"
+  },
+  {
+   "a": "2.1",
+   "b": "2.2",
+   "l": "De un marco general a uno específico de matemáticas"
+  },
+  {
+   "a": "2.2",
+   "b": "2.3",
+   "l": "De niveles de tarea a estructuras mentales del estudiante"
+  },
+  {
+   "a": "2.1",
+   "b": "4.1",
+   "l": "La tabla de taxonomía alimenta la tabla de especificaciones"
+  },
+  {
+   "a": "2.3",
+   "b": "4.1",
+   "l": "La descomposición genética orienta el diseño de reactivos"
+  },
+  {
+   "a": "3.1",
+   "b": "3.2",
+   "l": "De los principios a los instrumentos"
+  },
+  {
+   "a": "3.2",
+   "b": "3.3",
+   "l": "De los instrumentos a la autoevaluación al resolver problemas"
+  },
+  {
+   "a": "3.3",
+   "b": "3.4",
+   "l": "La metacognición favorece la autonomía y la agencia"
+  },
+  {
+   "a": "4.1",
+   "b": "4.2",
+   "l": "De los instrumentos coherentes a la secuencia"
+  },
+  {
+   "a": "4.2",
+   "b": "4.3",
+   "l": "De la secuencia al currículo y los ejes de la NEM"
+  },
+  {
+   "a": "1.1",
+   "b": "4.2",
+   "l": "La diagnóstica abre la secuencia didáctica"
+  },
+  {
+   "a": "1.2",
+   "b": "4.2",
+   "l": "La formativa acompaña el desarrollo y el cierre"
+  }
+ ]
+}

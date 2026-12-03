@@ -377,6 +377,12 @@ footer a{color:var(--gold);text-decoration:none}
 .qzo:hover:not(:disabled){border-color:var(--teal,#0e86a5)}.qzo:disabled{cursor:default}
 .qzo.ok{background:#e3f4e8;border-color:#2e8b57}.qzo.bad{background:#fde7ea;border-color:#c0394f}
 .qze{margin:6px 0 0;font-size:.9rem;color:var(--muted);font-weight:400}
+.glw h2{font:600 1.25rem var(--serif);margin:22px 0 8px}.glmap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fffef8;padding:8px}
+.glmap svg{display:block;min-width:760px;width:100%;height:auto}.glmap .nd{cursor:pointer}.glmap .nd rect{fill:#fff;stroke:var(--teal,#0e86a5);stroke-width:1.2}.glmap .nd:hover rect,.glmap .nd.on rect{fill:#e6f4f8}
+.glmap .nd text{font:500 11px var(--sans);fill:#2b2a33}.glmap .uh{font:700 12px var(--sans);fill:var(--gold,#d3217c)}.glmap path{fill:none;stroke:#b9b4c6;stroke-width:1.4}.glmap path.on{stroke:var(--gold,#d3217c);stroke-width:2.4}
+.gle{margin:8px 0 0;padding:10px 14px;border-left:3px solid var(--gold,#d3217c);background:#fff;border-radius:6px;font-size:.92rem;min-height:2.4em}
+.glq{margin:12px 0}.glq input{width:100%;font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:999px}
+.gld{margin:0}.gld dt{font-weight:700;margin-top:12px}.gld dd{margin:2px 0 0;color:#3a3947;line-height:1.5}.gld dd a{font-size:.8rem;margin-left:6px;color:var(--teal,#0e86a5)}
 .qzs{font-weight:600;margin:4px 0 8px}.qzr{font:500 .85rem var(--sans);border:1px solid var(--teal,#0e86a5);background:#fff;color:var(--teal,#0e86a5);border-radius:999px;padding:4px 14px;cursor:pointer}
 
 .nbp figure{margin:12px 0;text-align:center}.nbp figure svg{max-width:100%;height:auto}.nbp figcaption{font-size:.85rem;color:var(--muted)}
@@ -1074,8 +1080,28 @@ function qzRender(p,qs){let n=0;
   katexReady().then(()=>renderMathInElement(p,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false})).catch(()=>{})}
 document.addEventListener('click',e=>{const b=e.target.closest('.qzt');if(!b)return;const p=b.nextElementSibling;
   const open=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',open);p.hidden=!open;if(open&&!p.dataset.ok){p.dataset.ok=1;qzRender(p,QZS[+b.dataset.k])}});
+function glHTML(c){const g=c.gl,NW=196,NH=34,GX=64,Y0=36,GY=14;const pos={};
+  const cols=c.units.map((u,i)=>u.topics.map((t,j)=>{const x=10+i*(NW+GX),y=Y0+j*(NH+GY);pos[(i+1)+'.'+(j+1)]={x,y,t:t.title};return pos[(i+1)+'.'+(j+1)]}));
+  const W=10+c.units.length*(NW+GX)-GX+50,H=Y0+Math.max(...c.units.map(u=>u.topics.length))*(NH+GY)+4;
+  const wrap=t=>{const w=t.split(' '),L=[''];w.forEach(x=>{const m=L.length===1?25:34;if((L[L.length-1]+' '+x).trim().length>m&&L.length<2)L.push(x);else L[L.length-1]=(L[L.length-1]+' '+x).trim()});if(L[1]&&L[1].length>35)L[1]=L[1].slice(0,34)+'…';return L};
+  const edges=g.edges.map((e,k)=>{const A=pos[e.a],B=pos[e.b];if(!A||!B)return '';
+    const same=A.x===B.x;let d;if(same){d=`M${A.x+NW} ${A.y+NH/2} C${A.x+NW+40} ${A.y+NH/2},${B.x+NW+40} ${B.y+NH/2},${B.x+NW} ${B.y+NH/2}`}else{const x1=A.x<B.x?A.x+NW:A.x,x2=A.x<B.x?B.x:B.x+NW,m=(x1+x2)/2;d=`M${x1} ${A.y+NH/2} C${m} ${A.y+NH/2},${m} ${B.y+NH/2},${x2} ${B.y+NH/2}`}
+    return `<path data-e="${k}" data-a="${e.a}" data-b="${e.b}" d="${d}"/>`}).join('');
+  const nodes=Object.entries(pos).map(([k,p])=>`<g class="nd" data-k="${k}"><title>${esc(p.t)}</title><rect x="${p.x}" y="${p.y}" width="${NW}" height="${NH}" rx="8"/>${wrap(p.t).map((l,i)=>`<text x="${p.x+8}" y="${p.y+(wrap(p.t).length>1?13+i*11:21)}"${i?' style="fill:#7a7688;font-size:9.5px"':''}>${i?'':k+' '}${esc(l)}</text>`).join('')}</g>`).join('');
+  const heads=c.units.map((u,i)=>`<text class="uh" x="${10+i*(NW+GX)}" y="20">${tr('Unidad','Unit')} ${i+1}</text>`).join('');
+  const sorted=g.terms;
+  return `<div class="glw"><h2>${tr('Mapa del curso','Course map')}</h2>${L==='en'?'<div class="langnote">🇲🇽 Topic titles and definitions are in Spanish.</div>':''}<p class="unote">${tr('Toca un tema para ver con qué otros se conecta; toca un tema otra vez para ir a él.','Tap a topic to see what it connects to; tap again to go to it.')}</p>
+  <div class="glmap"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${tr('Mapa de conexiones entre los temas del curso','Map of connections between course topics')}">${heads}${edges}${nodes}</svg></div><div class="gle" aria-live="polite"></div>
+  <h2>${tr('Glosario','Glossary')} <small>(${sorted.length})</small></h2><div class="glq"><input type="search" placeholder="${tr('Buscar un término…','Search for a term…')}" aria-label="${tr('Buscar un término','Search for a term')}"></div>
+  <dl class="gld">${sorted.map(x=>`<div class="glt" data-s="${esc((x.t+' '+x.d).toLowerCase())}"><dt id="gl-${esc(x.t)}">${esc(x.t)}</dt><dd>${esc(x.d)} <a href="#curso-${c.id}">${tr('Tema','Topic')} ${x.u}</a></dd></div>`).join('')}</dl></div>`}
+document.addEventListener('click',e=>{const n=e.target.closest('.glmap .nd');if(!n)return;const w=n.closest('.glw'),k=n.dataset.k,c=COURSES.find(x=>x.gl);
+  if(n.classList.contains('on')){const [u,t]=k.split('.').map(Number);location.hash='#curso-'+c.id;setTimeout(()=>{const el=[...document.querySelectorAll('.unit')].filter(x=>x.offsetParent)[u-1];if(el){el.open=true;const tp=el.querySelectorAll('.topic')[t-1];(tp||el).scrollIntoView({behavior:'smooth',block:'center'})}},250);return}
+  w.querySelectorAll('.nd').forEach(x=>x.classList.remove('on'));w.querySelectorAll('path').forEach(x=>x.classList.remove('on'));n.classList.add('on');
+  const rel=c.gl.edges.filter(x=>x.a===k||x.b===k);rel.forEach(x=>{w.querySelectorAll('path[data-a="'+x.a+'"][data-b="'+x.b+'"]').forEach(p=>p.classList.add('on'))});
+  w.querySelector('.gle').innerHTML='<b>'+k+'</b> — '+(rel.length?rel.map(x=>'<br>'+(x.a===k?'→ '+x.b:'← '+x.a)+': '+esc(x.l)).join(''):tr('Sin conexiones marcadas.','No marked connections.'))});
+document.addEventListener('input',e=>{const i=e.target.closest('.glq input');if(!i)return;const q=i.value.toLowerCase().trim();i.closest('.glw').querySelectorAll('.glt').forEach(d=>d.hidden=q&&!d.dataset.s.includes(q))});
 function chip(r){const [i,k]=KIND[r.k]||KIND.n;return `<a class="chip2 ${k}" href="${esc(r.u)}" target="_blank" rel="noopener">${i} ${esc(chipText(r.t))}</a>`}
-const TABS0=[['tema','Por tema','By topic',null],['videos','Videos','Videos','v'],['notas','Notas','Notes','n'],['cuestionarios','Cuestionarios','Quizzes','q'],['ejercicios','Ejercicios y actividades','Exercises and activities','ea']];
+const TABS0=[['tema','Por tema','By topic',null],['videos','Videos','Videos','v'],['notas','Notas','Notes','n'],['cuestionarios','Cuestionarios','Quizzes','q'],['ejercicios','Ejercicios y actividades','Exercises and activities','ea'],['glosario','Glosario y mapa','Glossary and map',null]];
 const TABSf=()=>TABS0.map(([k,es,en,kk])=>[k,tr(es,en),kk]);
 function has(r,k){return k==='ea'?(r.k==='e'||r.k==='a'):r.k===k}
 function hasU(r,k){return has(r,k)||(k==='ea'&&(!'qvn'.includes(r.k)||/ejercicio|ejemplo/i.test(r.t)))}
@@ -1094,8 +1120,8 @@ function renderCourse(id,tab){
     <div class="kpis"><div class="kpi"><b>${s.u}</b><span>${tr('unidades','units')}</span></div><div class="kpi"><b>${s.t}</b><span>${tr('temas','topics')}</span></div>${s.v?`<div class="kpi"><b>${s.v}</b><span>videos</span></div>`:''}${s.n?`<div class="kpi"><b>${s.n}</b><span>${tr('notas','notes')}</span></div>`:''}${s.q?`<div class="kpi"><b>${s.q}</b><span>${tr('cuestionarios','quizzes')}</span></div>`:''}</div>
   </div>
   <div class="cv-grid"><nav class="toc" aria-label="${tr('Unidades','Units')}"><div class="ttl">${tr('Unidades','Units')}</div>${c.units.map((u,i)=>`<a href="#curso-${c.id}" data-u="${i}"><i>${String(i+1).padStart(2,'0')}</i><span>${esc(u.title)}</span></a>`).join('')}</nav>
-  <div>${L==='en'?'<div class="langnote">🇲🇽 The course materials (videos, notes and quizzes) are in Spanish.</div>':''}<div class="tabs" role="tablist">${TABS.map(([k,l,kk])=>{const n=kk?countK(c,kk):s.t;return (kk&&!n)?'':`<a role="tab" class="${k===T[0]?'on':''}" href="#curso-${c.id}${k==='tema'?'':'-'+k}">${l}<small>${n}</small></a>`}).join('')}</div>
-  <label class="search"><span>🔎</span><input type="search" placeholder="${tr('Buscar un tema en este curso…','Search for a topic in this course…')}" aria-label="${tr('Buscar un tema','Search for a topic')}"></label>`;
+  <div>${L==='en'?'<div class="langnote">🇲🇽 The course materials (videos, notes and quizzes) are in Spanish.</div>':''}<div class="tabs" role="tablist">${TABS.map(([k,l,kk])=>{const n=kk?countK(c,kk):(k==='glosario'?(c.gl?c.gl.terms.length:0):s.t);return ((kk&&!n)||(k==='glosario'&&!c.gl))?'':`<a role="tab" class="${k===T[0]?'on':''}" href="#curso-${c.id}${k==='tema'?'':'-'+k}">${l}<small>${n}</small></a>`}).join('')}</div>
+  ${T[0]==='glosario'?'':`<label class="search"><span>🔎</span><input type="search" placeholder="${tr('Buscar un tema en este curso…','Search for a topic in this course…')}" aria-label="${tr('Buscar un tema','Search for a topic')}"></label>`}`;
   if(T[0]==='tema'){
     h+=`<div class="legend"><span>▶ Video</span><span>📄 ${tr('Notas','Notes')}</span><span>✎ ${tr('Cuestionario','Quiz')}</span><span>◆ ${tr('Actividad','Activity')}</span><span>✍ ${tr('Ejercicios','Exercises')}</span></div>`;
     c.units.forEach((u,i)=>{
@@ -1108,6 +1134,7 @@ function renderCourse(id,tab){
       if(u.auto&&u.auto.length)inner+=`<div class="ubox"><div class="lab">${tr('Autoevaluación de la unidad (por Vanessa Álvarez Navarro)','Unit self-assessment (by Vanessa Álvarez Navarro)')}</div><div class="chips">${u.auto.map(chip).join('')}<a class="chip2 k-n" href="#recurso-autoevaluacion-as1">${tr('Ver todo el material →','See all the material →')}</a></div></div>`;
       h+=unitBlock(c,u,i,inner,`${plural(u.topics.length,tr('tema','topic'),tr('temas','topics'))}${nv?` · ${nv} videos`:''}`);
     });
+  } else if(T[0]==='glosario'&&c.gl){h+=glHTML(c)
   } else {
     const k=T[2];let any=false;
     c.units.forEach((u,i)=>{
@@ -1125,7 +1152,7 @@ function renderCourse(id,tab){
   const cv=$id('cv');cv.innerHTML=h;
   cv.querySelectorAll('.toc a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const d=cv.querySelector('#u'+a.dataset.u);if(d){d.open=true;d.scrollIntoView({behavior:'smooth'})}}));
   const inp=cv.querySelector('.search input');const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'');
-  inp.addEventListener('input',()=>{const q=norm(inp.value.trim().toLowerCase());
+  if(inp)inp.addEventListener('input',()=>{const q=norm(inp.value.trim().toLowerCase());
     cv.querySelectorAll('.unit').forEach(u=>{let any=false;u.querySelectorAll('.topic').forEach(t=>{const ok=!q||norm(t.dataset.s).includes(q);t.classList.toggle('hide',!ok);any=any||ok});u.classList.toggle('hide',!!q&&!any)})});
   return true;
 }
