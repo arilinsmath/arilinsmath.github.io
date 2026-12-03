@@ -1,0 +1,139 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{evaluacion}
+\unidad{3}{12} % unidad 3 del curso; primer enunciado: 3.12
+
+\title{Autoevaluación en la resolución de problemas}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Evaluación (tema 3.3). Cómo autoevaluarse mientras se resuelve un problema de matemáticas y después de resolverlo: las fases de Pólya, el monitoreo de Schoenfeld y las preguntas metacognitivas. Incluye ejemplos de matemáticas.
+\normalsize
+
+La nota 3.2 presentó instrumentos generales. Resolver problemas es el terreno donde la autoevaluación se vuelve más exigente, porque no basta comparar el resultado con una clave: hay que vigilar el camino mientras se recorre.
+
+\section*{1. Problemas y fases}
+
+\begin{defn}[Problema matemático]
+Un \emph{problema} es una tarea para la cual el estudiante no tiene a la mano un procedimiento que lo lleve directo a la respuesta; un \emph{ejercicio} es una tarea de práctica cuyo procedimiento ya se conoce. La frontera depende de quién la resuelve: lo que es ejercicio para una persona puede ser problema para otra. (Es una caracterización común; en la literatura hay distintas posturas sobre qué se llama problema.)
+\end{defn}
+
+\begin{defn}[Fases de Pólya]
+Pólya (1945/1957) identificó cuatro fases para resolver un problema matemático: \emph{(1) comprender el problema}, \emph{(2) concebir un plan}, \emph{(3) ejecutar el plan} y \emph{(4) mirar hacia atrás}. Subrayó que las fases no son rígidas y que conviene cambiar de punto de vista varias veces mientras se busca la solución.
+\end{defn}
+
+\begin{defn}[Mirar hacia atrás]
+\emph{Mirar hacia atrás} es la cuarta fase de Pólya: reconsiderar y reexaminar el resultado y el camino que condujo a él. Sus preguntas incluyen: ?`puedes verificar el resultado?, ?`puedes verificar el argumento?, ?`puedes obtener la solución de otra manera?, ?`puedes usar el resultado o el método en otro problema? Según Pólya, así los estudiantes consolidan su conocimiento y desarrollan su capacidad de resolver problemas.
+\end{defn}
+
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small,align=center,text width=2.5cm,inner sep=4pt}]
+  \node[draw=verdeazul,rounded corners,thick] (a) at (0,0) {1. Comprender};
+  \node[draw=oro,rounded corners,thick] (b) at (3.3,0) {2. Concebir un plan};
+  \node[draw=rosa,rounded corners,thick] (c) at (6.6,0) {3. Ejecutar};
+  \node[draw=tinta,rounded corners,thick] (d) at (9.9,0) {4. Mirar hacia atrás};
+  \draw[-{Stealth[length=2.5mm]},thick] (a) -- (b);
+  \draw[-{Stealth[length=2.5mm]},thick] (b) -- (c);
+  \draw[-{Stealth[length=2.5mm]},thick] (c) -- (d);
+  \draw[-{Stealth[length=2.5mm]},thick,dashed] (d.south) -- ++(0,-0.7) -| (a.south);
+  \node[font=\footnotesize,text width=9cm] at (4.95,-1.85) {monitorear: ?`voy bien? ?`cambio de camino?};
+\end{tikzpicture}
+\end{center}
+
+\section*{2. Autoevaluarse mientras se resuelve}
+
+\begin{defn}[Monitoreo y control]
+Para Schoenfeld (1987), la metacognición abarca tres categorías: el conocimiento sobre los propios procesos de pensamiento, el \emph{control o autorregulación} y las creencias e intuiciones sobre las matemáticas. El \emph{monitoreo} consiste en vigilar lo que se hace mientras se resuelve, y el \emph{control} en usar esa información para decidir qué hacer a continuación.
+\end{defn}
+
+Schoenfeld observó en grabaciones de estudiantes de bachillerato y universidad resolviendo problemas desconocidos que, en alrededor del 60\,\% de los intentos, los estudiantes leían, decidían rápido una dirección y la seguían sin evaluar su progreso, aun cuando había señales claras de que no avanzaban. En cambio, un matemático que vigilaba su avance, explorando pistas prometedoras y abandonando las que no daban fruto, logró resolver el problema que casi todos los estudiantes no resolvieron. Esa es la razón de enseñar a autoevaluarse durante el proceso y no solo al final.
+
+\begin{defn}[Preguntas metacognitivas (método IMPROVE)]
+En el método IMPROVE de Mevarech y Kramarski (1997), los estudiantes aprenden a plantearse cuatro tipos de preguntas: de \emph{comprensión} (?`de qué trata el problema?), de \emph{conexión} (?`en qué se parece o se diferencia de problemas ya resueltos?), \emph{estratégicas} (?`qué estrategia sirve y por qué?) y de \emph{reflexión} (?`tiene sentido mi solución?, ?`cómo puedo verificarla?).
+\end{defn}
+
+\section*{3. Ejemplos}
+
+\begin{ejem}[Qué preguntarse en cada fase (matemáticas)]
+\leavevmode\par\smallskip
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{11.5cm}@{}}
+\hline
+\textbf{Fase} & \textbf{Preguntas de autoevaluación}\\
+\hline
+Comprender & ?`Qué se pide? ?`Qué datos tengo? ?`Puedo decir el problema con mis palabras?\\
+\hline
+Concebir un plan & ?`Lo he visto antes en otra forma? ?`Puedo resolver un caso más sencillo primero?\\
+\hline
+Ejecutar & ?`Justifico cada paso? ?`Sigo avanzando o llevo varios minutos sin progreso?\\
+\hline
+Mirar hacia atrás & ?`Verifiqué el resultado? ?`Lo puedo obtener de otro modo? ?`Sirve para otro problema?\\
+\hline
+\end{tabular}
+\smallskip
+
+Las preguntas de comprender, planear y mirar atrás se apoyan en las de Pólya; las de ejecutar son una adaptación nuestra a la idea de monitoreo.
+\end{ejem}
+
+\begin{ejem}[Mirar atrás: suma de impares (matemáticas)]
+Problema: calcular $1+3+5+\cdots+(2n-1)$. Tras conjeturar $n^2$ y demostrarlo por inducción, el estudiante mira atrás: \emph{verifica} con $n=1,2,3,4$ (1, 4, 9, 16); \emph{lo obtiene de otro modo}: empareja el primer y el último sumando, $1+(2n-1)=2n$, el segundo y el penúltimo, $3+(2n-3)=2n$, y así sucesivamente; si $n$ es par hay $n/2$ parejas de suma $2n$, es decir $n^2$; y \emph{lo usa en otro problema}: la misma idea de emparejar sirve para $1+2+\cdots+n$.
+\end{ejem}
+
+\begin{ejem}[Monitoreo: irracionalidad de $\sqrt{2}$ (matemáticas)]
+Un estudiante intenta demostrar que $\sqrt{2}$ es irracional calculando su expansión decimal. Cada cinco minutos se plantea: ?`qué estoy haciendo?, ?`me acerca a la demostración? Al tercer chequeo reconoce que listar decimales nunca terminará y cambia de estrategia: supone $\sqrt2=a/b$ en forma irreducible y busca una contradicción. La autoevaluación en pleno proceso es lo que provoca el cambio de rumbo.
+\end{ejem}
+
+\begin{ejem}[Preguntas IMPROVE ante una ecuación (matemáticas)]
+Problema: resolver $x^2-5x+6=0$. \emph{Comprensión}: busco los $x$ que hacen cero la expresión. \emph{Conexión}: se parece a otras ecuaciones cuadráticas que resolví factorizando. \emph{Estrategia}: factorizo buscando dos números de suma $-5$ y producto $6$, porque es un trinomio con coeficiente principal 1. \emph{Reflexión}: obtengo $x=2$ o $x=3$; sustituyo y ambos dan cero, así que tiene sentido.
+\end{ejem}
+
+\begin{ejem}[Diario de errores (matemáticas)]
+Un estudiante escribió $(a+b)^2=a^2+b^2$. En su diario de errores anota: \emph{qué hice} (distribuí el cuadrado sobre la suma), \emph{por qué está mal} (con $a=b=1$ el lado izquierdo vale 4 y el derecho 2), \emph{cómo lo haré la próxima vez} (escribo $(a+b)(a+b)$ y multiplico, o pruebo con números). Es la versión escrita de una autoevaluación con acción posterior, como pedía el principio 4 de la nota 3.1.
+\end{ejem}
+
+\begin{ejem}[Un estudio sobre autoverificación (investigación)]
+Goos y Galbraith (1996) estudiaron cómo se monitorean estudiantes de bachillerato al resolver un problema, usando su trabajo escrito y sus respuestas a un cuestionario. Encontraron casos de monitoreo exitoso y también casos en que faltaba: reconocer errores y obstáculos, y corregirlos o superarlos, son los dos elementos de un monitoreo eficaz.
+\end{ejem}
+
+\section*{4. Cómo promoverla en el aula}
+
+\begin{itemize}
+  \item Modelar en voz alta: el docente resuelve un problema diciendo cuándo duda y cuándo cambia de estrategia.
+  \item Dar tarjetas o un marcador con las preguntas para que el estudiante las tenga a la vista.
+  \item Reservar un momento de la clase para mirar atrás: sin él, el estudiante cierra el cuaderno en cuanto obtiene una respuesta.
+  \item Valorar el proceso y no solo el resultado, por ejemplo con una rúbrica de la nota 3.2.
+  \item Usar problemas que realmente lo sean: con ejercicios rutinarios no hace falta monitorear.
+\end{itemize}
+
+\section*{5. Errores frecuentes}
+
+\begin{itemize}
+  \item Creer que mirar atrás es solo revisar las cuentas.
+  \item Dar las preguntas como lista que se contesta mecánicamente, sin que el estudiante las asuma.
+  \item Autoevaluar únicamente al final, cuando ya no hay tiempo de cambiar nada.
+  \item Confundir una respuesta correcta con un proceso bien monitoreado: se puede acertar sin haber vigilado nada.
+\end{itemize}
+
+\section*{6. Para reflexionar}
+
+\begin{enumerate}
+  \item Elige un problema que propongas a tus estudiantes y escribe qué preguntas de monitoreo pondrías en cada fase.
+  \item ?`Cuándo fue la última vez que cambiaste de estrategia a mitad de un problema? ?`Qué te hizo darte cuenta?
+  \item ?`Cómo darías tiempo de clase para mirar atrás sin sacrificar contenido?
+\end{enumerate}
+
+\section*{Referencias}
+
+\begin{itemize}
+  \item Ambrus, A. y Barczi-Veres, K. (2022). Realizing the problem-solving phases of Pólya in classroom practice. \emph{Teaching Mathematics and Computer Science, 20}(2), 219--232. \url{https://doi.org/10.5485/TMCS.2022.0540}
+  \item Goos, M. y Galbraith, P. (1996). Do it this way! Metacognitive strategies in collaborative mathematical problem solving. \emph{Educational Studies in Mathematics, 30}(3), 229--260.
+  \item Mevarech, Z. R. y Fridkin, S. (2006). The effects of IMPROVE on mathematical knowledge, mathematical reasoning and metacognition. \emph{Metacognition and Learning, 1}, 85--97. \url{https://doi.org/10.1007/s11409-006-6584-x}
+  \item Mevarech, Z. R. y Kramarski, B. (1997). IMPROVE: A multidimensional method for teaching mathematics in heterogeneous classrooms. \emph{American Educational Research Journal, 34}(2), 365--394.
+  \item Pólya, G. (1957). \emph{How to solve it: A new aspect of mathematical method} (2.\textsuperscript{a} ed.). Princeton University Press. (Primera edición, 1945.)
+  \item Schoenfeld, A. H. (1987). What's all the fuss about metacognition? En A. H. Schoenfeld (Ed.), \emph{Cognitive science and mathematics education} (pp. 189--215). Lawrence Erlbaum.
+  \item Schoenfeld, A. H. (1992). Learning to think mathematically: Problem solving, metacognition, and sense making in mathematics. En D. A. Grouws (Ed.), \emph{Handbook of research on mathematics teaching and learning} (pp. 334--370). Macmillan.
+\end{itemize}
+
+\end{document}

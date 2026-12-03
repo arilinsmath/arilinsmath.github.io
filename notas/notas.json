@@ -61,5 +61,12 @@
   "tema": "Diseño de instrumentos para la autorreflexión matemática",
   "video": 0,
   "slug": "instrumentos-autorreflexion"
+ },
+ {
+  "curso": "evaluacion",
+  "unidad": 3,
+  "tema": "Autoevaluación en la resolución de problemas",
+  "video": 0,
+  "slug": "autoevaluacion-resolucion-problemas"
  }
 ]
