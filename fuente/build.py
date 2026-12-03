@@ -45,13 +45,13 @@ META={
    intro='Material de clase de Ecuaciones Diferenciales I, hecho en tiempo real: notas de clase y ejercicios.',
    src=SRC+'ecuaciones-diferenciales-1',credits=['Material realizado por Alejandro Legaspe']),
   'eval':dict(slug='evaluacion',area='edu',ico='✓',tag='Matemática educativa',level='Licenciatura · Facultad de Ciencias, UNAM',by='Arilín Haro',
-   intro='Tipos de evaluación, teorías para identificar niveles de aprendizaje en matemáticas, la autoevaluación como herramienta metacognitiva y el diseño de actividades evaluativas alineadas al currículo y al contexto. Las notas, con explicaciones y ejemplos, se irán agregando poco a poco.',
+   intro='Curso de la materia optativa Seminario sobre la enseñanza de las matemáticas. No es un curso de matemáticas, sino de educación: trata de cómo evaluar el aprendizaje matemático. Incluye tipos de evaluación, teorías para identificar niveles de aprendizaje, la autoevaluación como herramienta metacognitiva y el diseño de actividades evaluativas alineadas al currículo y al contexto, con notas, ejemplos, cuestionarios, glosario y mapa del curso.',
    src=''),
 'latex':dict(slug='latex-en-overleaf',area='tool',ico='TeX',tag='Herramientas',level='Para quien empieza a escribir matemáticas',by='Arilín Haro, Luis Jorge Sánchez Saldaña y Leonardo (Nekomath)',
    intro='Más que un curso completo, una ayuda para quienes están aprendiendo a escribir en LaTeX. Los dos primeros videos son un minicurso con lo básico para escribir una tarea bonita; los demás explican cada tema con más detalle.',
    src=SRC+'latex-en-overleaf'),
 }
-TITLES={'afc':'Álgebra para Física'}
+TITLES={'afc':'Álgebra para Física','eval':'Evaluación en la enseñanza de las matemáticas'}
 EN={
  'as1':dict(title='Higher Algebra I',tag='Algebra',level="Bachelor's in Mathematics · Faculty of Sciences, UNAM",by='Arilín Haro and Luis Jorge Sánchez Saldaña',
    intro='Logic and proofs, sets, functions, induction, combinatorics and systems of equations. For more examples and exercises, see <em>A Transition to Advanced Mathematics</em> (7th ed.) by Douglas Smith, Maurice Eggen and Richard St. Andre.',
@@ -67,8 +67,8 @@ EN={
  'grupos':dict(title='Group Theory',tag='Modern algebra',level='Modern Algebra I · In collaboration with Dr. Luis Jorge Sánchez Saldaña',by='',
    intro='Introduction to group theory: permutations, groups, isomorphism theorems, group actions and the Sylow theorems. Bibliography: <em>An Introduction to the Theory of Groups</em> by Joseph J. Rotman.',
    credits=['Videos: Luis Jorge Sánchez Saldaña','Notes and supplementary videos: Daniel Guardado Cabral','Quizzes: Víctor Eduardo San Martín Macías']),
- 'eval':dict(title='Assessment',tag='Mathematics education',level="Bachelor's · Faculty of Sciences, UNAM",by='Arilín Haro',
-   intro='Types of assessment, theories for identifying levels of learning in mathematics, self-assessment as a metacognitive tool and the design of assessment activities aligned with the curriculum and its context. Notes with explanations and examples will be added little by little.'),
+ 'eval':dict(title='Assessment in Mathematics Teaching',tag='Mathematics education',level="Bachelor's · Faculty of Sciences, UNAM",by='Arilín Haro',
+   intro='A course for the elective Seminar on Teaching Mathematics. It is not a mathematics course but an education course: it is about how to assess mathematical learning. It covers types of assessment, theories for identifying levels of learning, self-assessment as a metacognitive tool and the design of assessment activities aligned with the curriculum and its context, with notes, examples, quizzes, a glossary and a course map.'),
  'latex':dict(title='LaTeX in Overleaf',tag='Tools',level='For anyone starting to write mathematics',by='Arilín Haro, Luis Jorge Sánchez Saldaña and Leonardo (Nekomath)',
    intro='More than a full course, this is a helping hand for anyone learning to write in LaTeX. The first two videos are a mini course with the basics for writing a nice-looking homework assignment; the rest explain each topic in more detail.',credits=[]),
 }
