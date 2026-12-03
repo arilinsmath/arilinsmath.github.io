@@ -152,5 +152,12 @@
   "tema": "Visualización",
   "video": 0,
   "slug": "visualizacion"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 3,
+  "tema": "Imagen conceptual y definición conceptual (Tall y Vinner)",
+  "video": 0,
+  "slug": "imagen-conceptual"
  }
 ]

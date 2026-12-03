@@ -55,7 +55,7 @@ Tabla generada por `crear` y `enganchar` (no editar a mano; las notas sin enganc
 | Evaluación en la enseñanza de las matemáticas | 4. Diseño de actividades evaluativas alineadas al currículo y contexto | `criterios-instrumentos-coherentes` (Video 0; 4.1 a 4.7), `evaluacion-secuencias-didacticas` (Video 0; 4.8 a 4.12), `evaluacion-ejes-articuladores-nem` (Video 0; 4.13 a 4.18) | 4.19 |
 | Teorías y fundamentos de la matemática educativa | 1. Fundamentos epistemológicos | `epistemologia-matematica-educativa` (Video 0; 1.1 a 1.6), `epistemologia-genetica-piaget` (Video 0; 1.7 a 1.11), `socioepistemologia` (Video 0; 1.12 a 1.14) | 1.15 |
 | Teorías y fundamentos de la matemática educativa | 2. Teorías del aprendizaje | `conductismo` (Video 0; 2.1 a 2.5), `constructivismo` (Video 0; 2.6 a 2.9), `aprendizaje-significativo` (Video 0; 2.10 a 2.13) | 2.14 |
-| Teorías y fundamentos de la matemática educativa | 3. Representación y visualización | `representaciones-registros-duval` (Video 0; 3.1 a 3.5), `visualizacion` (Video 0; 3.6 a 3.7) | 3.8 |
+| Teorías y fundamentos de la matemática educativa | 3. Representación y visualización | `representaciones-registros-duval` (Video 0; 3.1 a 3.5), `visualizacion` (Video 0; 3.6 a 3.7), `imagen-conceptual` (Video 0; 3.8 a 3.11) | 3.12 |
 <!-- /tabla-numeracion -->
 
 ## Notación
