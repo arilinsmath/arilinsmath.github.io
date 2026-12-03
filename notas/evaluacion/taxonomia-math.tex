@@ -1,0 +1,134 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{evaluacion}
+\unidad{2}{6} % unidad 2 del curso; primer enunciado: 2.6
+
+\title{Taxonomía MATH para niveles de comprensión matemática}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Evaluación (tema 2.2). La taxonomía MATH, pensada para clasificar tareas de evaluación en matemáticas: sus tres grupos y ocho categorías, y cómo se usa para revisar y mejorar un examen.
+\normalsize
+
+La nota anterior presentó la taxonomía de Bloom, que sirve para cualquier disciplina. Esa generalidad tiene un costo en matemáticas: Long, Dunne y de Kock (2014) encontraron que las categorías de Bloom dan descripciones generales útiles, pero son difíciles de interpretar en matemáticas, porque la demanda cognitiva de una tarea depende de su contenido matemático. La taxonomía MATH nació para atender ese problema.
+
+\section*{1. Qué es la taxonomía MATH}
+
+\begin{defn}[Taxonomía MATH]
+La \emph{taxonomía MATH} (\emph{Mathematical Assessment Task Hierarchy}) es un esquema propuesto por Smith, Wood, Coupland, Stephenson, Crawford y Ball (1996) para clasificar las tareas de evaluación de matemáticas según los conocimientos y las habilidades que requieren. Se creó para ayudar a quien elabora exámenes de matemáticas universitarias a que evalúen un rango amplio de conocimientos y habilidades.
+\end{defn}
+
+Los autores la presentan como una modificación de la taxonomía de Bloom pensada para las tareas de matemáticas. Hay una jerarquía laxa entre sus categorías, pero no una jerarquía de dificultad: una tarea de un grupo \guillemotleft{}alto\guillemotright{} no es por eso más difícil que una de un grupo \guillemotleft{}bajo\guillemotright{}.
+
+\section*{2. Tres grupos y ocho categorías}
+
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small,align=center,text width=4.1cm,inner sep=4pt,minimum height=0.9cm}]
+  \node[draw=verdeazul,rounded corners,thick,fill=verdeazul!8] at (0,3.6) {\textbf{Grupo A}};
+  \node[draw=verdeazul,rounded corners] at (0,2.4) {Conocimiento factual};
+  \node[draw=verdeazul,rounded corners] at (0,1.2) {Comprensión};
+  \node[draw=verdeazul,rounded corners] at (0,0) {Uso rutinario de procedimientos};
+  \node[draw=oro,rounded corners,thick,fill=oro!8] at (5,3.6) {\textbf{Grupo B}};
+  \node[draw=oro,rounded corners] at (5,2.4) {Transferencia de información};
+  \node[draw=oro,rounded corners] at (5,1.2) {Aplicación en situaciones nuevas};
+  \node[draw=rosa,rounded corners,thick,fill=rosa!8] at (10,3.6) {\textbf{Grupo C}};
+  \node[draw=rosa,rounded corners] at (10,2.4) {Justificar e interpretar};
+  \node[draw=rosa,rounded corners] at (10,1.2) {Implicaciones, conjeturas y comparaciones};
+  \node[draw=rosa,rounded corners] at (10,0) {Evaluación};
+\end{tikzpicture}
+\end{center}
+
+\begin{defn}[Grupo A]
+El \emph{grupo A} reúne las tareas en las que el estudiante recuerda conocimiento factual, muestra que comprende conceptos y usa procedimientos rutinarios: \emph{conocimiento factual} (definiciones, enunciados, fórmulas), \emph{comprensión} (decidir si algo cumple una definición, dar ejemplos y no ejemplos) y \emph{uso rutinario de procedimientos} (aplicar algoritmos conocidos a casos como los ya vistos).
+\end{defn}
+
+\begin{defn}[Grupo B]
+El \emph{grupo B} reúne las tareas en las que el estudiante debe llevar lo que sabe a otra forma o a otro contexto: \emph{transferencia de información} (pasar de una representación a otra: verbal, simbólica, gráfica) y \emph{aplicación en situaciones nuevas} (elegir y usar métodos conocidos en problemas que no se parecen a los ya vistos).
+\end{defn}
+
+\begin{defn}[Grupo C]
+El \emph{grupo C} reúne las tareas en las que el estudiante razona sobre las matemáticas: \emph{justificar e interpretar} (demostrar o argumentar un resultado y decir qué significa), \emph{implicaciones, conjeturas y comparaciones} (extraer consecuencias, formular y poner a prueba conjeturas, comparar enfoques) y \emph{evaluación} (juzgar el valor de un método o resultado para un propósito, por ejemplo, argumentar las ventajas de un algoritmo).
+\end{defn}
+
+Smith y colaboradores sostienen que un examen debe tener reactivos de todos los grupos, y advierten que los reactivos del grupo A, por sí solos, pueden orientar a los estudiantes hacia un aprendizaje superficial.
+
+\section*{3. Una pregunta por categoría}
+
+\begin{ejem}[Ocho preguntas sobre números primos]
+\leavevmode\par\smallskip
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{11.4cm}@{}}
+\hline
+\textbf{Conocimiento factual} & Enuncia la definición de número primo.\\
+\hline
+\textbf{Comprensión} & ?`Cuáles de estos números cumplen la definición de primo: 1, 2, 15, 17, 91? Explica por qué cada uno cumple o no.\\
+\hline
+\textbf{Uso rutinario} & Factoriza 360 como producto de primos.\\
+\hline
+\textbf{Transferencia} & En una tabla del 1 al 30 se tacharon los múltiplos propios de 2, 3 y 5. Escribe, con palabras y con símbolos, qué números quedaron sin tachar.\\
+\hline
+\textbf{Aplicación nueva} & Un engranaje de 84 dientes gira junto a otro de 36. ?`Después de cuántas vueltas del más pequeño vuelven a coincidir los dientes de partida?\\
+\hline
+\textbf{Justificar e interpretar} & Demuestra que la suma de tres enteros consecutivos es divisible entre 3 e interpreta el resultado.\\
+\hline
+\textbf{Conjeturas} & Calcula $n^2+n+41$ para $n=0,1,\dots,5$. ?`Conjeturas que siempre da un primo? Pon a prueba tu conjetura con $n=40$.\\
+\hline
+\textbf{Evaluación} & Para decidir si 7919 es primo, un compañero propone dividirlo entre todos los enteros menores que él, y otra, entre los primos menores o iguales que $\sqrt{7919}$. Compara los dos métodos y argumenta cuál usarías.\\
+\hline
+\end{tabular}
+\end{ejem}
+
+\begin{ejem}[Dos ejemplos de cálculo]
+En un material de la guía de escritura matemática de la Universidad de Toronto aparecen dos preguntas de cálculo diferencial. La primera, \guillemotleft{}halla la pendiente de la recta tangente a la función en un punto dado\guillemotright{}, pide usar un método conocido: es un uso rutinario de procedimientos (grupo A). La segunda, un problema de optimización en el que el estudiante debe \emph{construir} la función que luego va a derivar, exige modelar una situación nueva: es una aplicación en situaciones nuevas (grupo B). Es el mismo tema con demandas distintas.
+\end{ejem}
+
+\section*{4. Subir de grupo una misma tarea}
+
+\begin{ejem}[De rutina a justificación]
+Partimos de un reactivo del grupo A y lo transformamos:
+\begin{itemize}
+  \item \textbf{Grupo A (rutina):} calcula el máximo común divisor de 84 y 36 con el algoritmo de Euclides.
+  \item \textbf{Grupo B (aplicación nueva):} se tienen dos listones de 84 y 36 centímetros que se cortan en pedazos iguales, sin desperdiciar nada. ?`Cuál es la mayor longitud posible de cada pedazo?
+  \item \textbf{Grupo C (justificación):} explica por qué el algoritmo de Euclides termina y por qué el último residuo distinto de cero es el máximo común divisor.
+\end{itemize}
+El procedimiento es el mismo; lo que cambia es lo que se le pide al estudiante.
+\end{ejem}
+
+\section*{5. Revisar un examen con la taxonomía}
+
+\begin{ejem}[Un examen sin grupo C]
+Un examen de Álgebra Superior I tiene 8 reactivos: 3 de conocimiento factual, 3 de uso rutinario, 1 de comprensión y 1 de aplicación en una situación nueva. Todos son de los grupos A y B. Por lo que dicen Smith y colaboradores, conviene que haya reactivos de todos los grupos, así que se sustituyen dos reactivos del grupo A por una demostración y por una pregunta de conjeturas (por ejemplo, la del polinomio $n^2+n+41$).
+\end{ejem}
+
+\section*{6. Cómo se relaciona con Bloom}
+
+Las dos taxonomías sirven para lo mismo, revisar qué tipo de pensamiento piden las tareas, pero con enfoques distintos. Bloom (en su versión revisada) clasifica por proceso cognitivo y por tipo de conocimiento y vale para cualquier disciplina. MATH clasifica tareas de evaluación de matemáticas según las habilidades que exigen. Por eso se pueden usar juntas: Bloom para formular los objetivos del curso y MATH para revisar los reactivos de los exámenes de matemáticas.
+
+\section*{7. Errores frecuentes}
+
+\begin{itemize}
+  \item Creer que el grupo C es siempre más difícil que el A: la taxonomía no ordena por dificultad.
+  \item Clasificar por la forma de la pregunta y no por lo que el estudiante ya conoce: una pregunta de aplicación nueva se vuelve rutina si el estudiante ya resolvió muchas iguales en clase.
+  \item Llenar el examen de reactivos del grupo A porque son fáciles de calificar.
+  \item Poner reactivos del grupo C sin haberlos practicado en clase.
+\end{itemize}
+
+\section*{8. Para reflexionar}
+
+\begin{enumerate}
+  \item Clasifica cada reactivo de un examen tuyo en las ocho categorías. ?`Qué grupos faltan?
+  \item Elige un reactivo del grupo A y escribe una versión del grupo B y otra del grupo C.
+  \item ?`Qué reactivo de tu curso pasaría de aplicación nueva a rutina después de practicarlo en clase?
+\end{enumerate}
+
+\section*{Referencias}
+
+\begin{itemize}
+  \item Departamento de Matemáticas, Universidad de Toronto (s. f.). \emph{Bloom's taxonomy} [material de la guía de escritura matemática]. \url{https://www.math.toronto.edu/writing/BloomsTaxonomy.pdf}
+  \item Long, C., Dunne, T. y de Kock, H. (2014). Mathematics, curriculum and assessment: The role of taxonomies in the quest for coherence. \emph{Pythagoras, 35}(2).
+  \item Smith, G., Wood, L., Coupland, M., Stephenson, B., Crawford, K. y Ball, G. (1996). Constructing mathematical examinations to assess a range of knowledge and skills. \emph{International Journal of Mathematical Education in Science and Technology, 27}(1), 65--77. \url{https://doi.org/10.1080/0020739960270109}
+\end{itemize}
+
+\end{document}
