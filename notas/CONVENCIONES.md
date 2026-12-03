@@ -49,10 +49,11 @@ Tabla generada por `crear` y `enganchar` (no editar a mano; las notas sin enganc
 <!-- tabla-numeracion -->
 | Curso | Unidad | Notas (en orden) | Siguiente libre |
 |---|---|---|---|
-| Evaluación | 1. Tipos de evaluación | `evaluacion-diagnostica` (Video 0; 1.1 a 1.3), `evaluacion-formativa-sumativa` (Video 0; 1.4 a 1.8), `evaluacion-para-el-aprendizaje` (Video 0; 1.9 a 1.13), `evaluacion-autentica-desempeno` (Video 0; 1.14 a 1.19) | 1.20 |
-| Evaluación | 2. Teorías para identificar niveles de aprendizaje en matemáticas | `taxonomia-bloom-revisada` (Video 0; 2.1 a 2.5), `taxonomia-math` (Video 0; 2.6 a 2.9), `teoria-apoe` (Video 0; 2.10 a 2.15) | 2.16 |
-| Evaluación | 3. Autoevaluación como herramienta metacognitiva | `principios-autoevaluacion` (Video 0; 3.1 a 3.5), `instrumentos-autorreflexion` (Video 0; 3.6 a 3.11), `autoevaluacion-resolucion-problemas` (Video 0; 3.12 a 3.16), `autonomia-agencia-estudiantil` (Video 0; 3.17 a 3.22) | 3.23 |
-| Evaluación | 4. Diseño de actividades evaluativas alineadas al currículo y contexto | `criterios-instrumentos-coherentes` (Video 0; 4.1 a 4.7), `evaluacion-secuencias-didacticas` (Video 0; 4.8 a 4.12), `evaluacion-ejes-articuladores-nem` (Video 0; 4.13 a 4.18) | 4.19 |
+| Evaluación en la enseñanza de las matemáticas | 1. Tipos de evaluación | `evaluacion-diagnostica` (Video 0; 1.1 a 1.3), `evaluacion-formativa-sumativa` (Video 0; 1.4 a 1.8), `evaluacion-para-el-aprendizaje` (Video 0; 1.9 a 1.13), `evaluacion-autentica-desempeno` (Video 0; 1.14 a 1.19) | 1.20 |
+| Evaluación en la enseñanza de las matemáticas | 2. Teorías para identificar niveles de aprendizaje en matemáticas | `taxonomia-bloom-revisada` (Video 0; 2.1 a 2.5), `taxonomia-math` (Video 0; 2.6 a 2.9), `teoria-apoe` (Video 0; 2.10 a 2.15) | 2.16 |
+| Evaluación en la enseñanza de las matemáticas | 3. Autoevaluación como herramienta metacognitiva | `principios-autoevaluacion` (Video 0; 3.1 a 3.5), `instrumentos-autorreflexion` (Video 0; 3.6 a 3.11), `autoevaluacion-resolucion-problemas` (Video 0; 3.12 a 3.16), `autonomia-agencia-estudiantil` (Video 0; 3.17 a 3.22) | 3.23 |
+| Evaluación en la enseñanza de las matemáticas | 4. Diseño de actividades evaluativas alineadas al currículo y contexto | `criterios-instrumentos-coherentes` (Video 0; 4.1 a 4.7), `evaluacion-secuencias-didacticas` (Video 0; 4.8 a 4.12), `evaluacion-ejes-articuladores-nem` (Video 0; 4.13 a 4.18) | 4.19 |
+| Teorías y fundamentos de la matemática educativa | 1. Fundamentos epistemológicos | `epistemologia-matematica-educativa` (Video 0; 1.1 a 1.6) | 1.7 |
 <!-- /tabla-numeracion -->
 
 ## Notación
