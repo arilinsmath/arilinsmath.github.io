@@ -47,5 +47,12 @@
   "tema": "Teoría APOE: acción, proceso, objeto y esquema en evaluación",
   "video": 0,
   "slug": "teoria-apoe"
+ },
+ {
+  "curso": "evaluacion",
+  "unidad": 3,
+  "tema": "Principios de la autoevaluación",
+  "video": 0,
+  "slug": "principios-autoevaluacion"
  }
 ]
