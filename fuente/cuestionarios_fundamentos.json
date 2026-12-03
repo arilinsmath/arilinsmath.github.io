@@ -1,0 +1,784 @@
+{
+ "Epistemología y matemática educativa": [
+  {
+   "q": "¿Qué estudia la epistemología?",
+   "o": [
+    "Las emociones de los estudiantes",
+    "La organización del currículo",
+    "La naturaleza, el origen y la validez del conocimiento",
+    "Los métodos para enseñar un tema"
+   ],
+   "a": 2,
+   "e": "La epistemología se ocupa de qué es el conocimiento, cómo se origina y cómo se justifica; en matemática educativa se aplica al saber matemático."
+  },
+  {
+   "q": "¿Qué estudia la matemática educativa, según la socioepistemología?",
+   "o": [
+    "Solo cómo enseñar mejor un tema fijo",
+    "La psicología de los estudiantes únicamente",
+    "Las matemáticas puras en la escuela",
+    "Los fenómenos didácticos ligados al saber matemático"
+   ],
+   "a": 3,
+   "e": "Es una disciplina que estudia fenómenos didácticos ligados al saber matemático, no solo la mejor manera de enseñar un tema ya fijado."
+  },
+  {
+   "q": "¿Por qué importa el análisis epistemológico de un concepto para enseñarlo?",
+   "o": [
+    "Porque permite elegir libros de texto",
+    "Porque revela cómo se constituyó y qué obstáculos enfrentó, y orienta el diseño de situaciones",
+    "Porque sustituye a la evaluación",
+    "Porque evita la historia de la matemática"
+   ],
+   "a": 1,
+   "e": "Conocer cómo surgió un concepto y qué dificultades superó ayuda a prever dificultades de los estudiantes y a diseñar situaciones."
+  },
+  {
+   "q": "¿Cuál de estas preguntas es epistemológica?",
+   "o": [
+    "¿Cuánto dura la clase?",
+    "¿Qué libro conviene comprar?",
+    "¿Cuántos estudiantes aprobaron?",
+    "¿Cómo se origina y se justifica el concepto de límite?"
+   ],
+   "a": 3,
+   "e": "Las preguntas sobre el origen y la validez del saber son epistemológicas."
+  }
+ ],
+ "Epistemología genética (Piaget)": [
+  {
+   "q": "¿Qué es la asimilación en Piaget?",
+   "o": [
+    "Memorizar información",
+    "Imitar a un adulto",
+    "Incorporar una experiencia nueva a los esquemas que ya se tienen",
+    "Cambiar los esquemas ante una experiencia nueva"
+   ],
+   "a": 2,
+   "e": "La asimilación incorpora lo nuevo a los esquemas existentes; la acomodación los modifica cuando no bastan."
+  },
+  {
+   "q": "¿Qué papel tiene la equilibración?",
+   "o": [
+    "Sustituye a los estadios",
+    "Busca restablecer el equilibrio entre asimilación y acomodación y da lugar al avance del conocimiento",
+    "Mide el coeficiente intelectual",
+    "Describe la memoria a corto plazo"
+   ],
+   "a": 1,
+   "e": "Los desequilibrios provocan acomodaciones; el proceso de equilibración explica el desarrollo."
+  },
+  {
+   "q": "¿Qué es la abstracción reflexiva?",
+   "o": [
+    "Aprender por repetición",
+    "Extraer y reorganizar propiedades de las propias acciones del sujeto sobre los objetos",
+    "Extraer propiedades de los objetos solo por observación",
+    "Resolver un problema por ensayo y error"
+   ],
+   "a": 1,
+   "e": "Es el mecanismo por el que las acciones coordinadas del sujeto dan lugar a estructuras lógico-matemáticas."
+  },
+  {
+   "q": "Para Piaget, el conocimiento se construye principalmente...",
+   "o": [
+    "Recibiendo información del docente",
+    "Por la herencia cultural exclusivamente",
+    "Mediante la acción del sujeto sobre los objetos",
+    "Por refuerzo de conductas"
+   ],
+   "a": 2,
+   "e": "La acción del sujeto sobre el objeto es la base de su construcción de conocimiento."
+  }
+ ],
+ "Socioepistemología": [
+  {
+   "q": "Para la socioepistemología, ¿qué es la práctica social?",
+   "o": [
+    "Aquello que lleva a un individuo o grupo a hacer lo que hace, y norma sus prácticas",
+    "La actividad que ejecuta un individuo en clase",
+    "Un ejercicio de práctica",
+    "La tarea que deja el docente"
+   ],
+   "a": 0,
+   "e": "La práctica social no es lo que se hace en sí, sino lo que norma y orienta lo que se hace."
+  },
+  {
+   "q": "¿Qué sostiene el principio del relativismo epistemológico?",
+   "o": [
+    "Que hay una única verdad",
+    "Que la validez del saber es relativa al individuo y al grupo, y se reconocen saberes populares, técnicos y cultos",
+    "Que la matemática no es válida",
+    "Que todas las respuestas son iguales"
+   ],
+   "a": 1,
+   "e": "No hay una verdad única: se analiza la racionalidad de quien produce una respuesta."
+  },
+  {
+   "q": "¿Qué es la descentración del objeto matemático?",
+   "o": [
+    "Usar objetos concretos en clase",
+    "Eliminar los objetos matemáticos",
+    "Desplazar el foco del objeto hacia las prácticas que le dan vida",
+    "Centrarse en la definición formal"
+   ],
+   "a": 2,
+   "e": "En lugar de preguntar solo qué es una función, se pregunta para qué se usa, quién la usa y en qué circunstancias."
+  },
+  {
+   "q": "Según Soto y Cantoral, ¿cómo describe la teoría la exclusión que produce el discurso matemático escolar?",
+   "o": [
+    "Como falta de recursos",
+    "Como tener acceso sin ser considerado, es decir, ser invisible",
+    "Como dejar fuera de la escuela",
+    "Como reprobar a un estudiante"
+   ],
+   "a": 1,
+   "e": "La exclusión se entiende de forma amplia: acceder sin ser tomado en cuenta."
+  }
+ ],
+ "Conductismo": [
+  {
+   "q": "¿Qué es el refuerzo en el condicionamiento operante?",
+   "o": [
+    "Un castigo",
+    "Un examen",
+    "Una consecuencia que aumenta la probabilidad de que una conducta se repita",
+    "Una explicación del docente"
+   ],
+   "a": 2,
+   "e": "El refuerzo fortalece la conducta que lo precede."
+  },
+  {
+   "q": "¿Qué enuncia la ley del efecto de Thorndike?",
+   "o": [
+    "Los estadios son universales",
+    "El conocimiento se construye socialmente",
+    "El aprendizaje depende de los conocimientos previos",
+    "Las conductas seguidas de resultados satisfactorios tienden a repetirse"
+   ],
+   "a": 3,
+   "e": "Las conductas con consecuencias satisfactorias se refuerzan; las demás se debilitan."
+  },
+  {
+   "q": "¿Cuál de estas prácticas de aula es de inspiración conductista?",
+   "o": [
+    "Analizar el contrato didáctico",
+    "Reinventar una idea matemática",
+    "Ejercicios graduados con retroalimentación inmediata",
+    "Debatir en grupo una conjetura"
+   ],
+   "a": 2,
+   "e": "La práctica graduada con refuerzo inmediato corresponde a la enseñanza programada."
+  },
+  {
+   "q": "Una crítica frecuente al conductismo en matemáticas es que...",
+   "o": [
+    "Ignora la repetición",
+    "Se centra en conductas observables y deja de lado la comprensión y los procesos mentales",
+    "Exige demasiada reflexión",
+    "No admite la evaluación"
+   ],
+   "a": 1,
+   "e": "Puede producir ejecución mecánica sin comprensión."
+  }
+ ],
+ "Constructivismo (Piaget y Vygotsky)": [
+  {
+   "q": "¿Qué es la zona de desarrollo próximo?",
+   "o": [
+    "Lo que el estudiante hace solo",
+    "La distancia entre lo que alguien hace solo y lo que logra con ayuda de otro más experto",
+    "El nivel más alto del currículo",
+    "El tiempo de un examen"
+   ],
+   "a": 1,
+   "e": "Es el espacio donde la ayuda ajustada permite avanzar."
+  },
+  {
+   "q": "¿Qué es el andamiaje?",
+   "o": [
+    "Ayuda ajustada y temporal que se retira conforme el estudiante gana autonomía",
+    "Un tipo de material concreto",
+    "Una forma de castigo",
+    "Una prueba final"
+   ],
+   "a": 0,
+   "e": "El apoyo se ajusta al estudiante y se retira gradualmente."
+  },
+  {
+   "q": "¿Qué diferencia general hay entre el constructivismo piagetiano y el vygotskiano?",
+   "o": [
+    "No hay diferencias",
+    "Vygotsky niega el lenguaje",
+    "Piaget enfatiza la construcción individual y Vygotsky el origen social del aprendizaje",
+    "Piaget niega la acción"
+   ],
+   "a": 2,
+   "e": "Piaget parte de la acción individual; Vygotsky de la mediación social y cultural."
+  },
+  {
+   "q": "Desde el constructivismo, el docente debe...",
+   "o": [
+    "Evitar toda intervención",
+    "Transmitir el contenido completo",
+    "Diseñar situaciones y ayudas para que el estudiante construya el conocimiento",
+    "Limitarse a calificar"
+   ],
+   "a": 2,
+   "e": "El docente organiza el entorno y media la construcción."
+  }
+ ],
+ "Aprendizaje significativo": [
+  {
+   "q": "¿Cuándo es significativo un aprendizaje, según Ausubel?",
+   "o": [
+    "Cuando el contenido nuevo se relaciona de manera sustantiva con lo que el estudiante ya sabe",
+    "Cuando es rápido",
+    "Cuando se memoriza",
+    "Cuando lo ordena el docente"
+   ],
+   "a": 0,
+   "e": "La relación no arbitraria con conocimientos previos es la clave."
+  },
+  {
+   "q": "¿Qué es un organizador previo?",
+   "o": [
+    "Un examen diagnóstico",
+    "Material introductorio, más general que el contenido, que sirve de puente con los conocimientos previos",
+    "Un resumen final",
+    "Un horario"
+   ],
+   "a": 1,
+   "e": "Se presenta antes del contenido para facilitar su anclaje."
+  },
+  {
+   "q": "¿Qué contrasta con el aprendizaje significativo?",
+   "o": [
+    "El aprendizaje por descubrimiento",
+    "El aprendizaje memorístico",
+    "El aprendizaje con tecnología",
+    "El aprendizaje en grupo"
+   ],
+   "a": 1,
+   "e": "El aprendizaje memorístico incorpora información de forma literal y arbitraria."
+  },
+  {
+   "q": "Según Ausubel, el factor más importante para aprender es...",
+   "o": [
+    "El tiempo de estudio",
+    "Lo que el estudiante ya sabe",
+    "El libro de texto",
+    "El tamaño del grupo"
+   ],
+   "a": 1,
+   "e": "Averiguar los conocimientos previos y enseñar en consecuencia."
+  }
+ ],
+ "Representaciones matemáticas y registros semióticos (Duval)": [
+  {
+   "q": "En Duval, ¿qué es un tratamiento?",
+   "o": [
+    "Resolver un problema aplicado",
+    "Pasar de un registro a otro",
+    "Transformar una representación dentro del mismo registro",
+    "Una prueba"
+   ],
+   "a": 2,
+   "e": "Por ejemplo, simplificar una expresión algebraica."
+  },
+  {
+   "q": "¿Qué es una conversión?",
+   "o": [
+    "Una conversión de unidades solamente",
+    "Una transformación dentro del mismo registro",
+    "Cambiar la representación de un objeto a un registro distinto",
+    "Un redondeo"
+   ],
+   "a": 2,
+   "e": "Por ejemplo, pasar de una fórmula a una gráfica; es clave para la comprensión."
+  },
+  {
+   "q": "Según Duval, ¿por qué se requieren varios registros?",
+   "o": [
+    "Por estética",
+    "Porque ningún registro agota al objeto y la comprensión exige coordinarlos",
+    "Para alargar la clase",
+    "Porque un solo registro nunca puede usarse"
+   ],
+   "a": 1,
+   "e": "El objeto matemático no se confunde con ninguna de sus representaciones."
+  },
+  {
+   "q": "¿Cuál es un ejemplo de conversión?",
+   "o": [
+    "Sumar dos fracciones",
+    "Factorizar un polinomio",
+    "Pasar de una tabla de valores a la gráfica de una función",
+    "Despejar una variable"
+   ],
+   "a": 2,
+   "e": "Cambia el registro, de numérico a gráfico."
+  }
+ ],
+ "Visualización": [
+  {
+   "q": "Según Arcavi, ¿qué se entiende por visualización?",
+   "o": [
+    "Solo el uso de dibujos decorativos",
+    "La capacidad, el proceso y el producto de crear, interpretar y reflexionar sobre imágenes y diagramas para pensar y comunicar",
+    "Ver videos",
+    "Memorizar figuras"
+   ],
+   "a": 1,
+   "e": "Incluye imágenes mentales, en papel o con tecnología."
+  },
+  {
+   "q": "En el ejemplo de la cuerda alrededor de la Tierra, la imagen sirve para...",
+   "o": [
+    "Calcular el radio",
+    "Depurar la intuición equivocada y hacer convincente el resultado simbólico",
+    "Evitar el cálculo",
+    "Demostrar que el cálculo está mal"
+   ],
+   "a": 1,
+   "e": "El exceso de cuerda es \\(2\\pi h\\), independiente del radio, y la imagen del polígono lo hace evidente."
+  },
+  {
+   "q": "¿Cuál es un riesgo de lo visual?",
+   "o": [
+    "Que una figura es un caso particular y puede engañar",
+    "Que no ayude nunca",
+    "Que sustituya siempre a la fórmula",
+    "Que requiera papel"
+   ],
+   "a": 0,
+   "e": "Ver no es demostrar; hay casos como el rompecabezas de las áreas."
+  },
+  {
+   "q": "Para Arcavi, las dificultades de la visualización son...",
+   "o": [
+    "Solo técnicas",
+    "Económicas",
+    "Culturales, cognitivas y sociológicas",
+    "Solo afectivas"
+   ],
+   "a": 2,
+   "e": "Siguiendo a Eisenberg y Dreyfus, se agrupan en esos tres tipos."
+  }
+ ],
+ "Imagen conceptual y definición conceptual (Tall y Vinner)": [
+  {
+   "q": "¿Qué es la imagen conceptual?",
+   "o": [
+    "Un esquema del pizarrón",
+    "Una figura del libro",
+    "La estructura cognitiva total asociada a un concepto, con imágenes mentales, propiedades y procesos",
+    "La definición formal"
+   ],
+   "a": 2,
+   "e": "Incluye todo lo que el sujeto asocia al concepto."
+  },
+  {
+   "q": "¿Qué es la definición conceptual personal?",
+   "o": [
+    "Un teorema",
+    "Las palabras con que el sujeto especifica un concepto, que pueden diferir de la formal",
+    "La definición del diccionario",
+    "Una regla de cálculo"
+   ],
+   "a": 1,
+   "e": "Es la reconstrucción personal que hace el estudiante."
+  },
+  {
+   "q": "Un estudiante dice que la tangente a una curva solo la toca en un punto. Esto muestra...",
+   "o": [
+    "Falta de memoria",
+    "Una imagen conceptual limitada que puede entrar en conflicto con la definición formal",
+    "Un error de cálculo",
+    "Un problema de lenguaje"
+   ],
+   "a": 1,
+   "e": "Es el caso clásico de la tangente a la circunferencia que se generaliza indebidamente."
+  },
+  {
+   "q": "¿Qué conviene hacer en clase?",
+   "o": [
+    "Evitar las imágenes",
+    "Dar solo la definición formal",
+    "Ofrecer ejemplos y contraejemplos variados y confrontarlos con la definición",
+    "Pedir memorizar"
+   ],
+   "a": 2,
+   "e": "Ampliar la imagen conceptual ayuda a coordinarla con la definición."
+  }
+ ],
+ "Obstáculos epistemológicos y didácticos (Bachelard, Brousseau)": [
+  {
+   "q": "¿Qué es un obstáculo epistemológico?",
+   "o": [
+    "Una falta de atención",
+    "Una mala nota",
+    "Un error al azar",
+    "Un conocimiento útil en cierto contexto que se vuelve resistente al cambio y forma parte de la génesis del concepto"
+   ],
+   "a": 3,
+   "e": "Se resiste a ser sustituido porque funciona en un dominio."
+  },
+  {
+   "q": "¿Qué es un obstáculo didáctico?",
+   "o": [
+    "El que surge de la fatiga",
+    "El que nace de decisiones o formas de enseñar",
+    "El que depende del azar",
+    "El que viene de la historia"
+   ],
+   "a": 1,
+   "e": "Surge de la elección de un sistema educativo o del docente."
+  },
+  {
+   "q": "Una característica de un obstáculo, según Brousseau, es que...",
+   "o": [
+    "Es siempre un error",
+    "Es un conocimiento que produce respuestas correctas en cierto dominio y falla fuera de él",
+    "Es siempre evitable",
+    "Se supera sin esfuerzo"
+   ],
+   "a": 1,
+   "e": "No es ausencia de conocimiento, sino conocimiento limitado."
+  },
+  {
+   "q": "¿Qué actitud sugiere reconocer obstáculos?",
+   "o": [
+    "Diseñar situaciones que permitan enfrentarlos y superarlos",
+    "Pedir memorización",
+    "Ignorarlos",
+    "Evitarlos"
+   ],
+   "a": 0,
+   "e": "Superarlos es parte del aprendizaje."
+  }
+ ],
+ "Errores y concepciones erróneas": [
+  {
+   "q": "¿Cómo se ve el error desde esta perspectiva?",
+   "o": [
+    "Como algo irrelevante",
+    "Como distracción siempre",
+    "Como falta de capacidad",
+    "Como síntoma de un conocimiento o concepción del estudiante que merece analizarse"
+   ],
+   "a": 3,
+   "e": "El error aporta información sobre el razonamiento."
+  },
+  {
+   "q": "¿Qué es una concepción errónea?",
+   "o": [
+    "Un error aislado",
+    "Una idea del estudiante que difiere de la aceptada y es coherente y estable en su razonamiento",
+    "Un error de cálculo",
+    "Un olvido"
+   ],
+   "a": 1,
+   "e": "Es sistemática, no aleatoria."
+  },
+  {
+   "q": "Un estudiante escribe \\((a+b)^2=a^2+b^2\\). Esto sugiere...",
+   "o": [
+    "Falta de lectura",
+    "Una distracción",
+    "Un error azaroso",
+    "Una generalización indebida de una propiedad (la distributividad) que sí funciona en otros contextos"
+   ],
+   "a": 3,
+   "e": "Extiende una regla que vale para el producto con una sola variable."
+  },
+  {
+   "q": "¿Qué conviene hacer ante una concepción errónea?",
+   "o": [
+    "Ofrecer situaciones que generen conflicto cognitivo y permitan reconstruir la idea",
+    "Penalizarla",
+    "Ignorarla",
+    "Repetir la explicación igual"
+   ],
+   "a": 0,
+   "e": "Se trabaja desde el razonamiento del estudiante."
+  }
+ ],
+ "Teoría de situaciones didácticas": [
+  {
+   "q": "¿Qué es una situación adidáctica?",
+   "o": [
+    "Un examen",
+    "Una clase sin docente",
+    "Una tarea en casa",
+    "Un momento en que el estudiante produce conocimiento de forma autónoma, sin indicaciones del docente"
+   ],
+   "a": 3,
+   "e": "La situación fue preparada con intención didáctica, pero el estudiante actúa solo."
+  },
+  {
+   "q": "¿Qué es la devolución?",
+   "o": [
+    "Un castigo",
+    "El acto por el cual el docente hace que el estudiante acepte el problema como propio",
+    "Regresar la tarea calificada",
+    "Una revisión final"
+   ],
+   "a": 1,
+   "e": "Es la responsabilidad del problema que pasa al estudiante."
+  },
+  {
+   "q": "¿Cuál no es una fase de una situación en Brousseau?",
+   "o": [
+    "Validación",
+    "Memorización",
+    "Acción",
+    "Formulación"
+   ],
+   "a": 1,
+   "e": "Las fases son acción, formulación, validación e institucionalización."
+  },
+  {
+   "q": "¿Qué ocurre en la institucionalización?",
+   "o": [
+    "Se evalúa con examen",
+    "El estudiante practica solo",
+    "El docente nombra y vincula lo producido con el saber reconocido",
+    "Se castiga el error"
+   ],
+   "a": 2,
+   "e": "Convierte conocimientos locales en saber cultural."
+  }
+ ],
+ "Teoría antropológica de lo didáctico": [
+  {
+   "q": "¿Qué componentes tiene una praxeología?",
+   "o": [
+    "Alumno, docente, saber y contexto",
+    "Objetivo, método, resultado y evaluación",
+    "Acción, formulación, validación e institucionalización",
+    "Tipo de tareas, técnica, tecnología y teoría"
+   ],
+   "a": 3,
+   "e": "El bloque práctico es tarea y técnica; el tecnológico-teórico, tecnología y teoría."
+  },
+  {
+   "q": "¿Qué describe la transposición didáctica?",
+   "o": [
+    "La traducción de textos",
+    "El cambio de grupo",
+    "Las transformaciones del saber sabio al saber a enseñar y al saber enseñado",
+    "El traslado de un estudiante"
+   ],
+   "a": 2,
+   "e": "El saber se descontextualiza y se adapta a la institución."
+  },
+  {
+   "q": "Para Chevallard, aprender es...",
+   "o": [
+    "Imitar al docente",
+    "Obtener buena nota",
+    "Que la relación personal con un objeto se acerque a la relación institucional",
+    "Memorizar"
+   ],
+   "a": 2,
+   "e": "La relación institucional es la que mantiene la institución con el objeto."
+  },
+  {
+   "q": "¿Qué momento del estudio corresponde a elaborar una técnica?",
+   "o": [
+    "Evaluación",
+    "Exploratorio",
+    "Institucionalización",
+    "Primer encuentro"
+   ],
+   "a": 1,
+   "e": "En el momento exploratorio se explora el tipo de tareas y se elabora una técnica."
+  }
+ ],
+ "Educación matemática realista": [
+  {
+   "q": "¿Qué es la matematización horizontal?",
+   "o": [
+    "Trabajo dentro del mundo de los símbolos",
+    "Paso del mundo de la vida al mundo de los símbolos: describir un problema contextual en términos matemáticos",
+    "Una operación",
+    "Un tipo de gráfica"
+   ],
+   "a": 1,
+   "e": "La vertical es la que ocurre dentro del mundo matemático."
+  },
+  {
+   "q": "¿Qué es la reinvención guiada?",
+   "o": [
+    "Reinventar el currículo",
+    "Copiar la historia",
+    "Ofrecer a los estudiantes una oportunidad guiada de reinventar ideas matemáticas",
+    "Un examen"
+   ],
+   "a": 2,
+   "e": "Se parte de situaciones ricas y estrategias informales."
+  },
+  {
+   "q": "En la EMR, un contexto es realista cuando...",
+   "o": [
+    "Es una situación laboral",
+    "Es cotidiano",
+    "El estudiante puede imaginarlo y vivirlo como real",
+    "Es un problema de aplicación"
+   ],
+   "a": 2,
+   "e": "Puede ser incluso un cuento o un mundo matemático conocido."
+  },
+  {
+   "q": "¿Qué es un modelo emergente?",
+   "o": [
+    "Un modelo de evaluación",
+    "Un modelo nuevo de computadora",
+    "Un modelo físico",
+    "Un modelo que pasa de ser «modelo de» una situación a ser «modelo para» razonar en situaciones nuevas"
+   ],
+   "a": 3,
+   "e": "Un ejemplo es la recta numérica vacía."
+  }
+ ],
+ "Contrato didáctico": [
+  {
+   "q": "¿Qué es el contrato didáctico?",
+   "o": [
+    "Un documento firmado",
+    "El sistema de obligaciones recíprocas, en gran parte implícitas, entre docente y estudiantes respecto al saber",
+    "El reglamento escolar",
+    "El plan de estudios"
+   ],
+   "a": 1,
+   "e": "Se hace visible cuando se rompe."
+  },
+  {
+   "q": "¿En qué consiste el efecto Topaze?",
+   "o": [
+    "El estudiante copia",
+    "El docente da pistas cada vez más precisas hasta que la respuesta se obtiene sin que el estudiante construya el conocimiento",
+    "El docente evalúa mal",
+    "El grupo no participa"
+   ],
+   "a": 1,
+   "e": "Reduce la parte que el estudiante debe construir."
+  },
+  {
+   "q": "¿Qué es el efecto Jourdain?",
+   "o": [
+    "El estudiante pregunta mucho",
+    "El estudiante se niega a participar",
+    "El docente repite la clase",
+    "El docente toma una respuesta trivial como manifestación de un conocimiento matemático sofisticado"
+   ],
+   "a": 3,
+   "e": "El nombre viene de un personaje de Molière que hablaba en prosa sin saberlo."
+  },
+  {
+   "q": "Un estudiante responde \\(2{,}5\\) autobuses sin cuestionarlo. ¿Qué cláusula se manifiesta?",
+   "o": [
+    "El docente es injusto",
+    "El estudiante no estudió",
+    "El problema está mal planteado",
+    "El problema se resuelve operando, sin controlar el sentido de la respuesta"
+   ],
+   "a": 3,
+   "e": "Es un caso de falta de control semántico por cláusulas del contrato."
+  }
+ ],
+ "Semiótica en la educación matemática": [
+  {
+   "q": "En el modelo de Saussure, el signo está formado por...",
+   "o": [
+    "Significante y significado",
+    "Palabra y número",
+    "Ícono, índice y símbolo",
+    "Representamen, objeto e interpretante"
+   ],
+   "a": 0,
+   "e": "Es un modelo diádico."
+  },
+  {
+   "q": "En Peirce, ¿qué es el interpretante?",
+   "o": [
+    "El signo o idea que el representamen produce en quien lo interpreta",
+    "El objeto físico",
+    "El lector del texto",
+    "La definición"
+   ],
+   "a": 0,
+   "e": "Es a su vez un signo, de modo que la significación puede continuar."
+  },
+  {
+   "q": "Una gráfica en la que una pendiente pronunciada indica una variación rápida usa un signo...",
+   "o": [
+    "Indicial",
+    "Icónico",
+    "Solo simbólico",
+    "Ninguno"
+   ],
+   "a": 0,
+   "e": "El índice tiene una conexión directa con lo que indica."
+  },
+  {
+   "q": "¿Qué son los medios semióticos de objetivación (Radford)?",
+   "o": [
+    "Programas de computadora",
+    "Libros de texto",
+    "Instrumentos de evaluación",
+    "Gestos, palabras, símbolos y artefactos que se usan para hacer evidente un objeto de conocimiento"
+   ],
+   "a": 3,
+   "e": "Son recursos de la actividad social del aula."
+  }
+ ],
+ "Enfoque ontosemiótico": [
+  {
+   "q": "¿Cuáles son los seis objetos primarios del EOS?",
+   "o": [
+    "Signo, objeto, interpretante, ícono, índice y símbolo",
+    "Tarea, técnica, tecnología, teoría, saber y práctica",
+    "Lenguaje, situaciones-problema, conceptos, propiedades, procedimientos y argumentos",
+    "Acción, formulación, validación, institucionalización, contrato y medio"
+   ],
+   "a": 2,
+   "e": "Intervienen en toda práctica matemática."
+  },
+  {
+   "q": "¿Qué es una función semiótica?",
+   "o": [
+    "Una función de variable real",
+    "Un tipo de gráfica",
+    "Una correspondencia entre una expresión (antecedente) y un contenido (consecuente) establecida por un sujeto o institución",
+    "Una operación"
+   ],
+   "a": 2,
+   "e": "Cualquier objeto puede ser expresión o contenido."
+  },
+  {
+   "q": "Un conflicto semiótico aparece cuando...",
+   "o": [
+    "El docente llega tarde",
+    "Las funciones semióticas del estudiante no coinciden con las de la institución",
+    "El estudiante no participa",
+    "El tema es difícil"
+   ],
+   "a": 1,
+   "e": "Es una discrepancia entre significados personales e institucionales."
+  },
+  {
+   "q": "¿Cuál es una faceta de la idoneidad didáctica?",
+   "o": [
+    "Geográfica",
+    "Cronológica",
+    "Epistémica",
+    "Estética"
+   ],
+   "a": 2,
+   "e": "Las facetas son epistémica, cognitiva, interaccional, mediacional, afectiva y ecológica."
+  }
+ ]
+}

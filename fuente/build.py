@@ -49,7 +49,7 @@ META={
    intro='Curso de la materia optativa Seminario sobre la enseñanza de las matemáticas. No es un curso de matemáticas, sino de educación: trata de cómo evaluar el aprendizaje matemático. Incluye tipos de evaluación, teorías para identificar niveles de aprendizaje, la autoevaluación como herramienta metacognitiva y el diseño de actividades evaluativas alineadas al currículo y al contexto, con notas, ejemplos, cuestionarios, glosario y mapa del curso.',
    src=''),
 'tfme':dict(slug='fundamentos-matematica-educativa',area='edu',ico='🎓',tag='Matemática educativa',level='Curso de educación, no de matemáticas · Lecturas y notas',by='Arilín Haro',
-   intro='Curso sobre educación, no sobre matemáticas: reúne las ideas y teorías con las que la matemática educativa estudia cómo se enseña y se aprende matemáticas. Parte de la epistemología y la socioepistemología, revisa las teorías del aprendizaje (conductismo, constructivismo), las representaciones y la visualización, la imagen conceptual y los obstáculos de aprendizaje, y termina con enfoques didácticos (situaciones didácticas, teoría antropológica, educación matemática realista, contrato didáctico, semiótica y enfoque ontosemiótico). Incluye notas con explicaciones y ejemplos, y un glosario con mapa del curso.',
+   intro='Curso sobre educación, no sobre matemáticas: reúne las ideas y teorías con las que la matemática educativa estudia cómo se enseña y se aprende matemáticas. Parte de la epistemología y la socioepistemología, revisa las teorías del aprendizaje (conductismo, constructivismo), las representaciones y la visualización, la imagen conceptual y los obstáculos de aprendizaje, y termina con enfoques didácticos (situaciones didácticas, teoría antropológica, educación matemática realista, contrato didáctico, semiótica y enfoque ontosemiótico). Incluye notas con explicaciones y ejemplos, cuestionarios de práctica y un glosario con mapa del curso.',
    src=''),
 'latex':dict(slug='latex-en-overleaf',area='tool',ico='TeX',tag='Herramientas',level='Para quien empieza a escribir matemáticas',by='Arilín Haro, Luis Jorge Sánchez Saldaña y Leonardo (Nekomath)',
    intro='Más que un curso completo, una ayuda para quienes están aprendiendo a escribir en LaTeX. Los dos primeros videos son un minicurso con lo básico para escribir una tarea bonita; los demás explican cada tema con más detalle.',
@@ -74,7 +74,7 @@ EN={
  'eval':dict(title='Assessment in Mathematics Teaching',tag='Mathematics education',level="Bachelor's · Faculty of Sciences, UNAM",by='Arilín Haro',
    intro='A course for the elective Seminar on Teaching Mathematics. It is not a mathematics course but an education course: it is about how to assess mathematical learning. It covers types of assessment, theories for identifying levels of learning, self-assessment as a metacognitive tool and the design of assessment activities aligned with the curriculum and its context, with notes, examples, quizzes, a glossary and a course map.'),
  'tfme':dict(title='Theories and Foundations of Mathematics Education',tag='Mathematics education',level='An education course, not a mathematics course · Readings and notes',by='Arilín Haro',
-   intro='A course about education, not about mathematics: it gathers the ideas and theories that mathematics education uses to study how mathematics is taught and learned. It starts from epistemology and socioepistemology, reviews learning theories (behaviorism, constructivism), representations and visualization, concept image and learning obstacles, and ends with didactic approaches (didactic situations, the anthropological theory, realistic mathematics education, the didactic contract, semiotics and the onto-semiotic approach). It includes notes with explanations and examples, and a glossary with a course map.'),
+   intro='A course about education, not about mathematics: it gathers the ideas and theories that mathematics education uses to study how mathematics is taught and learned. It starts from epistemology and socioepistemology, reviews learning theories (behaviorism, constructivism), representations and visualization, concept image and learning obstacles, and ends with didactic approaches (didactic situations, the anthropological theory, realistic mathematics education, the didactic contract, semiotics and the onto-semiotic approach). It includes notes with explanations and examples, practice quizzes and a glossary with a course map.'),
  'latex':dict(title='LaTeX in Overleaf',tag='Tools',level='For anyone starting to write mathematics',by='Arilín Haro, Luis Jorge Sánchez Saldaña and Leonardo (Nekomath)',
    intro='More than a full course, this is a helping hand for anyone learning to write in LaTeX. The first two videos are a mini course with the basics for writing a nice-looking homework assignment; the rest explain each topic in more detail.',credits=[]),
 }
@@ -129,6 +129,12 @@ for c in d:
     GL=None
     if c['id']=='tfme':
         GL=json.load(open(P('glosario_fundamentos.json'),encoding='utf-8'))  # glosario y mapa del curso
+        QZF=json.load(open(P('cuestionarios_fundamentos.json'),encoding='utf-8'))
+        _n=0
+        for u in c['units']:
+            for t in u['topics']:
+                if t['title'] in QZF:t['qz']=QZF[t['title']];_n+=1
+        if _n!=len(QZF):raise SystemExit('cuestionarios_fundamentos.json: hay temas que no existen en el curso')
     if c['id']=='eval':
         GL=json.load(open(P('glosario_evaluacion.json'),encoding='utf-8'))  # glosario y mapa del curso
         for u in c['units']:

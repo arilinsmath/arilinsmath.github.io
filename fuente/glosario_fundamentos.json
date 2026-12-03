@@ -264,6 +264,71 @@
    "t": "Idoneidad didáctica",
    "d": "Grado en que un proceso de estudio reúne criterios de adecuación en varias facetas (epistémica, cognitiva, interaccional, mediacional, afectiva, ecológica).",
    "u": "5.6"
+  },
+  {
+   "t": "Matemática escolar",
+   "d": "La matemática que se enseña y aprende en la escuela; es producto de la transposición didáctica y puede rediseñarse con fines de aprendizaje.",
+   "u": "1.3"
+  },
+  {
+   "t": "Exclusión (dME)",
+   "d": "En la socioepistemología, tener acceso sin ser considerado, es decir, ser invisible; la produce el discurso matemático escolar.",
+   "u": "1.3"
+  },
+  {
+   "t": "Historizar y dialectizar",
+   "d": "Dos tareas del método socioepistemológico: estudiar los contextos en que se constituyó un saber y explorar otras formas de acercarse a su construcción.",
+   "u": "1.3"
+  },
+  {
+   "t": "Principio normativo de la práctica social",
+   "d": "Las prácticas sociales son la base y la orientación de la construcción social del conocimiento.",
+   "u": "1.3"
+  },
+  {
+   "t": "Cláusula del contrato",
+   "d": "Regla particular del contrato didáctico, inferida de las conductas esperadas en la clase y raramente explícita.",
+   "u": "5.4"
+  },
+  {
+   "t": "Efecto Jourdain",
+   "d": "El docente toma una respuesta trivial como manifestación de un conocimiento matemático sofisticado.",
+   "u": "5.4"
+  },
+  {
+   "t": "Fenomenología didáctica",
+   "d": "Análisis de los fenómenos que dan origen a un concepto, para elegir puntos de partida de su reinvención en la enseñanza.",
+   "u": "5.3"
+  },
+  {
+   "t": "Medios semióticos de objetivación",
+   "d": "Gestos, palabras, símbolos y artefactos que los estudiantes usan en una actividad social para hacer evidente un objeto de conocimiento (Radford).",
+   "u": "5.5"
+  },
+  {
+   "t": "Ícono, índice y símbolo",
+   "d": "Tipos de relación del signo con su objeto en Peirce: semejanza, conexión directa y convención.",
+   "u": "5.5"
+  },
+  {
+   "t": "Objetos primarios (EOS)",
+   "d": "Lenguaje, situaciones-problema, conceptos, propiedades, procedimientos y argumentos que intervienen en una práctica matemática.",
+   "u": "5.6"
+  },
+  {
+   "t": "Conflicto semiótico",
+   "d": "Discrepancia entre las funciones semióticas de un estudiante y las de la institución.",
+   "u": "5.6"
+  },
+  {
+   "t": "Significado institucional y personal",
+   "d": "Sistema de prácticas en que interviene un objeto, compartido por una institución o propio de un sujeto.",
+   "u": "5.6"
+  },
+  {
+   "t": "Ver lo no visto (Arcavi)",
+   "d": "Idea de que la visualización permite acceder a lo que no se ve: datos, relaciones y significados matemáticos.",
+   "u": "3.2"
   }
  ],
  "edges": [
