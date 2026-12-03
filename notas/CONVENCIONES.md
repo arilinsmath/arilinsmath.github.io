@@ -53,11 +53,11 @@ Tabla generada por `crear` y `enganchar` (no editar a mano; las notas sin enganc
 | Evaluación en la enseñanza de las matemáticas | 2. Teorías para identificar niveles de aprendizaje en matemáticas | `taxonomia-bloom-revisada` (Video 0; 2.1 a 2.5), `taxonomia-math` (Video 0; 2.6 a 2.9), `teoria-apoe` (Video 0; 2.10 a 2.15) | 2.16 |
 | Evaluación en la enseñanza de las matemáticas | 3. Autoevaluación como herramienta metacognitiva | `principios-autoevaluacion` (Video 0; 3.1 a 3.5), `instrumentos-autorreflexion` (Video 0; 3.6 a 3.11), `autoevaluacion-resolucion-problemas` (Video 0; 3.12 a 3.16), `autonomia-agencia-estudiantil` (Video 0; 3.17 a 3.22) | 3.23 |
 | Evaluación en la enseñanza de las matemáticas | 4. Diseño de actividades evaluativas alineadas al currículo y contexto | `criterios-instrumentos-coherentes` (Video 0; 4.1 a 4.7), `evaluacion-secuencias-didacticas` (Video 0; 4.8 a 4.12), `evaluacion-ejes-articuladores-nem` (Video 0; 4.13 a 4.18) | 4.19 |
-| Teorías y fundamentos de la matemática educativa | 1. Fundamentos epistemológicos | `epistemologia-matematica-educativa` (Video 0; 1.1 a 1.6), `epistemologia-genetica-piaget` (Video 0; 1.7 a 1.11), `socioepistemologia` (Video 0; 1.12 a 1.14) | 1.15 |
+| Teorías y fundamentos de la matemática educativa | 1. Fundamentos epistemológicos | `epistemologia-matematica-educativa` (Video 0; 1.1 a 1.6), `epistemologia-genetica-piaget` (Video 0; 1.7 a 1.11), `socioepistemologia` (Video 0; 1.12 a 1.18) | 1.19 |
 | Teorías y fundamentos de la matemática educativa | 2. Teorías del aprendizaje | `conductismo` (Video 0; 2.1 a 2.5), `constructivismo` (Video 0; 2.6 a 2.9), `aprendizaje-significativo` (Video 0; 2.10 a 2.13) | 2.14 |
 | Teorías y fundamentos de la matemática educativa | 3. Representación y visualización | `representaciones-registros-duval` (Video 0; 3.1 a 3.5), `visualizacion` (Video 0; 3.6 a 3.7), `imagen-conceptual` (Video 0; 3.8 a 3.11) | 3.12 |
 | Teorías y fundamentos de la matemática educativa | 4. Dificultades en el aprendizaje | `obstaculos-epistemologicos-didacticos` (Video 0; 4.1 a 4.4), `errores-concepciones-erroneas` (Video 0; 4.5 a 4.6) | 4.7 |
-| Teorías y fundamentos de la matemática educativa | 5. Enfoques didácticos | `teoria-situaciones-didacticas` (Video 0; 5.1 a 5.7), `teoria-antropologica-didactico` (Video 0; 5.8 a 5.11) | 5.12 |
+| Teorías y fundamentos de la matemática educativa | 5. Enfoques didácticos | `teoria-situaciones-didacticas` (Video 0; 5.1 a 5.7), `teoria-antropologica-didactico` (Video 0; 5.8 a 5.11), `educacion-matematica-realista` (Video 0; 5.12 a 5.17) | 5.18 |
 <!-- /tabla-numeracion -->
 
 ## Notación

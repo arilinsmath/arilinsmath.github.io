@@ -113,13 +113,6 @@
  },
  {
   "curso": "fundamentos-matematica-educativa",
-  "unidad": 1,
-  "tema": "Socioepistemología",
-  "video": 0,
-  "slug": "socioepistemologia"
- },
- {
-  "curso": "fundamentos-matematica-educativa",
   "unidad": 2,
   "tema": "Conductismo",
   "video": 0,
@@ -187,5 +180,19 @@
   "tema": "Teoría antropológica de lo didáctico",
   "video": 0,
   "slug": "teoria-antropologica-didactico"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 5,
+  "tema": "Educación matemática realista",
+  "video": 0,
+  "slug": "educacion-matematica-realista"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 1,
+  "tema": "Socioepistemología",
+  "video": 0,
+  "slug": "socioepistemologia"
  }
 ]
