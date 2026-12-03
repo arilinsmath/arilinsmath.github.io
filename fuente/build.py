@@ -48,11 +48,14 @@ META={
   'eval':dict(slug='evaluacion',area='edu',ico='✓',tag='Matemática educativa',level='Licenciatura · Facultad de Ciencias, UNAM',by='Arilín Haro',
    intro='Curso de la materia optativa Seminario sobre la enseñanza de las matemáticas. No es un curso de matemáticas, sino de educación: trata de cómo evaluar el aprendizaje matemático. Incluye tipos de evaluación, teorías para identificar niveles de aprendizaje, la autoevaluación como herramienta metacognitiva y el diseño de actividades evaluativas alineadas al currículo y al contexto, con notas, ejemplos, cuestionarios, glosario y mapa del curso.',
    src=''),
+'tfme':dict(slug='fundamentos-matematica-educativa',area='edu',ico='🎓',tag='Matemática educativa',level='Curso de educación, no de matemáticas · Lecturas y notas',by='Arilín Haro',
+   intro='Curso sobre educación, no sobre matemáticas: reúne las ideas y teorías con las que la matemática educativa estudia cómo se enseña y se aprende matemáticas. Parte de la epistemología y la socioepistemología, revisa las teorías del aprendizaje (conductismo, constructivismo), las representaciones y la visualización, la imagen conceptual y los obstáculos de aprendizaje, y termina con algunos enfoques didácticos. Las notas, con explicaciones y ejemplos, se irán agregando poco a poco.',
+   src=''),
 'latex':dict(slug='latex-en-overleaf',area='tool',ico='TeX',tag='Herramientas',level='Para quien empieza a escribir matemáticas',by='Arilín Haro, Luis Jorge Sánchez Saldaña y Leonardo (Nekomath)',
    intro='Más que un curso completo, una ayuda para quienes están aprendiendo a escribir en LaTeX. Los dos primeros videos son un minicurso con lo básico para escribir una tarea bonita; los demás explican cada tema con más detalle.',
    src=SRC+'latex-en-overleaf'),
 }
-TITLES={'afc':'Álgebra para Física','eval':'Evaluación en la enseñanza de las matemáticas'}
+TITLES={'afc':'Álgebra para Física','eval':'Evaluación en la enseñanza de las matemáticas','tfme':'Teorías y fundamentos de la matemática educativa'}
 EN={
  'as1':dict(title='Higher Algebra I',tag='Algebra',level="Bachelor's in Mathematics · Faculty of Sciences, UNAM",by='Arilín Haro and Luis Jorge Sánchez Saldaña',
    intro='Logic and proofs, sets, functions, induction, combinatorics and systems of equations. For more examples and exercises, see <em>A Transition to Advanced Mathematics</em> (7th ed.) by Douglas Smith, Maurice Eggen and Richard St. Andre.',
@@ -70,6 +73,8 @@ EN={
    credits=['Videos: Luis Jorge Sánchez Saldaña','Notes and supplementary videos: Daniel Guardado Cabral','Quizzes: Víctor Eduardo San Martín Macías']),
  'eval':dict(title='Assessment in Mathematics Teaching',tag='Mathematics education',level="Bachelor's · Faculty of Sciences, UNAM",by='Arilín Haro',
    intro='A course for the elective Seminar on Teaching Mathematics. It is not a mathematics course but an education course: it is about how to assess mathematical learning. It covers types of assessment, theories for identifying levels of learning, self-assessment as a metacognitive tool and the design of assessment activities aligned with the curriculum and its context, with notes, examples, quizzes, a glossary and a course map.'),
+ 'tfme':dict(title='Theories and Foundations of Mathematics Education',tag='Mathematics education',level='An education course, not a mathematics course · Readings and notes',by='Arilín Haro',
+   intro='A course about education, not about mathematics: it gathers the ideas and theories that mathematics education uses to study how mathematics is taught and learned. It starts from epistemology and socioepistemology, reviews learning theories (behaviorism, constructivism), representations and visualization, concept image and learning obstacles, and ends with some didactic approaches. Notes with explanations and examples will be added little by little.'),
  'latex':dict(title='LaTeX in Overleaf',tag='Tools',level='For anyone starting to write mathematics',by='Arilín Haro, Luis Jorge Sánchez Saldaña and Leonardo (Nekomath)',
    intro='More than a full course, this is a helping hand for anyone learning to write in LaTeX. The first two videos are a mini course with the basics for writing a nice-looking homework assignment; the rest explain each topic in more detail.',credits=[]),
 }

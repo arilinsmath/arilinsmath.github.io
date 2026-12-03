@@ -147,5 +147,110 @@
    }
   ],
   "credits": []
+ },
+ {
+  "id": "tfme",
+  "title": "Teorías y fundamentos de la matemática educativa",
+  "intro": [],
+  "video": null,
+  "credits": [],
+  "units": [
+   {
+    "title": "Fundamentos epistemológicos",
+    "topics": [
+     {
+      "title": "Epistemología y matemática educativa",
+      "res": []
+     },
+     {
+      "title": "Epistemología genética (Piaget)",
+      "res": []
+     },
+     {
+      "title": "Socioepistemología",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Teorías del aprendizaje",
+    "topics": [
+     {
+      "title": "Conductismo",
+      "res": []
+     },
+     {
+      "title": "Constructivismo (Piaget y Vygotsky)",
+      "res": []
+     },
+     {
+      "title": "Aprendizaje significativo",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Representación y visualización",
+    "topics": [
+     {
+      "title": "Representaciones matemáticas y registros semióticos (Duval)",
+      "res": []
+     },
+     {
+      "title": "Visualización",
+      "res": []
+     },
+     {
+      "title": "Imagen conceptual y definición conceptual (Tall y Vinner)",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Dificultades en el aprendizaje",
+    "topics": [
+     {
+      "title": "Obstáculos epistemológicos y didácticos (Bachelard, Brousseau)",
+      "res": []
+     },
+     {
+      "title": "Errores y concepciones erróneas",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Enfoques didácticos",
+    "topics": [
+     {
+      "title": "Teoría de situaciones didácticas",
+      "res": []
+     },
+     {
+      "title": "Teoría antropológica de lo didáctico",
+      "res": []
+     },
+     {
+      "title": "Educación matemática realista",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   }
+  ]
  }
 ]
