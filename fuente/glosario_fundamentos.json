@@ -3,37 +3,37 @@
   {
    "t": "Epistemología",
    "d": "Estudio de la naturaleza, el origen y la validez del conocimiento.",
-   "u": "2.1"
+   "u": "2.3"
   },
   {
    "t": "Matemática educativa",
    "d": "Disciplina que estudia los fenómenos didácticos ligados al saber matemático.",
-   "u": "2.1"
+   "u": "2.3"
   },
   {
    "t": "Esquema (Piaget)",
    "d": "Estructura organizada de acciones o ideas que el sujeto aplica a situaciones nuevas.",
-   "u": "2.2"
+   "u": "2.7"
   },
   {
    "t": "Asimilación",
    "d": "Incorporación de una experiencia nueva a los esquemas que ya se tienen.",
-   "u": "2.2"
+   "u": "2.7"
   },
   {
    "t": "Acomodación",
    "d": "Modificación de los esquemas cuando no bastan para dar cuenta de una experiencia nueva.",
-   "u": "2.2"
+   "u": "2.7"
   },
   {
    "t": "Equilibración",
    "d": "Proceso que busca restablecer el equilibrio entre asimilación y acomodación y da lugar al avance del conocimiento.",
-   "u": "2.2"
+   "u": "2.7"
   },
   {
    "t": "Abstracción reflexiva",
    "d": "Proceso por el cual el sujeto extrae y reorganiza propiedades de sus propias acciones sobre los objetos.",
-   "u": "2.2"
+   "u": "2.7"
   },
   {
    "t": "Socioepistemología",
@@ -73,42 +73,42 @@
   {
    "t": "Condicionamiento operante",
    "d": "Aprendizaje en que una conducta se fortalece o se debilita según sus consecuencias (Skinner).",
-   "u": "2.3"
+   "u": "2.8"
   },
   {
    "t": "Refuerzo",
    "d": "Consecuencia que aumenta la probabilidad de que una conducta se repita.",
-   "u": "2.3"
+   "u": "2.8"
   },
   {
    "t": "Ley del efecto",
    "d": "Principio de Thorndike: las conductas seguidas de resultados satisfactorios tienden a repetirse.",
-   "u": "2.3"
+   "u": "2.8"
   },
   {
    "t": "Constructivismo",
    "d": "Enfoque según el cual el aprendiz construye activamente su conocimiento a partir de lo que ya sabe y de la interacción.",
-   "u": "2.4"
+   "u": "2.9"
   },
   {
    "t": "Zona de desarrollo próximo",
    "d": "Distancia entre lo que alguien hace solo y lo que logra con ayuda de otro más experto (Vygotsky).",
-   "u": "2.4"
+   "u": "2.9"
   },
   {
    "t": "Andamiaje",
    "d": "Ayuda ajustada y temporal que se retira conforme el estudiante gana autonomía.",
-   "u": "2.4"
+   "u": "2.9"
   },
   {
    "t": "Aprendizaje significativo",
    "d": "Aprendizaje en que el contenido nuevo se relaciona de manera sustantiva con lo que el estudiante ya sabe (Ausubel).",
-   "u": "2.5"
+   "u": "2.10"
   },
   {
    "t": "Organizador previo",
    "d": "Material introductorio, más general que el contenido, que sirve de puente con los conocimientos previos.",
-   "u": "2.5"
+   "u": "2.10"
   },
   {
    "t": "Registro de representación semiótica",
@@ -369,32 +369,102 @@
    "t": "Comunidad académica",
    "d": "Grupo con objeto de estudio, problemas y normas compartidas para discutir y validar resultados.",
    "u": "1.7"
+  },
+  {
+   "t": "Objeto matemático",
+   "d": "Entidad a la que se hace referencia al hacer o comunicar matemáticas: un número, una función, una demostración.",
+   "u": "2.1"
+  },
+  {
+   "t": "Conocimiento conceptual y procedimental",
+   "d": "Conceptual: relaciones entre ideas. Procedimental: lenguaje simbólico, algoritmos y reglas (Hiebert y Lefevre, 1986).",
+   "u": "2.1"
+  },
+  {
+   "t": "Demostración",
+   "d": "Sucesión de afirmaciones donde cada una es axioma, definición, resultado previo o consecuencia lógica, hasta lo que se quería probar.",
+   "u": "2.1"
+  },
+  {
+   "t": "Concepción sobre las matemáticas",
+   "d": "Ideas y creencias, a menudo implícitas, sobre qué son las matemáticas, cómo se producen y para qué sirven.",
+   "u": "2.2"
+  },
+  {
+   "t": "Absolutismo y falibilismo",
+   "d": "Absolutismo: el conocimiento matemático es verdad cierta e inmutable. Falibilismo: es corregible y se desarrolla por conjeturas y refutaciones (Ernest).",
+   "u": "2.2"
+  },
+  {
+   "t": "Hacer matemáticas",
+   "d": "Participar en una práctica de formular y resolver problemas, conjeturar, justificar y comunicar.",
+   "u": "2.2"
+  },
+  {
+   "t": "Saber sabio, saber a enseñar y saber enseñado",
+   "d": "Los tres niveles del saber según Chevallard: el de los matemáticos, el de programas y libros, y el del aula.",
+   "u": "2.4"
+  },
+  {
+   "t": "Matemática escolar",
+   "d": "Saberes matemáticos seleccionados, organizados y enseñados en las instituciones educativas, con sus propios objetos y reglas.",
+   "u": "2.4"
+  },
+  {
+   "t": "Textualización del saber",
+   "d": "Proceso por el que el saber se convierte en un texto para enseñarse: desincretización, despersonalización, programabilidad, publicidad y control social.",
+   "u": "2.5"
+  },
+  {
+   "t": "Vigilancia epistemológica",
+   "d": "Actitud de examinar críticamente qué le pasa a un saber al transformarse para enseñarse.",
+   "u": "2.5"
+  },
+  {
+   "t": "Metáforas de adquisición y de participación",
+   "d": "Aprender como obtener conocimiento (adquisición) o como llegar a participar en una comunidad (participación) (Sfard, 1998).",
+   "u": "2.6"
+  },
+  {
+   "t": "Construcción del conocimiento",
+   "d": "Idea de que quien aprende elabora activamente el conocimiento desde su actividad y su interacción.",
+   "u": "2.6"
+  },
+  {
+   "t": "Epistemología personal del docente",
+   "d": "Ideas, a menudo implícitas, del docente sobre qué es el conocimiento matemático y cómo se aprende, que orientan su enseñanza.",
+   "u": "2.11"
+  },
+  {
+   "t": "Coherencia epistemológica",
+   "d": "Correspondencia entre actividades, validación y evaluación de una propuesta y la concepción de matemáticas y aprendizaje que sostiene.",
+   "u": "2.11"
   }
  ],
  "edges": [
   {
-   "a": "2.1",
-   "b": "2.2",
+   "a": "2.3",
+   "b": "2.7",
    "l": "De la epistemología general a la que explica cómo el sujeto construye conocimiento"
   },
   {
-   "a": "2.2",
+   "a": "2.7",
    "b": "3.6",
    "l": "De la construcción individual a la construcción social del conocimiento"
   },
   {
-   "a": "2.2",
-   "b": "2.4",
+   "a": "2.7",
+   "b": "2.9",
    "l": "Piaget es una base del constructivismo"
   },
   {
-   "a": "2.3",
-   "b": "2.4",
+   "a": "2.8",
+   "b": "2.9",
    "l": "El constructivismo surge como alternativa al conductismo"
   },
   {
-   "a": "2.4",
-   "b": "2.5",
+   "a": "2.9",
+   "b": "2.10",
    "l": "El aprendizaje significativo es una versión constructivista centrada en los conocimientos previos"
   },
   {
@@ -423,7 +493,7 @@
    "l": "La imagen conceptual explica varias concepciones erróneas"
   },
   {
-   "a": "2.1",
+   "a": "2.3",
    "b": "4.5",
    "l": "El estudio epistemológico revela obstáculos"
   },
@@ -473,7 +543,7 @@
    "l": "La función semiótica generaliza la idea de representación"
   },
   {
-   "a": "2.4",
+   "a": "2.9",
    "b": "3.1",
    "l": "La TSD se apoya en el constructivismo"
   },
@@ -511,6 +581,46 @@
    "a": "1.6",
    "b": "1.7",
    "l": "De la investigación a sus comunidades"
+  },
+  {
+   "a": "2.1",
+   "b": "2.2",
+   "l": "De cómo es el conocimiento matemático a qué significa hacerlo"
+  },
+  {
+   "a": "2.2",
+   "b": "2.3",
+   "l": "Las concepciones se analizan con la epistemología de las matemáticas"
+  },
+  {
+   "a": "2.3",
+   "b": "2.4",
+   "l": "De la epistemología al saber en sus distintos niveles"
+  },
+  {
+   "a": "2.4",
+   "b": "2.5",
+   "l": "De los niveles del saber a los problemas de su transformación"
+  },
+  {
+   "a": "2.5",
+   "b": "2.6",
+   "l": "De la transformación del saber a cómo se construye el conocimiento"
+  },
+  {
+   "a": "2.6",
+   "b": "2.7",
+   "l": "Del mapa general a la epistemología genética"
+  },
+  {
+   "a": "2.10",
+   "b": "2.11",
+   "l": "De las teorías del aprendizaje a su relación con la enseñanza"
+  },
+  {
+   "a": "2.2",
+   "b": "2.11",
+   "l": "Las concepciones del docente orientan la enseñanza"
   }
  ]
 }

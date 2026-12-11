@@ -264,5 +264,47 @@
   "tema": "Comunidades académicas, revistas y asociaciones de investigación",
   "video": 0,
   "slug": "comunidades-revistas-asociaciones"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 2,
+  "tema": "Naturaleza del conocimiento matemático",
+  "video": 0,
+  "slug": "naturaleza-conocimiento-matematico"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 2,
+  "tema": "Concepciones sobre qué significa hacer matemáticas",
+  "video": 0,
+  "slug": "hacer-matematicas"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 2,
+  "tema": "Conocimiento matemático, conocimiento escolar y conocimiento enseñado",
+  "video": 0,
+  "slug": "conocimiento-escolar-ensenado"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 2,
+  "tema": "Problemas de transposición del conocimiento matemático",
+  "video": 0,
+  "slug": "problemas-transposicion"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 2,
+  "tema": "Concepciones sobre la construcción y adquisición del conocimiento",
+  "video": 0,
+  "slug": "concepciones-construccion-conocimiento"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 2,
+  "tema": "Relación entre epistemología, enseñanza y aprendizaje",
+  "video": 0,
+  "slug": "epistemologia-ensenanza-aprendizaje"
  }
 ]

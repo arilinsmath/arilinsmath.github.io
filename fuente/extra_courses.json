@@ -195,7 +195,27 @@
     "title": "Fundamentos epistemológicos y filosóficos",
     "topics": [
      {
+      "title": "Naturaleza del conocimiento matemático",
+      "res": []
+     },
+     {
+      "title": "Concepciones sobre qué significa hacer matemáticas",
+      "res": []
+     },
+     {
       "title": "Epistemología y matemática educativa",
+      "res": []
+     },
+     {
+      "title": "Conocimiento matemático, conocimiento escolar y conocimiento enseñado",
+      "res": []
+     },
+     {
+      "title": "Problemas de transposición del conocimiento matemático",
+      "res": []
+     },
+     {
+      "title": "Concepciones sobre la construcción y adquisición del conocimiento",
       "res": []
      },
      {
@@ -212,6 +232,10 @@
      },
      {
       "title": "Aprendizaje significativo",
+      "res": []
+     },
+     {
+      "title": "Relación entre epistemología, enseñanza y aprendizaje",
       "res": []
      }
     ],

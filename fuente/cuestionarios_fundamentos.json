@@ -1102,5 +1102,281 @@
    "a": 0,
    "e": "La Revista Latinoamericana de Investigación en Matemática Educativa."
   }
+ ],
+ "Naturaleza del conocimiento matemático": [
+  {
+   "q": "¿Por qué se accede a los objetos matemáticos mediante representaciones?",
+   "o": [
+    "Porque no son perceptibles de manera directa",
+    "Porque son fáciles de dibujar",
+    "Porque no existen",
+    "Porque solo importan en la escuela"
+   ],
+   "a": 0,
+   "e": "Se ven símbolos, figuras o tablas, no el objeto mismo."
+  },
+  {
+   "q": "El conocimiento procedimental incluye…",
+   "o": [
+    "Relaciones entre ideas",
+    "Algoritmos, reglas y lenguaje simbólico",
+    "Solo historia",
+    "Solo demostraciones"
+   ],
+   "a": 1,
+   "e": "Hiebert y Lefevre (1986) lo distinguen del conceptual."
+  },
+  {
+   "q": "¿Cómo se valida habitualmente un resultado en matemáticas?",
+   "o": [
+    "Con una encuesta",
+    "Con una demostración",
+    "Con un experimento único",
+    "Por votación"
+   ],
+   "a": 1,
+   "e": "La validación habitual es deductiva."
+  },
+  {
+   "q": "Dominar un procedimiento…",
+   "o": [
+    "Garantiza entender el concepto",
+    "No garantiza entender el concepto",
+    "Impide entenderlo",
+    "Es lo mismo que demostrar"
+   ],
+   "a": 1,
+   "e": "Ambos tipos de conocimiento se influyen, pero no se reducen uno al otro."
+  }
+ ],
+ "Concepciones sobre qué significa hacer matemáticas": [
+  {
+   "q": "Según Ernest, ¿cuál de estas NO es una de las tres visiones de las matemáticas?",
+   "o": [
+    "Instrumentalista",
+    "Platónica",
+    "De resolución de problemas",
+    "Conductista"
+   ],
+   "a": 3,
+   "e": "Las tres son instrumentalista, platónica y de resolución de problemas."
+  },
+  {
+   "q": "El falibilismo sostiene que el conocimiento matemático…",
+   "o": [
+    "Es cierto e inmutable",
+    "Es corregible y se desarrolla por conjeturas y refutaciones",
+    "No existe",
+    "Depende solo de la autoridad"
+   ],
+   "a": 1,
+   "e": "Es la postura contraria al absolutismo."
+  },
+  {
+   "q": "¿Qué incluye hacer matemáticas como actividad?",
+   "o": [
+    "Solo aplicar fórmulas",
+    "Formular problemas, conjeturar, justificar y comunicar",
+    "Solo memorizar",
+    "Solo calcular rápido"
+   ],
+   "a": 1,
+   "e": "Es participar en una práctica, no solo ejecutar procedimientos."
+  },
+  {
+   "q": "La relación entre concepción epistemológica y estilo de enseñanza es…",
+   "o": [
+    "Una ley sin excepciones",
+    "Una hipótesis que no se cumple siempre",
+    "Imposible",
+    "Irrelevante"
+   ],
+   "a": 1,
+   "e": "Se ha criticado que el absolutismo implique siempre transmisión."
+  }
+ ],
+ "Conocimiento matemático, conocimiento escolar y conocimiento enseñado": [
+  {
+   "q": "¿Cuál es el saber que producen los matemáticos?",
+   "o": [
+    "Saber a enseñar",
+    "Saber sabio",
+    "Saber enseñado",
+    "Saber aprendido"
+   ],
+   "a": 1,
+   "e": "Es el primer nivel de Chevallard."
+  },
+  {
+   "q": "¿Dónde vive el saber a enseñar?",
+   "o": [
+    "En el pensamiento del estudiante",
+    "En programas y libros de texto",
+    "En las gráficas",
+    "En los exámenes únicamente"
+   ],
+   "a": 1,
+   "e": "Es el que definen programas, planes y libros."
+  },
+  {
+   "q": "¿Qué nivel agregan estas notas para distinguir lo enseñado de lo aprendido?",
+   "o": [
+    "Saber sabio",
+    "Saber aprendido",
+    "Saber social",
+    "Saber previo"
+   ],
+   "a": 1,
+   "e": "Lo enseñado no coincide automáticamente con lo aprendido."
+  },
+  {
+   "q": "La matemática escolar es…",
+   "o": [
+    "Una versión reducida de la matemática profesional",
+    "Un conjunto de saberes con sus propios objetos, lenguaje y reglas",
+    "Solo aritmética",
+    "Lo que dicen los estudiantes"
+   ],
+   "a": 1,
+   "e": "No es simplemente una versión reducida."
+  }
+ ],
+ "Problemas de transposición del conocimiento matemático": [
+  {
+   "q": "¿Cuál NO es un rasgo de la textualización del saber?",
+   "o": [
+    "Desincretización",
+    "Despersonalización",
+    "Programabilidad",
+    "Improvisación"
+   ],
+   "a": 3,
+   "e": "Los cinco rasgos incluyen publicidad y control social."
+  },
+  {
+   "q": "La despersonalización del saber consiste en…",
+   "o": [
+    "Separarlo de quien lo produjo y de su historia",
+    "Hacerlo más personal",
+    "Eliminarlo del currículo",
+    "Traducirlo"
+   ],
+   "a": 0,
+   "e": "Se pierde la historia de su producción."
+  },
+  {
+   "q": "Un riesgo de la transposición es…",
+   "o": [
+    "Perder el sentido al separar el saber de los problemas que lo originaron",
+    "Enseñar demasiado lento",
+    "Usar tablas",
+    "Hacer preguntas"
+   ],
+   "a": 0,
+   "e": "Se enseña la respuesta sin la pregunta."
+  },
+  {
+   "q": "La vigilancia epistemológica es…",
+   "o": [
+    "Vigilar a los estudiantes",
+    "Examinar críticamente qué le ocurre a un saber al transformarse para enseñarse",
+    "Un examen",
+    "Una regla del contrato"
+   ],
+   "a": 1,
+   "e": "Compara el saber enseñado con el saber de referencia."
+  }
+ ],
+ "Concepciones sobre la construcción y adquisición del conocimiento": [
+  {
+   "q": "Según el empirismo, el conocimiento proviene…",
+   "o": [
+    "De la razón únicamente",
+    "De la experiencia sensible",
+    "De la autoridad",
+    "Del azar"
+   ],
+   "a": 1,
+   "e": "El racionalismo, en cambio, destaca la razón."
+  },
+  {
+   "q": "En la metáfora de la participación, aprender es…",
+   "o": [
+    "Acumular información",
+    "Llegar a ser participante de una comunidad con sus prácticas",
+    "Memorizar",
+    "Recibir una explicación"
+   ],
+   "a": 1,
+   "e": "Sfard (1998) la contrasta con la adquisición."
+  },
+  {
+   "q": "¿Qué advierte Sfard sobre las dos metáforas?",
+   "o": [
+    "Que solo una es válida",
+    "Que escoger solo una es peligroso",
+    "Que ninguna sirve",
+    "Que son idénticas"
+   ],
+   "a": 1,
+   "e": "Cada una ilumina aspectos que la otra deja en sombra."
+  },
+  {
+   "q": "La construcción del conocimiento supone que quien aprende…",
+   "o": [
+    "Recibe el conocimiento ya hecho",
+    "Lo elabora activamente a partir de su actividad e interacción",
+    "No participa",
+    "Solo memoriza"
+   ],
+   "a": 1,
+   "e": "Admite versiones individuales y sociales."
+  }
+ ],
+ "Relación entre epistemología, enseñanza y aprendizaje": [
+  {
+   "q": "¿Qué es la epistemología personal del docente?",
+   "o": [
+    "Su título",
+    "Ideas, a menudo implícitas, sobre qué es el conocimiento matemático y cómo se aprende",
+    "Su horario",
+    "Su currículo"
+   ],
+   "a": 1,
+   "e": "Orientan sus decisiones de enseñanza."
+  },
+  {
+   "q": "Una propuesta tiene coherencia epistemológica cuando…",
+   "o": [
+    "Sus actividades, validación y evaluación corresponden a la concepción que dice sostener",
+    "Usa tecnología",
+    "Es breve",
+    "Cita muchos autores"
+   ],
+   "a": 0,
+   "e": "Es una noción de estas notas."
+  },
+  {
+   "q": "Si un curso busca que se «construyan» conceptos pero el examen premia repetir procedimientos…",
+   "o": [
+    "Hay coherencia",
+    "Hay una incoherencia común",
+    "El examen no importa",
+    "Es lo ideal"
+   ],
+   "a": 1,
+   "e": "La evaluación comunica qué cuenta como saber."
+  },
+  {
+   "q": "La epistemología es…",
+   "o": [
+    "Una receta de enseñanza",
+    "Descriptiva: ayuda a entender, pero no deduce recetas",
+    "Un método de evaluación",
+    "Un tipo de software"
+   ],
+   "a": 1,
+   "e": "Una teoría de la instrucción orienta la acción."
+  }
  ]
 }
