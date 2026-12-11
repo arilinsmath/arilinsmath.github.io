@@ -151,6 +151,15 @@ for c in d:
             if t['title'] in _jc:
                 t['gm']=_jg.juego([tuple(x) for x in _jc[t['title']]],1000+_nj,_jp.P[c['id']][t['title']]);_nj+=1
     if _nj!=len(_jc):raise SystemExit('juegos_src.json: hay temas que no existen en el curso '+c['id'])
+    import juegos2_src as _j2
+    _g2=_j2.G2.get(c['id'],{});_n2=0
+    for u in c['units']:
+        for t in u['topics']:
+            if t['title'] in _g2 and 'gm' not in t:
+                t['gm']=_jg.nuevo(_g2[t['title']],2000+_n2);_n2+=1
+    if _n2!=len(_g2):raise SystemExit('juegos2_src.py: temas que no existen en el curso '+c['id'])
+    _tot=sum(len(u['topics']) for u in c['units']);_con=sum(1 for u in c['units'] for t in u['topics'] if 'gm' in t)
+    print('juegos',c['id'],_con,'/',_tot)
     units=[]
     for u in c['units']:
         notes=[md(n) for n in u['notes'] if not (c['id']=='ed1')]

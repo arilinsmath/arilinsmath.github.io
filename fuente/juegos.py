@@ -79,3 +79,14 @@ def juego(items,seed,preg=None):
     ws=sopa([w for w,_ in items],seed+1)
     if preg:ws['q']=preg
     return {'cw':cw,'ws':ws}
+
+
+def nuevo(spec,seed):
+    """spec = (tipo, intro, items): tipo 'rel' | 'ord' | 'ws' | 'cw'."""
+    k,intro,items=spec
+    if k=='rel':return {'k':'rel','i':intro,'p':[list(x) for x in items]}
+    if k=='ord':return {'k':'ord','i':intro,'s':list(items)}
+    if k=='ws':
+        ws=sopa([w for w,_ in items],seed);ws['q']=[q for _,q in items];return {'k':'ws','ws':ws}
+    if k=='cw':return {'k':'cw','cw':crucigrama([tuple(x) for x in items],seed)}
+    raise SystemExit('tipo de juego desconocido '+k)

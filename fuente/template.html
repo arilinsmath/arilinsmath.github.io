@@ -283,6 +283,13 @@ body.rv-lock{overflow:hidden}
 .cf-cv{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:400}
 .cf-msg{position:fixed;left:50%;top:22%;transform:translateX(-50%);z-index:401;background:var(--gold);color:#fff;font:700 1.4rem var(--sans);padding:14px 28px;border-radius:999px;box-shadow:0 10px 40px #0004;animation:cfp .5s ease-out}
 @keyframes cfp{from{transform:translateX(-50%) scale(.6);opacity:0}to{transform:translateX(-50%) scale(1);opacity:1}}
+.rl-g{display:grid;grid-template-columns:1fr 1fr;gap:12px}.rl-c{display:flex;flex-direction:column;gap:8px}
+.rl-b,.od-b{font:500 .88rem var(--sans);text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;cursor:pointer;color:var(--ink);line-height:1.35}
+.rl-b.sel{border-color:var(--gold);background:var(--goldsoft)}.rl-b.ok,.od-b.ok{border-color:#3aa76d;background:#e3f6ea;cursor:default}
+.rl-b.no,.od-b.no{border-color:#d33;background:#fde0e0;animation:shk .35s}
+@keyframes shk{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.od-l{display:flex;flex-direction:column;gap:8px}.od-b{display:flex;gap:10px;align-items:flex-start}.od-b i{flex:0 0 22px;height:22px;border-radius:50%;border:1.5px solid var(--line);font:700 .75rem/19px var(--mono);text-align:center;font-style:normal;color:#2a7a4d}.od-b.ok i{border-color:#3aa76d}
+@media(max-width:520px){.rl-g{gap:8px}.rl-b{font-size:.8rem;padding:8px}}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;padding:6px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;margin-bottom:18px}
 .tabs a{flex:1 1 auto;text-align:center;padding:9px 14px;border-radius:11px;text-decoration:none;font-size:.9rem;font-weight:500;color:var(--muted);white-space:nowrap}
 .tabs a:hover{color:var(--ink)}
@@ -1200,22 +1207,39 @@ function celebrate(){
     if(f<260)requestAnimationFrame(tick);else cv.remove()})()}
 /* ===== Juegos: sopa de letras y crucigrama ===== */
 const GMS=[];
-function gmHTML(t){if(!t.gm)return '';const i=GMS.push(t.gm)-1,g=t.gm,cw=g.cw,ws=g.ws;
-  const cells={};cw.e.forEach(e=>{for(let k=0;k<e.w.length;k++){const r=e.r+(e.d?k:0),c=e.c+(e.d?0:k),key=r+','+c;(cells[key]=cells[key]||{ch:e.w[k]}).ch=e.w[k];if(k===0)cells[key].n=e.n}});
-  let grid=`<div class="cw-g" style="grid-template-columns:repeat(${cw.C},var(--cs))">`;
-  for(let r=0;r<cw.R;r++)for(let c=0;c<cw.C;c++){const x=cells[r+','+c];grid+=x?`<label class="cw-c">${x.n?`<i>${x.n}</i>`:''}<input maxlength="1" autocomplete="off" autocapitalize="characters" data-r="${r}" data-c="${c}" data-a="${x.ch}" aria-label="${r+1},${c+1}"></label>`:'<span class="cw-x"></span>'}
-  grid+='</div>';
-  const cl=d=>cw.e.filter(e=>e.d===d).map(e=>`<li><b>${e.n}.</b> ${esc(e.k)} <small>(${e.w.length})</small></li>`).join('');
-  return `<section class="st-card gm" data-g="${i}"><h3>🎮 ${tr('Juegos','Games')}</h3>
-  <div class="gm-tabs"><button type="button" class="gm-tb on" data-p="ws">${tr('Sopa de letras','Word search')}</button><button type="button" class="gm-tb" data-p="cw">${tr('Crucigrama','Crossword')}</button></div>
-  <div class="gm-p" data-p="ws"><p class="gm-h">${tr('Completa cada frase o responde cada pregunta. La respuesta está escondida en la sopa: toca su primera letra y luego la última.','Complete each sentence or answer each question. The answer is hidden in the grid: tap its first letter, then its last one.')} <b class="gm-cnt">0 / ${ws.w.length}</b></p>
+function wsPanel(ws,hid){return `<div class="gm-p" data-p="ws"${hid?' hidden':''}><p class="gm-h">${tr('Completa cada frase o responde cada pregunta. La respuesta está escondida en la sopa: toca su primera letra y luego la última.','Complete each sentence or answer each question. The answer is hidden in the grid: tap its first letter, then its last one.')} <b class="gm-cnt">0 / ${ws.w.length}</b></p>
   <div class="ws-g" style="grid-template-columns:repeat(${ws.n},var(--cs))">${ws.g.map((row,r)=>[...row].map((ch,c)=>`<button type="button" class="ws-c" data-r="${r}" data-c="${c}">${ch}</button>`).join('')).join('')}</div>
   <ol class="ws-q">${ws.w.map((w,k)=>`<li data-w="${w}"><span>${esc(ws.q?ws.q[k]:'')} <small>(${w.length} ${tr('letras','letters')})</small></span><b></b></li>`).join('')}</ol>
-  <div class="st-row"><button type="button" class="gm-btn ws-show">${tr('Ver respuestas','Show answers')}</button></div></div>
-  <div class="gm-p" data-p="cw" hidden><p class="gm-h">${tr('Completa el crucigrama con ayuda de las pistas (sin acentos).','Complete the crossword using the clues (no accents).')}</p>${grid}
+  <div class="st-row"><button type="button" class="gm-btn ws-show">${tr('Ver respuestas','Show answers')}</button></div></div>`}
+function cwPanel(cw,hid){const cells={};cw.e.forEach(e=>{for(let k=0;k<e.w.length;k++){const r=e.r+(e.d?k:0),c=e.c+(e.d?0:k),key=r+','+c;(cells[key]=cells[key]||{ch:e.w[k]}).ch=e.w[k];if(k===0)cells[key].n=e.n}});
+  let grid=`<div class="cw-g" style="grid-template-columns:repeat(${cw.C},var(--cs))">`;
+  for(let r=0;r<cw.R;r++)for(let c=0;c<cw.C;c++){const x=cells[r+','+c];grid+=x?`<label class="cw-c">${x.n?`<i>${x.n}</i>`:''}<input maxlength="1" autocomplete="off" autocapitalize="characters" data-r="${r}" data-c="${c}" data-a="${x.ch}" aria-label="${r+1},${c+1}"></label>`:'<span class="cw-x"></span>'}
+  grid+='</div>';const cl=d=>cw.e.filter(e=>e.d===d).map(e=>`<li><b>${e.n}.</b> ${esc(e.k)} <small>(${e.w.length})</small></li>`).join('');
+  return `<div class="gm-p" data-p="cw"${hid?' hidden':''}><p class="gm-h">${tr('Completa el crucigrama con ayuda de las pistas (sin acentos).','Complete the crossword using the clues (no accents).')}</p>${grid}
   <div class="cw-cl"><div><h4>${tr('Horizontales','Across')}</h4><ul>${cl(0)}</ul></div><div><h4>${tr('Verticales','Down')}</h4><ul>${cl(1)}</ul></div></div>
-  <div class="st-row"><button type="button" class="gm-btn cw-chk">${tr('Revisar','Check')}</button><button type="button" class="gm-btn cw-show">${tr('Mostrar respuestas','Show answers')}</button><button type="button" class="gm-btn cw-clr">${tr('Borrar','Clear')}</button><span class="gm-msg" role="status"></span></div></div></section>`}
+  <div class="st-row"><button type="button" class="gm-btn cw-chk">${tr('Revisar','Check')}</button><button type="button" class="gm-btn cw-show">${tr('Mostrar respuestas','Show answers')}</button><button type="button" class="gm-btn cw-clr">${tr('Borrar','Clear')}</button><span class="gm-msg" role="status"></span></div></div>`}
+function shuf(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function relPanel(g){const L=g.p.map((p,i)=>`<button type="button" class="rl-b" data-i="${i}">${esc(p[0])}</button>`).join(''),R=shuf(g.p.map((p,i)=>i)).map(i=>`<button type="button" class="rl-b" data-i="${i}" data-s="r">${esc(g.p[i][1])}</button>`).join('');
+  return `<div class="gm-p" data-p="rel"><p class="gm-h">${esc(g.i||tr('Relaciona cada elemento de la izquierda con el de la derecha.','Match each item on the left with the one on the right.'))} <b class="gm-cnt">0 / ${g.p.length}</b></p><div class="rl-g"><div class="rl-c">${L}</div><div class="rl-c">${R}</div></div><div class="st-row"><span class="gm-msg" role="status"></span></div></div>`}
+function ordPanel(g){const B=shuf(g.s.map((s,i)=>i)).map(i=>`<button type="button" class="od-b" data-i="${i}"><i></i><span>${esc(g.s[i])}</span></button>`).join('');
+  return `<div class="gm-p" data-p="ord" data-next="0"><p class="gm-h">${esc(g.i||tr('Toca los pasos en el orden correcto.','Tap the steps in the correct order.'))} <b class="gm-cnt">0 / ${g.s.length}</b></p><div class="od-l">${B}</div><div class="st-row"><button type="button" class="gm-btn od-rst">${tr('Reiniciar','Restart')}</button><span class="gm-msg" role="status"></span></div></div>`}
+function gmHTML(t){if(!t.gm)return '';const i=GMS.push(t.gm)-1,g=t.gm;let body;
+  if(g.k==='rel')body=relPanel(g);else if(g.k==='ord')body=ordPanel(g);else if(g.k==='ws')body=wsPanel(g.ws,0);else if(g.k==='cw')body=cwPanel(g.cw,0);
+  else body=`<div class="gm-tabs"><button type="button" class="gm-tb on" data-p="ws">${tr('Sopa de letras','Word search')}</button><button type="button" class="gm-tb" data-p="cw">${tr('Crucigrama','Crossword')}</button></div>`+wsPanel(g.ws,0)+cwPanel(g.cw,1);
+  return `<section class="st-card gm" data-g="${i}"><h3>🎮 ${tr('Juego','Game')}${g.k==='rel'?': '+tr('relaciona','match'):g.k==='ord'?': '+tr('ordena','put in order'):g.k==='ws'?': '+tr('sopa de letras','word search'):g.k==='cw'?': '+tr('crucigrama','crossword'):'s'}</h3>${body}</section>`}
 document.addEventListener('click',e=>{
+  const rb=e.target.closest('.rl-b');if(rb){if(rb.classList.contains('ok'))return;const sec=rb.closest('.gm'),right=rb.dataset.s==='r',cur=sec.querySelector(`.rl-b.sel[data-s${right?'="r"':''}]`);
+    const same=sec.querySelector(`.rl-b.sel${right?'[data-s="r"]':':not([data-s])'}`);if(same)same.classList.remove('sel');rb.classList.add('sel');
+    const a=sec.querySelector('.rl-b.sel:not([data-s])'),b=sec.querySelector('.rl-b.sel[data-s="r"]');
+    if(a&&b){if(a.dataset.i===b.dataset.i){[a,b].forEach(x=>{x.classList.remove('sel');x.classList.add('ok')});const n=sec.querySelectorAll('.rl-c:first-child .rl-b.ok').length,tot=GMS[+sec.dataset.g].p.length;sec.querySelector('.gm-cnt').textContent=n+' / '+tot;
+        if(n===tot){const er=+(sec.dataset.err||0);sec.querySelector('.gm-msg').textContent=er?tr('¡Completo! Errores: ','Done! Mistakes: ')+er:tr('¡Perfecto, sin errores! 🎉','Perfect, no mistakes! 🎉');celebrate()}}
+      else{sec.dataset.err=(+(sec.dataset.err||0))+1;[a,b].forEach(x=>{x.classList.add('no');setTimeout(()=>x.classList.remove('no','sel'),450)})}}
+    return}
+  const ob=e.target.closest('.od-b');if(ob){const p=ob.closest('.gm-p'),g=GMS[+ob.closest('.gm').dataset.g],nx=+p.dataset.next;if(ob.classList.contains('ok'))return;
+    if(+ob.dataset.i===nx){ob.classList.add('ok');ob.querySelector('i').textContent=nx+1;p.dataset.next=nx+1;p.querySelector('.gm-cnt').textContent=(nx+1)+' / '+g.s.length;
+      if(nx+1===g.s.length){const er=+(p.dataset.err||0);p.querySelector('.gm-msg').textContent=er?tr('¡Completo! Errores: ','Done! Mistakes: ')+er:tr('¡Perfecto, sin errores! 🎉','Perfect, no mistakes! 🎉');celebrate()}}
+    else{p.dataset.err=(+(p.dataset.err||0))+1;ob.classList.add('no');setTimeout(()=>ob.classList.remove('no'),450)}return}
+  const rs=e.target.closest('.od-rst');if(rs){const sec=rs.closest('.gm'),i=+sec.dataset.g;sec.querySelector('.gm-p').outerHTML=ordPanel(GMS[i]);return}
   const tb=e.target.closest('.gm-tb');if(tb){const sec=tb.closest('.gm');sec.querySelectorAll('.gm-tb').forEach(x=>x.classList.toggle('on',x===tb));sec.querySelectorAll('.gm-p').forEach(p=>p.hidden=p.dataset.p!==tb.dataset.p);return}
   const wc=e.target.closest('.ws-c');if(wc){const sec=wc.closest('.gm'),g=GMS[+sec.dataset.g].ws,st=sec._st;
     if(!st){sec._st=wc;wc.classList.add('sel');return}
