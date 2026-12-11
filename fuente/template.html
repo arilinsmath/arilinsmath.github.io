@@ -254,6 +254,17 @@ section.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom
 .st-nav .btn{max-width:32%;white-space:normal;text-align:center;font-size:.85rem}.st-mark.on{background:var(--goldsoft);color:var(--gold);border-color:var(--gold)}
 @media(max-width:860px){.cv-grid.st{grid-template-columns:1fr}.st-side{position:static;max-height:none;margin-bottom:16px}.st-nav .btn{max-width:100%;flex:1 1 100%}.st-hd h2{font-size:1.3rem}}
 
+.gg.seen .ggn::after,.pyc a.seen::after{content:" ✓";color:var(--gold)}
+body.rv-lock{overflow:hidden}
+#rv{display:none;position:fixed;inset:0;z-index:300;background:#0009;padding:3vh 3vw}#rv.on{display:block}
+.rv-box{height:100%;max-width:1200px;margin:0 auto;background:var(--bg2);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 20px 60px #0006}
+.rv-bar{display:flex;gap:8px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--card)}
+.rv-t{flex:1;font-weight:600;font-size:.92rem;line-height:1.25;min-width:0}.rv-t small{display:block;font-weight:400;color:var(--muted);font-size:.75rem}
+.rv-b{font:500 .82rem var(--sans);border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;color:var(--ink);text-decoration:none;white-space:nowrap}
+.rv-b:disabled{opacity:.35;cursor:default}.rv-x{background:var(--gold);border-color:var(--gold);color:#fff}
+.rv-box iframe{flex:1;width:100%;border:0;background:#fff}
+@media(max-width:700px){#rv{padding:0}.rv-box{border-radius:0}.rv-b{padding:6px 9px}}
+
 .tabs{display:flex;flex-wrap:wrap;gap:6px;padding:6px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;margin-bottom:18px}
 .tabs a{flex:1 1 auto;text-align:center;padding:9px 14px;border-radius:11px;text-decoration:none;font-size:.9rem;font-weight:500;color:var(--muted);white-space:nowrap}
 .tabs a:hover{color:var(--ink)}
@@ -1128,6 +1139,35 @@ document.addEventListener('click',e=>{const n=e.target.closest('.glmap .nd');if(
 document.addEventListener('input',e=>{const i=e.target.closest('.glq input');if(!i)return;const q=i.value.toLowerCase().trim();i.closest('.glw').querySelectorAll('.glt').forEach(d=>d.hidden=q&&!d.dataset.s.includes(q))});
 function chip(r){const [i,k]=KIND[r.k]||KIND.n;return `<a class="chip2 ${k}" href="${esc(r.u)}" target="_blank" rel="noopener">${i} ${esc(chipText(r.t))}</a>`}
 
+
+/* ===== Visor de recursos (GeoGebra, videos, PDF) ===== */
+function rvEmbed(h){let m;
+  if(m=/geogebra\.org\/m\/(\w+)/.exec(h))return 'https://www.geogebra.org/material/iframe/id/'+m[1]+'/width/1000/height/650/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false';
+  if(m=/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/.exec(h))return 'https://www.youtube-nocookie.com/embed/'+m[1]+'?autoplay=1&rel=0';
+  if(m=/drive\.google\.com\/file\/d\/([\w-]+)/.exec(h))return 'https://drive.google.com/file/d/'+m[1]+'/preview';
+  if(/^(?!https?:).*\.pdf$/i.test(h))return h;
+  return null}
+function rvLinks(a){const pg=a.closest('.page');return [...pg.querySelectorAll('.gwrap a[href], .pygrid a[href]')].filter(x=>rvEmbed(x.getAttribute('href')))}
+function rvTitle(a){const g=a.querySelector('.ggt');if(g){const c=g.cloneNode(true);c.querySelectorAll('small').forEach(x=>x.remove());return c.textContent.trim()}
+  const art=a.closest('.pyc,.unit');const h=art&&art.querySelector('h3,h2');const t=a.textContent.replace(/[↗▶▲🐍]/g,'').trim();return (h?h.textContent.trim()+' — ':'')+t}
+function rvOpen(a){const list=rvLinks(a),i=list.indexOf(a),h=a.getAttribute('href');
+  let ov=document.getElementById('rv');if(!ov){ov=document.createElement('div');ov.id='rv';document.body.appendChild(ov)}
+  ov.innerHTML=`<div class="rv-box" role="dialog" aria-modal="true"><div class="rv-bar"><button type="button" class="rv-b" data-d="-1" ${i<=0?'disabled':''} aria-label="${tr('Anterior','Previous')}">←</button><span class="rv-t">${esc(rvTitle(a))}<small>${i+1} / ${list.length}</small></span><button type="button" class="rv-b" data-d="1" ${i>=list.length-1?'disabled':''} aria-label="${tr('Siguiente','Next')}">→</button><a class="rv-b" href="${esc(h)}" target="_blank" rel="noopener">${tr('Abrir aparte ↗','Open separately ↗')}</a><button type="button" class="rv-b rv-x" aria-label="${tr('Cerrar','Close')}">✕</button></div><iframe src="${esc(rvEmbed(h))}" title="${esc(rvTitle(a))}" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div>`;
+  ov.classList.add('on');document.body.classList.add('rv-lock');ov._list=list;ov._i=i;
+  try{localStorage.setItem('rv:'+h,'1')}catch(e){}a.classList.add('seen')}
+function rvClose(){const ov=document.getElementById('rv');if(ov){ov.classList.remove('on');ov.innerHTML=''}document.body.classList.remove('rv-lock')}
+function rvMarkSeen(){document.querySelectorAll('.gwrap a[href], .pygrid a[href]').forEach(a=>{try{if(rvEmbed(a.getAttribute('href'))&&localStorage.getItem('rv:'+a.getAttribute('href')))a.classList.add('seen')}catch(e){}})}
+document.addEventListener('click',e=>{
+  const ov=document.getElementById('rv');
+  if(ov&&ov.classList.contains('on')){
+    if(e.target===ov||e.target.closest('.rv-x')){rvClose();return}
+    const b=e.target.closest('.rv-b[data-d]');if(b&&!b.disabled){const n=ov._list[ov._i+ +b.dataset.d];if(n)rvOpen(n);return}}
+  const a=e.target.closest('.page[data-page^="recurso-"] .gwrap a[href], .page[data-page^="recurso-"] .pygrid a[href]');
+  if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0)return;
+  if(!rvEmbed(a.getAttribute('href')))return;
+  e.preventDefault();rvOpen(a)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')rvClose()});
+window.addEventListener('DOMContentLoaded',rvMarkSeen);
 /* ===== Modo estudio ===== */
 function progGet(c){try{return JSON.parse(localStorage.getItem('prog:'+c.id)||'{}')}catch(e){return {}}}
 function progSet(c,o){try{localStorage.setItem('prog:'+c.id,JSON.stringify(o))}catch(e){}}
