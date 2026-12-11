@@ -265,6 +265,21 @@ body.rv-lock{overflow:hidden}
 .rv-box iframe{flex:1;width:100%;border:0;background:#fff}
 @media(max-width:700px){#rv{padding:0}.rv-box{border-radius:0}.rv-b{padding:6px 9px}}
 
+.gm-btn{font:500 .82rem var(--sans);border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;color:var(--ink)}
+.gm-tabs{display:flex;gap:6px;margin-bottom:12px}.gm-tb{font:500 .85rem var(--sans);border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer}.gm-tb.on{background:var(--gold);border-color:var(--gold);color:#fff}
+.gm{--cs:clamp(20px,5.2vw,34px)}.gm-h{font-size:.88rem;color:var(--muted);margin:0 0 10px}.gm-cnt{color:var(--gold)}
+.ws-g,.cw-g{display:grid;gap:2px;justify-content:start;max-width:100%;overflow-x:auto;padding-bottom:4px}
+.ws-c{width:var(--cs);height:var(--cs);padding:0;border:1px solid var(--line);background:#fff;border-radius:6px;font:600 clamp(.7rem,2.6vw,.95rem) var(--mono);color:var(--ink);cursor:pointer;touch-action:manipulation}
+.ws-c.sel{background:var(--gold2);color:#fff;border-color:var(--gold)}.ws-c.found{background:var(--goldsoft);border-color:var(--gold);color:var(--gold)}
+.ws-w{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:12px 0 0}.ws-w li{font:600 .75rem var(--mono);padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:#fff}.ws-w li.done{text-decoration:line-through;color:var(--muted);background:var(--goldsoft)}
+.cw-x{width:var(--cs);height:var(--cs)}.cw-c{position:relative;display:block;width:var(--cs);height:var(--cs);border:1px solid var(--ink);border-radius:3px;background:#fff}
+.cw-c i{position:absolute;left:2px;top:0;font:normal .55rem var(--mono);color:var(--gold);pointer-events:none}
+.cw-c input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 clamp(.75rem,2.8vw,1rem) var(--mono);padding:0;text-transform:uppercase;color:var(--ink)}
+.cw-c.ok{background:#dff5e3}.cw-c.bad{background:#fde0e0}
+.cw-cl{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:14px 0;font-size:.85rem}.cw-cl h4{margin:0 0 6px}.cw-cl ul{list-style:none;padding:0;margin:0}.cw-cl li{margin-bottom:5px;line-height:1.35}.cw-cl small{color:var(--muted)}
+.gm-msg{font-size:.85rem;color:var(--gold)}
+@media(max-width:640px){.cw-cl{grid-template-columns:1fr}}
+
 .tabs{display:flex;flex-wrap:wrap;gap:6px;padding:6px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;margin-bottom:18px}
 .tabs a{flex:1 1 auto;text-align:center;padding:9px 14px;border-radius:11px;text-decoration:none;font-size:.9rem;font-weight:500;color:var(--muted);white-space:nowrap}
 .tabs a:hover{color:var(--ink)}
@@ -1168,6 +1183,42 @@ document.addEventListener('click',e=>{
   e.preventDefault();rvOpen(a)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')rvClose()});
 window.addEventListener('DOMContentLoaded',rvMarkSeen);
+/* ===== Juegos: sopa de letras y crucigrama ===== */
+const GMS=[];
+function gmHTML(t){if(!t.gm)return '';const i=GMS.push(t.gm)-1,g=t.gm,cw=g.cw,ws=g.ws;
+  const cells={};cw.e.forEach(e=>{for(let k=0;k<e.w.length;k++){const r=e.r+(e.d?k:0),c=e.c+(e.d?0:k),key=r+','+c;(cells[key]=cells[key]||{ch:e.w[k]}).ch=e.w[k];if(k===0)cells[key].n=e.n}});
+  let grid=`<div class="cw-g" style="grid-template-columns:repeat(${cw.C},var(--cs))">`;
+  for(let r=0;r<cw.R;r++)for(let c=0;c<cw.C;c++){const x=cells[r+','+c];grid+=x?`<label class="cw-c">${x.n?`<i>${x.n}</i>`:''}<input maxlength="1" autocomplete="off" autocapitalize="characters" data-r="${r}" data-c="${c}" data-a="${x.ch}" aria-label="${r+1},${c+1}"></label>`:'<span class="cw-x"></span>'}
+  grid+='</div>';
+  const cl=d=>cw.e.filter(e=>e.d===d).map(e=>`<li><b>${e.n}.</b> ${esc(e.k)} <small>(${e.w.length})</small></li>`).join('');
+  return `<section class="st-card gm" data-g="${i}"><h3>🎮 ${tr('Juegos','Games')}</h3>
+  <div class="gm-tabs"><button type="button" class="gm-tb on" data-p="ws">${tr('Sopa de letras','Word search')}</button><button type="button" class="gm-tb" data-p="cw">${tr('Crucigrama','Crossword')}</button></div>
+  <div class="gm-p" data-p="ws"><p class="gm-h">${tr('Encuentra las palabras: toca la primera letra y luego la última.','Find the words: tap the first letter, then the last one.')} <b class="gm-cnt">0 / ${ws.w.length}</b></p>
+  <div class="ws-g" style="grid-template-columns:repeat(${ws.n},var(--cs))">${ws.g.map((row,r)=>[...row].map((ch,c)=>`<button type="button" class="ws-c" data-r="${r}" data-c="${c}">${ch}</button>`).join('')).join('')}</div>
+  <ul class="ws-w">${ws.w.map(w=>`<li data-w="${w}">${w}</li>`).join('')}</ul></div>
+  <div class="gm-p" data-p="cw" hidden><p class="gm-h">${tr('Completa el crucigrama con ayuda de las pistas (sin acentos).','Complete the crossword using the clues (no accents).')}</p>${grid}
+  <div class="cw-cl"><div><h4>${tr('Horizontales','Across')}</h4><ul>${cl(0)}</ul></div><div><h4>${tr('Verticales','Down')}</h4><ul>${cl(1)}</ul></div></div>
+  <div class="st-row"><button type="button" class="gm-btn cw-chk">${tr('Revisar','Check')}</button><button type="button" class="gm-btn cw-show">${tr('Mostrar respuestas','Show answers')}</button><button type="button" class="gm-btn cw-clr">${tr('Borrar','Clear')}</button><span class="gm-msg" role="status"></span></div></div></section>`}
+document.addEventListener('click',e=>{
+  const tb=e.target.closest('.gm-tb');if(tb){const sec=tb.closest('.gm');sec.querySelectorAll('.gm-tb').forEach(x=>x.classList.toggle('on',x===tb));sec.querySelectorAll('.gm-p').forEach(p=>p.hidden=p.dataset.p!==tb.dataset.p);return}
+  const wc=e.target.closest('.ws-c');if(wc){const sec=wc.closest('.gm'),g=GMS[+sec.dataset.g].ws,st=sec._st;
+    if(!st){sec._st=wc;wc.classList.add('sel');return}
+    sec._st=null;st.classList.remove('sel');
+    const r0=+st.dataset.r,c0=+st.dataset.c,r1=+wc.dataset.r,c1=+wc.dataset.c,dr=Math.sign(r1-r0),dc=Math.sign(c1-c0),L=Math.max(Math.abs(r1-r0),Math.abs(c1-c0))+1;
+    if(!((r0===r1)||(c0===c1)||Math.abs(r1-r0)===Math.abs(c1-c0)))return;
+    const path=[];for(let k=0;k<L;k++)path.push([r0+dr*k,c0+dc*k]);const str=path.map(p=>g.g[p[0]][p[1]]).join('');
+    const w=g.w.find(x=>x===str||x===[...str].reverse().join(''));
+    if(w){path.forEach(p=>sec.querySelector(`.ws-c[data-r="${p[0]}"][data-c="${p[1]}"]`).classList.add('found'));const li=sec.querySelector(`.ws-w li[data-w="${w}"]`);li.classList.add('done');
+      const n=sec.querySelectorAll('.ws-w li.done').length;sec.querySelector('.gm-cnt').textContent=n+' / '+g.w.length+(n===g.w.length?' 🎉':'')}
+    return}
+  const ck=e.target.closest('.cw-chk,.cw-show,.cw-clr');if(ck){const sec=ck.closest('.gm'),ins=[...sec.querySelectorAll('.cw-c input')];let ok=0,bad=0,vac=0;
+    ins.forEach(i=>{const c=i.parentElement;c.classList.remove('ok','bad');
+      if(ck.classList.contains('cw-show')){i.value=i.dataset.a}else if(ck.classList.contains('cw-clr')){i.value=''}
+      else{const v=i.value.toUpperCase();if(!v)vac++;else if(v===i.dataset.a){ok++;c.classList.add('ok')}else{bad++;c.classList.add('bad')}}});
+    const m=sec.querySelector('.gm-msg');if(ck.classList.contains('cw-chk'))m.textContent=!bad&&!vac?tr('¡Completo y correcto! 🎉','Complete and correct! 🎉'):`${ok} ${tr('correctas','correct')} · ${bad} ${tr('incorrectas','wrong')} · ${vac} ${tr('vacías','empty')}`;else m.textContent='';return}
+});
+document.addEventListener('input',e=>{const i=e.target.closest('.cw-c input');if(!i)return;i.value=i.value.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase().replace(/[^A-Z]/g,'').slice(0,1);i.parentElement.classList.remove('ok','bad');
+  if(i.value){const g=i.closest('.cw-g'),r=+i.dataset.r,c=+i.dataset.c;const nx=g.querySelector(`input[data-r="${r}"][data-c="${c+1}"]`)||g.querySelector(`input[data-r="${r+1}"][data-c="${c}"]`);if(nx)nx.focus()}});
 /* ===== Modo estudio ===== */
 function progGet(c){try{return JSON.parse(localStorage.getItem('prog:'+c.id)||'{}')}catch(e){return {}}}
 function progSet(c,o){try{localStorage.setItem('prog:'+c.id,JSON.stringify(o))}catch(e){}}
@@ -1177,8 +1228,8 @@ function studyKeys(c){const a=[];c.units.forEach((u,i)=>u.topics.forEach((t,j)=>
 function studyPick(c,sel){const ks=studyKeys(c);if(sel&&ks.includes(sel))return sel;const p=progGet(c);return ks.find(k=>!p[k])||ks[0]}
 function studySide(c,sel){const cur=studyPick(c,sel),p=progGet(c),ks=studyKeys(c),done=ks.filter(k=>p[k]).length;
   return `<nav class="st-side" aria-label="${tr('Índice del curso','Course outline')}"><div class="st-prog"><div><b>${done}</b> / ${ks.length} ${tr('temas vistos','topics seen')}</div><div class="bar"><i style="width:${ks.length?Math.round(100*done/ks.length):0}%"></i></div></div>
-  ${c.units.map((u,i)=>`<details class="st-u" ${cur.startsWith((i+1)+'.')||(!sel&&i===0)?'open':''}><summary><span class="n">${i+1}</span>${esc(u.title)}</summary>${u.topics.map((t,j)=>{const k=(i+1)+'.'+(j+1);const hv=t.res.some(r=>r.k==='v'),hn=t.res.some(r=>r.k==='n')||(t.nb&&t.nb.length),hq=t.res.some(r=>r.k==='q')||(t.qz&&t.qz.length);
-    return `<a class="st-t${k===cur?' on':''}${p[k]?' done':''}" href="#curso-${c.id}-estudiar-${k}" data-k="${k}"><span class="ck">${p[k]?'✓':''}</span><span class="tt">${esc(t.title)}</span><span class="ic">${hv?'▶':''}${hn?'📄':''}${hq?'✎':''}</span></a>`}).join('')}</details>`).join('')}</nav>`}
+  ${c.units.map((u,i)=>`<details class="st-u" ${cur.startsWith((i+1)+'.')||(!sel&&i===0)?'open':''}><summary><span class="n">${i+1}</span>${esc(u.title)}</summary>${u.topics.map((t,j)=>{const k=(i+1)+'.'+(j+1);const hv=t.res.some(r=>r.k==='v'),hn=t.res.some(r=>r.k==='n')||(t.nb&&t.nb.length),hq=t.res.some(r=>r.k==='q')||(t.qz&&t.qz.length),hg=!!t.gm;
+    return `<a class="st-t${k===cur?' on':''}${p[k]?' done':''}" href="#curso-${c.id}-estudiar-${k}" data-k="${k}"><span class="ck">${p[k]?'✓':''}</span><span class="tt">${esc(t.title)}</span><span class="ic">${hv?'▶':''}${hn?'📄':''}${hq?'✎':''}${hg?'🎮':''}</span></a>`}).join('')}</details>`).join('')}</nav>`}
 function studyMain(c,sel){const k=studyPick(c,sel),ks=studyKeys(c),[ui,ti]=k.split('.').map(x=>+x-1),u=c.units[ui],t=u.topics[ti],p=progGet(c);
   const vids=t.res.filter(r=>r.k==='v'),nts=t.res.filter(r=>r.k==='n'),qzs=t.res.filter(r=>r.k==='q'),oth=t.res.filter(r=>!'vnq'.includes(r.k));
   const ix=ks.indexOf(k),pv=ks[ix-1],nx=ks[ix+1];const topicOf=kk=>{const [a,b]=kk.split('.').map(x=>+x-1);return c.units[a].topics[b]};
@@ -1194,10 +1245,11 @@ function studyMain(c,sel){const k=studyPick(c,sel),ks=studyKeys(c),[ui,ti]=k.spl
     if(t.qz&&t.qz.length)h+=qzHTML(t);
     qzs.forEach(q=>{const emb=/docs\.google\.com\/forms/.test(q.u)?q.u.replace(/viewform.*$/,'viewform?embedded=true'):'';h+=`<div class="st-row">${emb?`<button type="button" class="st-emb" data-src="${esc(emb)}" data-h="760">${tr('Hacer el cuestionario aquí','Take the quiz here')}</button>`:''}<a class="st-ext" href="${esc(q.u)}" target="_blank" rel="noopener">${tr('Abrir en otra pestaña','Open in a new tab')} ↗</a></div><div class="st-frame" hidden></div>`});
     h+=`</section>`}
+  h+=gmHTML(t);
   if(oth.length)h+=`<section class="st-card"><h3>✍ ${tr('Ejercicios y recursos','Exercises and resources')}</h3><div class="chips">${oth.map(chip).join('')}</div></section>`;
   const um=[...u.mat,...u.act].filter(r=>r.k!=='q');
   if(um.length&&ti===0)h+=`<section class="st-card"><h3>📚 ${tr('Material de la unidad','Unit materials')}</h3><div class="chips">${um.map(chip).join('')}</div></section>`;
-  if(!vids.length&&!nts.length&&!qzs.length&&!(t.nb&&t.nb.length)&&!(t.qz&&t.qz.length)&&!oth.length)h+=`<p class="empty">${tr('Material en preparación para este tema.','Material in preparation for this topic.')}</p>`;
+  if(!vids.length&&!nts.length&&!qzs.length&&!(t.nb&&t.nb.length)&&!(t.qz&&t.qz.length)&&!oth.length&&!t.gm)h+=`<p class="empty">${tr('Material en preparación para este tema.','Material in preparation for this topic.')}</p>`;
   h+=`<div class="st-nav">${pv?`<a class="btn ghost" href="#curso-${c.id}-estudiar-${pv}">← ${esc(topicOf(pv).title)}</a>`:'<span></span>'}<button type="button" class="btn st-mark${p[k]?' on':''}" data-c="${c.id}" data-k="${k}">${p[k]?tr('✓ Tema visto','✓ Topic seen'):tr('Marcar como visto','Mark as seen')}</button>${nx?`<a class="btn primary" href="#curso-${c.id}-estudiar-${nx}">${esc(topicOf(nx).title)} →</a>`:'<span></span>'}</div></article>`;
   return h}
 function stPoster(id){return id?`<button type="button" class="st-play" aria-label="${tr('Reproducir video','Play video')}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg"><span>▶</span></button>`:`<p class="empty">${tr('Video no disponible.','Video not available.')}</p>`}
