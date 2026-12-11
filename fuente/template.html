@@ -228,6 +228,32 @@ section.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom
 .xcard p{color:var(--muted);font-size:.92rem;margin:0 0 16px;flex:1}
 .xcard .go{font-weight:600;font-size:.9rem;color:var(--gold)}
 /* Course tabs */
+.cv-grid.st{grid-template-columns:300px 1fr}
+.st-side{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto;font-size:.88rem;padding-right:6px}
+.st-prog{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:12px;font-size:.85rem}
+.st-prog .bar{height:6px;border-radius:99px;background:var(--goldsoft);margin-top:8px;overflow:hidden}.st-prog .bar i{display:block;height:100%;background:var(--gold);border-radius:99px;transition:width .3s}
+.st-u{margin-bottom:6px}.st-u summary{cursor:pointer;list-style:none;display:flex;gap:8px;align-items:flex-start;padding:8px 6px;font-weight:600;line-height:1.3;color:var(--ink)}
+.st-u summary::-webkit-details-marker{display:none}.st-u summary .n{font-family:var(--mono);font-size:.72rem;color:var(--gold);padding-top:2px}
+.st-t{display:grid;grid-template-columns:20px 1fr auto;gap:6px;align-items:start;padding:6px 8px;border-radius:9px;text-decoration:none;color:var(--muted);line-height:1.3}
+.st-t:hover{background:var(--bg2);color:var(--ink)}.st-t.on{background:var(--goldsoft);color:var(--ink);font-weight:600}
+.st-t .ck{width:16px;height:16px;border:1.5px solid var(--line);border-radius:50%;font-size:.68rem;line-height:13px;text-align:center;margin-top:2px;color:#fff}
+.st-t.done .ck{background:var(--gold);border-color:var(--gold)}.st-t .ic{font-size:.68rem;opacity:.7;white-space:nowrap}
+.st-main{min-width:0}.st-hd h2{font-size:1.6rem;line-height:1.25;margin:2px 0 14px}
+.st-card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:16px}
+.st-card h3{font-family:var(--sans);font-size:1rem;margin:0 0 10px}
+.st-vtabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}.st-vl{font-weight:600}
+.st-vb,.st-emb{font:500 .82rem var(--sans);border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;color:var(--ink)}
+.st-vb.on,.st-emb.on{background:var(--gold);border-color:var(--gold);color:#fff}
+.st-ext{margin-left:auto;font-size:.8rem;color:var(--gold);text-decoration:none}.st-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.st-player{position:relative;aspect-ratio:16/9;background:#111;border-radius:12px;overflow:hidden}
+.st-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.st-play{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000}
+.st-play img{width:100%;height:100%;object-fit:cover;opacity:.88}.st-play span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;background:var(--gold);color:#fff;font-size:1.6rem;display:flex;align-items:center;justify-content:center;padding-left:5px;box-shadow:0 6px 24px #0006}
+.st-frame{margin-top:10px}.st-frame iframe{width:100%;border:1px solid var(--line);border-radius:12px;background:#fff}
+.st-nav{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin:22px 0 4px}
+.st-nav .btn{max-width:32%;white-space:normal;text-align:center;font-size:.85rem}.st-mark.on{background:var(--goldsoft);color:var(--gold);border-color:var(--gold)}
+@media(max-width:860px){.cv-grid.st{grid-template-columns:1fr}.st-side{position:static;max-height:none;margin-bottom:16px}.st-nav .btn{max-width:100%;flex:1 1 100%}.st-hd h2{font-size:1.3rem}}
+
 .tabs{display:flex;flex-wrap:wrap;gap:6px;padding:6px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;margin-bottom:18px}
 .tabs a{flex:1 1 auto;text-align:center;padding:9px 14px;border-radius:11px;text-decoration:none;font-size:.9rem;font-weight:500;color:var(--muted);white-space:nowrap}
 .tabs a:hover{color:var(--ink)}
@@ -1101,7 +1127,50 @@ document.addEventListener('click',e=>{const n=e.target.closest('.glmap .nd');if(
   w.querySelector('.gle').innerHTML='<b>'+k+'</b> — '+(rel.length?rel.map(x=>'<br>'+(x.a===k?'→ '+x.b:'← '+x.a)+': '+esc(x.l)).join(''):tr('Sin conexiones marcadas.','No marked connections.'))});
 document.addEventListener('input',e=>{const i=e.target.closest('.glq input');if(!i)return;const q=i.value.toLowerCase().trim();i.closest('.glw').querySelectorAll('.glt').forEach(d=>d.hidden=q&&!d.dataset.s.includes(q))});
 function chip(r){const [i,k]=KIND[r.k]||KIND.n;return `<a class="chip2 ${k}" href="${esc(r.u)}" target="_blank" rel="noopener">${i} ${esc(chipText(r.t))}</a>`}
-const TABS0=[['tema','Por tema','By topic',null],['videos','Videos','Videos','v'],['notas','Notas','Notes','n'],['cuestionarios','Cuestionarios','Quizzes','q'],['ejercicios','Ejercicios y actividades','Exercises and activities','ea'],['glosario','Glosario y mapa','Glossary and map',null]];
+
+/* ===== Modo estudio ===== */
+function progGet(c){try{return JSON.parse(localStorage.getItem('prog:'+c.id)||'{}')}catch(e){return {}}}
+function progSet(c,o){try{localStorage.setItem('prog:'+c.id,JSON.stringify(o))}catch(e){}}
+function ytId(u){const m=/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/.exec(u||'');return m&&m[1]}
+function gdId(u){const m=/\/file\/d\/([\w-]+)/.exec(u||'');return m&&m[1]}
+function studyKeys(c){const a=[];c.units.forEach((u,i)=>u.topics.forEach((t,j)=>a.push((i+1)+'.'+(j+1))));return a}
+function studyPick(c,sel){const ks=studyKeys(c);if(sel&&ks.includes(sel))return sel;const p=progGet(c);return ks.find(k=>!p[k])||ks[0]}
+function studySide(c,sel){const cur=studyPick(c,sel),p=progGet(c),ks=studyKeys(c),done=ks.filter(k=>p[k]).length;
+  return `<nav class="st-side" aria-label="${tr('Índice del curso','Course outline')}"><div class="st-prog"><div><b>${done}</b> / ${ks.length} ${tr('temas vistos','topics seen')}</div><div class="bar"><i style="width:${ks.length?Math.round(100*done/ks.length):0}%"></i></div></div>
+  ${c.units.map((u,i)=>`<details class="st-u" ${cur.startsWith((i+1)+'.')||(!sel&&i===0)?'open':''}><summary><span class="n">${i+1}</span>${esc(u.title)}</summary>${u.topics.map((t,j)=>{const k=(i+1)+'.'+(j+1);const hv=t.res.some(r=>r.k==='v'),hn=t.res.some(r=>r.k==='n')||(t.nb&&t.nb.length),hq=t.res.some(r=>r.k==='q')||(t.qz&&t.qz.length);
+    return `<a class="st-t${k===cur?' on':''}${p[k]?' done':''}" href="#curso-${c.id}-estudiar-${k}" data-k="${k}"><span class="ck">${p[k]?'✓':''}</span><span class="tt">${esc(t.title)}</span><span class="ic">${hv?'▶':''}${hn?'📄':''}${hq?'✎':''}</span></a>`}).join('')}</details>`).join('')}</nav>`}
+function studyMain(c,sel){const k=studyPick(c,sel),ks=studyKeys(c),[ui,ti]=k.split('.').map(x=>+x-1),u=c.units[ui],t=u.topics[ti],p=progGet(c);
+  const vids=t.res.filter(r=>r.k==='v'),nts=t.res.filter(r=>r.k==='n'),qzs=t.res.filter(r=>r.k==='q'),oth=t.res.filter(r=>!'vnq'.includes(r.k));
+  const ix=ks.indexOf(k),pv=ks[ix-1],nx=ks[ix+1];const topicOf=kk=>{const [a,b]=kk.split('.').map(x=>+x-1);return c.units[a].topics[b]};
+  let h=`<article class="st-main" data-k="${k}"><div class="st-hd"><div class="eyebrow">${tr('Unidad','Unit')} ${ui+1} · ${tr('Tema','Topic')} ${k}</div><h2>${esc(t.title)}</h2></div>`;
+  if(vids.length){const id=ytId(vids[0].u);
+    h+=`<section class="st-card"><div class="st-vtabs">${vids.length>1?vids.map((v,i)=>`<button type="button" class="st-vb${i?'':' on'}" data-id="${ytId(v.u)||''}">▶ ${esc(v.t)}</button>`).join(''):`<span class="st-vl">▶ Video</span>`}<a class="st-ext" href="${esc(vids[0].u)}" target="_blank" rel="noopener">${tr('Abrir en YouTube ↗','Open on YouTube ↗')}</a></div>
+    <div class="st-player" data-id="${id||''}">${stPoster(id)}</div></section>`}
+  if(nts.length||(t.nb&&t.nb.length)){h+=`<section class="st-card"><h3>📄 ${tr('Notas','Notes')}</h3>`;
+    if(t.nb&&t.nb.length)h+=nbHTML(t);
+    nts.forEach(n=>{const g=gdId(n.u);h+=`<div class="st-row"><button type="button" class="st-emb" ${g?`data-src="https://drive.google.com/file/d/${g}/preview"`:''} data-h="520">${tr('Ver las notas aquí','View the notes here')}</button><a class="st-ext" href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)} ↗</a></div><div class="st-frame" hidden></div>`});
+    h+=`</section>`}
+  if((t.qz&&t.qz.length)||qzs.length){h+=`<section class="st-card"><h3>✎ ${tr('Cuestionario','Quiz')}</h3>`;
+    if(t.qz&&t.qz.length)h+=qzHTML(t);
+    qzs.forEach(q=>{const emb=/docs\.google\.com\/forms/.test(q.u)?q.u.replace(/viewform.*$/,'viewform?embedded=true'):'';h+=`<div class="st-row">${emb?`<button type="button" class="st-emb" data-src="${esc(emb)}" data-h="760">${tr('Hacer el cuestionario aquí','Take the quiz here')}</button>`:''}<a class="st-ext" href="${esc(q.u)}" target="_blank" rel="noopener">${tr('Abrir en otra pestaña','Open in a new tab')} ↗</a></div><div class="st-frame" hidden></div>`});
+    h+=`</section>`}
+  if(oth.length)h+=`<section class="st-card"><h3>✍ ${tr('Ejercicios y recursos','Exercises and resources')}</h3><div class="chips">${oth.map(chip).join('')}</div></section>`;
+  const um=[...u.mat,...u.act].filter(r=>r.k!=='q');
+  if(um.length&&ti===0)h+=`<section class="st-card"><h3>📚 ${tr('Material de la unidad','Unit materials')}</h3><div class="chips">${um.map(chip).join('')}</div></section>`;
+  if(!vids.length&&!nts.length&&!qzs.length&&!(t.nb&&t.nb.length)&&!(t.qz&&t.qz.length)&&!oth.length)h+=`<p class="empty">${tr('Material en preparación para este tema.','Material in preparation for this topic.')}</p>`;
+  h+=`<div class="st-nav">${pv?`<a class="btn ghost" href="#curso-${c.id}-estudiar-${pv}">← ${esc(topicOf(pv).title)}</a>`:'<span></span>'}<button type="button" class="btn st-mark${p[k]?' on':''}" data-c="${c.id}" data-k="${k}">${p[k]?tr('✓ Tema visto','✓ Topic seen'):tr('Marcar como visto','Mark as seen')}</button>${nx?`<a class="btn primary" href="#curso-${c.id}-estudiar-${nx}">${esc(topicOf(nx).title)} →</a>`:'<span></span>'}</div></article>`;
+  return h}
+function stPoster(id){return id?`<button type="button" class="st-play" aria-label="${tr('Reproducir video','Play video')}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg"><span>▶</span></button>`:`<p class="empty">${tr('Video no disponible.','Video not available.')}</p>`}
+document.addEventListener('click',e=>{
+  const pl=e.target.closest('.st-play');if(pl){const w=pl.closest('.st-player');w.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${w.dataset.id}?autoplay=1&rel=0" title="Video" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;return}
+  const vb=e.target.closest('.st-vb');if(vb){vb.parentElement.querySelectorAll('.st-vb').forEach(x=>x.classList.toggle('on',x===vb));const w=vb.closest('.st-card').querySelector('.st-player');w.dataset.id=vb.dataset.id;w.innerHTML=stPoster(vb.dataset.id);return}
+  const em=e.target.closest('.st-emb');if(em){const f=em.parentElement.nextElementSibling;const open=f.hidden;f.hidden=!open;if(open&&!f.firstChild)f.innerHTML=`<iframe src="${em.dataset.src}" style="height:${em.dataset.h}px" loading="lazy" allowfullscreen></iframe>`;em.classList.toggle('on',open);return}
+  const mk=e.target.closest('.st-mark');if(mk){const c=COURSES.find(x=>x.id===mk.dataset.c),p=progGet(c);if(p[mk.dataset.k])delete p[mk.dataset.k];else p[mk.dataset.k]=1;progSet(c,p);const on=!!p[mk.dataset.k];
+    mk.classList.toggle('on',on);mk.textContent=on?tr('✓ Tema visto','✓ Topic seen'):tr('Marcar como visto','Mark as seen');
+    const a=document.querySelector('.st-side .st-t[data-k="'+mk.dataset.k+'"]');if(a){a.classList.toggle('done',on);a.querySelector('.ck').textContent=on?'✓':''}
+    const ks=studyKeys(c),d=ks.filter(x=>p[x]).length,pr=document.querySelector('.st-prog');if(pr){pr.querySelector('b').textContent=d;pr.querySelector('.bar i').style.width=Math.round(100*d/ks.length)+'%'}}
+});
+const TABS0=[['estudiar','Estudiar','Study',null],['tema','Lista de temas','Topic list',null],['videos','Videos','Videos','v'],['notas','Notas','Notes','n'],['cuestionarios','Cuestionarios','Quizzes','q'],['ejercicios','Ejercicios y actividades','Exercises and activities','ea'],['glosario','Glosario y mapa','Glossary and map',null]];
 const TABSf=()=>TABS0.map(([k,es,en,kk])=>[k,tr(es,en),kk]);
 function has(r,k){return k==='ea'?(r.k==='e'||r.k==='a'):r.k===k}
 function hasU(r,k){return has(r,k)||(k==='ea'&&(!'qvn'.includes(r.k)||/ejercicio|ejemplo/i.test(r.t)))}
@@ -1109,7 +1178,8 @@ function countK(c,k){let n=0;c.units.forEach(u=>{u.topics.forEach(t=>t.res.forEa
 function unitBlock(c,u,i,inner,count){return `<details class="unit" id="u${i}" open><summary><div class="num">${i+1}</div><div><h2>${esc(u.title)}</h2><div class="ucount">${count}</div></div><span class="chev">⌄</span></summary><div class="ubody">${inner}</div></details>`}
 function renderCourse(id,tab){
   const c=COURSES.find(x=>x.id===id);if(!c)return false;
-  tab=tab||'tema';const TABS=TABSf();const T=TABS.find(x=>x[0]===tab)||TABS[0];
+  let sel=null;if(tab&&tab.startsWith('estudiar')){sel=tab.slice(9)||null;tab='estudiar'}
+  tab=tab||(c.study?'estudiar':'tema');if(tab==='estudiar'&&!c.study)tab='tema';const TABS=TABSf();const T=TABS.find(x=>x[0]===tab)||TABS[0];
   const s=stats(c);const idx=COURSES.indexOf(c);const prev=COURSES[idx-1],next=COURSES[idx+1];
   let h=`<div class="crumb"><a href="#cursos">${tr('← Cursos','← Courses')}</a> &nbsp;/&nbsp; ${esc(F(c,'title'))}</div>
   <div class="cv-head"><svg class="sier" viewBox="0 0 512 444" aria-hidden="true"><use href="#sier" fill="#e8c98a"/></svg>
@@ -1119,10 +1189,11 @@ function renderCourse(id,tab){
     <div class="btns">${c.video?`<a class="btn primary" href="${esc(c.video)}" target="_blank" rel="noopener">▶ ${tr('Video de presentación','Intro video')}</a>`:''}${c.src?`<a class="btn ghost" href="${esc(c.src)}" target="_blank" rel="noopener">${tr('Página original del curso ↗','Original course page ↗')}</a>`:''}</div>
     <div class="kpis"><div class="kpi"><b>${s.u}</b><span>${tr('unidades','units')}</span></div><div class="kpi"><b>${s.t}</b><span>${tr('temas','topics')}</span></div>${s.v?`<div class="kpi"><b>${s.v}</b><span>videos</span></div>`:''}${s.n?`<div class="kpi"><b>${s.n}</b><span>${tr('notas','notes')}</span></div>`:''}${s.q?`<div class="kpi"><b>${s.q}</b><span>${tr('cuestionarios','quizzes')}</span></div>`:''}</div>
   </div>
-  <div class="cv-grid"><nav class="toc" aria-label="${tr('Unidades','Units')}"><div class="ttl">${tr('Unidades','Units')}</div>${c.units.map((u,i)=>`<a href="#curso-${c.id}" data-u="${i}"><i>${String(i+1).padStart(2,'0')}</i><span>${esc(u.title)}</span></a>`).join('')}</nav>
-  <div>${L==='en'?'<div class="langnote">🇲🇽 The course materials (videos, notes and quizzes) are in Spanish.</div>':''}<div class="tabs" role="tablist">${TABS.map(([k,l,kk])=>{const n=kk?countK(c,kk):(k==='glosario'?(c.gl?c.gl.terms.length:0):s.t);return ((kk&&!n)||(k==='glosario'&&!c.gl))?'':`<a role="tab" class="${k===T[0]?'on':''}" href="#curso-${c.id}${k==='tema'?'':'-'+k}">${l}<small>${n}</small></a>`}).join('')}</div>
-  ${T[0]==='glosario'?'':`<label class="search"><span>🔎</span><input type="search" placeholder="${tr('Buscar un tema en este curso…','Search for a topic in this course…')}" aria-label="${tr('Buscar un tema','Search for a topic')}"></label>`}`;
-  if(T[0]==='tema'){
+  <div class="cv-grid${T[0]==='estudiar'?' st':''}">${T[0]==='estudiar'?studySide(c,sel):''}<nav class="toc" ${T[0]==='estudiar'?'hidden ':''}aria-label="${tr('Unidades','Units')}"><div class="ttl">${tr('Unidades','Units')}</div>${c.units.map((u,i)=>`<a href="#curso-${c.id}" data-u="${i}"><i>${String(i+1).padStart(2,'0')}</i><span>${esc(u.title)}</span></a>`).join('')}</nav>
+  <div>${L==='en'?'<div class="langnote">🇲🇽 The course materials (videos, notes and quizzes) are in Spanish.</div>':''}<div class="tabs" role="tablist">${TABS.map(([k,l,kk])=>{const n=kk?countK(c,kk):(k==='glosario'?(c.gl?c.gl.terms.length:0):s.t);return ((kk&&!n)||(k==='glosario'&&!c.gl)||(k==='estudiar'&&!c.study))?'':`<a role="tab" class="${k===T[0]?'on':''}" href="#curso-${c.id}${k==='tema'&&!c.study?'':'-'+k}">${l}<small>${n}</small></a>`}).join('')}</div>
+  ${(T[0]==='glosario'||T[0]==='estudiar')?'':`<label class="search"><span>🔎</span><input type="search" placeholder="${tr('Buscar un tema en este curso…','Search for a topic in this course…')}" aria-label="${tr('Buscar un tema','Search for a topic')}"></label>`}`;
+  if(T[0]==='estudiar'){h+=studyMain(c,sel)
+  } else if(T[0]==='tema'){
     h+=`<div class="legend"><span>▶ Video</span><span>📄 ${tr('Notas','Notes')}</span><span>✎ ${tr('Cuestionario','Quiz')}</span><span>◆ ${tr('Actividad','Activity')}</span><span>✍ ${tr('Ejercicios','Exercises')}</span></div>`;
     c.units.forEach((u,i)=>{
       const nv=u.topics.reduce((a,t)=>a+t.res.filter(r=>r.k==='v').length,0);

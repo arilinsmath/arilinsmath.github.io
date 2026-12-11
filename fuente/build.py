@@ -111,6 +111,7 @@ for c in d:
 NB=json.load(open(P('../notas/notas.json'),encoding='utf-8')) if os.path.exists(P('../notas/notas.json')) else []
 NB_USADAS=0
 # Cuestionarios propios (fuente/cuestionarios_evaluacion.json): se agregan como t['qz'] a los temas del curso Evaluación (5 preguntas por tema)
+STUDY_COURSES={'ga1'}  # cursos con «modo estudio»
 QZ=json.load(open(P('cuestionarios_evaluacion.json'),encoding='utf-8')) if os.path.exists(P('cuestionarios_evaluacion.json')) else {}
 QZ_USADOS=0
 out=[]
@@ -152,7 +153,7 @@ for c in d:
                 auto.append({'t':lab,'u':ruta+f+'.pdf','k':k})
         units.append({'title':re.sub(r'^Unidad \d+\.\s*','',u['title']),'topics':u['topics'],'mat':u['material'],'act':u['activities'],'notes':notes,'auto':auto})
     out.append({'id':m['slug'],'title':TITLES.get(c['id'],c['title']),'area':m['area'],'ico':m['ico'],'tag':m['tag'],'level':m['level'],'by':m['by'],
-      'intro':m['intro'],'video':c['video'],'src':m['src'],'credits':m.get('credits') or [md(x) for x in c['credits']],'units':units,'en':EN[c['id']],**({'gl':GL} if GL else {})})
+      'study':c['id'] in STUDY_COURSES,'intro':m['intro'],'video':c['video'],'src':m['src'],'credits':m.get('credits') or [md(x) for x in c['credits']],'units':units,'en':EN[c['id']],**({'gl':GL} if GL else {})})
 js=json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 img='data:image/webp;base64,'+base64.b64encode(open(P('retrato.webp'),'rb').read()).decode()
 t=open(P('template.html'),encoding='utf-8').read()
