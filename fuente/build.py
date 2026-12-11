@@ -143,13 +143,13 @@ for c in d:
                 if t['title'] in QZ:t['qz']=QZ[t['title']];QZ_USADOS+=1
         if QZ_USADOS!=len(QZ):raise SystemExit('cuestionarios_evaluacion.json: hay temas que no existen en el curso')
     # juegos (sopa de letras y crucigrama) por tema
-    import juegos as _jg
+    import juegos as _jg, juegos_preg as _jp
     _J=json.load(open(P('juegos_src.json'),encoding='utf-8')) if os.path.exists(P('juegos_src.json')) else {}
     _jc=_J.get(c['id'],{});_nj=0
     for u in c['units']:
         for t in u['topics']:
             if t['title'] in _jc:
-                t['gm']=_jg.juego([tuple(x) for x in _jc[t['title']]],1000+_nj);_nj+=1
+                t['gm']=_jg.juego([tuple(x) for x in _jc[t['title']]],1000+_nj,_jp.P[c['id']][t['title']]);_nj+=1
     if _nj!=len(_jc):raise SystemExit('juegos_src.json: hay temas que no existen en el curso '+c['id'])
     units=[]
     for u in c['units']:

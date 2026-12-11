@@ -271,7 +271,7 @@ body.rv-lock{overflow:hidden}
 .ws-g,.cw-g{display:grid;gap:2px;justify-content:start;max-width:100%;overflow-x:auto;padding-bottom:4px}
 .ws-c{width:var(--cs);height:var(--cs);padding:0;border:1px solid var(--line);background:#fff;border-radius:6px;font:600 clamp(.7rem,2.6vw,.95rem) var(--mono);color:var(--ink);cursor:pointer;touch-action:manipulation}
 .ws-c.sel{background:var(--gold2);color:#fff;border-color:var(--gold)}.ws-c.found{background:var(--goldsoft);border-color:var(--gold);color:var(--gold)}
-.ws-w{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:12px 0 0}.ws-w li{font:600 .75rem var(--mono);padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:#fff}.ws-w li.done{text-decoration:line-through;color:var(--muted);background:var(--goldsoft)}
+.ws-q{padding-left:22px;margin:14px 0;font-size:.9rem;line-height:1.4}.ws-q li{margin-bottom:8px}.ws-q li small{color:var(--muted)}.ws-q li b{display:block;font:700 .8rem var(--mono);color:var(--gold);letter-spacing:.06em}.ws-q li.done span{color:var(--muted)}
 .cw-x{width:var(--cs);height:var(--cs)}.cw-c{position:relative;display:block;width:var(--cs);height:var(--cs);border:1px solid var(--ink);border-radius:3px;background:#fff}
 .cw-c i{position:absolute;left:2px;top:0;font:normal .55rem var(--mono);color:var(--gold);pointer-events:none}
 .cw-c input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 clamp(.75rem,2.8vw,1rem) var(--mono);padding:0;text-transform:uppercase;color:var(--ink)}
@@ -1193,9 +1193,10 @@ function gmHTML(t){if(!t.gm)return '';const i=GMS.push(t.gm)-1,g=t.gm,cw=g.cw,ws
   const cl=d=>cw.e.filter(e=>e.d===d).map(e=>`<li><b>${e.n}.</b> ${esc(e.k)} <small>(${e.w.length})</small></li>`).join('');
   return `<section class="st-card gm" data-g="${i}"><h3>🎮 ${tr('Juegos','Games')}</h3>
   <div class="gm-tabs"><button type="button" class="gm-tb on" data-p="ws">${tr('Sopa de letras','Word search')}</button><button type="button" class="gm-tb" data-p="cw">${tr('Crucigrama','Crossword')}</button></div>
-  <div class="gm-p" data-p="ws"><p class="gm-h">${tr('Encuentra las palabras: toca la primera letra y luego la última.','Find the words: tap the first letter, then the last one.')} <b class="gm-cnt">0 / ${ws.w.length}</b></p>
+  <div class="gm-p" data-p="ws"><p class="gm-h">${tr('Completa cada frase o responde cada pregunta. La respuesta está escondida en la sopa: toca su primera letra y luego la última.','Complete each sentence or answer each question. The answer is hidden in the grid: tap its first letter, then its last one.')} <b class="gm-cnt">0 / ${ws.w.length}</b></p>
   <div class="ws-g" style="grid-template-columns:repeat(${ws.n},var(--cs))">${ws.g.map((row,r)=>[...row].map((ch,c)=>`<button type="button" class="ws-c" data-r="${r}" data-c="${c}">${ch}</button>`).join('')).join('')}</div>
-  <ul class="ws-w">${ws.w.map(w=>`<li data-w="${w}">${w}</li>`).join('')}</ul></div>
+  <ol class="ws-q">${ws.w.map((w,k)=>`<li data-w="${w}"><span>${esc(ws.q?ws.q[k]:'')} <small>(${w.length} ${tr('letras','letters')})</small></span><b></b></li>`).join('')}</ol>
+  <div class="st-row"><button type="button" class="gm-btn ws-show">${tr('Ver respuestas','Show answers')}</button></div></div>
   <div class="gm-p" data-p="cw" hidden><p class="gm-h">${tr('Completa el crucigrama con ayuda de las pistas (sin acentos).','Complete the crossword using the clues (no accents).')}</p>${grid}
   <div class="cw-cl"><div><h4>${tr('Horizontales','Across')}</h4><ul>${cl(0)}</ul></div><div><h4>${tr('Verticales','Down')}</h4><ul>${cl(1)}</ul></div></div>
   <div class="st-row"><button type="button" class="gm-btn cw-chk">${tr('Revisar','Check')}</button><button type="button" class="gm-btn cw-show">${tr('Mostrar respuestas','Show answers')}</button><button type="button" class="gm-btn cw-clr">${tr('Borrar','Clear')}</button><span class="gm-msg" role="status"></span></div></div></section>`}
@@ -1208,9 +1209,10 @@ document.addEventListener('click',e=>{
     if(!((r0===r1)||(c0===c1)||Math.abs(r1-r0)===Math.abs(c1-c0)))return;
     const path=[];for(let k=0;k<L;k++)path.push([r0+dr*k,c0+dc*k]);const str=path.map(p=>g.g[p[0]][p[1]]).join('');
     const w=g.w.find(x=>x===str||x===[...str].reverse().join(''));
-    if(w){path.forEach(p=>sec.querySelector(`.ws-c[data-r="${p[0]}"][data-c="${p[1]}"]`).classList.add('found'));const li=sec.querySelector(`.ws-w li[data-w="${w}"]`);li.classList.add('done');
-      const n=sec.querySelectorAll('.ws-w li.done').length;sec.querySelector('.gm-cnt').textContent=n+' / '+g.w.length+(n===g.w.length?' 🎉':'')}
+    if(w){path.forEach(p=>sec.querySelector(`.ws-c[data-r="${p[0]}"][data-c="${p[1]}"]`).classList.add('found'));const li=sec.querySelector(`.ws-q li[data-w="${w}"]`);li.classList.add('done');li.querySelector('b').textContent=w;
+      const n=sec.querySelectorAll('.ws-q li.done').length;sec.querySelector('.gm-cnt').textContent=n+' / '+g.w.length+(n===g.w.length?' 🎉':'')}
     return}
+  const sh=e.target.closest('.ws-show');if(sh){const sec=sh.closest('.gm'),g=GMS[+sec.dataset.g].ws;g.w.forEach((w,k)=>{const [r,c,dr,dc]=g.p[k];for(let i=0;i<w.length;i++)sec.querySelector(`.ws-c[data-r="${r+dr*i}"][data-c="${c+dc*i}"]`).classList.add('found');const li=sec.querySelector(`.ws-q li[data-w="${w}"]`);li.classList.add('done');li.querySelector('b').textContent=w});sec.querySelector('.gm-cnt').textContent=g.w.length+' / '+g.w.length;return}
   const ck=e.target.closest('.cw-chk,.cw-show,.cw-clr');if(ck){const sec=ck.closest('.gm'),ins=[...sec.querySelectorAll('.cw-c input')];let ok=0,bad=0,vac=0;
     ins.forEach(i=>{const c=i.parentElement;c.classList.remove('ok','bad');
       if(ck.classList.contains('cw-show')){i.value=i.dataset.a}else if(ck.classList.contains('cw-clr')){i.value=''}

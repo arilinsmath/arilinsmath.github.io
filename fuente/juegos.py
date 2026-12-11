@@ -6,7 +6,7 @@ def sopa(words,seed):
     rnd=random.Random(seed);n=max(11,max(len(w) for w in words)+2)
     D=[(0,1),(1,0),(1,1),(0,-1),(-1,0),(-1,-1),(1,-1),(-1,1)]
     for intento in range(200):
-        g=[[''] * n for _ in range(n)];ok=True
+        g=[[''] * n for _ in range(n)];ok=True;pos={}
         for w in sorted(words,key=len,reverse=True):
             puesto=False
             for _ in range(300):
@@ -16,12 +16,12 @@ def sopa(words,seed):
                 if not(0<=er<n and 0<=ec<n):continue
                 if all(g[r+dr*i][c+dc*i] in('',w[i]) for i in range(len(w))):
                     for i,ch in enumerate(w):g[r+dr*i][c+dc*i]=ch
-                    puesto=True;break
+                    pos[w]=[r,c,dr,dc];puesto=True;break
             if not puesto:ok=False;break
         if ok:break
     else:raise SystemExit('sopa: no cabe '+str(words))
     abc='ABCDEFGHIJKLMNOPQRSTUVWXYZ'
-    return {'n':n,'g':[''.join(ch or rnd.choice(abc) for ch in row) for row in g],'w':words}
+    return {'n':n,'g':[''.join(ch or rnd.choice(abc) for ch in row) for row in g],'w':words,'p':[pos[w] for w in words]}
 
 def crucigrama(items,seed):
     rnd=random.Random(seed)
@@ -73,7 +73,9 @@ def crucigrama(items,seed):
     ent.sort(key=lambda e:(e['d'],e['n']))
     return {'R':R,'C':C,'e':ent}
 
-def juego(items,seed):
+def juego(items,seed,preg=None):
     cw=crucigrama(items,seed)
     usados={e['w'] for e in cw['e']}
-    return {'cw':cw,'ws':sopa([w for w,_ in items],seed+1)}
+    ws=sopa([w for w,_ in items],seed+1)
+    if preg:ws['q']=preg
+    return {'cw':cw,'ws':ws}
