@@ -1470,5 +1470,649 @@
    "a": 0,
    "e": "Las operaciones dependen de las condiciones e instrumentos disponibles."
   }
+ ],
+ "Formación de conceptos matemáticos": [
+  {
+   "q": "¿Qué es la abstracción reflexionante?",
+   "o": [
+    "Extraer propiedades de las acciones y reorganizarlas en un nivel superior",
+    "Memorizar un procedimiento",
+    "Copiar un ejemplo",
+    "Medir un objeto"
+   ],
+   "a": 0,
+   "e": "Es el mecanismo de Piaget; difiere de la abstracción empírica."
+  },
+  {
+   "q": "Para Sfard, la reificación es…",
+   "o": [
+    "Pasar de concebir una noción como proceso a concebirla como objeto",
+    "Olvidar un concepto",
+    "Resolver un problema",
+    "Evaluar una prueba"
+   ],
+   "a": 0,
+   "e": "Ocurre de manera gradual: interiorización, condensación y cosificación."
+  },
+  {
+   "q": "En APOE, ¿qué ocurre cuando un proceso se encapsula?",
+   "o": [
+    "Se convierte en un objeto sobre el que se puede actuar",
+    "Se olvida",
+    "Se vuelve acción",
+    "Se elimina"
+   ],
+   "a": 0,
+   "e": "Los objetos se organizan luego en esquemas."
+  },
+  {
+   "q": "Un procepto es…",
+   "o": [
+    "Un símbolo que representa a la vez un proceso y un objeto",
+    "Un teorema",
+    "Un tipo de gráfica",
+    "Un error"
+   ],
+   "a": 0,
+   "e": "Por ejemplo, 3/4 es una división y también un número."
+  }
+ ],
+ "Razonamiento y argumentación": [
+  {
+   "q": "¿Cuál NO es un elemento del modelo de Toulmin?",
+   "o": [
+    "Garantía",
+    "Respaldo",
+    "Refutación",
+    "Algoritmo"
+   ],
+   "a": 3,
+   "e": "Incluye datos, conclusión, garantía, respaldo, calificador y refutación."
+  },
+  {
+   "q": "Según Balacheff, una prueba es…",
+   "o": [
+    "Una explicación aceptada por una comunidad en un momento dado",
+    "Cualquier cálculo",
+    "Una conjetura",
+    "Un dibujo"
+   ],
+   "a": 0,
+   "e": "La demostración es una prueba con reglas deductivas."
+  },
+  {
+   "q": "Medir varios triángulos y concluir que sus ángulos suman 180° es…",
+   "o": [
+    "Empirismo ingenuo",
+    "Experimento mental",
+    "Demostración",
+    "Ejemplo genérico"
+   ],
+   "a": 0,
+   "e": "Es una prueba pragmática."
+  },
+  {
+   "q": "¿Cuál es una prueba intelectual?",
+   "o": [
+    "El experimento mental",
+    "El empirismo ingenuo",
+    "La experiencia crucial",
+    "Medir con regla"
+   ],
+   "a": 0,
+   "e": "Se apoya en propiedades y no en casos concretos."
+  }
+ ],
+ "Resolución de problemas": [
+  {
+   "q": "Un problema es…",
+   "o": [
+    "Una tarea para la que no se dispone de un procedimiento inmediato",
+    "Cualquier ejercicio",
+    "Una pregunta de examen",
+    "Una operación"
+   ],
+   "a": 0,
+   "e": "Depende de quien lo enfrenta."
+  },
+  {
+   "q": "¿Cuál es la tercera fase de Pólya?",
+   "o": [
+    "Ejecutar el plan",
+    "Comprender el problema",
+    "Mirar hacia atrás",
+    "Concebir un plan"
+   ],
+   "a": 0,
+   "e": "Las fases son comprender, concebir un plan, ejecutarlo y mirar hacia atrás."
+  },
+  {
+   "q": "Una heurística…",
+   "o": [
+    "Es una estrategia general que no garantiza la solución",
+    "Es un algoritmo infalible",
+    "Es una fórmula",
+    "Es una calificación"
+   ],
+   "a": 0,
+   "e": "Por ejemplo, resolver un caso más sencillo."
+  },
+  {
+   "q": "En el marco de Schoenfeld, el control corresponde a…",
+   "o": [
+    "La metacognición: decidir qué hacer y cuándo cambiar de camino",
+    "Los recursos",
+    "Las heurísticas",
+    "La calificación"
+   ],
+   "a": 0,
+   "e": "También incluye recursos, heurísticas y creencias."
+  }
+ ],
+ "Concepciones y conocimientos previos": [
+  {
+   "q": "Una concepción alternativa es…",
+   "o": [
+    "Una idea previa que tiene sentido para quien la sostiene aunque difiera de la aceptada",
+    "Un error de dedo",
+    "Un teorema",
+    "Una definición formal"
+   ],
+   "a": 0,
+   "e": "También se llama idea previa."
+  },
+  {
+   "q": "Que 0.25 sea mayor que 0.3 porque 25 > 3 muestra…",
+   "o": [
+    "Aplicar a los decimales una regla válida en los naturales",
+    "Falta de atención",
+    "Un error al azar",
+    "Dominio de los decimales"
+   ],
+   "a": 0,
+   "e": "La regla viene de una concepción del número."
+  },
+  {
+   "q": "Los conocimientos previos pueden ser…",
+   "o": [
+    "Correctos, parciales o inadecuados",
+    "Solo correctos",
+    "Solo escolares",
+    "Solo extraescolares"
+   ],
+   "a": 0,
+   "e": "Pueden ser escolares o extraescolares."
+  },
+  {
+   "q": "Una forma de identificarlos es…",
+   "o": [
+    "Pedir que expliquen y no solo que resuelvan",
+    "No preguntar",
+    "Calificar antes",
+    "Evitar el diagnóstico"
+   ],
+   "a": 0,
+   "e": "También sirven las preguntas diagnósticas."
+  }
+ ],
+ "Conflictos cognitivos y procesos de construcción del conocimiento": [
+  {
+   "q": "Un conflicto cognitivo es…",
+   "o": [
+    "Una contradicción percibida que lleva a cuestionar lo que se pensaba",
+    "Un desacuerdo entre estudiantes",
+    "Un error de cálculo",
+    "Un castigo"
+   ],
+   "a": 0,
+   "e": "Puede ser entre ideas o entre ideas y hechos."
+  },
+  {
+   "q": "En la equilibración, el desequilibrio impulsa…",
+   "o": [
+    "Una acomodación",
+    "El olvido",
+    "Una calificación",
+    "Un descanso"
+   ],
+   "a": 0,
+   "e": "Conduce a un nuevo equilibrio."
+  },
+  {
+   "q": "Según Tall y Vinner, el conflicto es actual cuando…",
+   "o": [
+    "Las partes contradictorias se evocan al mismo tiempo",
+    "Nunca se percibe",
+    "Solo existe en el libro",
+    "El docente lo dice"
+   ],
+   "a": 0,
+   "e": "Mientras no se evoquen juntas, es potencial."
+  },
+  {
+   "q": "Limón advierte que el conflicto cognitivo…",
+   "o": [
+    "No siempre produce cambio de idea",
+    "Siempre funciona",
+    "Nunca funciona",
+    "Es innecesario"
+   ],
+   "a": 0,
+   "e": "El estudiante puede no percibirlo o resolverlo sin cambiar."
+  }
+ ],
+ "Desarrollo del pensamiento matemático": [
+  {
+   "q": "Según Tall, ¿cuáles son los tres mundos?",
+   "o": [
+    "Corporizado, simbólico y formal",
+    "Escolar, familiar y social",
+    "Físico, químico y biológico",
+    "Visual, auditivo y táctil"
+   ],
+   "a": 0,
+   "e": "Se desarrolla en los tres mundos de las matemáticas."
+  },
+  {
+   "q": "El pensamiento matemático avanzado se caracteriza por…",
+   "o": [
+    "Definir formalmente y deducir a partir de definiciones",
+    "Memorizar fórmulas",
+    "Usar solo gráficas",
+    "Evitar símbolos"
+   ],
+   "a": 0,
+   "e": "Tall (1991)."
+  },
+  {
+   "q": "La alfabetización matemática enfatiza…",
+   "o": [
+    "Procesos y uso de las matemáticas en la vida, además de contenidos",
+    "Solo memorizar",
+    "Solo la geometría",
+    "Solo la historia"
+   ],
+   "a": 0,
+   "e": "Cotič et al. (2024)."
+  },
+  {
+   "q": "El mundo simbólico se basa en…",
+   "o": [
+    "El cálculo y la manipulación de símbolos",
+    "La percepción y la acción",
+    "La demostración axiomática",
+    "El azar"
+   ],
+   "a": 0,
+   "e": "El corporizado se apoya en la percepción y el formal en las definiciones."
+  }
+ ],
+ "Conocimiento matemático para la enseñanza": [
+  {
+   "q": "¿Qué es el MKT?",
+   "o": [
+    "El conocimiento matemático que se usa al enseñar",
+    "Solo un examen",
+    "Un método de evaluación",
+    "Un libro de texto"
+   ],
+   "a": 0,
+   "e": "Ball, Thames y Phelps (2008)."
+  },
+  {
+   "q": "Analizar por qué funciona el método no estándar de un estudiante es…",
+   "o": [
+    "Conocimiento especializado del contenido",
+    "Conocimiento común del contenido",
+    "Conocimiento del horizonte",
+    "Ninguno"
+   ],
+   "a": 0,
+   "e": "Es propio del trabajo de enseñar."
+  },
+  {
+   "q": "El KCS combina…",
+   "o": [
+    "Conocimiento de estudiantes y de matemáticas",
+    "Solo pedagogía",
+    "Solo currículo",
+    "Solo tecnología"
+   ],
+   "a": 0,
+   "e": "Por ejemplo, anticipar errores comunes."
+  },
+  {
+   "q": "¿Quién planteó el paradigma perdido del conocimiento para la enseñanza?",
+   "o": [
+    "Shulman",
+    "Piaget",
+    "Brousseau",
+    "Vergnaud"
+   ],
+   "a": 0,
+   "e": "Shulman (1986)."
+  }
+ ],
+ "Conocimiento del contenido y conocimiento didáctico del contenido": [
+  {
+   "q": "El PCK es…",
+   "o": [
+    "La suma de saber matemáticas y pedagogía por separado",
+    "La combinación de materia y pedagogía en representaciones, ejemplos y explicaciones",
+    "Un currículo",
+    "Una evaluación"
+   ],
+   "a": 1,
+   "e": "Se manifiesta en decisiones concretas."
+  },
+  {
+   "q": "¿Cuál NO es una categoría de Shulman (1986)?",
+   "o": [
+    "Conocimiento del contenido",
+    "Conocimiento didáctico del contenido",
+    "Conocimiento curricular",
+    "Conocimiento económico"
+   ],
+   "a": 3,
+   "e": "Las tres son contenido, PCK y curricular."
+  },
+  {
+   "q": "El conocimiento curricular incluye…",
+   "o": [
+    "Programas, materiales y recursos disponibles",
+    "Solo teoremas",
+    "Solo ideas previas",
+    "Solo calificaciones"
+   ],
+   "a": 0,
+   "e": "Y las razones para usar cada uno."
+  },
+  {
+   "q": "Elegir cómo representar la resta según el problema es…",
+   "o": [
+    "PCK",
+    "Solo contenido",
+    "Solo currículo",
+    "Azar"
+   ],
+   "a": 0,
+   "e": "Depende del tema y de las ideas de los estudiantes."
+  }
+ ],
+ "Conocimiento especializado del profesor de matemáticas (MTSK)": [
+  {
+   "q": "¿Cuáles son los dos dominios del MTSK?",
+   "o": [
+    "Conocimiento matemático y conocimiento didáctico del contenido",
+    "Teoría y práctica",
+    "Contenido y evaluación",
+    "Tecnología y currículo"
+   ],
+   "a": 0,
+   "e": "Con las creencias en el centro."
+  },
+  {
+   "q": "El KSM se refiere a…",
+   "o": [
+    "Las conexiones entre temas matemáticos",
+    "Los errores",
+    "La evaluación",
+    "Los programas"
+   ],
+   "a": 0,
+   "e": "Estructura de las matemáticas."
+  },
+  {
+   "q": "El KPM se refiere a…",
+   "o": [
+    "Las formas de proceder en matemáticas, como demostrar o definir",
+    "La práctica docente",
+    "Los materiales",
+    "Las calificaciones"
+   ],
+   "a": 0,
+   "e": "Práctica matemática."
+  },
+  {
+   "q": "¿Dónde se ubican las creencias en el MTSK?",
+   "o": [
+    "En el centro, influyendo en ambos dominios",
+    "Fuera del modelo",
+    "Solo en el PCK",
+    "Solo en el MK"
+   ],
+   "a": 0,
+   "e": "Se relacionan con las concepciones de la unidad 2."
+  }
+ ],
+ "Diseño y análisis de tareas matemáticas": [
+  {
+   "q": "¿Cuál es el nivel más alto de demanda cognitiva de Stein et al.?",
+   "o": [
+    "Hacer matemáticas",
+    "Memorización",
+    "Procedimientos sin conexiones",
+    "Copiar"
+   ],
+   "a": 0,
+   "e": "Explorar, conjeturar y justificar."
+  },
+  {
+   "q": "¿Qué puede pasar entre la tarea planeada y la implementada?",
+   "o": [
+    "La demanda puede bajar",
+    "Siempre sube",
+    "No cambia",
+    "Desaparece el docente"
+   ],
+   "a": 0,
+   "e": "Por ejemplo, al reducir la ambigüedad."
+  },
+  {
+   "q": "El análisis a priori consiste en…",
+   "o": [
+    "Anticipar estrategias y dificultades antes de aplicar la tarea",
+    "Calificar después",
+    "Elegir un libro",
+    "Repetir la clase"
+   ],
+   "a": 0,
+   "e": "Forma parte de la ingeniería didáctica."
+  },
+  {
+   "q": "Calcular π·3² con la fórmula dada es…",
+   "o": [
+    "Procedimiento sin conexiones",
+    "Hacer matemáticas",
+    "Memorización",
+    "Procedimiento con conexiones"
+   ],
+   "a": 0,
+   "e": "No pide explicar el significado."
+  }
+ ],
+ "Interacciones en el aula": [
+  {
+   "q": "Las normas sociomatemáticas son…",
+   "o": [
+    "Las normas específicas de la actividad matemática en el aula",
+    "Las reglas de disciplina",
+    "Las leyes del país",
+    "Los horarios"
+   ],
+   "a": 0,
+   "e": "Por ejemplo, qué cuenta como solución distinta."
+  },
+  {
+   "q": "El andamiaje es…",
+   "o": [
+    "Un apoyo que se retira gradualmente",
+    "Una calificación",
+    "Un tipo de tarea",
+    "Un error"
+   ],
+   "a": 0,
+   "e": "Wood, Bruner y Ross (1976)."
+  },
+  {
+   "q": "En la teoría de situaciones, la devolución…",
+   "o": [
+    "Traslada al estudiante la responsabilidad de resolver",
+    "Evalúa",
+    "Castiga",
+    "Cierra la clase"
+   ],
+   "a": 0,
+   "e": "La institucionalización nombra el saber."
+  },
+  {
+   "q": "Según Cotič et al., los desarrollos cognitivos ocurren…",
+   "o": [
+    "En interacción social",
+    "Solo en soledad",
+    "Solo con tecnología",
+    "Solo al estudiar"
+   ],
+   "a": 0,
+   "e": "La colaboración permite confrontar puntos de vista."
+  }
+ ],
+ "Discurso matemático y argumentación": [
+  {
+   "q": "Para Sfard, pensar es…",
+   "o": [
+    "Una forma de comunicar",
+    "Algo siempre privado",
+    "Calcular",
+    "Memorizar"
+   ],
+   "a": 0,
+   "e": "Por eso su enfoque se llama comognitivo."
+  },
+  {
+   "q": "El patrón IRE significa…",
+   "o": [
+    "Iniciación, respuesta y evaluación",
+    "Información, razón y error",
+    "Ideas, reglas y ejemplos",
+    "Introducción, resumen y examen"
+   ],
+   "a": 0,
+   "e": "Es muy común en las aulas."
+  },
+  {
+   "q": "¿Cuál NO es una de las cinco prácticas de Smith y Stein?",
+   "o": [
+    "Anticipar",
+    "Monitorear",
+    "Memorizar",
+    "Conectar"
+   ],
+   "a": 2,
+   "e": "Son anticipar, monitorear, seleccionar, secuenciar y conectar."
+  },
+  {
+   "q": "Aprender matemáticas, según la comognición, es…",
+   "o": [
+    "Cambiar el discurso propio y participar en el discurso matemático",
+    "Memorizar definiciones",
+    "Copiar procedimientos",
+    "Evitar hablar"
+   ],
+   "a": 0,
+   "e": "Incluye palabras, mediadores, narrativas y rutinas."
+  }
+ ],
+ "Evaluación de los aprendizajes matemáticos": [
+  {
+   "q": "La evaluación formativa se usa…",
+   "o": [
+    "Durante el proceso para ajustar la enseñanza",
+    "Solo al final",
+    "Solo al inicio",
+    "Nunca"
+   ],
+   "a": 0,
+   "e": "Black y Wiliam (1998)."
+  },
+  {
+   "q": "La evaluación diagnóstica sirve para…",
+   "o": [
+    "Identificar conocimientos previos y concepciones",
+    "Asignar la calificación final",
+    "Certificar",
+    "Castigar"
+   ],
+   "a": 0,
+   "e": "Se hace antes del tema."
+  },
+  {
+   "q": "Un examen solo de procedimientos…",
+   "o": [
+    "Deja fuera lo conceptual",
+    "Evalúa todo",
+    "Evalúa solo argumentación",
+    "Es siempre mejor"
+   ],
+   "a": 0,
+   "e": "Hiebert y Lefevre distinguieron ambos tipos."
+  },
+  {
+   "q": "La retroalimentación útil informa…",
+   "o": [
+    "Qué se hizo bien y cómo mejorar",
+    "Solo la calificación",
+    "Solo el error",
+    "Nada"
+   ],
+   "a": 0,
+   "e": "No basta con la nota."
+  }
+ ],
+ "Uso de tecnologías en la enseñanza de las matemáticas": [
+  {
+   "q": "Para Rabardel, un instrumento es…",
+   "o": [
+    "El artefacto más los esquemas de uso que construye el sujeto",
+    "El objeto sin usar",
+    "Un software gratuito",
+    "Una calculadora"
+   ],
+   "a": 0,
+   "e": "El artefacto se vuelve instrumento al usarse."
+  },
+  {
+   "q": "La instrumentalización es…",
+   "o": [
+    "Cuando el sujeto adapta el artefacto a sus necesidades",
+    "Cuando el artefacto moldea el pensamiento",
+    "Cuando se apaga la herramienta",
+    "Cuando se evalúa"
+   ],
+   "a": 0,
+   "e": "La otra dirección es la instrumentación."
+  },
+  {
+   "q": "TPACK integra…",
+   "o": [
+    "Conocimiento tecnológico, pedagógico y del contenido",
+    "Solo tecnología",
+    "Solo pedagogía",
+    "Solo contenido"
+   ],
+   "a": 0,
+   "e": "Mishra y Koehler (2006)."
+  },
+  {
+   "q": "Cotič et al. recomiendan usar las herramientas digitales…",
+   "o": [
+    "Como complemento y no como sustituto de otros métodos",
+    "Como único método",
+    "Nunca",
+    "Solo en examen"
+   ],
+   "a": 0,
+   "e": "Citan a Hillmayr et al. y Viberg et al."
+  }
  ]
 }

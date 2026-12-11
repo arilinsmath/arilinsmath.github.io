@@ -113,62 +113,62 @@
   {
    "t": "Registro de representación semiótica",
    "d": "Sistema de signos (lengua natural, símbolos, gráficas, figuras) con reglas propias para representar objetos matemáticos (Duval).",
-   "u": "4.1"
+   "u": "4.3"
   },
   {
    "t": "Tratamiento",
    "d": "Transformación de una representación dentro del mismo registro.",
-   "u": "4.1"
+   "u": "4.3"
   },
   {
    "t": "Conversión",
    "d": "Transformación de una representación en otra de un registro distinto; es clave para la comprensión.",
-   "u": "4.1"
+   "u": "4.3"
   },
   {
    "t": "Visualización",
    "d": "Proceso y producto de crear, interpretar y usar imágenes y diagramas para pensar y comunicar matemáticas.",
-   "u": "4.3"
+   "u": "4.5"
   },
   {
    "t": "Imagen mental",
    "d": "Representación interna de un objeto o relación, sin soporte externo.",
-   "u": "4.3"
+   "u": "4.5"
   },
   {
    "t": "Inscripción",
    "d": "Representación externa (dibujo, gráfica, pantalla) usada para pensar o comunicar.",
-   "u": "4.3"
+   "u": "4.5"
   },
   {
    "t": "Imagen conceptual",
    "d": "Estructura cognitiva total asociada a un concepto: imágenes mentales, propiedades y procesos (Tall y Vinner).",
-   "u": "4.4"
+   "u": "4.2"
   },
   {
    "t": "Definición conceptual",
    "d": "Conjunto de palabras que el sujeto usa para especificar un concepto; puede diferir de la definición formal.",
-   "u": "4.4"
+   "u": "4.2"
   },
   {
    "t": "Obstáculo epistemológico",
    "d": "Conocimiento que fue útil en un contexto y se vuelve resistente al cambio; forma parte de la génesis del concepto (Bachelard, Brousseau).",
-   "u": "4.5"
+   "u": "4.8"
   },
   {
    "t": "Obstáculo didáctico",
    "d": "Obstáculo originado en las decisiones o en la forma de enseñar.",
-   "u": "4.5"
+   "u": "4.8"
   },
   {
    "t": "Error",
    "d": "Respuesta incorrecta que se analiza como síntoma de un conocimiento o de una concepción del estudiante.",
-   "u": "4.6"
+   "u": "4.9"
   },
   {
    "t": "Concepción errónea",
    "d": "Idea del estudiante que difiere del conocimiento aceptado y es coherente y estable en su razonamiento.",
-   "u": "4.6"
+   "u": "4.9"
   },
   {
    "t": "Situación adidáctica",
@@ -243,12 +243,12 @@
   {
    "t": "Signo",
    "d": "Algo que está en lugar de otra cosa para alguien; en matemáticas, símbolos, figuras y palabras que representan objetos.",
-   "u": "4.2"
+   "u": "4.4"
   },
   {
    "t": "Tríada de Peirce",
    "d": "Representamen (el signo), objeto e interpretante: el signo remite a un objeto mediante un interpretante.",
-   "u": "4.2"
+   "u": "4.4"
   },
   {
    "t": "Función semiótica",
@@ -303,12 +303,12 @@
   {
    "t": "Medios semióticos de objetivación",
    "d": "Gestos, palabras, símbolos y artefactos que los estudiantes usan en una actividad social para hacer evidente un objeto de conocimiento (Radford).",
-   "u": "4.2"
+   "u": "4.4"
   },
   {
    "t": "Ícono, índice y símbolo",
    "d": "Tipos de relación del signo con su objeto en Peirce: semejanza, conexión directa y convención.",
-   "u": "4.2"
+   "u": "4.4"
   },
   {
    "t": "Objetos primarios (EOS)",
@@ -328,7 +328,7 @@
   {
    "t": "Ver lo no visto (Arcavi)",
    "d": "Idea de que la visualización permite acceder a lo que no se ve: datos, relaciones y significados matemáticos.",
-   "u": "4.3"
+   "u": "4.5"
   },
   {
    "t": "Fenómeno didáctico",
@@ -464,6 +464,141 @@
    "t": "Aprendizaje expansivo",
    "d": "Proceso en que una comunidad reconoce las contradicciones de su actividad y la transforma.",
    "u": "3.8"
+  },
+  {
+   "t": "Abstracción reflexionante",
+   "d": "Mecanismo por el que el sujeto extrae propiedades de sus propias acciones y las reorganiza en un nivel superior (Piaget).",
+   "u": "4.1"
+  },
+  {
+   "t": "Reificación",
+   "d": "Salto de concebir una noción como proceso a concebirla como objeto (Sfard).",
+   "u": "4.1"
+  },
+  {
+   "t": "Procepto",
+   "d": "Símbolo que representa a la vez un proceso y el objeto que resulta de él (Gray y Tall).",
+   "u": "4.1"
+  },
+  {
+   "t": "Explicación, prueba y demostración",
+   "d": "Tres niveles de Balacheff: discurso que explica, explicación aceptada por una comunidad y prueba con reglas deductivas.",
+   "u": "4.6"
+  },
+  {
+   "t": "Modelo de Toulmin",
+   "d": "Estructura de un argumento: datos, conclusión, garantía, respaldo, calificador y refutación.",
+   "u": "4.6"
+  },
+  {
+   "t": "Problema y ejercicio",
+   "d": "Un problema no tiene procedimiento inmediato para quien lo enfrenta; lo que es problema para uno puede ser ejercicio para otro.",
+   "u": "4.7"
+  },
+  {
+   "t": "Heurística",
+   "d": "Estrategia general que ayuda a avanzar en un problema sin garantizar la solución.",
+   "u": "4.7"
+  },
+  {
+   "t": "Conocimientos previos",
+   "d": "Conceptos, procedimientos y experiencias que el estudiante tiene antes de un tema y sobre los que construye.",
+   "u": "4.10"
+  },
+  {
+   "t": "Concepción alternativa",
+   "d": "Idea previa que difiere de la aceptada en matemáticas pero tiene sentido y utilidad para quien la sostiene.",
+   "u": "4.10"
+  },
+  {
+   "t": "Conflicto cognitivo",
+   "d": "Contradicción percibida entre ideas o expectativas y un hecho, que lleva a cuestionar lo que se pensaba.",
+   "u": "4.11"
+  },
+  {
+   "t": "Equilibración",
+   "d": "Proceso por el que el sujeto reorganiza sus esquemas ante una perturbación: desequilibrio, acomodación y nuevo equilibrio.",
+   "u": "4.11"
+  },
+  {
+   "t": "Pensamiento matemático",
+   "d": "Formas de pensar, razonar y actuar propias de la actividad matemática.",
+   "u": "4.12"
+  },
+  {
+   "t": "Tres mundos de Tall",
+   "d": "Corporizado, simbólico y formal axiomático: tres mundos en que se desarrolla el pensamiento matemático.",
+   "u": "4.12"
+  },
+  {
+   "t": "Conocimiento matemático para la enseñanza (MKT)",
+   "d": "Conocimiento matemático que los docentes usan en su trabajo con estudiantes (Ball, Thames y Phelps).",
+   "u": "5.1"
+  },
+  {
+   "t": "Conocimiento especializado del contenido",
+   "d": "Conocimiento matemático propio del trabajo de enseñar, como analizar por qué funciona un método no estándar.",
+   "u": "5.1"
+  },
+  {
+   "t": "Conocimiento didáctico del contenido (PCK)",
+   "d": "Combinación de materia y pedagogía: representaciones, ejemplos y explicaciones útiles para un tema (Shulman).",
+   "u": "5.2"
+  },
+  {
+   "t": "Conocimiento curricular",
+   "d": "Conocimiento de programas, materiales y recursos disponibles para enseñar un tema.",
+   "u": "5.2"
+  },
+  {
+   "t": "MTSK",
+   "d": "Modelo del conocimiento especializado del profesor de matemáticas, con dominios MK y PCK y las creencias en el centro.",
+   "u": "5.3"
+  },
+  {
+   "t": "Demanda cognitiva",
+   "d": "Tipo y nivel de pensamiento que requiere una tarea; cuatro niveles según Stein et al.",
+   "u": "5.4"
+  },
+  {
+   "t": "Análisis a priori",
+   "d": "Anticipación de estrategias, conocimientos y dificultades antes de aplicar una tarea.",
+   "u": "5.4"
+  },
+  {
+   "t": "Normas sociomatemáticas",
+   "d": "Normas de la actividad matemática en el aula, como qué cuenta como una solución distinta o aceptable.",
+   "u": "5.5"
+  },
+  {
+   "t": "Andamiaje",
+   "d": "Apoyo que se retira gradualmente conforme el estudiante gana competencia.",
+   "u": "5.5"
+  },
+  {
+   "t": "Comognición",
+   "d": "Enfoque de Sfard: pensar es una forma de comunicar; aprender es participar en el discurso matemático.",
+   "u": "5.6"
+  },
+  {
+   "t": "Patrón IRE",
+   "d": "Secuencia de iniciación, respuesta y evaluación del docente.",
+   "u": "5.6"
+  },
+  {
+   "t": "Evaluación formativa",
+   "d": "La que se usa durante el proceso para ajustar la enseñanza.",
+   "u": "5.7"
+  },
+  {
+   "t": "Génesis instrumental",
+   "d": "Proceso por el que un artefacto se vuelve instrumento: instrumentalización e instrumentación.",
+   "u": "5.8"
+  },
+  {
+   "t": "TPACK",
+   "d": "Marco que integra conocimiento tecnológico, pedagógico y del contenido.",
+   "u": "5.8"
   }
  ],
  "edges": [
@@ -493,37 +628,37 @@
    "l": "El aprendizaje significativo es una versión constructivista centrada en los conocimientos previos"
   },
   {
-   "a": "4.1",
-   "b": "4.3",
+   "a": "4.3",
+   "b": "4.5",
    "l": "La visualización usa el registro figural y su coordinación con otros"
+  },
+  {
+   "a": "4.5",
+   "b": "4.2",
+   "l": "Las imágenes visuales forman parte de la imagen conceptual"
   },
   {
    "a": "4.3",
    "b": "4.4",
-   "l": "Las imágenes visuales forman parte de la imagen conceptual"
-  },
-  {
-   "a": "4.1",
-   "b": "4.2",
    "l": "Los registros de Duval son una mirada semiótica a las matemáticas"
   },
   {
-   "a": "4.5",
-   "b": "4.6",
+   "a": "4.8",
+   "b": "4.9",
    "l": "Muchos errores se explican por obstáculos y concepciones"
   },
   {
-   "a": "4.4",
-   "b": "4.6",
+   "a": "4.2",
+   "b": "4.9",
    "l": "La imagen conceptual explica varias concepciones erróneas"
   },
   {
    "a": "2.3",
-   "b": "4.5",
+   "b": "4.8",
    "l": "El estudio epistemológico revela obstáculos"
   },
   {
-   "a": "4.5",
+   "a": "4.8",
    "b": "3.1",
    "l": "Brousseau desarrolla los obstáculos y la teoría de situaciones"
   },
@@ -534,7 +669,7 @@
   },
   {
    "a": "3.2",
-   "b": "4.5",
+   "b": "4.8",
    "l": "Reglas del contrato pueden volverse obstáculos didácticos"
   },
   {
@@ -553,7 +688,7 @@
    "l": "El enfoque ontosemiótico toma elementos de la TAD (instituciones, prácticas)"
   },
   {
-   "a": "4.2",
+   "a": "4.4",
    "b": "3.6",
    "l": "El enfoque ontosemiótico integra una visión semiótica"
   },
@@ -563,7 +698,7 @@
    "l": "La transposición didáctica y el dME cuestionan cómo se enseña el saber"
   },
   {
-   "a": "4.1",
+   "a": "4.3",
    "b": "3.6",
    "l": "La función semiótica generaliza la idea de representación"
   },
@@ -573,8 +708,8 @@
    "l": "La TSD se apoya en el constructivismo"
   },
   {
-   "a": "4.3",
-   "b": "4.2",
+   "a": "4.5",
+   "b": "4.4",
    "l": "Las inscripciones son signos"
   },
   {
@@ -654,7 +789,7 @@
   },
   {
    "a": "3.4",
-   "b": "4.5",
+   "b": "4.8",
    "l": "Los teoremas en acto se comparan con los obstáculos"
   },
   {
@@ -666,6 +801,101 @@
    "a": "3.2",
    "b": "3.8",
    "l": "El contrato didáctico es una regla del sistema de actividad"
+  },
+  {
+   "a": "4.1",
+   "b": "4.2",
+   "l": "De cómo se forman los conceptos a la imagen que cada persona tiene de ellos"
+  },
+  {
+   "a": "4.5",
+   "b": "4.6",
+   "l": "De ver a justificar"
+  },
+  {
+   "a": "4.6",
+   "b": "4.7",
+   "l": "El razonamiento se pone en juego al resolver problemas"
+  },
+  {
+   "a": "4.9",
+   "b": "4.10",
+   "l": "Los errores muchas veces vienen de concepciones previas"
+  },
+  {
+   "a": "4.10",
+   "b": "4.11",
+   "l": "Las concepciones previas se ponen en conflicto"
+  },
+  {
+   "a": "4.11",
+   "b": "4.12",
+   "l": "Del conflicto al desarrollo del pensamiento matemático"
+  },
+  {
+   "a": "4.1",
+   "b": "2.7",
+   "l": "La abstracción reflexionante viene de la epistemología genética"
+  },
+  {
+   "a": "4.7",
+   "b": "2.2",
+   "l": "Las creencias sobre hacer matemáticas influyen al resolver problemas"
+  },
+  {
+   "a": "5.1",
+   "b": "5.2",
+   "l": "De la idea general al modelo de Shulman"
+  },
+  {
+   "a": "5.2",
+   "b": "5.3",
+   "l": "Del PCK al conocimiento especializado"
+  },
+  {
+   "a": "5.3",
+   "b": "5.4",
+   "l": "Del conocimiento del docente a las tareas que diseña"
+  },
+  {
+   "a": "5.4",
+   "b": "5.5",
+   "l": "De la tarea a cómo se vive en el aula"
+  },
+  {
+   "a": "5.5",
+   "b": "5.6",
+   "l": "De la interacción al discurso"
+  },
+  {
+   "a": "5.6",
+   "b": "5.7",
+   "l": "Del discurso a lo que se evalúa"
+  },
+  {
+   "a": "5.7",
+   "b": "5.8",
+   "l": "De la evaluación a las tecnologías"
+  },
+  {
+   "a": "5.2",
+   "b": "5.8",
+   "l": "El TPACK extiende el PCK"
+  },
+  {
+   "a": "4.6",
+   "b": "5.6",
+   "l": "La argumentación se vuelve parte del discurso del aula"
+  },
+  {
+   "a": "3.8",
+   "b": "5.8",
+   "l": "La génesis instrumental se apoya en la teoría de la actividad"
+  },
+  {
+   "a": "2.11",
+   "b": "5.7",
+   "l": "La evaluación comunica qué cuenta como saber"
   }
  ]
 }

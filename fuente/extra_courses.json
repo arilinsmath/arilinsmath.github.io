@@ -287,6 +287,14 @@
     "title": "Procesos cognitivos y aprendizaje matemático",
     "topics": [
      {
+      "title": "Formación de conceptos matemáticos",
+      "res": []
+     },
+     {
+      "title": "Imagen conceptual y definición conceptual (Tall y Vinner)",
+      "res": []
+     },
+     {
       "title": "Representaciones matemáticas y registros semióticos (Duval)",
       "res": []
      },
@@ -299,7 +307,11 @@
       "res": []
      },
      {
-      "title": "Imagen conceptual y definición conceptual (Tall y Vinner)",
+      "title": "Razonamiento y argumentación",
+      "res": []
+     },
+     {
+      "title": "Resolución de problemas",
       "res": []
      },
      {
@@ -308,6 +320,58 @@
      },
      {
       "title": "Errores y concepciones erróneas",
+      "res": []
+     },
+     {
+      "title": "Concepciones y conocimientos previos",
+      "res": []
+     },
+     {
+      "title": "Conflictos cognitivos y procesos de construcción del conocimiento",
+      "res": []
+     },
+     {
+      "title": "Desarrollo del pensamiento matemático",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "El conocimiento matemático en los procesos de enseñanza",
+    "topics": [
+     {
+      "title": "Conocimiento matemático para la enseñanza",
+      "res": []
+     },
+     {
+      "title": "Conocimiento del contenido y conocimiento didáctico del contenido",
+      "res": []
+     },
+     {
+      "title": "Conocimiento especializado del profesor de matemáticas (MTSK)",
+      "res": []
+     },
+     {
+      "title": "Diseño y análisis de tareas matemáticas",
+      "res": []
+     },
+     {
+      "title": "Interacciones en el aula",
+      "res": []
+     },
+     {
+      "title": "Discurso matemático y argumentación",
+      "res": []
+     },
+     {
+      "title": "Evaluación de los aprendizajes matemáticos",
+      "res": []
+     },
+     {
+      "title": "Uso de tecnologías en la enseñanza de las matemáticas",
       "res": []
      }
     ],

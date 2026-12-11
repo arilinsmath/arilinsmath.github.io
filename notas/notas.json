@@ -320,5 +320,103 @@
   "tema": "Teoría de la actividad",
   "video": 0,
   "slug": "teoria-actividad"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 4,
+  "tema": "Formación de conceptos matemáticos",
+  "video": 0,
+  "slug": "formacion-conceptos-matematicos"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 4,
+  "tema": "Razonamiento y argumentación",
+  "video": 0,
+  "slug": "razonamiento-argumentacion"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 4,
+  "tema": "Resolución de problemas",
+  "video": 0,
+  "slug": "resolucion-problemas"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 4,
+  "tema": "Concepciones y conocimientos previos",
+  "video": 0,
+  "slug": "concepciones-conocimientos-previos"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 4,
+  "tema": "Conflictos cognitivos y procesos de construcción del conocimiento",
+  "video": 0,
+  "slug": "conflictos-cognitivos"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 4,
+  "tema": "Desarrollo del pensamiento matemático",
+  "video": 0,
+  "slug": "desarrollo-pensamiento-matematico"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 5,
+  "tema": "Conocimiento matemático para la enseñanza",
+  "video": 0,
+  "slug": "conocimiento-matematico-ensenanza"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 5,
+  "tema": "Conocimiento del contenido y conocimiento didáctico del contenido",
+  "video": 0,
+  "slug": "conocimiento-contenido-pck"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 5,
+  "tema": "Conocimiento especializado del profesor de matemáticas (MTSK)",
+  "video": 0,
+  "slug": "mtsk"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 5,
+  "tema": "Diseño y análisis de tareas matemáticas",
+  "video": 0,
+  "slug": "diseno-analisis-tareas"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 5,
+  "tema": "Interacciones en el aula",
+  "video": 0,
+  "slug": "interacciones-aula"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 5,
+  "tema": "Discurso matemático y argumentación",
+  "video": 0,
+  "slug": "discurso-argumentacion"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 5,
+  "tema": "Evaluación de los aprendizajes matemáticos",
+  "video": 0,
+  "slug": "evaluacion-aprendizajes"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 5,
+  "tema": "Uso de tecnologías en la enseñanza de las matemáticas",
+  "video": 0,
+  "slug": "tecnologias-ensenanza"
  }
 ]
