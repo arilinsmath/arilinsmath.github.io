@@ -1378,5 +1378,97 @@
    "a": 1,
    "e": "Una teoría de la instrucción orienta la acción."
   }
+ ],
+ "Teoría de los campos conceptuales (Vergnaud)": [
+  {
+   "q": "¿Qué es un campo conceptual?",
+   "o": [
+    "Un conjunto de situaciones que requiere conceptos, procedimientos y representaciones conectados",
+    "Una lista de definiciones",
+    "Un tema de un libro",
+    "Un tipo de examen"
+   ],
+   "a": 0,
+   "e": "Los conceptos se estudian dentro del campo al que pertenecen."
+  },
+  {
+   "q": "En la terna C = (S, I, R), ¿qué es S?",
+   "o": [
+    "Las situaciones que dan sentido al concepto",
+    "Los símbolos",
+    "Las soluciones",
+    "Las suposiciones"
+   ],
+   "a": 0,
+   "e": "I son los invariantes operatorios y R las representaciones."
+  },
+  {
+   "q": "¿Qué es un teorema en acto?",
+   "o": [
+    "Un teorema demostrado en clase",
+    "Una proposición que la persona considera verdadera sin formularla y que guía su acción",
+    "Un error de cálculo",
+    "Un axioma"
+   ],
+   "a": 1,
+   "e": "Por ejemplo, «multiplicar siempre agranda»."
+  },
+  {
+   "q": "Los problemas aditivos de composición, transformación y comparación…",
+   "o": [
+    "Se resuelven con el mismo esquema",
+    "Tienen dificultades distintas aunque todos se resuelvan con suma o resta",
+    "No existen",
+    "Son de multiplicación"
+   ],
+   "a": 1,
+   "e": "Vergnaud los clasifica por su estructura."
+  }
+ ],
+ "Teoría de la actividad": [
+  {
+   "q": "Para Leontiev, la actividad está orientada por…",
+   "o": [
+    "Un motivo ligado a un objeto",
+    "Una calificación",
+    "Un horario",
+    "Una regla de la escuela"
+   ],
+   "a": 0,
+   "e": "El motivo responde a una necesidad."
+  },
+  {
+   "q": "¿Cuál NO es un elemento del sistema de actividad de Engeström?",
+   "o": [
+    "Sujeto",
+    "Reglas",
+    "Comunidad",
+    "Cociente"
+   ],
+   "a": 3,
+   "e": "Incluye también objeto, instrumentos y división del trabajo."
+  },
+  {
+   "q": "Las contradicciones en un sistema de actividad…",
+   "o": [
+    "Impiden cualquier cambio",
+    "Son la fuerza que impulsa su transformación",
+    "Son errores de los estudiantes",
+    "No importan"
+   ],
+   "a": 1,
+   "e": "Son la base del aprendizaje expansivo."
+  },
+  {
+   "q": "Cambiar de calculadora a software, según el ejemplo, cambia sobre todo…",
+   "o": [
+    "Las operaciones",
+    "El motivo",
+    "El sujeto",
+    "La comunidad entera"
+   ],
+   "a": 0,
+   "e": "Las operaciones dependen de las condiciones e instrumentos disponibles."
+  }
  ]
 }

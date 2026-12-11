@@ -38,37 +38,37 @@
   {
    "t": "Socioepistemología",
    "d": "Teoría que estudia la construcción social del conocimiento matemático y su difusión institucional.",
-   "u": "3.6"
+   "u": "3.7"
   },
   {
    "t": "Práctica social",
    "d": "En la socioepistemología, aquello que lleva a un individuo o grupo a hacer lo que hace; norma y orienta sus prácticas.",
-   "u": "3.6"
+   "u": "3.7"
   },
   {
    "t": "Descentración del objeto",
    "d": "Desplazamiento del foco del objeto matemático hacia las prácticas que le dan vida.",
-   "u": "3.6"
+   "u": "3.7"
   },
   {
    "t": "Discurso matemático escolar (dME)",
    "d": "Sistema de razón que norma las prácticas y representaciones sobre las matemáticas escolares; tiende a presentarlas como acabadas.",
-   "u": "3.6"
+   "u": "3.7"
   },
   {
    "t": "Racionalidad contextualizada",
    "d": "Principio según el cual la racionalidad con la que se actúa depende del contexto sociocultural.",
-   "u": "3.6"
+   "u": "3.7"
   },
   {
    "t": "Relativismo epistemológico",
    "d": "Principio según el cual la validez del saber es relativa al individuo y al grupo; se reconocen saberes populares, técnicos y cultos.",
-   "u": "3.6"
+   "u": "3.7"
   },
   {
    "t": "Resignificación progresiva",
    "d": "Proceso por el cual un significado se pone en uso en situaciones nuevas y se enriquece.",
-   "u": "3.6"
+   "u": "3.7"
   },
   {
    "t": "Condicionamiento operante",
@@ -213,22 +213,22 @@
   {
    "t": "Matematización horizontal",
    "d": "Paso del mundo de la vida al mundo de los símbolos: describir un problema contextual en términos matemáticos.",
-   "u": "3.4"
+   "u": "3.5"
   },
   {
    "t": "Matematización vertical",
    "d": "Trabajo dentro del mundo de los símbolos: relacionar, generalizar, probar y formalizar.",
-   "u": "3.4"
+   "u": "3.5"
   },
   {
    "t": "Reinvención guiada",
    "d": "Principio de la EMR: ofrecer a los estudiantes una oportunidad guiada de reinventar ideas matemáticas.",
-   "u": "3.4"
+   "u": "3.5"
   },
   {
    "t": "Modelo emergente",
    "d": "Modelo que pasa de ser «modelo de» una situación concreta a ser «modelo para» razonar en situaciones nuevas.",
-   "u": "3.4"
+   "u": "3.5"
   },
   {
    "t": "Contrato didáctico",
@@ -253,37 +253,37 @@
   {
    "t": "Función semiótica",
    "d": "Correspondencia entre una expresión y un contenido que establece un sujeto o una institución (Godino).",
-   "u": "3.5"
+   "u": "3.6"
   },
   {
    "t": "Configuración ontosemiótica",
    "d": "Red de objetos primarios (situaciones, lenguaje, conceptos, propiedades, procedimientos, argumentos) que interviene en una práctica matemática.",
-   "u": "3.5"
+   "u": "3.6"
   },
   {
    "t": "Idoneidad didáctica",
    "d": "Grado en que un proceso de estudio reúne criterios de adecuación en varias facetas (epistémica, cognitiva, interaccional, mediacional, afectiva, ecológica).",
-   "u": "3.5"
+   "u": "3.6"
   },
   {
    "t": "Matemática escolar",
    "d": "La matemática que se enseña y aprende en la escuela; es producto de la transposición didáctica y puede rediseñarse con fines de aprendizaje.",
-   "u": "3.6"
+   "u": "3.7"
   },
   {
    "t": "Exclusión (dME)",
    "d": "En la socioepistemología, tener acceso sin ser considerado, es decir, ser invisible; la produce el discurso matemático escolar.",
-   "u": "3.6"
+   "u": "3.7"
   },
   {
    "t": "Historizar y dialectizar",
    "d": "Dos tareas del método socioepistemológico: estudiar los contextos en que se constituyó un saber y explorar otras formas de acercarse a su construcción.",
-   "u": "3.6"
+   "u": "3.7"
   },
   {
    "t": "Principio normativo de la práctica social",
    "d": "Las prácticas sociales son la base y la orientación de la construcción social del conocimiento.",
-   "u": "3.6"
+   "u": "3.7"
   },
   {
    "t": "Cláusula del contrato",
@@ -298,7 +298,7 @@
   {
    "t": "Fenomenología didáctica",
    "d": "Análisis de los fenómenos que dan origen a un concepto, para elegir puntos de partida de su reinvención en la enseñanza.",
-   "u": "3.4"
+   "u": "3.5"
   },
   {
    "t": "Medios semióticos de objetivación",
@@ -313,17 +313,17 @@
   {
    "t": "Objetos primarios (EOS)",
    "d": "Lenguaje, situaciones-problema, conceptos, propiedades, procedimientos y argumentos que intervienen en una práctica matemática.",
-   "u": "3.5"
+   "u": "3.6"
   },
   {
    "t": "Conflicto semiótico",
    "d": "Discrepancia entre las funciones semióticas de un estudiante y las de la institución.",
-   "u": "3.5"
+   "u": "3.6"
   },
   {
    "t": "Significado institucional y personal",
    "d": "Sistema de prácticas en que interviene un objeto, compartido por una institución o propio de un sujeto.",
-   "u": "3.5"
+   "u": "3.6"
   },
   {
    "t": "Ver lo no visto (Arcavi)",
@@ -439,6 +439,31 @@
    "t": "Coherencia epistemológica",
    "d": "Correspondencia entre actividades, validación y evaluación de una propuesta y la concepción de matemáticas y aprendizaje que sostiene.",
    "u": "2.11"
+  },
+  {
+   "t": "Campo conceptual",
+   "d": "Conjunto de situaciones cuyo dominio requiere conceptos, procedimientos y representaciones en estrecha conexión (Vergnaud).",
+   "u": "3.4"
+  },
+  {
+   "t": "Esquema",
+   "d": "Organización invariante de la conducta para una clase de situaciones dada.",
+   "u": "3.4"
+  },
+  {
+   "t": "Teorema en acto",
+   "d": "Proposición que la persona considera verdadera sin formularla y que guía su acción; es un invariante operatorio.",
+   "u": "3.4"
+  },
+  {
+   "t": "Sistema de actividad",
+   "d": "Unidad de análisis de Engeström: sujeto, objeto, instrumentos, reglas, comunidad y división del trabajo.",
+   "u": "3.8"
+  },
+  {
+   "t": "Aprendizaje expansivo",
+   "d": "Proceso en que una comunidad reconoce las contradicciones de su actividad y la transforma.",
+   "u": "3.8"
   }
  ],
  "edges": [
@@ -449,7 +474,7 @@
   },
   {
    "a": "2.7",
-   "b": "3.6",
+   "b": "3.7",
    "l": "De la construcción individual a la construcción social del conocimiento"
   },
   {
@@ -514,32 +539,32 @@
   },
   {
    "a": "3.1",
-   "b": "3.4",
+   "b": "3.5",
    "l": "Situación adidáctica y reinvención guiada: aprendizaje por actividad del estudiante"
   },
   {
    "a": "3.3",
-   "b": "3.6",
+   "b": "3.7",
    "l": "Ambas atienden al papel de las instituciones y la sociedad en el saber"
   },
   {
    "a": "3.3",
-   "b": "3.5",
+   "b": "3.6",
    "l": "El enfoque ontosemiótico toma elementos de la TAD (instituciones, prácticas)"
   },
   {
    "a": "4.2",
-   "b": "3.5",
+   "b": "3.6",
    "l": "El enfoque ontosemiótico integra una visión semiótica"
   },
   {
-   "a": "3.6",
+   "a": "3.7",
    "b": "3.3",
    "l": "La transposición didáctica y el dME cuestionan cómo se enseña el saber"
   },
   {
    "a": "4.1",
-   "b": "3.5",
+   "b": "3.6",
    "l": "La función semiótica generaliza la idea de representación"
   },
   {
@@ -621,6 +646,26 @@
    "a": "2.2",
    "b": "2.11",
    "l": "Las concepciones del docente orientan la enseñanza"
+  },
+  {
+   "a": "3.3",
+   "b": "3.4",
+   "l": "De la mirada institucional a los esquemas del sujeto"
+  },
+  {
+   "a": "3.4",
+   "b": "4.5",
+   "l": "Los teoremas en acto se comparan con los obstáculos"
+  },
+  {
+   "a": "2.9",
+   "b": "3.8",
+   "l": "La teoría de la actividad parte de la psicología histórico-cultural de Vygotsky"
+  },
+  {
+   "a": "3.2",
+   "b": "3.8",
+   "l": "El contrato didáctico es una regla del sistema de actividad"
   }
  ]
 }

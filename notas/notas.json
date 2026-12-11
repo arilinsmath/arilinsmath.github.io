@@ -306,5 +306,19 @@
   "tema": "Relación entre epistemología, enseñanza y aprendizaje",
   "video": 0,
   "slug": "epistemologia-ensenanza-aprendizaje"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 3,
+  "tema": "Teoría de los campos conceptuales (Vergnaud)",
+  "video": 0,
+  "slug": "campos-conceptuales-vergnaud"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 3,
+  "tema": "Teoría de la actividad",
+  "video": 0,
+  "slug": "teoria-actividad"
  }
 ]
