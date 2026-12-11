@@ -104,6 +104,14 @@ section.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom
 .c-tool .ico{background:#ebe8f3;color:#4b4470}
 .c-edu .ico{background:#d8f1f8;color:#0e86a5}
 .course.hidden{display:none}
+.edusec{margin-top:46px;padding:26px 26px 30px;border-radius:22px;background:#eef9fc;border:1px solid #bfe3ee;border-left:6px solid #0e86a5}
+.edusec .eyebrow{color:#0e86a5}
+.edusec .sub{margin-top:6px}
+.edusec>p{max-width:62ch;color:var(--muted);margin:0 0 20px}
+.edusec .course{border-color:#bfe3ee}
+.edusec .course:hover{border-color:#0e86a5}
+.c-edu .tag{color:#0e86a5}
+.c-edu .go{color:#0e86a5}
 .course.soon{background:transparent;border-style:dashed;box-shadow:none}
 .course.soon:hover{transform:none;border-color:var(--line)}
 .pill{position:absolute;top:18px;right:18px;font-size:.7rem;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--goldsoft);color:var(--gold)}
@@ -689,10 +697,16 @@ body{position:relative;z-index:0}
       <button data-f="alg">Álgebra</button>
       <button data-f="geo">Geometría y topología</button>
       <button data-f="tool">Herramientas</button>
-      <button data-f="edu">Matemática educativa</button>
     </div>
 
     <div class="grid js-grid" id="courseGrid"></div>
+
+    <div class="edusec reveal" id="matematica-educativa">
+      <div class="eyebrow">Matemática educativa</div>
+      <h3 class="sub">Cursos de matemática educativa</h3>
+      <p>Estos cursos no son de matemáticas, sino sobre cómo se enseñan, se aprenden y se investigan. Reúnen notas, lecturas, juegos y cuestionarios para quienes enseñan o estudian la disciplina.</p>
+      <div class="grid" id="eduGrid"></div>
+    </div>
 
     <h3 class="sub reveal">Otros materiales</h3>
     <div class="extra reveal">
@@ -1262,10 +1276,16 @@ body{position:relative;z-index:0}
       <button data-f="alg">Algebra</button>
       <button data-f="geo">Geometry and topology</button>
       <button data-f="tool">Tools</button>
-      <button data-f="edu">Mathematics education</button>
     </div>
 
     <div class="grid js-grid" id="courseGrid-en"></div>
+
+    <div class="edusec reveal" id="matematica-educativa-en">
+      <div class="eyebrow">Mathematics education</div>
+      <h3 class="sub">Mathematics education courses</h3>
+      <p>These courses are not about mathematics itself but about how it is taught, learned and researched. They bring together notes, readings, games and quizzes for those who teach or study the discipline.</p>
+      <div class="grid" id="eduGrid-en"></div>
+    </div>
 
     <h3 class="sub reveal">Other materials</h3>
     <div class="extra reveal">
@@ -1675,11 +1695,14 @@ function stats(c){const s={u:c.units.length,t:0,v:0,n:0,q:0};c.units.forEach(u=>
 function plural(n,a,b){return n+' '+(n===1?a:b)}
 function renderGrid(){
 const grid=$id('courseGrid');if(!grid)return;
-grid.innerHTML=COURSES.map(c=>{const s=stats(c);return `<a class="course ${AREA[c.area]}" data-c="${c.area}" href="#curso-${c.id}">
+const eduG=$id('eduGrid');
+const card=c=>{const s=stats(c);return `<a class="course ${AREA[c.area]}" data-c="${c.area}" href="#curso-${c.id}">
   <div class="ico">${esc(c.ico)}</div><div class="tag">${esc(F(c,'tag'))}</div><h3>${esc(F(c,'title'))}</h3>
   <p>${esc(F(c,'level'))}</p>
   <div class="stats"><span>${plural(s.u,tr('unidad','unit'),tr('unidades','units'))}</span><span>${plural(s.t,tr('tema','topic'),tr('temas','topics'))}</span>${s.v?`<span>▶ ${s.v} videos</span>`:''}${s.n?`<span>📄 ${s.n} ${tr('notas','notes')}</span>`:''}</div>
-  <span class="go">${tr('Ver el curso →','See the course →')}</span></a>`}).join('')+SOON().map(c=>`<div class="course soon ${AREA[c.area]}" data-c="${c.area}"><span class="pill ${c.area==='geo'?'t':''}">${tr('En preparación','In preparation')}</span><div class="ico">${c.ico}</div><div class="tag">${c.tag}</div><h3>${c.title}</h3><p>${c.txt}</p></div>`).join('');
+  <span class="go">${tr('Ver el curso →','See the course →')}</span></a>`};
+grid.innerHTML=COURSES.filter(c=>c.area!=='edu').map(card).join('')+SOON().map(c=>`<div class="course soon ${AREA[c.area]}" data-c="${c.area}"><span class="pill ${c.area==='geo'?'t':''}">${tr('En preparación','In preparation')}</span><div class="ico">${c.ico}</div><div class="tag">${c.tag}</div><h3>${c.title}</h3><p>${c.txt}</p></div>`).join('');
+if(eduG)eduG.innerHTML=COURSES.filter(c=>c.area==='edu').map(card).join('');
 const M=grid.closest('main');const on=M.querySelector('.filters button.on');if(on&&on.dataset.f!=='all')on.click();
 }
 document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
