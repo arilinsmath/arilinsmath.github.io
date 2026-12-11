@@ -280,6 +280,9 @@ body.rv-lock{overflow:hidden}
 .gm-msg{font-size:.85rem;color:var(--gold)}
 @media(max-width:640px){.cw-cl{grid-template-columns:1fr}}
 
+.cf-cv{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:400}
+.cf-msg{position:fixed;left:50%;top:22%;transform:translateX(-50%);z-index:401;background:var(--gold);color:#fff;font:700 1.4rem var(--sans);padding:14px 28px;border-radius:999px;box-shadow:0 10px 40px #0004;animation:cfp .5s ease-out}
+@keyframes cfp{from{transform:translateX(-50%) scale(.6);opacity:0}to{transform:translateX(-50%) scale(1);opacity:1}}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;padding:6px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;margin-bottom:18px}
 .tabs a{flex:1 1 auto;text-align:center;padding:9px 14px;border-radius:11px;text-decoration:none;font-size:.9rem;font-weight:500;color:var(--muted);white-space:nowrap}
 .tabs a:hover{color:var(--ink)}
@@ -1756,6 +1759,18 @@ document.addEventListener('click',e=>{
   e.preventDefault();rvOpen(a)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')rvClose()});
 window.addEventListener('DOMContentLoaded',rvMarkSeen);
+
+/* ===== Festejo: confeti y serpentinas ===== */
+function celebrate(){
+  const msg=document.createElement('div');msg.className='cf-msg';msg.textContent=tr('¡Lo lograste! 🎉','You did it! 🎉');msg.setAttribute('role','status');document.body.appendChild(msg);setTimeout(()=>msg.remove(),3200);
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const cv=document.createElement('canvas');cv.className='cf-cv';cv.width=innerWidth;cv.height=innerHeight;document.body.appendChild(cv);const x=cv.getContext('2d');
+  const col=['#d3217c','#ff4fa3','#ffc83d','#2bb3a3','#6c5ce7','#ff8a3d','#4aa8ff'];const P=[];
+  for(let i=0;i<170;i++){const ser=i%4===0,fromL=i%2;P.push({x:fromL?0:cv.width,y:cv.height*.75,vx:(fromL?1:-1)*(3+Math.random()*9),vy:-(8+Math.random()*13),g:.28,w:ser?4:6+Math.random()*6,h:ser?16+Math.random()*18:4+Math.random()*5,r:Math.random()*6.28,vr:(Math.random()-.5)*.3,c:col[i%col.length],s:ser,ph:Math.random()*6.28})}
+  let f=0;(function tick(){f++;x.clearRect(0,0,cv.width,cv.height);
+    P.forEach(p=>{p.vy+=p.g;p.vx*=.992;p.x+=p.vx+(p.s?Math.sin(f*.12+p.ph)*1.4:0);p.y+=p.vy;p.r+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.globalAlpha=Math.max(0,Math.min(1,(cv.height+40-p.y)/200));
+      if(p.s){x.beginPath();x.moveTo(0,0);x.quadraticCurveTo(p.w*3,p.h/2,0,p.h);x.lineWidth=p.w;x.strokeStyle=p.c;x.stroke()}else x.fillRect(-p.w/2,-p.h/2,p.w,p.h);x.restore()});
+    if(f<260)requestAnimationFrame(tick);else cv.remove()})()}
 /* ===== Juegos: sopa de letras y crucigrama ===== */
 const GMS=[];
 function gmHTML(t){if(!t.gm)return '';const i=GMS.push(t.gm)-1,g=t.gm,cw=g.cw,ws=g.ws;
@@ -1783,14 +1798,14 @@ document.addEventListener('click',e=>{
     const path=[];for(let k=0;k<L;k++)path.push([r0+dr*k,c0+dc*k]);const str=path.map(p=>g.g[p[0]][p[1]]).join('');
     const w=g.w.find(x=>x===str||x===[...str].reverse().join(''));
     if(w){path.forEach(p=>sec.querySelector(`.ws-c[data-r="${p[0]}"][data-c="${p[1]}"]`).classList.add('found'));const li=sec.querySelector(`.ws-q li[data-w="${w}"]`);li.classList.add('done');li.querySelector('b').textContent=w;
-      const n=sec.querySelectorAll('.ws-q li.done').length;sec.querySelector('.gm-cnt').textContent=n+' / '+g.w.length+(n===g.w.length?' 🎉':'')}
+      const n=sec.querySelectorAll('.ws-q li.done').length;sec.querySelector('.gm-cnt').textContent=n+' / '+g.w.length+(n===g.w.length?' 🎉':'');if(n===g.w.length&&!sec._cel){sec._cel=1;celebrate()}}
     return}
-  const sh=e.target.closest('.ws-show');if(sh){const sec=sh.closest('.gm'),g=GMS[+sec.dataset.g].ws;g.w.forEach((w,k)=>{const [r,c,dr,dc]=g.p[k];for(let i=0;i<w.length;i++)sec.querySelector(`.ws-c[data-r="${r+dr*i}"][data-c="${c+dc*i}"]`).classList.add('found');const li=sec.querySelector(`.ws-q li[data-w="${w}"]`);li.classList.add('done');li.querySelector('b').textContent=w});sec.querySelector('.gm-cnt').textContent=g.w.length+' / '+g.w.length;return}
+  const sh=e.target.closest('.ws-show');if(sh){const sec=sh.closest('.gm');sec._cel=1,g=GMS[+sec.dataset.g].ws;g.w.forEach((w,k)=>{const [r,c,dr,dc]=g.p[k];for(let i=0;i<w.length;i++)sec.querySelector(`.ws-c[data-r="${r+dr*i}"][data-c="${c+dc*i}"]`).classList.add('found');const li=sec.querySelector(`.ws-q li[data-w="${w}"]`);li.classList.add('done');li.querySelector('b').textContent=w});sec.querySelector('.gm-cnt').textContent=g.w.length+' / '+g.w.length;return}
   const ck=e.target.closest('.cw-chk,.cw-show,.cw-clr');if(ck){const sec=ck.closest('.gm'),ins=[...sec.querySelectorAll('.cw-c input')];let ok=0,bad=0,vac=0;
     ins.forEach(i=>{const c=i.parentElement;c.classList.remove('ok','bad');
-      if(ck.classList.contains('cw-show')){i.value=i.dataset.a}else if(ck.classList.contains('cw-clr')){i.value=''}
+      if(ck.classList.contains('cw-show')){i.value=i.dataset.a;sec._shown=1}else if(ck.classList.contains('cw-clr')){i.value='';sec._shown=0}
       else{const v=i.value.toUpperCase();if(!v)vac++;else if(v===i.dataset.a){ok++;c.classList.add('ok')}else{bad++;c.classList.add('bad')}}});
-    const m=sec.querySelector('.gm-msg');if(ck.classList.contains('cw-chk'))m.textContent=!bad&&!vac?tr('¡Completo y correcto! 🎉','Complete and correct! 🎉'):`${ok} ${tr('correctas','correct')} · ${bad} ${tr('incorrectas','wrong')} · ${vac} ${tr('vacías','empty')}`;else m.textContent='';return}
+    const m=sec.querySelector('.gm-msg');if(ck.classList.contains('cw-chk')){if(!bad&&!vac&&!sec._shown)celebrate();m.textContent=!bad&&!vac?tr('¡Completo y correcto! 🎉','Complete and correct! 🎉'):`${ok} ${tr('correctas','correct')} · ${bad} ${tr('incorrectas','wrong')} · ${vac} ${tr('vacías','empty')}`}else m.textContent='';return}
 });
 document.addEventListener('input',e=>{const i=e.target.closest('.cw-c input');if(!i)return;i.value=i.value.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase().replace(/[^A-Z]/g,'').slice(0,1);i.parentElement.classList.remove('ok','bad');
   if(i.value){const g=i.closest('.cw-g'),r=+i.dataset.r,c=+i.dataset.c;const nx=g.querySelector(`input[data-r="${r}"][data-c="${c+1}"]`)||g.querySelector(`input[data-r="${r+1}"][data-c="${c}"]`);if(nx)nx.focus()}});
