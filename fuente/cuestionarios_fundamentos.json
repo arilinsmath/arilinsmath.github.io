@@ -780,5 +780,327 @@
    "a": 2,
    "e": "Las facetas son epistémica, cognitiva, interaccional, mediacional, afectiva y ecológica."
   }
+ ],
+ "¿Qué es la matemática educativa?": [
+  {
+   "q": "¿Qué estudia la matemática educativa según Cantoral y Farfán?",
+   "o": [
+    "Un tipo especial de matemáticas",
+    "Los fenómenos didácticos ligados al saber matemático",
+    "Solo los métodos de enseñanza",
+    "La historia de las matemáticas"
+   ],
+   "a": 1,
+   "e": "Es una disciplina sobre fenómenos didácticos, no un tipo de matemática."
+  },
+  {
+   "q": "¿Qué es un fenómeno didáctico?",
+   "o": [
+    "Un error de cálculo aislado",
+    "Un hecho que ocurre en torno al saber matemático cuando se enseña o se aprende",
+    "Una reforma del currículo",
+    "Un software educativo"
+   ],
+   "a": 1,
+   "e": "Son hechos que se repiten y se pueden estudiar sistemáticamente."
+  },
+  {
+   "q": "¿Quién se preguntó en 1978 si la educación matemática es una ciencia?",
+   "o": [
+    "Piaget",
+    "Brousseau",
+    "Freudenthal",
+    "Vergnaud"
+   ],
+   "a": 2,
+   "e": "Freudenthal publicó Weeding and Sowing en 1978."
+  },
+  {
+   "q": "¿Por qué el nombre «matemática educativa» puede confundir?",
+   "o": [
+    "Porque es muy antiguo",
+    "Porque suena a un tipo especial de matemática",
+    "Porque no existe en español",
+    "Porque solo se usa en Francia"
+   ],
+   "a": 1,
+   "e": "Se ocupa de la matemática escolar y de su enseñanza y aprendizaje, no de crear matemática nueva."
+  }
+ ],
+ "Matemática, educación matemática, didáctica de las matemáticas y pedagogía": [
+  {
+   "q": "¿Qué estudia la pedagogía?",
+   "o": [
+    "Un saber matemático concreto",
+    "La educación en general",
+    "Solo la didáctica francesa",
+    "La demostración de teoremas"
+   ],
+   "a": 1,
+   "e": "La pedagogía reflexiona sobre la educación sin referirse a un saber particular."
+  },
+  {
+   "q": "¿En qué tradición surgió la «didactique des mathématiques»?",
+   "o": [
+    "Francesa",
+    "Estadounidense",
+    "Brasileña",
+    "Japonesa"
+   ],
+   "a": 0,
+   "e": "Se formó en torno a Brousseau y Vergnaud."
+  },
+  {
+   "q": "«Educación matemática» (mathematics education) designa…",
+   "o": [
+    "Solo la investigación",
+    "Solo el aula",
+    "Tanto la práctica como la investigación",
+    "Solo el currículo"
+   ],
+   "a": 2,
+   "e": "Es un término amplio; conviene precisar a cuál sentido se refiere un texto."
+  },
+  {
+   "q": "¿Cuál de estas preguntas es típicamente matemática y no didáctica?",
+   "o": [
+    "¿Por qué se aprende así este concepto?",
+    "¿Es verdadero este enunciado y cómo se demuestra?",
+    "¿Qué situación da sentido al saber?",
+    "¿Cómo se organiza el contrato en clase?"
+   ],
+   "a": 1,
+   "e": "La matemática produce y demuestra saber; la didáctica estudia su enseñanza y aprendizaje."
+  }
+ ],
+ "Objeto de estudio de la matemática educativa": [
+  {
+   "q": "¿Cuáles son los tres elementos del sistema didáctico?",
+   "o": [
+    "Estudiante, docente y saber",
+    "Escuela, familia y gobierno",
+    "Currículo, examen y libro",
+    "Docente, director y estudiante"
+   ],
+   "a": 0,
+   "e": "Según Chevallard (1985), el saber es un vértice más del sistema."
+  },
+  {
+   "q": "El objeto de estudio de la matemática educativa son…",
+   "o": [
+    "Las matemáticas por sí mismas",
+    "Los fenómenos didácticos y sus condiciones",
+    "Solo el aprendizaje en general",
+    "Las recomendaciones de enseñanza"
+   ],
+   "a": 1,
+   "e": "Las matemáticas son un insumo del sistema, no el objeto."
+  },
+  {
+   "q": "¿Cuál NO es una de las condiciones que se analizan?",
+   "o": [
+    "Epistemológicas",
+    "Cognitivas",
+    "Meteorológicas",
+    "Socioculturales"
+   ],
+   "a": 2,
+   "e": "Las condiciones son epistemológicas, cognitivas, didácticas y socioculturales."
+  },
+  {
+   "q": "Si cambia el saber (de fracciones a límites), el sistema didáctico…",
+   "o": [
+    "No cambia",
+    "Cambia aunque el grupo y el docente sean los mismos",
+    "Desaparece",
+    "Solo cambia el docente"
+   ],
+   "a": 1,
+   "e": "El saber forma parte del sistema."
+  }
+ ],
+ "Origen y desarrollo histórico de la disciplina": [
+  {
+   "q": "¿En qué año se fundó la comisión que sería el ICMI?",
+   "o": [
+    "1908",
+    "1952",
+    "1969",
+    "1976"
+   ],
+   "a": 0,
+   "e": "Se fundó en 1908 en el Congreso de Roma, con Felix Klein como primer presidente."
+  },
+  {
+   "q": "¿Quién fundó Educational Studies in Mathematics en 1968?",
+   "o": [
+    "Hans Freudenthal",
+    "Guy Brousseau",
+    "Jean Piaget",
+    "Efraim Fischbein"
+   ],
+   "a": 0,
+   "e": "Freudenthal la fundó para publicar investigación didáctica."
+  },
+  {
+   "q": "¿Dónde y cuándo nació el grupo PME?",
+   "o": [
+    "Lyon, 1969",
+    "Karlsruhe, 1976",
+    "México, 1975",
+    "Roma, 1908"
+   ],
+   "a": 1,
+   "e": "Nació durante el ICME-3, impulsado por Fischbein."
+  },
+  {
+   "q": "¿Qué reforma de los años sesenta se centró en la teoría de conjuntos?",
+   "o": [
+    "La matemática moderna",
+    "La didáctica realista",
+    "La etnomatemática",
+    "La socioepistemología"
+   ],
+   "a": 0,
+   "e": "Su fracaso llevó a investigar cómo se enseña y se aprende."
+  }
+ ],
+ "Un campo interdisciplinario": [
+  {
+   "q": "¿Qué es un campo interdisciplinario?",
+   "o": [
+    "El que se reduce a una sola disciplina",
+    "El que integra conceptos y métodos de varias disciplinas sin reducirse a ninguna",
+    "El que no tiene objeto de estudio",
+    "El que no usa teoría"
+   ],
+   "a": 1,
+   "e": "Integra, pero conserva su propio objeto de estudio."
+  },
+  {
+   "q": "¿Qué aporta la semiótica a la matemática educativa?",
+   "o": [
+    "El papel de los signos y del lenguaje en el significado",
+    "Criterios de evaluación",
+    "Modelos económicos",
+    "Técnicas de cálculo"
+   ],
+   "a": 0,
+   "e": "Por ejemplo, los registros de representación semiótica."
+  },
+  {
+   "q": "¿De dónde viene la especificidad de la matemática educativa?",
+   "o": [
+    "De sus métodos propios",
+    "De su objeto de estudio",
+    "De su antigüedad",
+    "De su idioma"
+   ],
+   "a": 1,
+   "e": "Los métodos se toman de otras áreas; el objeto es lo propio."
+  },
+  {
+   "q": "Un riesgo del enfoque interdisciplinario es…",
+   "o": [
+    "Tener demasiadas respuestas",
+    "Acumular teorías sin coherencia",
+    "Usar la historia",
+    "Citar autores"
+   ],
+   "a": 1,
+   "e": "Por eso hay que saber con qué marco teórico se trabaja."
+  }
+ ],
+ "Investigación, enseñanza y aprendizaje de las matemáticas": [
+  {
+   "q": "La investigación en matemática educativa es…",
+   "o": [
+    "Anecdótica",
+    "Sistemática, explícita en sus supuestos y pública",
+    "Privada",
+    "Solo práctica"
+   ],
+   "a": 1,
+   "e": "Estos tres rasgos la distinguen de la simple experiencia."
+  },
+  {
+   "q": "¿Cuál es el primer paso del ciclo aula–investigación?",
+   "o": [
+    "Publicar resultados",
+    "Aparece en el aula un fenómeno que se repite",
+    "Elegir una revista",
+    "Escribir el informe"
+   ],
+   "a": 1,
+   "e": "La investigación nace de preguntas del aula."
+  },
+  {
+   "q": "¿Por qué la investigación no se «aplica» mecánicamente?",
+   "o": [
+    "Porque el aula es un sistema complejo y cambia de grupo a grupo",
+    "Porque está mal hecha",
+    "Porque no existe",
+    "Porque los docentes no leen"
+   ],
+   "a": 0,
+   "e": "Los resultados se adaptan, no se trasladan sin cambios."
+  },
+  {
+   "q": "Enseñar y aprender…",
+   "o": [
+    "Son lo mismo",
+    "Enseñar garantiza aprender",
+    "No siempre coinciden, y esa distancia origina fenómenos didácticos",
+    "Nunca se relacionan"
+   ],
+   "a": 2,
+   "e": "La matemática educativa estudia ambos y su relación."
+  }
+ ],
+ "Comunidades académicas, revistas y asociaciones de investigación": [
+  {
+   "q": "¿Cada cuánto se celebra el ICME?",
+   "o": [
+    "Cada año",
+    "Cada cuatro años",
+    "Cada diez años",
+    "Una sola vez"
+   ],
+   "a": 1,
+   "e": "El primero fue en Lyon, en 1969."
+  },
+  {
+   "q": "¿Qué es una comunidad académica?",
+   "o": [
+    "Un grupo con objeto, problemas y normas compartidas para validar resultados",
+    "Una escuela",
+    "Un partido",
+    "Una revista"
+   ],
+   "a": 0,
+   "e": "Lo que cuenta como evidencia lo define la comunidad."
+  },
+  {
+   "q": "¿Qué revista pertenece al NCTM?",
+   "o": [
+    "Educational Studies in Mathematics",
+    "Journal for Research in Mathematics Education",
+    "Relime",
+    "Recherches en Didactique des Mathématiques"
+   ],
+   "a": 1,
+   "e": "JRME nació en 1970."
+  },
+  {
+   "q": "¿Qué revista latinoamericana publica el Clame?",
+   "o": [
+    "Relime",
+    "ZDM",
+    "JRME",
+    "ESM"
+   ],
+   "a": 0,
+   "e": "La Revista Latinoamericana de Investigación en Matemática Educativa."
+  }
  ]
 }

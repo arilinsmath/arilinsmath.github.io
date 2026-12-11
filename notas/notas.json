@@ -222,5 +222,47 @@
   "tema": "¿Qué es la matemática educativa?",
   "video": 0,
   "slug": "que-es-matematica-educativa"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 1,
+  "tema": "Matemática, educación matemática, didáctica de las matemáticas y pedagogía",
+  "video": 0,
+  "slug": "diferencias-disciplinas"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 1,
+  "tema": "Objeto de estudio de la matemática educativa",
+  "video": 0,
+  "slug": "objeto-estudio"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 1,
+  "tema": "Origen y desarrollo histórico de la disciplina",
+  "video": 0,
+  "slug": "origen-desarrollo-historico"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 1,
+  "tema": "Un campo interdisciplinario",
+  "video": 0,
+  "slug": "campo-interdisciplinario"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 1,
+  "tema": "Investigación, enseñanza y aprendizaje de las matemáticas",
+  "video": 0,
+  "slug": "investigacion-ensenanza-aprendizaje"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 1,
+  "tema": "Comunidades académicas, revistas y asociaciones de investigación",
+  "video": 0,
+  "slug": "comunidades-revistas-asociaciones"
  }
 ]

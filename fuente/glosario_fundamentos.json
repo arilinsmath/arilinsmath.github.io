@@ -329,118 +329,188 @@
    "t": "Ver lo no visto (Arcavi)",
    "d": "Idea de que la visualización permite acceder a lo que no se ve: datos, relaciones y significados matemáticos.",
    "u": "4.3"
+  },
+  {
+   "t": "Fenómeno didáctico",
+   "d": "Hecho que se repite en torno al saber matemático cuando se enseña o se aprende.",
+   "u": "1.1"
+  },
+  {
+   "t": "Didáctica de las matemáticas",
+   "d": "Campo de tradición francesa que estudia las condiciones en que el saber matemático se enseña y se aprende, con el saber como centro.",
+   "u": "1.2"
+  },
+  {
+   "t": "Educación matemática",
+   "d": "Término amplio que abarca la práctica de enseñar y aprender matemáticas y la investigación sobre ella.",
+   "u": "1.2"
+  },
+  {
+   "t": "Pedagogía",
+   "d": "Reflexión sobre la educación en general, sin referirse a un saber en particular.",
+   "u": "1.2"
+  },
+  {
+   "t": "Sistema didáctico",
+   "d": "Conjunto formado por estudiantes, docente y un saber en el marco de una institución (Chevallard).",
+   "u": "1.3"
+  },
+  {
+   "t": "Campo interdisciplinario",
+   "d": "Campo que integra conceptos y métodos de varias disciplinas sin reducirse a ninguna.",
+   "u": "1.5"
+  },
+  {
+   "t": "Campo de práctica y de investigación",
+   "d": "Dos caras de la matemática educativa: las aulas y la formación docente, y el estudio sistemático de lo que ahí ocurre.",
+   "u": "1.6"
+  },
+  {
+   "t": "Comunidad académica",
+   "d": "Grupo con objeto de estudio, problemas y normas compartidas para discutir y validar resultados.",
+   "u": "1.7"
   }
  ],
  "edges": [
   {
-   "a": "1.1",
-   "b": "1.2",
+   "a": "2.1",
+   "b": "2.2",
    "l": "De la epistemología general a la que explica cómo el sujeto construye conocimiento"
   },
   {
-   "a": "1.2",
-   "b": "1.3",
+   "a": "2.2",
+   "b": "3.6",
    "l": "De la construcción individual a la construcción social del conocimiento"
   },
   {
-   "a": "1.2",
-   "b": "2.2",
+   "a": "2.2",
+   "b": "2.4",
    "l": "Piaget es una base del constructivismo"
   },
   {
-   "a": "2.1",
-   "b": "2.2",
+   "a": "2.3",
+   "b": "2.4",
    "l": "El constructivismo surge como alternativa al conductismo"
   },
   {
-   "a": "2.2",
-   "b": "2.3",
+   "a": "2.4",
+   "b": "2.5",
    "l": "El aprendizaje significativo es una versión constructivista centrada en los conocimientos previos"
+  },
+  {
+   "a": "4.1",
+   "b": "4.3",
+   "l": "La visualización usa el registro figural y su coordinación con otros"
+  },
+  {
+   "a": "4.3",
+   "b": "4.4",
+   "l": "Las imágenes visuales forman parte de la imagen conceptual"
+  },
+  {
+   "a": "4.1",
+   "b": "4.2",
+   "l": "Los registros de Duval son una mirada semiótica a las matemáticas"
+  },
+  {
+   "a": "4.5",
+   "b": "4.6",
+   "l": "Muchos errores se explican por obstáculos y concepciones"
+  },
+  {
+   "a": "4.4",
+   "b": "4.6",
+   "l": "La imagen conceptual explica varias concepciones erróneas"
+  },
+  {
+   "a": "2.1",
+   "b": "4.5",
+   "l": "El estudio epistemológico revela obstáculos"
+  },
+  {
+   "a": "4.5",
+   "b": "3.1",
+   "l": "Brousseau desarrolla los obstáculos y la teoría de situaciones"
   },
   {
    "a": "3.1",
    "b": "3.2",
-   "l": "La visualización usa el registro figural y su coordinación con otros"
-  },
-  {
-   "a": "3.2",
-   "b": "3.3",
-   "l": "Las imágenes visuales forman parte de la imagen conceptual"
-  },
-  {
-   "a": "3.1",
-   "b": "5.5",
-   "l": "Los registros de Duval son una mirada semiótica a las matemáticas"
-  },
-  {
-   "a": "4.1",
-   "b": "4.2",
-   "l": "Muchos errores se explican por obstáculos y concepciones"
-  },
-  {
-   "a": "3.3",
-   "b": "4.2",
-   "l": "La imagen conceptual explica varias concepciones erróneas"
-  },
-  {
-   "a": "1.1",
-   "b": "4.1",
-   "l": "El estudio epistemológico revela obstáculos"
-  },
-  {
-   "a": "4.1",
-   "b": "5.1",
-   "l": "Brousseau desarrolla los obstáculos y la teoría de situaciones"
-  },
-  {
-   "a": "5.1",
-   "b": "5.4",
    "l": "El contrato didáctico es una noción central de la teoría de situaciones"
   },
   {
-   "a": "5.4",
-   "b": "4.1",
+   "a": "3.2",
+   "b": "4.5",
    "l": "Reglas del contrato pueden volverse obstáculos didácticos"
   },
   {
-   "a": "5.1",
-   "b": "5.3",
+   "a": "3.1",
+   "b": "3.4",
    "l": "Situación adidáctica y reinvención guiada: aprendizaje por actividad del estudiante"
   },
   {
-   "a": "5.2",
-   "b": "1.3",
+   "a": "3.3",
+   "b": "3.6",
    "l": "Ambas atienden al papel de las instituciones y la sociedad en el saber"
   },
   {
-   "a": "5.2",
-   "b": "5.6",
+   "a": "3.3",
+   "b": "3.5",
    "l": "El enfoque ontosemiótico toma elementos de la TAD (instituciones, prácticas)"
   },
   {
-   "a": "5.5",
-   "b": "5.6",
+   "a": "4.2",
+   "b": "3.5",
    "l": "El enfoque ontosemiótico integra una visión semiótica"
   },
   {
-   "a": "1.3",
-   "b": "5.2",
+   "a": "3.6",
+   "b": "3.3",
    "l": "La transposición didáctica y el dME cuestionan cómo se enseña el saber"
   },
   {
-   "a": "3.1",
-   "b": "5.6",
+   "a": "4.1",
+   "b": "3.5",
    "l": "La función semiótica generaliza la idea de representación"
   },
   {
-   "a": "2.2",
-   "b": "5.1",
+   "a": "2.4",
+   "b": "3.1",
    "l": "La TSD se apoya en el constructivismo"
   },
   {
-   "a": "3.2",
-   "b": "5.5",
+   "a": "4.3",
+   "b": "4.2",
    "l": "Las inscripciones son signos"
+  },
+  {
+   "a": "1.1",
+   "b": "1.2",
+   "l": "De definir la disciplina a distinguirla de otras"
+  },
+  {
+   "a": "1.2",
+   "b": "1.3",
+   "l": "De los nombres a lo que se estudia"
+  },
+  {
+   "a": "1.3",
+   "b": "1.4",
+   "l": "Del objeto de estudio a su historia"
+  },
+  {
+   "a": "1.4",
+   "b": "1.5",
+   "l": "De la historia a las disciplinas que la nutren"
+  },
+  {
+   "a": "1.5",
+   "b": "1.6",
+   "l": "De las disciplinas a la relación con el aula"
+  },
+  {
+   "a": "1.6",
+   "b": "1.7",
+   "l": "De la investigación a sus comunidades"
   }
  ]
 }

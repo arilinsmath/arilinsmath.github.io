@@ -4,4 +4,6 @@ G2={}
 from juegos2_a import A
 from juegos2_b import B
 from juegos2_c import C
+from juegos2_d import D
 G2.update(A);G2.update(B);G2.update(C)
+G2['tfme']=dict(G2.get('tfme',{}),**D['tfme'])
