@@ -3,332 +3,332 @@
   {
    "t": "Epistemología",
    "d": "Estudio de la naturaleza, el origen y la validez del conocimiento.",
-   "u": "1.1"
+   "u": "2.1"
   },
   {
    "t": "Matemática educativa",
    "d": "Disciplina que estudia los fenómenos didácticos ligados al saber matemático.",
-   "u": "1.1"
+   "u": "2.1"
   },
   {
    "t": "Esquema (Piaget)",
    "d": "Estructura organizada de acciones o ideas que el sujeto aplica a situaciones nuevas.",
-   "u": "1.2"
+   "u": "2.2"
   },
   {
    "t": "Asimilación",
    "d": "Incorporación de una experiencia nueva a los esquemas que ya se tienen.",
-   "u": "1.2"
+   "u": "2.2"
   },
   {
    "t": "Acomodación",
    "d": "Modificación de los esquemas cuando no bastan para dar cuenta de una experiencia nueva.",
-   "u": "1.2"
+   "u": "2.2"
   },
   {
    "t": "Equilibración",
    "d": "Proceso que busca restablecer el equilibrio entre asimilación y acomodación y da lugar al avance del conocimiento.",
-   "u": "1.2"
+   "u": "2.2"
   },
   {
    "t": "Abstracción reflexiva",
    "d": "Proceso por el cual el sujeto extrae y reorganiza propiedades de sus propias acciones sobre los objetos.",
-   "u": "1.2"
+   "u": "2.2"
   },
   {
    "t": "Socioepistemología",
    "d": "Teoría que estudia la construcción social del conocimiento matemático y su difusión institucional.",
-   "u": "1.3"
+   "u": "3.6"
   },
   {
    "t": "Práctica social",
    "d": "En la socioepistemología, aquello que lleva a un individuo o grupo a hacer lo que hace; norma y orienta sus prácticas.",
-   "u": "1.3"
+   "u": "3.6"
   },
   {
    "t": "Descentración del objeto",
    "d": "Desplazamiento del foco del objeto matemático hacia las prácticas que le dan vida.",
-   "u": "1.3"
+   "u": "3.6"
   },
   {
    "t": "Discurso matemático escolar (dME)",
    "d": "Sistema de razón que norma las prácticas y representaciones sobre las matemáticas escolares; tiende a presentarlas como acabadas.",
-   "u": "1.3"
+   "u": "3.6"
   },
   {
    "t": "Racionalidad contextualizada",
    "d": "Principio según el cual la racionalidad con la que se actúa depende del contexto sociocultural.",
-   "u": "1.3"
+   "u": "3.6"
   },
   {
    "t": "Relativismo epistemológico",
    "d": "Principio según el cual la validez del saber es relativa al individuo y al grupo; se reconocen saberes populares, técnicos y cultos.",
-   "u": "1.3"
+   "u": "3.6"
   },
   {
    "t": "Resignificación progresiva",
    "d": "Proceso por el cual un significado se pone en uso en situaciones nuevas y se enriquece.",
-   "u": "1.3"
+   "u": "3.6"
   },
   {
    "t": "Condicionamiento operante",
    "d": "Aprendizaje en que una conducta se fortalece o se debilita según sus consecuencias (Skinner).",
-   "u": "2.1"
+   "u": "2.3"
   },
   {
    "t": "Refuerzo",
    "d": "Consecuencia que aumenta la probabilidad de que una conducta se repita.",
-   "u": "2.1"
+   "u": "2.3"
   },
   {
    "t": "Ley del efecto",
    "d": "Principio de Thorndike: las conductas seguidas de resultados satisfactorios tienden a repetirse.",
-   "u": "2.1"
+   "u": "2.3"
   },
   {
    "t": "Constructivismo",
    "d": "Enfoque según el cual el aprendiz construye activamente su conocimiento a partir de lo que ya sabe y de la interacción.",
-   "u": "2.2"
+   "u": "2.4"
   },
   {
    "t": "Zona de desarrollo próximo",
    "d": "Distancia entre lo que alguien hace solo y lo que logra con ayuda de otro más experto (Vygotsky).",
-   "u": "2.2"
+   "u": "2.4"
   },
   {
    "t": "Andamiaje",
    "d": "Ayuda ajustada y temporal que se retira conforme el estudiante gana autonomía.",
-   "u": "2.2"
+   "u": "2.4"
   },
   {
    "t": "Aprendizaje significativo",
    "d": "Aprendizaje en que el contenido nuevo se relaciona de manera sustantiva con lo que el estudiante ya sabe (Ausubel).",
-   "u": "2.3"
+   "u": "2.5"
   },
   {
    "t": "Organizador previo",
    "d": "Material introductorio, más general que el contenido, que sirve de puente con los conocimientos previos.",
-   "u": "2.3"
+   "u": "2.5"
   },
   {
    "t": "Registro de representación semiótica",
    "d": "Sistema de signos (lengua natural, símbolos, gráficas, figuras) con reglas propias para representar objetos matemáticos (Duval).",
-   "u": "3.1"
+   "u": "4.1"
   },
   {
    "t": "Tratamiento",
    "d": "Transformación de una representación dentro del mismo registro.",
-   "u": "3.1"
+   "u": "4.1"
   },
   {
    "t": "Conversión",
    "d": "Transformación de una representación en otra de un registro distinto; es clave para la comprensión.",
-   "u": "3.1"
+   "u": "4.1"
   },
   {
    "t": "Visualización",
    "d": "Proceso y producto de crear, interpretar y usar imágenes y diagramas para pensar y comunicar matemáticas.",
-   "u": "3.2"
+   "u": "4.3"
   },
   {
    "t": "Imagen mental",
    "d": "Representación interna de un objeto o relación, sin soporte externo.",
-   "u": "3.2"
+   "u": "4.3"
   },
   {
    "t": "Inscripción",
    "d": "Representación externa (dibujo, gráfica, pantalla) usada para pensar o comunicar.",
-   "u": "3.2"
+   "u": "4.3"
   },
   {
    "t": "Imagen conceptual",
    "d": "Estructura cognitiva total asociada a un concepto: imágenes mentales, propiedades y procesos (Tall y Vinner).",
-   "u": "3.3"
+   "u": "4.4"
   },
   {
    "t": "Definición conceptual",
    "d": "Conjunto de palabras que el sujeto usa para especificar un concepto; puede diferir de la definición formal.",
-   "u": "3.3"
+   "u": "4.4"
   },
   {
    "t": "Obstáculo epistemológico",
    "d": "Conocimiento que fue útil en un contexto y se vuelve resistente al cambio; forma parte de la génesis del concepto (Bachelard, Brousseau).",
-   "u": "4.1"
+   "u": "4.5"
   },
   {
    "t": "Obstáculo didáctico",
    "d": "Obstáculo originado en las decisiones o en la forma de enseñar.",
-   "u": "4.1"
+   "u": "4.5"
   },
   {
    "t": "Error",
    "d": "Respuesta incorrecta que se analiza como síntoma de un conocimiento o de una concepción del estudiante.",
-   "u": "4.2"
+   "u": "4.6"
   },
   {
    "t": "Concepción errónea",
    "d": "Idea del estudiante que difiere del conocimiento aceptado y es coherente y estable en su razonamiento.",
-   "u": "4.2"
+   "u": "4.6"
   },
   {
    "t": "Situación adidáctica",
    "d": "Momento de una situación en que el estudiante produce conocimiento de forma autónoma, sin indicaciones del docente.",
-   "u": "5.1"
+   "u": "3.1"
   },
   {
    "t": "Medio (milieu)",
    "d": "Sistema antagonista con el que interactúa el estudiante y que le «responde» al actuar.",
-   "u": "5.1"
+   "u": "3.1"
   },
   {
    "t": "Devolución",
    "d": "Acto por el cual el docente hace que el estudiante acepte el problema como propio.",
-   "u": "5.1"
+   "u": "3.1"
   },
   {
    "t": "Institucionalización",
    "d": "Momento en que el docente convierte lo producido en situación en saber reconocido, lo nombra y lo vincula con el saber de la disciplina.",
-   "u": "5.1"
+   "u": "3.1"
   },
   {
    "t": "Variable didáctica",
    "d": "Elemento de la situación que el docente puede cambiar para provocar estrategias distintas.",
-   "u": "5.1"
+   "u": "3.1"
   },
   {
    "t": "Transposición didáctica",
    "d": "Transformaciones que sufre un saber del saber sabio al saber a enseñar y al saber enseñado (Chevallard).",
-   "u": "5.2"
+   "u": "3.3"
   },
   {
    "t": "Praxeología",
    "d": "Modelo de la actividad humana con tipo de tareas, técnica, tecnología y teoría.",
-   "u": "5.2"
+   "u": "3.3"
   },
   {
    "t": "Relación institucional",
    "d": "Relación que una institución mantiene con un objeto de saber; aprender es acercar la relación personal a ella.",
-   "u": "5.2"
+   "u": "3.3"
   },
   {
    "t": "Matematización horizontal",
    "d": "Paso del mundo de la vida al mundo de los símbolos: describir un problema contextual en términos matemáticos.",
-   "u": "5.3"
+   "u": "3.4"
   },
   {
    "t": "Matematización vertical",
    "d": "Trabajo dentro del mundo de los símbolos: relacionar, generalizar, probar y formalizar.",
-   "u": "5.3"
+   "u": "3.4"
   },
   {
    "t": "Reinvención guiada",
    "d": "Principio de la EMR: ofrecer a los estudiantes una oportunidad guiada de reinventar ideas matemáticas.",
-   "u": "5.3"
+   "u": "3.4"
   },
   {
    "t": "Modelo emergente",
    "d": "Modelo que pasa de ser «modelo de» una situación concreta a ser «modelo para» razonar en situaciones nuevas.",
-   "u": "5.3"
+   "u": "3.4"
   },
   {
    "t": "Contrato didáctico",
    "d": "Conjunto de expectativas, en su mayoría implícitas, entre docente y estudiantes respecto al saber en juego.",
-   "u": "5.4"
+   "u": "3.2"
   },
   {
    "t": "Efecto Topaze",
    "d": "Deslizamiento en que el docente da pistas cada vez más grandes hasta que la respuesta se obtiene sin que el estudiante construya el conocimiento.",
-   "u": "5.4"
+   "u": "3.2"
   },
   {
    "t": "Signo",
    "d": "Algo que está en lugar de otra cosa para alguien; en matemáticas, símbolos, figuras y palabras que representan objetos.",
-   "u": "5.5"
+   "u": "4.2"
   },
   {
    "t": "Tríada de Peirce",
    "d": "Representamen (el signo), objeto e interpretante: el signo remite a un objeto mediante un interpretante.",
-   "u": "5.5"
+   "u": "4.2"
   },
   {
    "t": "Función semiótica",
    "d": "Correspondencia entre una expresión y un contenido que establece un sujeto o una institución (Godino).",
-   "u": "5.6"
+   "u": "3.5"
   },
   {
    "t": "Configuración ontosemiótica",
    "d": "Red de objetos primarios (situaciones, lenguaje, conceptos, propiedades, procedimientos, argumentos) que interviene en una práctica matemática.",
-   "u": "5.6"
+   "u": "3.5"
   },
   {
    "t": "Idoneidad didáctica",
    "d": "Grado en que un proceso de estudio reúne criterios de adecuación en varias facetas (epistémica, cognitiva, interaccional, mediacional, afectiva, ecológica).",
-   "u": "5.6"
+   "u": "3.5"
   },
   {
    "t": "Matemática escolar",
    "d": "La matemática que se enseña y aprende en la escuela; es producto de la transposición didáctica y puede rediseñarse con fines de aprendizaje.",
-   "u": "1.3"
+   "u": "3.6"
   },
   {
    "t": "Exclusión (dME)",
    "d": "En la socioepistemología, tener acceso sin ser considerado, es decir, ser invisible; la produce el discurso matemático escolar.",
-   "u": "1.3"
+   "u": "3.6"
   },
   {
    "t": "Historizar y dialectizar",
    "d": "Dos tareas del método socioepistemológico: estudiar los contextos en que se constituyó un saber y explorar otras formas de acercarse a su construcción.",
-   "u": "1.3"
+   "u": "3.6"
   },
   {
    "t": "Principio normativo de la práctica social",
    "d": "Las prácticas sociales son la base y la orientación de la construcción social del conocimiento.",
-   "u": "1.3"
+   "u": "3.6"
   },
   {
    "t": "Cláusula del contrato",
    "d": "Regla particular del contrato didáctico, inferida de las conductas esperadas en la clase y raramente explícita.",
-   "u": "5.4"
+   "u": "3.2"
   },
   {
    "t": "Efecto Jourdain",
    "d": "El docente toma una respuesta trivial como manifestación de un conocimiento matemático sofisticado.",
-   "u": "5.4"
+   "u": "3.2"
   },
   {
    "t": "Fenomenología didáctica",
    "d": "Análisis de los fenómenos que dan origen a un concepto, para elegir puntos de partida de su reinvención en la enseñanza.",
-   "u": "5.3"
+   "u": "3.4"
   },
   {
    "t": "Medios semióticos de objetivación",
    "d": "Gestos, palabras, símbolos y artefactos que los estudiantes usan en una actividad social para hacer evidente un objeto de conocimiento (Radford).",
-   "u": "5.5"
+   "u": "4.2"
   },
   {
    "t": "Ícono, índice y símbolo",
    "d": "Tipos de relación del signo con su objeto en Peirce: semejanza, conexión directa y convención.",
-   "u": "5.5"
+   "u": "4.2"
   },
   {
    "t": "Objetos primarios (EOS)",
    "d": "Lenguaje, situaciones-problema, conceptos, propiedades, procedimientos y argumentos que intervienen en una práctica matemática.",
-   "u": "5.6"
+   "u": "3.5"
   },
   {
    "t": "Conflicto semiótico",
    "d": "Discrepancia entre las funciones semióticas de un estudiante y las de la institución.",
-   "u": "5.6"
+   "u": "3.5"
   },
   {
    "t": "Significado institucional y personal",
    "d": "Sistema de prácticas en que interviene un objeto, compartido por una institución o propio de un sujeto.",
-   "u": "5.6"
+   "u": "3.5"
   },
   {
    "t": "Ver lo no visto (Arcavi)",
    "d": "Idea de que la visualización permite acceder a lo que no se ve: datos, relaciones y significados matemáticos.",
-   "u": "3.2"
+   "u": "4.3"
   }
  ],
  "edges": [

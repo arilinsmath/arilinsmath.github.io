@@ -156,7 +156,43 @@
   "credits": [],
   "units": [
    {
-    "title": "Fundamentos epistemológicos",
+    "title": "La matemática educativa como disciplina científica",
+    "topics": [
+     {
+      "title": "¿Qué es la matemática educativa?",
+      "res": []
+     },
+     {
+      "title": "Matemática, educación matemática, didáctica de las matemáticas y pedagogía",
+      "res": []
+     },
+     {
+      "title": "Objeto de estudio de la matemática educativa",
+      "res": []
+     },
+     {
+      "title": "Origen y desarrollo histórico de la disciplina",
+      "res": []
+     },
+     {
+      "title": "Un campo interdisciplinario",
+      "res": []
+     },
+     {
+      "title": "Investigación, enseñanza y aprendizaje de las matemáticas",
+      "res": []
+     },
+     {
+      "title": "Comunidades académicas, revistas y asociaciones de investigación",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Fundamentos epistemológicos y filosóficos",
     "topics": [
      {
       "title": "Epistemología y matemática educativa",
@@ -166,18 +202,6 @@
       "title": "Epistemología genética (Piaget)",
       "res": []
      },
-     {
-      "title": "Socioepistemología",
-      "res": []
-     }
-    ],
-    "material": [],
-    "activities": [],
-    "notes": []
-   },
-   {
-    "title": "Teorías del aprendizaje",
-    "topics": [
      {
       "title": "Conductismo",
       "res": []
@@ -196,46 +220,14 @@
     "notes": []
    },
    {
-    "title": "Representación y visualización",
-    "topics": [
-     {
-      "title": "Representaciones matemáticas y registros semióticos (Duval)",
-      "res": []
-     },
-     {
-      "title": "Visualización",
-      "res": []
-     },
-     {
-      "title": "Imagen conceptual y definición conceptual (Tall y Vinner)",
-      "res": []
-     }
-    ],
-    "material": [],
-    "activities": [],
-    "notes": []
-   },
-   {
-    "title": "Dificultades en el aprendizaje",
-    "topics": [
-     {
-      "title": "Obstáculos epistemológicos y didácticos (Bachelard, Brousseau)",
-      "res": []
-     },
-     {
-      "title": "Errores y concepciones erróneas",
-      "res": []
-     }
-    ],
-    "material": [],
-    "activities": [],
-    "notes": []
-   },
-   {
-    "title": "Enfoques didácticos",
+    "title": "Principales teorías de la matemática educativa",
     "topics": [
      {
       "title": "Teoría de situaciones didácticas",
+      "res": []
+     },
+     {
+      "title": "Contrato didáctico",
       "res": []
      },
      {
@@ -247,7 +239,23 @@
       "res": []
      },
      {
-      "title": "Contrato didáctico",
+      "title": "Enfoque ontosemiótico",
+      "res": []
+     },
+     {
+      "title": "Socioepistemología",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Procesos cognitivos y aprendizaje matemático",
+    "topics": [
+     {
+      "title": "Representaciones matemáticas y registros semióticos (Duval)",
       "res": []
      },
      {
@@ -255,7 +263,19 @@
       "res": []
      },
      {
-      "title": "Enfoque ontosemiótico",
+      "title": "Visualización",
+      "res": []
+     },
+     {
+      "title": "Imagen conceptual y definición conceptual (Tall y Vinner)",
+      "res": []
+     },
+     {
+      "title": "Obstáculos epistemológicos y didácticos (Bachelard, Brousseau)",
+      "res": []
+     },
+     {
+      "title": "Errores y concepciones erróneas",
       "res": []
      }
     ],

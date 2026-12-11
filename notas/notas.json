@@ -99,14 +99,14 @@
  },
  {
   "curso": "fundamentos-matematica-educativa",
-  "unidad": 1,
+  "unidad": 2,
   "tema": "Epistemología y matemática educativa",
   "video": 0,
   "slug": "epistemologia-matematica-educativa"
  },
  {
   "curso": "fundamentos-matematica-educativa",
-  "unidad": 1,
+  "unidad": 2,
   "tema": "Epistemología genética (Piaget)",
   "video": 0,
   "slug": "epistemologia-genetica-piaget"
@@ -134,21 +134,21 @@
  },
  {
   "curso": "fundamentos-matematica-educativa",
-  "unidad": 3,
+  "unidad": 4,
   "tema": "Representaciones matemáticas y registros semióticos (Duval)",
   "video": 0,
   "slug": "representaciones-registros-duval"
  },
  {
   "curso": "fundamentos-matematica-educativa",
-  "unidad": 3,
+  "unidad": 4,
   "tema": "Visualización",
   "video": 0,
   "slug": "visualizacion"
  },
  {
   "curso": "fundamentos-matematica-educativa",
-  "unidad": 3,
+  "unidad": 4,
   "tema": "Imagen conceptual y definición conceptual (Tall y Vinner)",
   "video": 0,
   "slug": "imagen-conceptual"
@@ -169,49 +169,49 @@
  },
  {
   "curso": "fundamentos-matematica-educativa",
-  "unidad": 5,
+  "unidad": 3,
   "tema": "Teoría de situaciones didácticas",
   "video": 0,
   "slug": "teoria-situaciones-didacticas"
  },
  {
   "curso": "fundamentos-matematica-educativa",
-  "unidad": 5,
+  "unidad": 3,
   "tema": "Teoría antropológica de lo didáctico",
   "video": 0,
   "slug": "teoria-antropologica-didactico"
  },
  {
   "curso": "fundamentos-matematica-educativa",
-  "unidad": 5,
+  "unidad": 3,
   "tema": "Educación matemática realista",
   "video": 0,
   "slug": "educacion-matematica-realista"
  },
  {
   "curso": "fundamentos-matematica-educativa",
-  "unidad": 1,
+  "unidad": 3,
   "tema": "Socioepistemología",
   "video": 0,
   "slug": "socioepistemologia"
  },
  {
   "curso": "fundamentos-matematica-educativa",
-  "unidad": 5,
+  "unidad": 3,
   "tema": "Contrato didáctico",
   "video": 0,
   "slug": "contrato-didactico"
  },
  {
   "curso": "fundamentos-matematica-educativa",
-  "unidad": 5,
+  "unidad": 4,
   "tema": "Semiótica en la educación matemática",
   "video": 0,
   "slug": "semiotica-educacion-matematica"
  },
  {
   "curso": "fundamentos-matematica-educativa",
-  "unidad": 5,
+  "unidad": 3,
   "tema": "Enfoque ontosemiótico",
   "video": 0,
   "slug": "enfoque-ontosemiotico"
