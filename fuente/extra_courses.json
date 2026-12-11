@@ -378,6 +378,98 @@
     "material": [],
     "activities": [],
     "notes": []
+   },
+   {
+    "title": "Metodología de investigación en matemática educativa",
+    "topics": [
+     {
+      "title": "¿Qué significa investigar en matemática educativa?",
+      "res": []
+     },
+     {
+      "title": "Problemas y preguntas de investigación",
+      "res": []
+     },
+     {
+      "title": "Relación entre problema, marco teórico y metodología",
+      "res": []
+     },
+     {
+      "title": "Enfoques cualitativos, cuantitativos y mixtos",
+      "res": []
+     },
+     {
+      "title": "Estudios de caso",
+      "res": []
+     },
+     {
+      "title": "Experimentación y diseños didácticos",
+      "res": []
+     },
+     {
+      "title": "Entrevistas, cuestionarios y observación",
+      "res": []
+     },
+     {
+      "title": "Análisis de producciones matemáticas de estudiantes",
+      "res": []
+     },
+     {
+      "title": "Análisis de libros de texto y documentos curriculares",
+      "res": []
+     },
+     {
+      "title": "Validez, confiabilidad y rigor en la investigación",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Tendencias y perspectivas contemporáneas",
+    "topics": [
+     {
+      "title": "Educación matemática crítica",
+      "res": []
+     },
+     {
+      "title": "Perspectivas socioculturales",
+      "res": []
+     },
+     {
+      "title": "Educación matemática inclusiva",
+      "res": []
+     },
+     {
+      "title": "Género y matemáticas",
+      "res": []
+     },
+     {
+      "title": "Etnomatemática",
+      "res": []
+     },
+     {
+      "title": "Educación matemática y justicia social",
+      "res": []
+     },
+     {
+      "title": "Divulgación y comunicación pública de las matemáticas",
+      "res": []
+     },
+     {
+      "title": "Educación matemática en entornos digitales",
+      "res": []
+     },
+     {
+      "title": "Inteligencia artificial y aprendizaje de las matemáticas",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
    }
   ]
  }

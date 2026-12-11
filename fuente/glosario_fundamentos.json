@@ -599,6 +599,226 @@
    "t": "TPACK",
    "d": "Marco que integra conocimiento tecnológico, pedagógico y del contenido.",
    "u": "5.8"
+  },
+  {
+   "t": "Investigación en matemática educativa",
+   "d": "Actividad sistemática y pública que produce afirmaciones sobre enseñanza y aprendizaje apoyadas en evidencia y marco explícito.",
+   "u": "6.1"
+  },
+  {
+   "t": "Problema de investigación",
+   "d": "Situación insuficientemente comprendida, delimitada y relevante para el campo.",
+   "u": "6.2"
+  },
+  {
+   "t": "Pregunta de investigación",
+   "d": "Formulación interrogativa, acotada y respondible con evidencia, que orienta datos y análisis.",
+   "u": "6.2"
+  },
+  {
+   "t": "Hipótesis",
+   "d": "Afirmación tentativa sobre una relación o diferencia, propia de estudios cuantitativos.",
+   "u": "6.2"
+  },
+  {
+   "t": "Marco teórico",
+   "d": "Constructos y supuestos de una o varias teorías con que se formula el problema y se interpretan los datos.",
+   "u": "6.3"
+  },
+  {
+   "t": "Metodología",
+   "d": "Decisiones razonadas sobre participantes, instrumentos, procedimientos y análisis.",
+   "u": "6.3"
+  },
+  {
+   "t": "Coherencia metodológica",
+   "d": "Correspondencia entre pregunta, marco, instrumentos y análisis.",
+   "u": "6.3"
+  },
+  {
+   "t": "Enfoque cuantitativo",
+   "d": "Datos numéricos y técnicas estadísticas para comparar y generalizar.",
+   "u": "6.4"
+  },
+  {
+   "t": "Enfoque cualitativo",
+   "d": "Datos en palabras, producciones y observaciones para comprender significados y procesos.",
+   "u": "6.4"
+  },
+  {
+   "t": "Enfoque mixto",
+   "d": "Integración planeada de datos cuantitativos y cualitativos.",
+   "u": "6.4"
+  },
+  {
+   "t": "Estudio de caso",
+   "d": "Investigación en profundidad de un fenómeno dentro de su contexto, con varias fuentes de evidencia.",
+   "u": "6.5"
+  },
+  {
+   "t": "Generalización analítica",
+   "d": "Paso de un caso a una teoría, no a una población.",
+   "u": "6.5"
+  },
+  {
+   "t": "Experimento de enseñanza",
+   "d": "Trabajo del investigador-docente con pocos estudiantes para modelar su pensamiento.",
+   "u": "6.6"
+  },
+  {
+   "t": "Ingeniería didáctica",
+   "d": "Metodología en cuatro fases: análisis preliminar, a priori, experimentación y a posteriori.",
+   "u": "6.6"
+  },
+  {
+   "t": "Experimentos de diseño",
+   "d": "Diseño iterativo de entornos de aprendizaje para mejorar la práctica y desarrollar teoría.",
+   "u": "6.6"
+  },
+  {
+   "t": "Entrevista basada en tareas",
+   "d": "Estudiante resuelve problemas y verbaliza su razonamiento ante un entrevistador.",
+   "u": "6.7"
+  },
+  {
+   "t": "Cuestionario",
+   "d": "Instrumento de preguntas escritas aplicado en las mismas condiciones a muchas personas.",
+   "u": "6.7"
+  },
+  {
+   "t": "Observación",
+   "d": "Registro sistemático de una situación con un foco definido, participante o no.",
+   "u": "6.7"
+  },
+  {
+   "t": "Análisis de producciones",
+   "d": "Lectura sistemática de respuestas para agruparlas en categorías.",
+   "u": "6.8"
+  },
+  {
+   "t": "Análisis de libros de texto",
+   "d": "Estudio de contenidos, tareas y concepciones que presentan los textos escolares.",
+   "u": "6.9"
+  },
+  {
+   "t": "Currículo pretendido, implementado y logrado",
+   "d": "Lo que establecen los documentos, lo que ocurre en el aula y lo que aprenden los estudiantes.",
+   "u": "6.9"
+  },
+  {
+   "t": "Validez",
+   "d": "Grado en que evidencia y teoría respaldan las interpretaciones de los resultados.",
+   "u": "6.10"
+  },
+  {
+   "t": "Confiabilidad",
+   "d": "Consistencia de las medidas de un instrumento.",
+   "u": "6.10"
+  },
+  {
+   "t": "Triangulación",
+   "d": "Uso de varias fuentes, técnicas o investigadores sobre un mismo fenómeno.",
+   "u": "6.10"
+  },
+  {
+   "t": "Credibilidad y transferibilidad",
+   "d": "Criterios de rigor cualitativo de Lincoln y Guba.",
+   "u": "6.10"
+  },
+  {
+   "t": "Educación matemática crítica",
+   "d": "Perspectiva que ve la enseñanza de las matemáticas como práctica social y política y las usa para cuestionar la realidad.",
+   "u": "7.1"
+  },
+  {
+   "t": "Competencia democrática",
+   "d": "Capacidad de participar en decisiones sociales que usan matemáticas y de valorarlas críticamente (Skovsmose).",
+   "u": "7.1"
+  },
+  {
+   "t": "Leer y escribir el mundo con las matemáticas",
+   "d": "Usar las matemáticas para comprender injusticias y actuar sobre ellas (Gutstein, tras Freire).",
+   "u": "7.1"
+  },
+  {
+   "t": "Giro social",
+   "d": "Cambio de mirada del individuo que construye conocimiento a las prácticas e interacciones sociales (Lerman).",
+   "u": "7.2"
+  },
+  {
+   "t": "Comunidad de práctica",
+   "d": "Grupo en el que se aprende por participación creciente en una práctica compartida.",
+   "u": "7.2"
+  },
+  {
+   "t": "Educación inclusiva",
+   "d": "Proceso de reducir barreras a la presencia, participación y aprendizaje de todos.",
+   "u": "7.3"
+  },
+  {
+   "t": "Diseño universal para el aprendizaje",
+   "d": "Planear con múltiples formas de representación, acción y expresión, e implicación.",
+   "u": "7.3"
+  },
+  {
+   "t": "Brecha de género en matemáticas",
+   "d": "Diferencia sistemática según género en resultados, participación o trayectorias.",
+   "u": "7.4"
+  },
+  {
+   "t": "Amenaza del estereotipo",
+   "d": "Riesgo de confirmar un estereotipo negativo sobre el propio grupo, que puede afectar el desempeño.",
+   "u": "7.4"
+  },
+  {
+   "t": "Etnomatemática",
+   "d": "Estudio de las maneras en que grupos culturales explican, entienden y manejan su realidad con ideas matemáticas.",
+   "u": "7.5"
+  },
+  {
+   "t": "Programa etnomatemático",
+   "d": "Investigación y acción que reconoce el conocimiento de distintas culturas y dialoga con él en la educación.",
+   "u": "7.5"
+  },
+  {
+   "t": "Justicia social en educación matemática",
+   "d": "Orientación para que todos accedan a educación matemática de calidad y para usarla contra injusticias.",
+   "u": "7.6"
+  },
+  {
+   "t": "Giro sociopolítico",
+   "d": "Reconocimiento de que conocimiento, poder e identidad están ligados en la enseñanza de las matemáticas (Gutiérrez).",
+   "u": "7.6"
+  },
+  {
+   "t": "Comunicación pública de la ciencia",
+   "d": "Uso de habilidades, medios y diálogos para generar conciencia, interés y comprensión de la ciencia.",
+   "u": "7.7"
+  },
+  {
+   "t": "Divulgación de las matemáticas",
+   "d": "Comunicación accesible y rigurosa de ideas matemáticas a públicos no especializados.",
+   "u": "7.7"
+  },
+  {
+   "t": "Modelo de déficit",
+   "d": "Supone que el público solo carece de conocimiento y basta transmitirlo.",
+   "u": "7.7"
+  },
+  {
+   "t": "Entorno digital de aprendizaje",
+   "d": "Software o plataforma, tareas, interacciones y papel del docente en conjunto.",
+   "u": "7.8"
+  },
+  {
+   "t": "Trabajo técnico y conceptual",
+   "d": "Relación entre las técnicas que exige el entorno y la reflexión sobre los conceptos (Artigue).",
+   "u": "7.8"
+  },
+  {
+   "t": "IA generativa",
+   "d": "Sistemas que producen texto, imágenes o código a partir de instrucciones, aprendiendo patrones de datos.",
+   "u": "7.9"
   }
  ],
  "edges": [
@@ -896,6 +1116,126 @@
    "a": "2.11",
    "b": "5.7",
    "l": "La evaluación comunica qué cuenta como saber"
+  },
+  {
+   "a": "6.2",
+   "b": "6.3",
+   "l": "La pregunta se formula con las categorías del marco"
+  },
+  {
+   "a": "6.3",
+   "b": "6.4",
+   "l": "El enfoque se elige según pregunta y marco"
+  },
+  {
+   "a": "6.4",
+   "b": "6.5",
+   "l": "El estudio de caso es típico del enfoque cualitativo"
+  },
+  {
+   "a": "6.6",
+   "b": "3.1",
+   "l": "La ingeniería didáctica se apoya en la teoría de situaciones"
+  },
+  {
+   "a": "6.6",
+   "b": "3.5",
+   "l": "Los diseños pueden apoyarse en la educación matemática realista"
+  },
+  {
+   "a": "6.7",
+   "b": "4.11",
+   "l": "La entrevista puede provocar conflicto cognitivo"
+  },
+  {
+   "a": "6.8",
+   "b": "4.9",
+   "l": "Los errores en producciones informan sobre concepciones"
+  },
+  {
+   "a": "6.8",
+   "b": "4.3",
+   "l": "Las categorías pueden venir de los registros de representación"
+  },
+  {
+   "a": "6.9",
+   "b": "5.4",
+   "l": "Las tareas de los libros se analizan por su demanda cognitiva"
+  },
+  {
+   "a": "6.9",
+   "b": "2.4",
+   "l": "Los libros muestran el conocimiento escolar"
+  },
+  {
+   "a": "6.10",
+   "b": "6.7",
+   "l": "Los instrumentos requieren validez y confiabilidad"
+  },
+  {
+   "a": "6.1",
+   "b": "1.6",
+   "l": "La investigación se conecta con enseñanza y aprendizaje"
+  },
+  {
+   "a": "7.1",
+   "b": "7.6",
+   "l": "La perspectiva crítica fundamenta la justicia social"
+  },
+  {
+   "a": "7.2",
+   "b": "3.8",
+   "l": "Las perspectivas socioculturales retoman la teoría de la actividad"
+  },
+  {
+   "a": "7.2",
+   "b": "2.9",
+   "l": "El giro social amplía el constructivismo de Vygotsky"
+  },
+  {
+   "a": "7.3",
+   "b": "5.4",
+   "l": "La inclusión exige diseñar tareas accesibles"
+  },
+  {
+   "a": "7.4",
+   "b": "7.2",
+   "l": "El género se construye en las prácticas del aula"
+  },
+  {
+   "a": "7.5",
+   "b": "3.7",
+   "l": "La etnomatemática se vincula con la socioepistemología"
+  },
+  {
+   "a": "7.5",
+   "b": "4.10",
+   "l": "Los saberes de la comunidad son conocimientos previos"
+  },
+  {
+   "a": "7.6",
+   "b": "7.5",
+   "l": "La justicia social valora el conocimiento comunitario"
+  },
+  {
+   "a": "7.7",
+   "b": "2.2",
+   "l": "La divulgación muestra otras imágenes de hacer matemáticas"
+  },
+  {
+   "a": "7.8",
+   "b": "5.8",
+   "l": "Los entornos digitales retoman la génesis instrumental"
+  },
+  {
+   "a": "7.9",
+   "b": "7.8",
+   "l": "La IA es una tecnología más de los entornos digitales"
+  },
+  {
+   "a": "7.9",
+   "b": "5.7",
+   "l": "La IA obliga a repensar la evaluación"
   }
  ]
 }

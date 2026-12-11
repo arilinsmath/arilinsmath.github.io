@@ -418,5 +418,138 @@
   "tema": "Uso de tecnologías en la enseñanza de las matemáticas",
   "video": 0,
   "slug": "tecnologias-ensenanza"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 6,
+  "tema": "¿Qué significa investigar en matemática educativa?",
+  "video": 0,
+  "slug": "que-es-investigar"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 6,
+  "tema": "Problemas y preguntas de investigación",
+  "video": 0,
+  "slug": "problemas-preguntas-investigacion"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 6,
+  "tema": "Relación entre problema, marco teórico y metodología",
+  "video": 0,
+  "slug": "problema-marco-metodologia"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 6,
+  "tema": "Enfoques cualitativos, cuantitativos y mixtos",
+  "video": 0,
+  "slug": "enfoques-cualitativo-cuantitativo-mixto"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 6,
+  "tema": "Estudios de caso",
+  "video": 0,
+  "slug": "estudios-de-caso"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 6,
+  "tema": "Experimentación y diseños didácticos",
+  "video": 0,
+  "slug": "experimentacion-disenos-didacticos"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 6,
+  "tema": "Entrevistas, cuestionarios y observación",
+  "video": 0,
+  "slug": "entrevistas-cuestionarios-observacion"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 6,
+  "tema": "Análisis de producciones matemáticas de estudiantes",
+  "video": 0,
+  "slug": "analisis-producciones-estudiantes"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 6,
+  "tema": "Análisis de libros de texto y documentos curriculares",
+  "video": 0,
+  "slug": "analisis-libros-texto-curriculares"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 6,
+  "tema": "Validez, confiabilidad y rigor en la investigación",
+  "video": 0,
+  "slug": "validez-confiabilidad-rigor"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 7,
+  "tema": "Educación matemática crítica",
+  "video": 0,
+  "slug": "educacion-matematica-critica"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 7,
+  "tema": "Perspectivas socioculturales",
+  "video": 0,
+  "slug": "perspectivas-socioculturales"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 7,
+  "tema": "Educación matemática inclusiva",
+  "video": 0,
+  "slug": "educacion-matematica-inclusiva"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 7,
+  "tema": "Género y matemáticas",
+  "video": 0,
+  "slug": "genero-matematicas"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 7,
+  "tema": "Etnomatemática",
+  "video": 0,
+  "slug": "etnomatematica"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 7,
+  "tema": "Educación matemática y justicia social",
+  "video": 0,
+  "slug": "justicia-social"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 7,
+  "tema": "Divulgación y comunicación pública de las matemáticas",
+  "video": 0,
+  "slug": "divulgacion-cpc"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 7,
+  "tema": "Educación matemática en entornos digitales",
+  "video": 0,
+  "slug": "entornos-digitales"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 7,
+  "tema": "Inteligencia artificial y aprendizaje de las matemáticas",
+  "video": 0,
+  "slug": "inteligencia-artificial"
  }
 ]

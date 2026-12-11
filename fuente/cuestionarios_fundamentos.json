@@ -2114,5 +2114,879 @@
    "a": 0,
    "e": "Citan a Hillmayr et al. y Viberg et al."
   }
+ ],
+ "¿Qué significa investigar en matemática educativa?": [
+  {
+   "q": "Según Schoenfeld, los propósitos de la investigación en el campo son…",
+   "o": [
+    "Comprender el pensamiento y el aprendizaje, y mejorar la enseñanza",
+    "Solo evaluar a los estudiantes",
+    "Solo diseñar libros",
+    "Solo comparar países"
+   ],
+   "a": 0,
+   "e": "Combina un propósito puro y uno aplicado."
+  },
+  {
+   "q": "Una investigación se distingue de una buena clase porque…",
+   "o": [
+    "Usa más tecnología",
+    "Se apoya en marco explícito y evidencia que otros pueden evaluar",
+    "Dura más tiempo",
+    "Tiene más estudiantes"
+   ],
+   "a": 1,
+   "e": "Importa qué se puede afirmar con fundamento."
+  },
+  {
+   "q": "¿Cuál es un propósito de describir?",
+   "o": [
+    "Probar una secuencia",
+    "Documentar cómo interpretan una gráfica estudiantes de bachillerato",
+    "Hacer un estado del arte",
+    "Explicar un error"
+   ],
+   "a": 1,
+   "e": "Describir responde qué ocurre y cómo es."
+  },
+  {
+   "q": "Un estado del arte corresponde al propósito de…",
+   "o": [
+    "Diseñar y evaluar",
+    "Explicar",
+    "Reflexionar sobre el campo",
+    "Describir un caso"
+   ],
+   "a": 2,
+   "e": "Revisa qué se ha hecho y qué falta."
+  }
+ ],
+ "Problemas y preguntas de investigación": [
+  {
+   "q": "Un tema como «las funciones» es…",
+   "o": [
+    "Un problema delimitado",
+    "Demasiado amplio para ser problema",
+    "Una hipótesis",
+    "Un instrumento"
+   ],
+   "a": 1,
+   "e": "El problema delimita población, contenido y contexto."
+  },
+  {
+   "q": "¿Cuál es una pregunta más fuerte?",
+   "o": [
+    "¿Funciona GeoGebra?",
+    "¿Qué significados dan al signo igual estudiantes de primero de secundaria al resolver ecuaciones?",
+    "¿Por qué fallan en álgebra?",
+    "¿Es bueno enseñar con tecnología?"
+   ],
+   "a": 1,
+   "e": "Precisa población, contenido y fenómeno observable."
+  },
+  {
+   "q": "Las hipótesis son propias sobre todo de estudios…",
+   "o": [
+    "Cuantitativos",
+    "Históricos",
+    "Solo teóricos",
+    "De caso único"
+   ],
+   "a": 0,
+   "e": "En los cualitativos suelen usarse supuestos y preguntas abiertas."
+  },
+  {
+   "q": "Un criterio para valorar un problema es su…",
+   "o": [
+    "Longitud",
+    "Viabilidad",
+    "Costo de impresión",
+    "Popularidad en redes"
+   ],
+   "a": 1,
+   "e": "También pertinencia, alcance, aporte y ética."
+  }
+ ],
+ "Relación entre problema, marco teórico y metodología": [
+  {
+   "q": "El marco teórico sirve para…",
+   "o": [
+    "Decorar el informe",
+    "Formular el problema, decidir qué observar e interpretar datos",
+    "Elegir el tamaño de la muestra únicamente",
+    "Citar autores"
+   ],
+   "a": 1,
+   "e": "Orienta pregunta, observación e interpretación."
+  },
+  {
+   "q": "Coherencia metodológica significa que…",
+   "o": [
+    "Todos los estudios usan el mismo método",
+    "Pregunta, marco, instrumentos y análisis se corresponden",
+    "El método es cuantitativo",
+    "Se usa un solo instrumento"
+   ],
+   "a": 1,
+   "e": "Las piezas deben encajar entre sí."
+  },
+  {
+   "q": "Una pregunta sobre procesos de razonamiento con solo un examen de opción múltiple es…",
+   "o": [
+    "Coherente",
+    "Incoherente, porque los datos no muestran los procesos",
+    "Cuantitativa",
+    "Un caso"
+   ],
+   "a": 1,
+   "e": "El instrumento no recoge lo que la pregunta pide."
+  },
+  {
+   "q": "Un mismo tema con distintos marcos produce…",
+   "o": [
+    "Los mismos datos",
+    "Preguntas, datos y análisis distintos",
+    "Siempre resultados idénticos",
+    "Un diseño mixto"
+   ],
+   "a": 1,
+   "e": "El marco decide qué mirar."
+  }
+ ],
+ "Enfoques cualitativos, cuantitativos y mixtos": [
+  {
+   "q": "El enfoque cualitativo busca principalmente…",
+   "o": [
+    "Generalizar estadísticamente",
+    "Comprender significados y procesos",
+    "Medir con exámenes",
+    "Eliminar el contexto"
+   ],
+   "a": 1,
+   "e": "Se centra en profundidad y comprensión."
+  },
+  {
+   "q": "¿Cuándo se justifica un diseño mixto?",
+   "o": [
+    "Siempre",
+    "Cuando una sola fuente de evidencia no basta para responder",
+    "Cuando no hay pregunta",
+    "Cuando la muestra es pequeña"
+   ],
+   "a": 1,
+   "e": "Integra evidencia de ambos tipos."
+  },
+  {
+   "q": "Un cuestionario a 300 y entrevistas a 12 posteriores es un diseño…",
+   "o": [
+    "Mixto secuencial",
+    "Solo cuantitativo",
+    "Solo de caso",
+    "Experimental"
+   ],
+   "a": 0,
+   "e": "Lo cuantitativo detecta patrones; lo cualitativo explica."
+  },
+  {
+   "q": "Schoenfeld advierte que…",
+   "o": [
+    "Los métodos se ajustan a la pregunta",
+    "La pregunta se ajusta al método",
+    "Solo valen los números",
+    "Solo valen los casos"
+   ],
+   "a": 0,
+   "e": "El método sirve a la pregunta."
+  }
+ ],
+ "Estudios de caso": [
+  {
+   "q": "Un estudio de caso examina…",
+   "o": [
+    "Un fenómeno en su contexto con múltiples fuentes",
+    "Solo promedios",
+    "Solo documentos",
+    "Solo exámenes"
+   ],
+   "a": 0,
+   "e": "Yin lo define así."
+  },
+  {
+   "q": "Stake llama instrumental al caso que…",
+   "o": [
+    "Interesa por sí mismo",
+    "Se estudia para comprender algo más general",
+    "Reúne varios casos",
+    "No tiene datos"
+   ],
+   "a": 1,
+   "e": "El intrínseco interesa por sí mismo."
+  },
+  {
+   "q": "La generalización analítica va…",
+   "o": [
+    "De la muestra a la población",
+    "De un caso a una teoría",
+    "De la teoría al azar",
+    "De un examen a un grupo"
+   ],
+   "a": 1,
+   "e": "No pretende representatividad estadística."
+  },
+  {
+   "q": "Un estudio de caso NO permite…",
+   "o": [
+    "Comprender procesos con detalle",
+    "Generalizar estadísticamente a una población",
+    "Documentar el contexto",
+    "Refinar teorías"
+   ],
+   "a": 1,
+   "e": "Eso corresponde a muestras representativas."
+  }
+ ],
+ "Experimentación y diseños didácticos": [
+  {
+   "q": "En un experimento de enseñanza el investigador…",
+   "o": [
+    "Solo observa de lejos",
+    "Actúa como docente con pocos estudiantes para modelar su pensamiento",
+    "Aplica un examen",
+    "Compara dos grupos"
+   ],
+   "a": 1,
+   "e": "Steffe y Thompson."
+  },
+  {
+   "q": "Las cuatro fases de la ingeniería didáctica son…",
+   "o": [
+    "Preliminar, a priori, experimentación, a posteriori",
+    "Hipótesis, muestra, prueba, informe",
+    "Diagnóstico, examen, nota, cierre",
+    "Lectura, escritura, cálculo, cierre"
+   ],
+   "a": 0,
+   "e": "Artigue (1988)."
+  },
+  {
+   "q": "En la ingeniería didáctica la validación se hace…",
+   "o": [
+    "Con un grupo control",
+    "Contrastando análisis a priori y a posteriori",
+    "Con un cuestionario",
+    "Con la opinión del director"
+   ],
+   "a": 1,
+   "e": "Validación interna."
+  },
+  {
+   "q": "Los experimentos de diseño se caracterizan por…",
+   "o": [
+    "Un solo ciclo",
+    "Ciclos iterativos que mejoran la práctica y desarrollan teoría",
+    "Evitar el aula",
+    "Usar solo encuestas"
+   ],
+   "a": 1,
+   "e": "Cobb et al. (2003)."
+  }
+ ],
+ "Entrevistas, cuestionarios y observación": [
+  {
+   "q": "La entrevista basada en tareas busca…",
+   "o": [
+    "Que el estudiante verbalice su razonamiento",
+    "Que el entrevistador resuelva",
+    "Aplicar un examen",
+    "Medir velocidad"
+   ],
+   "a": 0,
+   "e": "Goldin (2000)."
+  },
+  {
+   "q": "Un cuestionario debe probarse antes con…",
+   "o": [
+    "Un grupo piloto",
+    "Nadie",
+    "Un solo estudiante al azar",
+    "El director"
+   ],
+   "a": 0,
+   "e": "Se detectan ítems ambiguos."
+  },
+  {
+   "q": "La observación participante es aquella en la que…",
+   "o": [
+    "Quien observa interviene",
+    "No hay registro",
+    "Solo se usan cuestionarios",
+    "Se ve de lejos"
+   ],
+   "a": 0,
+   "e": "La no participante no interviene."
+  },
+  {
+   "q": "Una precaución ética es…",
+   "o": [
+    "Obtener consentimiento y proteger la identidad",
+    "Publicar nombres",
+    "Grabar sin avisar",
+    "Evitar explicar el propósito"
+   ],
+   "a": 0,
+   "e": "Tambien en menores, con tutores."
+  }
+ ],
+ "Análisis de producciones matemáticas de estudiantes": [
+  {
+   "q": "Una producción matemática es…",
+   "o": [
+    "Un libro de texto",
+    "Lo que el estudiante genera al resolver una tarea y se toma como evidencia",
+    "Solo una calificación",
+    "Un plan de clase"
+   ],
+   "a": 1,
+   "e": "Escrita, gráfica, oral o digital."
+  },
+  {
+   "q": "Un buen sistema de categorías es…",
+   "o": [
+    "Exhaustivo, excluyente y descrito con criterios",
+    "Siempre tres categorías",
+    "Sin criterios",
+    "Solo de errores"
+   ],
+   "a": 0,
+   "e": "Otra persona debe poder aplicarlo."
+  },
+  {
+   "q": "Los errores se tratan como…",
+   "o": [
+    "Solo fallas",
+    "Pistas de concepciones y obstáculos",
+    "Datos descartables",
+    "Hechos sin lógica"
+   ],
+   "a": 1,
+   "e": "Hay una lógica desde el estudiante."
+  },
+  {
+   "q": "Conviene que el análisis…",
+   "o": [
+    "Reporte solo lo que confirma",
+    "Reporte también casos que no encajan",
+    "Evite contar",
+    "No describa la tarea"
+   ],
+   "a": 1,
+   "e": "Transparencia."
+  }
+ ],
+ "Análisis de libros de texto y documentos curriculares": [
+  {
+   "q": "El currículo pretendido es…",
+   "o": [
+    "Lo que aprenden los estudiantes",
+    "Lo que establecen los documentos",
+    "Lo que ocurre en el aula",
+    "Lo que dicen las familias"
+   ],
+   "a": 1,
+   "e": "Valverde et al. (2002)."
+  },
+  {
+   "q": "Remillard subraya que los docentes…",
+   "o": [
+    "Aplican el currículo sin cambios",
+    "Interpretan y transforman el currículo",
+    "No lo usan",
+    "Lo copian"
+   ],
+   "a": 1,
+   "e": "El libro no basta para saber qué se enseña."
+  },
+  {
+   "q": "Una dimensión de análisis de un libro es…",
+   "o": [
+    "El color de la portada",
+    "La demanda cognitiva de las tareas",
+    "El precio",
+    "El peso"
+   ],
+   "a": 1,
+   "e": "También contenido, contexto y enfoque."
+  },
+  {
+   "q": "Una precaución es…",
+   "o": [
+    "Inferir lo que ocurre en el aula solo del libro",
+    "No hacerlo",
+    "Documentar edición, año y país",
+    "Usar un solo capítulo"
+   ],
+   "a": 2,
+   "e": "No se infiere el aula del libro."
+  }
+ ],
+ "Validez, confiabilidad y rigor en la investigación": [
+  {
+   "q": "La confiabilidad es…",
+   "o": [
+    "Consistencia de las medidas",
+    "Que el instrumento sea caro",
+    "Que sea cualitativo",
+    "Que sea largo"
+   ],
+   "a": 0,
+   "e": "Un indicador es el alfa de Cronbach."
+  },
+  {
+   "q": "Un instrumento puede ser…",
+   "o": [
+    "Válido sin ser confiable",
+    "Confiable sin ser válido",
+    "Válido y nunca confiable",
+    "Ninguno"
+   ],
+   "a": 1,
+   "e": "Confiable no garantiza válido."
+  },
+  {
+   "q": "Lincoln y Guba proponen criterios como…",
+   "o": [
+    "Credibilidad y transferibilidad",
+    "Velocidad y brillo",
+    "Número y tamaño",
+    "Costo y plazo"
+   ],
+   "a": 0,
+   "e": "Más dependencia y confirmabilidad."
+  },
+  {
+   "q": "La triangulación consiste en…",
+   "o": [
+    "Usar tres colores",
+    "Usar varias fuentes, técnicas o investigadores sobre el mismo fenómeno",
+    "Medir tres veces",
+    "Pedir tres opiniones al docente"
+   ],
+   "a": 1,
+   "e": "Denzin (1978)."
+  }
+ ],
+ "Educación matemática crítica": [
+  {
+   "q": "La educación matemática crítica propone usar las matemáticas para…",
+   "o": [
+    "Memorizar fórmulas",
+    "Analizar y cuestionar la realidad social",
+    "Evitar el aula",
+    "Reducir contenidos"
+   ],
+   "a": 1,
+   "e": "Parte de la pedagogía de Freire."
+  },
+  {
+   "q": "La competencia democrática de Skovsmose es…",
+   "o": [
+    "Votar en la escuela",
+    "Participar en decisiones sociales que usan matemáticas y valorarlas críticamente",
+    "Resolver ecuaciones rápido",
+    "Programar"
+   ],
+   "a": 1,
+   "e": "Implica leer críticamente datos y modelos."
+  },
+  {
+   "q": "«Leer el mundo con las matemáticas» significa…",
+   "o": [
+    "Comprender relaciones de poder e injusticias con datos",
+    "Leer libros de texto",
+    "Aprender geometría",
+    "Evitar la política"
+   ],
+   "a": 0,
+   "e": "Escribirlo es actuar para transformarlo."
+  },
+  {
+   "q": "Una precaución del enfoque crítico es…",
+   "o": [
+    "Imponer la postura del docente",
+    "Evitar el adoctrinamiento abriendo el debate con datos",
+    "Eliminar contenidos",
+    "No usar contextos reales"
+   ],
+   "a": 1,
+   "e": "Se argumenta con evidencia."
+  }
+ ],
+ "Perspectivas socioculturales": [
+  {
+   "q": "El giro social de Lerman se refiere a…",
+   "o": [
+    "Pasar del individuo a las prácticas y contextos",
+    "Usar solo exámenes",
+    "Estudiar solo la neurociencia",
+    "Evitar la teoría"
+   ],
+   "a": 0,
+   "e": "Amplía la mirada cognitiva."
+  },
+  {
+   "q": "Una comunidad de práctica es…",
+   "o": [
+    "Un grupo donde se aprende por participación creciente",
+    "Un examen grupal",
+    "Una plataforma",
+    "Un libro"
+   ],
+   "a": 0,
+   "e": "Lave y Wenger."
+  },
+  {
+   "q": "Para Vygotsky el pensamiento se desarrolla mediante…",
+   "o": [
+    "Herramientas culturales en actividades sociales",
+    "Solo maduración",
+    "Solo recompensas",
+    "Solo repetición"
+   ],
+   "a": 0,
+   "e": "El lenguaje y los símbolos son herramientas."
+  },
+  {
+   "q": "Desde esta perspectiva, el discurso en clase es…",
+   "o": [
+    "Solo un medio de comunicar lo aprendido",
+    "Parte del aprendizaje",
+    "Irrelevante",
+    "Un obstáculo"
+   ],
+   "a": 1,
+   "e": "Los significados se negocian."
+  }
+ ],
+ "Educación matemática inclusiva": [
+  {
+   "q": "La educación inclusiva identifica y reduce…",
+   "o": [
+    "Estudiantes con dificultades",
+    "Barreras a la participación y el aprendizaje",
+    "Contenidos",
+    "Docentes"
+   ],
+   "a": 1,
+   "e": "El foco pasa del estudiante al entorno."
+  },
+  {
+   "q": "El DUA propone ofrecer…",
+   "o": [
+    "Una sola vía para todos",
+    "Múltiples formas de representación, acción y expresión, e implicación",
+    "Solo recursos digitales",
+    "Menos contenidos"
+   ],
+   "a": 1,
+   "e": "Accesibilidad desde el diseño."
+  },
+  {
+   "q": "Al evaluar con justicia conviene…",
+   "o": [
+    "Usar solo una forma de responder",
+    "Distinguir lo evaluado de lo que puede ser barrera",
+    "Eliminar la evaluación",
+    "Solo examen oral"
+   ],
+   "a": 1,
+   "e": "Lectura, escritura o tiempo pueden ser barreras."
+  },
+  {
+   "q": "La inclusión en matemáticas considera…",
+   "o": [
+    "Solo la discapacidad",
+    "Lengua, discapacidad, contexto y expectativas, entre otras",
+    "Solo el género",
+    "Solo la edad"
+   ],
+   "a": 1,
+   "e": "Es más amplia que la discapacidad."
+  }
+ ],
+ "Género y matemáticas": [
+  {
+   "q": "Hyde et al. (2008) encontraron que las diferencias promedio de desempeño por género son…",
+   "o": [
+    "Muy grandes",
+    "Pequeñas",
+    "Inexistentes en todo país",
+    "Solo de varones"
+   ],
+   "a": 1,
+   "e": "Apoya las similitudes de género."
+  },
+  {
+   "q": "La amenaza del estereotipo es…",
+   "o": [
+    "El riesgo de confirmar un estereotipo negativo sobre el propio grupo",
+    "Una prueba",
+    "Una estrategia docente",
+    "Un software"
+   ],
+   "a": 0,
+   "e": "Spencer, Steele y Quinn."
+  },
+  {
+   "q": "Walkerdine analizó cómo en la escuela…",
+   "o": [
+    "Se construyen identidades de género frente a las matemáticas",
+    "Se mide la inteligencia",
+    "Se diseña el currículo",
+    "Se evalúa a docentes"
+   ],
+   "a": 0,
+   "e": "El éxito se atribuye distinto a niñas y niños."
+  },
+  {
+   "q": "Una acción de aula útil es…",
+   "o": [
+    "Dar siempre el turno a quien levanta la mano primero",
+    "Distribuir turnos y valorar el proceso",
+    "Evitar preguntar",
+    "Separar por género"
+   ],
+   "a": 1,
+   "e": "Equilibra la participación."
+  }
+ ],
+ "Etnomatemática": [
+  {
+   "q": "La etnomatemática fue propuesta por…",
+   "o": [
+    "Ubiratan D'Ambrosio",
+    "Piaget",
+    "Brousseau",
+    "Skinner"
+   ],
+   "a": 0,
+   "e": "Surge en Brasil."
+  },
+  {
+   "q": "Estudia las matemáticas…",
+   "o": [
+    "Solo académicas",
+    "De distintos contextos culturales y grupos",
+    "Solo antiguas",
+    "Solo digitales"
+   ],
+   "a": 1,
+   "e": "Amplía lo que cuenta como matemática."
+  },
+  {
+   "q": "Un ejemplo de práctica estudiada es…",
+   "o": [
+    "Tejidos y cestería con patrones y simetrías",
+    "Solo cálculo integral",
+    "Solo álgebra abstracta",
+    "Ninguno"
+   ],
+   "a": 0,
+   "e": "Gerdes lo estudió en África."
+  },
+  {
+   "q": "Un debate es evitar…",
+   "o": [
+    "Folclorizar las culturas",
+    "Enseñar geometría",
+    "Usar problemas",
+    "Evaluar"
+   ],
+   "a": 0,
+   "e": "También articular saber local y currículo."
+  }
+ ],
+ "Educación matemática y justicia social": [
+  {
+   "q": "Los tres componentes de Gutstein son…",
+   "o": [
+    "Clásico, comunitario y lectura crítica del mundo",
+    "Cálculo, álgebra y geometría",
+    "Teoría, práctica y evaluación",
+    "Texto, imagen y sonido"
+   ],
+   "a": 0,
+   "e": "Se refuerzan entre sí."
+  },
+  {
+   "q": "El giro sociopolítico de Gutiérrez reconoce que…",
+   "o": [
+    "Conocimiento, poder e identidad están ligados",
+    "Las matemáticas son neutras",
+    "Solo importa la técnica",
+    "La escuela es irrelevante"
+   ],
+   "a": 0,
+   "e": "Atiende raza, clase, género y lengua."
+  },
+  {
+   "q": "Una pregunta de investigación en este campo es…",
+   "o": [
+    "¿Quién accede a cursos avanzados y por qué?",
+    "¿Cuántos libros hay?",
+    "¿Qué marca de calculadora?",
+    "¿Cuántas aulas hay?"
+   ],
+   "a": 0,
+   "e": "Trata de acceso y equidad."
+  },
+  {
+   "q": "Una precaución es…",
+   "o": [
+    "Cuidar el rigor y evitar el adoctrinamiento",
+    "Evitar datos",
+    "Eliminar contenido",
+    "Ignorar la seguridad"
+   ],
+   "a": 0,
+   "e": "También cuidar a los estudiantes."
+  }
+ ],
+ "Divulgación y comunicación pública de las matemáticas": [
+  {
+   "q": "La comunicación pública de la ciencia busca generar…",
+   "o": [
+    "Conciencia, interés, disfrute y comprensión",
+    "Solo calificaciones",
+    "Solo publicaciones",
+    "Solo patentes"
+   ],
+   "a": 0,
+   "e": "Burns et al. (2003)."
+  },
+  {
+   "q": "El modelo de déficit supone que…",
+   "o": [
+    "El público solo carece de conocimiento",
+    "El público dialoga",
+    "No hay público",
+    "El mensaje no importa"
+   ],
+   "a": 0,
+   "e": "Los modelos dialógicos reconocen saberes del público."
+  },
+  {
+   "q": "Divulgación y escuela son…",
+   "o": [
+    "Opuestas",
+    "Complementarias",
+    "Idénticas",
+    "Incompatibles"
+   ],
+   "a": 1,
+   "e": "La divulgación motiva; la escuela da continuidad."
+  },
+  {
+   "q": "Un cuidado en divulgación es…",
+   "o": [
+    "Cuidar la precisión y mencionar fuentes",
+    "Sacrificar el rigor",
+    "Evitar ejemplos",
+    "Usar solo tecnicismos"
+   ],
+   "a": 0,
+   "e": "También evitar mitos sobre quién puede hacer matemáticas."
+  }
+ ],
+ "Educación matemática en entornos digitales": [
+  {
+   "q": "Un entorno digital incluye…",
+   "o": [
+    "Solo el software",
+    "Software, tareas, interacciones y papel del docente",
+    "Solo el dispositivo",
+    "Solo internet"
+   ],
+   "a": 1,
+   "e": "Hoyles y Lagrange."
+  },
+  {
+   "q": "Artigue relaciona el trabajo técnico con…",
+   "o": [
+    "El trabajo conceptual",
+    "El recreo",
+    "La evaluación final",
+    "La tarea"
+   ],
+   "a": 0,
+   "e": "Sin articulación, las técnicas pueden quedar vacías."
+  },
+  {
+   "q": "Con geometría dinámica se puede…",
+   "o": [
+    "Arrastrar construcciones para conjeturar",
+    "Solo copiar figuras",
+    "Evitar demostrar",
+    "Solo calcular"
+   ],
+   "a": 0,
+   "e": "Apoya el paso de explorar a argumentar."
+  },
+  {
+   "q": "Un reto es…",
+   "o": [
+    "La brecha digital",
+    "El exceso de pizarrones",
+    "El silencio",
+    "La geometría"
+   ],
+   "a": 0,
+   "e": "No todos tienen acceso igual."
+  }
+ ],
+ "Inteligencia artificial y aprendizaje de las matemáticas": [
+  {
+   "q": "La IA generativa es…",
+   "o": [
+    "Sistemas que producen texto, imágenes o código a partir de instrucciones",
+    "Una calculadora",
+    "Un libro",
+    "Un examen"
+   ],
+   "a": 0,
+   "e": "Aprende patrones de grandes datos."
+  },
+  {
+   "q": "Un riesgo es…",
+   "o": [
+    "Errores matemáticos presentados con seguridad",
+    "Retroalimentación inmediata",
+    "Ejemplos nuevos",
+    "Apoyo de lenguaje"
+   ],
+   "a": 0,
+   "e": "Siempre hay que verificar."
+  },
+  {
+   "q": "La UNESCO recomienda un enfoque…",
+   "o": [
+    "Centrado en las personas con regulación y protección de datos",
+    "Sin regulación",
+    "Solo comercial",
+    "Solo técnico"
+   ],
+   "a": 0,
+   "e": "La IA no debe sustituir la interacción humana."
+  },
+  {
+   "q": "Una buena práctica es…",
+   "o": [
+    "Verificar el resultado y declarar su uso",
+    "Confiar sin revisar",
+    "Ocultar el uso",
+    "Evitar hablar de ella"
+   ],
+   "a": 0,
+   "e": "Uso responsable."
+  }
  ]
 }
