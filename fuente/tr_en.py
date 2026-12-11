@@ -665,4 +665,6 @@ TR = {
 'Notas del tema':'Notes for the topic',
 'Cursos de matemática educativa':'Mathematics education courses',
 'Estos cursos no son de matemáticas, sino sobre cómo se enseñan, se aprenden y se investigan. Reúnen notas, lecturas, juegos y cuestionarios para quienes enseñan o estudian la disciplina.':'These courses are not about mathematics itself but about how it is taught, learned and researched. They bring together notes, readings, games and quizzes for those who teach or study the discipline.',
+'Cursos de matemáticas':'Mathematics courses',
+'Cursos de álgebra, geometría y herramientas, con su temario completo, videos, notas y ejercicios.':'Algebra, geometry and tools courses, with their full syllabus, videos, notes and exercises.',
 }
