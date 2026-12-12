@@ -705,5 +705,54 @@
   "tema": "Gestión de referencias (Zotero, Mendeley)",
   "video": 0,
   "slug": "gestion-referencias"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 8,
+  "tema": "Introducción",
+  "video": 0,
+  "slug": "introduccion-articulo"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 8,
+  "tema": "Marco teórico",
+  "video": 0,
+  "slug": "marco-teorico-articulo"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 8,
+  "tema": "Método",
+  "video": 0,
+  "slug": "metodo-articulo"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 8,
+  "tema": "Resultados",
+  "video": 0,
+  "slug": "resultados-articulo"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 8,
+  "tema": "Discusión",
+  "video": 0,
+  "slug": "discusion-articulo"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 8,
+  "tema": "Función de cada sección",
+  "video": 0,
+  "slug": "funcion-secciones"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 8,
+  "tema": "Coherencia interna del artículo",
+  "video": 0,
+  "slug": "coherencia-interna"
  }
 ]
