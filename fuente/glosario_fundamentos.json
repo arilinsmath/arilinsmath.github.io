@@ -819,6 +819,46 @@
    "t": "IA generativa",
    "d": "Sistemas que producen texto, imágenes o código a partir de instrucciones, aprendiendo patrones de datos.",
    "u": "7.9"
+  },
+  {
+   "t": "Afecto",
+   "d": "Conjunto de procesos como emociones, actitudes, creencias, motivación e identidad que influyen en cómo se aprende matemáticas.",
+   "u": "4.13"
+  },
+  {
+   "t": "Creencia",
+   "d": "Concepción que se sostiene como verdadera sobre las matemáticas, su enseñanza o uno mismo; suele formar sistemas.",
+   "u": "4.13"
+  },
+  {
+   "t": "Modelo TMA de actitud",
+   "d": "Actitud entendida con tres dimensiones relacionadas: disposición emocional, visión de las matemáticas y competencia percibida.",
+   "u": "4.13"
+  },
+  {
+   "t": "Autoeficacia",
+   "d": "Creencia en la propia capacidad para organizar y ejecutar las acciones que llevan a ciertos logros.",
+   "u": "4.13"
+  },
+  {
+   "t": "Ansiedad matemática",
+   "d": "Tensión y ansiedad que interfieren con manejar números y resolver problemas; tiene componente cognitivo (preocupación) y afectivo (nerviosismo).",
+   "u": "4.13"
+  },
+  {
+   "t": "Identidad matemática",
+   "d": "Historias significativas sobre una persona en relación con las matemáticas y con aprenderlas.",
+   "u": "4.14"
+  },
+  {
+   "t": "Identidad idem e ipse",
+   "d": "Idem: identidad como mismidad, algo que se posee. Ipse: identidad como proceso de construcción continua orientada al futuro.",
+   "u": "4.14"
+  },
+  {
+   "t": "Modelo en red de la identidad",
+   "d": "Cuatro dimensiones que operan juntas: autobiográfica, discursiva, autoral e identidades socioculturalmente disponibles.",
+   "u": "4.14"
   }
  ],
  "edges": [
@@ -1236,6 +1276,31 @@
    "a": "7.9",
    "b": "5.7",
    "l": "La IA obliga a repensar la evaluación"
+  },
+  {
+   "a": "4.11",
+   "b": "4.13",
+   "l": "De los conflictos cognitivos a las emociones que los acompañan"
+  },
+  {
+   "a": "4.13",
+   "b": "4.14",
+   "l": "Creencias y emociones se vinculan con quién se considera uno frente a las matemáticas"
+  },
+  {
+   "a": "4.14",
+   "b": "7.2",
+   "l": "La identidad se construye en la interacción y en contextos socioculturales"
+  },
+  {
+   "a": "4.13",
+   "b": "7.4",
+   "l": "La ansiedad y los estereotipos se relacionan con el género"
+  },
+  {
+   "a": "4.7",
+   "b": "4.13",
+   "l": "El afecto interviene en la resolución de problemas"
   }
  ]
 }

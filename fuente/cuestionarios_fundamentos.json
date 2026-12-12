@@ -2988,5 +2988,97 @@
    "a": 0,
    "e": "Uso responsable."
   }
+ ],
+ "Afecto, creencias y ansiedad matemática": [
+  {
+   "q": "En el modelo TMA, la actitud tiene tres dimensiones. ¿Cuáles son?",
+   "o": [
+    "Disposición emocional, visión de las matemáticas y competencia percibida",
+    "Memoria, atención y velocidad",
+    "Familia, escuela y comunidad",
+    "Motivación, evaluación y tarea"
+   ],
+   "a": 0,
+   "e": "Di Martino y Zan, en Goldin et al. (2016)."
+  },
+  {
+   "q": "¿Cuál de estas es una fuente de autoeficacia según Bandura?",
+   "o": [
+    "Las experiencias de dominio: éxitos y fracasos propios",
+    "Solo el número de horas de estudio",
+    "El nivel socioeconómico",
+    "La edad del docente"
+   ],
+   "a": 0,
+   "e": "Las experiencias de dominio son la fuente más influyente."
+  },
+  {
+   "q": "Sobre la ansiedad matemática y el desempeño, la evidencia sugiere que…",
+   "o": [
+    "Probablemente se alimentan en ambas direcciones",
+    "La ansiedad siempre causa el bajo desempeño",
+    "El bajo desempeño nunca causa ansiedad",
+    "No tienen relación"
+   ],
+   "a": 0,
+   "e": "Dowker et al. (2016): la dirección causal es discutida."
+  },
+  {
+   "q": "¿Cuál es un mecanismo propuesto por el que la ansiedad afecta el desempeño?",
+   "o": [
+    "Evitación y sobrecarga de la memoria de trabajo",
+    "Aumento de la memoria de trabajo",
+    "Mayor práctica",
+    "Mayor tiempo disponible"
+   ],
+   "a": 0,
+   "e": "Los pensamientos intrusivos consumen recursos de la memoria de trabajo."
+  }
+ ],
+ "Identidad matemática": [
+  {
+   "q": "¿Qué diferencia a la identidad ipse de la idem?",
+   "o": [
+    "La ipse se construye continuamente y se orienta al futuro; la idem es mismidad",
+    "La ipse es innata y la idem se aprende",
+    "La ipse es colectiva y la idem individual",
+    "No hay diferencia"
+   ],
+   "a": 0,
+   "e": "Fellus (2019), siguiendo a Ricoeur."
+  },
+  {
+   "q": "¿Cuál de estas NO es una dimensión del modelo en red de Ivanič adaptado por Fellus?",
+   "o": [
+    "Identidad genética",
+    "Identidad autobiográfica",
+    "Identidad discursiva",
+    "Identidad autoral"
+   ],
+   "a": 0,
+   "e": "Las cuatro son autobiográfica, discursiva, autoral y socioculturalmente disponibles."
+  },
+  {
+   "q": "Según Goldin et al. (2016), el vínculo entre identidad y aprendizaje se hace sobre todo mediante…",
+   "o": [
+    "La participación",
+    "La memorización",
+    "El cálculo mental",
+    "La repetición"
+   ],
+   "a": 0,
+   "e": "Aprender matemáticas implica también llegar a ser cierto tipo de persona."
+  },
+  {
+   "q": "Decir «las matemáticas no son para mí» es, desde este tema, una expresión de…",
+   "o": [
+    "Una historia sobre uno mismo que se construye en la interacción",
+    "Un rasgo fijo de la personalidad",
+    "Un error de cálculo",
+    "Una falta de memoria"
+   ],
+   "a": 0,
+   "e": "La identidad se entiende como proceso, no como rasgo fijo."
+  }
  ]
 }
