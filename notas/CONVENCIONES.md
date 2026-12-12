@@ -62,6 +62,7 @@ Tabla generada por `crear` y `enganchar` (no editar a mano; las notas sin enganc
 | Teorías y fundamentos de la matemática educativa | 7. Tendencias y perspectivas contemporáneas | `educacion-matematica-critica` (Video 0; 7.1 a 7.3), `perspectivas-socioculturales` (Video 0; 7.4 a 7.5), `educacion-matematica-inclusiva` (Video 0; 7.6 a 7.7), `genero-matematicas` (Video 0; 7.8 a 7.10), `etnomatematica` (Video 0; 7.11 a 7.12), `justicia-social` (Video 0; 7.13 a 7.14), `divulgacion-cpc` (Video 0; 7.15 a 7.17), `entornos-digitales` (Video 0; 7.18 a 7.19), `inteligencia-artificial` (Video 0; 7.20 a 7.21) | 7.22 |
 | Introducción a la investigación en matemática educativa | 1. ¿Qué es la Matemática Educativa como campo de investigación? | `naturaleza-matematica-educativa` (Video 0; 1.1 a 1.2), `ensenar-vs-investigar` (Video 0; 1.3 a 1.5), `problemas-centrales-campo` (Video 0; 1.6 a 1.7), `relacion-otras-disciplinas` (Video 0; 1.8 a 1.9) | 1.10 |
 | Introducción a la investigación en matemática educativa | 2. Líneas de investigación en matemática educativa | `lineas-investigacion` (Video 0; 2.1 a 2.2), `tendencias-actuales` (Video 0; 2.3 a 2.4) | 2.5 |
+| Introducción a la investigación en matemática educativa | 3. Ecosistema de publicación académica | `revistas-espanol` (Video 0; 3.1 a 3.2), `revistas-ingles` (Video 0; 3.3 a 3.4), `indices-bases-datos` (Video 0; 3.5 a 3.6) | 3.7 |
 <!-- /tabla-numeracion -->
 
 ## Notación

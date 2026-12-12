@@ -593,5 +593,26 @@
   "tema": "Tendencias actuales",
   "video": 0,
   "slug": "tendencias-actuales"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 3,
+  "tema": "Revistas en español",
+  "video": 0,
+  "slug": "revistas-espanol"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 3,
+  "tema": "Revistas en inglés",
+  "video": 0,
+  "slug": "revistas-ingles"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 3,
+  "tema": "Índices y bases de datos (Scopus, WoS, Google Scholar)",
+  "video": 0,
+  "slug": "indices-bases-datos"
  }
 ]
