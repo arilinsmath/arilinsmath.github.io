@@ -754,5 +754,19 @@
   "tema": "Coherencia interna del artículo",
   "video": 0,
   "slug": "coherencia-interna"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 9,
+  "tema": "Diseño de intervención (si aplica)",
+  "video": 0,
+  "slug": "diseno-intervencion"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 9,
+  "tema": "Implementación y evidencias",
+  "video": 0,
+  "slug": "implementacion-evidencias"
  }
 ]
