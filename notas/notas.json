@@ -579,5 +579,19 @@
   "tema": "Relación con otras disciplinas (didáctica, matemáticas, psicología, sociología)",
   "video": 0,
   "slug": "relacion-otras-disciplinas"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 2,
+  "tema": "Líneas de investigación en matemática educativa",
+  "video": 0,
+  "slug": "lineas-investigacion"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 2,
+  "tema": "Tendencias actuales",
+  "video": 0,
+  "slug": "tendencias-actuales"
  }
 ]
