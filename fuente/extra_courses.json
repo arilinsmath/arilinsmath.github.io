@@ -472,5 +472,210 @@
     "notes": []
    }
   ]
+ },
+ {
+  "id": "iime",
+  "title": "Introducción a la investigación en matemática educativa",
+  "intro": [],
+  "video": null,
+  "credits": [],
+  "units": [
+   {
+    "title": "¿Qué es la Matemática Educativa como campo de investigación?",
+    "topics": [
+     {
+      "title": "Naturaleza de la matemática educativa",
+      "res": []
+     },
+     {
+      "title": "Diferencia entre enseñar matemáticas e investigar su enseñanza",
+      "res": []
+     },
+     {
+      "title": "Problemas centrales del campo",
+      "res": []
+     },
+     {
+      "title": "Relación con otras disciplinas (didáctica, matemáticas, psicología, sociología)",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Líneas de investigación en matemática educativa",
+    "topics": [
+     {
+      "title": "Líneas de investigación en matemática educativa",
+      "res": []
+     },
+     {
+      "title": "Tendencias actuales",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Ecosistema de publicación académica",
+    "topics": [
+     {
+      "title": "Revistas en español",
+      "res": []
+     },
+     {
+      "title": "Revistas en inglés",
+      "res": []
+     },
+     {
+      "title": "Índices y bases de datos (Scopus, WoS, Google Scholar)",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Tipos de investigación: teórica y empírica",
+    "topics": [
+     {
+      "title": "Investigación teórica: marcos conceptuales y construcción de categorías",
+      "res": []
+     },
+     {
+      "title": "Investigación empírica: cualitativa, cuantitativa y mixta",
+      "res": []
+     },
+     {
+      "title": "Diferencias, alcances y limitaciones",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Preguntas de investigación",
+    "topics": [
+     {
+      "title": "Características de una buena pregunta",
+      "res": []
+     },
+     {
+      "title": "Tipos de preguntas: exploratorias, descriptivas y explicativas",
+      "res": []
+     },
+     {
+      "title": "Relación entre problema, objetivos y preguntas",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "¿Cómo responder preguntas de investigación?",
+    "topics": [
+     {
+      "title": "Diseño metodológico",
+      "res": []
+     },
+     {
+      "title": "Relación entre pregunta, método y evidencia",
+      "res": []
+     },
+     {
+      "title": "Validez y confiabilidad (nociones básicas)",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Revisión bibliográfica",
+    "topics": [
+     {
+      "title": "Tipos de revisión: narrativa y sistemática (introductoria)",
+      "res": []
+     },
+     {
+      "title": "Estrategias de búsqueda",
+      "res": []
+     },
+     {
+      "title": "Lectura crítica de artículos",
+      "res": []
+     },
+     {
+      "title": "Gestión de referencias (Zotero, Mendeley)",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Estructura de un artículo de investigación",
+    "topics": [
+     {
+      "title": "Introducción",
+      "res": []
+     },
+     {
+      "title": "Marco teórico",
+      "res": []
+     },
+     {
+      "title": "Método",
+      "res": []
+     },
+     {
+      "title": "Resultados",
+      "res": []
+     },
+     {
+      "title": "Discusión",
+      "res": []
+     },
+     {
+      "title": "Función de cada sección",
+      "res": []
+     },
+     {
+      "title": "Coherencia interna del artículo",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Método, implementación y evidencias",
+    "topics": [
+     {
+      "title": "Diseño de intervención (si aplica)",
+      "res": []
+     },
+     {
+      "title": "Implementación y evidencias",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   }
+  ]
  }
 ]

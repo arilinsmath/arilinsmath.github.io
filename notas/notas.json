@@ -551,5 +551,33 @@
   "tema": "Inteligencia artificial y aprendizaje de las matemáticas",
   "video": 0,
   "slug": "inteligencia-artificial"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 1,
+  "tema": "Naturaleza de la matemática educativa",
+  "video": 0,
+  "slug": "naturaleza-matematica-educativa"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 1,
+  "tema": "Diferencia entre enseñar matemáticas e investigar su enseñanza",
+  "video": 0,
+  "slug": "ensenar-vs-investigar"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 1,
+  "tema": "Problemas centrales del campo",
+  "video": 0,
+  "slug": "problemas-centrales-campo"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 1,
+  "tema": "Relación con otras disciplinas (didáctica, matemáticas, psicología, sociología)",
+  "video": 0,
+  "slug": "relacion-otras-disciplinas"
  }
 ]
