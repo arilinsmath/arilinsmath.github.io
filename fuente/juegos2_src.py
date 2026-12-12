@@ -7,3 +7,5 @@ from juegos2_c import C
 from juegos2_d import D
 G2.update(A);G2.update(B);G2.update(C)
 G2['tfme']=dict(G2.get('tfme',{}),**D['tfme'])
+from juegos2_iime import D as _DI
+G2['iime']=dict(G2.get('iime',{}),**_DI['iime'])

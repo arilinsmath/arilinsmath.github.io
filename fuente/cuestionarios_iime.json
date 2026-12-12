@@ -1,0 +1,1087 @@
+{
+ "Naturaleza de la matemática educativa": [
+  {
+   "q": "La matemática educativa se describe como una disciplina que estudia…",
+   "o": [
+    "Los fenómenos didácticos ligados al saber matemático",
+    "Solo la historia de las matemáticas",
+    "Únicamente las técnicas de cálculo",
+    "La administración escolar"
+   ],
+   "a": 0,
+   "e": "Estudia cómo se construye, se enseña y se aprende el saber matemático."
+  },
+  {
+   "q": "Un campo de investigación se distingue porque tiene…",
+   "o": [
+    "Problemas reconocidos, teorías y métodos propios, y espacios de discusión",
+    "Un solo autor fundador",
+    "Un único método permitido",
+    "Libros de texto oficiales"
+   ],
+   "a": 0,
+   "e": "Incluye revistas, congresos y criterios compartidos de calidad."
+  },
+  {
+   "q": "¿Cuál de estos es un espacio donde un campo discute sus resultados?",
+   "o": [
+    "Una revista o un congreso",
+    "Un cuaderno personal",
+    "Un examen escolar",
+    "Una libreta de calificaciones"
+   ],
+   "a": 0,
+   "e": "Revistas, congresos y asociaciones sostienen la discusión del campo."
+  }
+ ],
+ "Diferencia entre enseñar matemáticas e investigar su enseñanza": [
+  {
+   "q": "El criterio principal de enseñar matemáticas es que…",
+   "o": [
+    "Los estudiantes aprendan",
+    "Se publique un artículo",
+    "Se pruebe una teoría",
+    "Se cumpla un protocolo de muestreo"
+   ],
+   "a": 0,
+   "e": "Enseñar organiza situaciones para que un grupo concreto aprenda."
+  },
+  {
+   "q": "Investigar la enseñanza de las matemáticas implica producir afirmaciones…",
+   "o": [
+    "Sustentadas en evidencia y en un marco teórico, de forma sistemática y pública",
+    "Basadas solo en la experiencia personal",
+    "Sin necesidad de revisión",
+    "Solo para un grupo propio"
+   ],
+   "a": 0,
+   "e": "La investigación se hace pública para que otros la revisen."
+  },
+  {
+   "q": "Schoenfeld distingue dos propósitos que se refuerzan: el básico y el…",
+   "o": [
+    "Aplicado",
+    "Histórico",
+    "Económico",
+    "Político"
+   ],
+   "a": 0,
+   "e": "El básico comprende; el aplicado usa esa comprensión para mejorar la práctica."
+  }
+ ],
+ "Problemas centrales del campo": [
+  {
+   "q": "Un problema central de un campo es una cuestión que…",
+   "o": [
+    "Muchas investigaciones comparten y en torno a la cual se discute",
+    "Solo interesa a un laboratorio",
+    "Ya está resuelta",
+    "Se evita citar"
+   ],
+   "a": 0,
+   "e": "Organiza las discusiones del campo."
+  },
+  {
+   "q": "Una agenda de investigación es…",
+   "o": [
+    "El conjunto de temas y preguntas que una comunidad considera prioritarios",
+    "Un calendario de clases",
+    "Una lista de libros",
+    "Un formato de examen"
+   ],
+   "a": 0,
+   "e": "Orienta grupos, revistas y financiamiento."
+  },
+  {
+   "q": "¿Cuál es un ejemplo de problema central del campo?",
+   "o": [
+    "Cómo se aprende un concepto matemático",
+    "Cuántos salones tiene una escuela",
+    "Qué marca de calculadora es más barata",
+    "Cuándo empieza el ciclo escolar"
+   ],
+   "a": 0,
+   "e": "Qué se enseña y cómo se aprende son problemas centrales."
+  }
+ ],
+ "Relación con otras disciplinas (didáctica, matemáticas, psicología, sociología)": [
+  {
+   "q": "Un campo es interdisciplinario cuando…",
+   "o": [
+    "Integra conceptos, métodos y preguntas de varias disciplinas",
+    "Solo usa matemáticas puras",
+    "Rechaza otras disciplinas",
+    "Tiene un solo método"
+   ],
+   "a": 0,
+   "e": "Estudia fenómenos que una sola disciplina no abarca por completo."
+  },
+  {
+   "q": "El cruce de fronteras disciplinarias obliga a negociar…",
+   "o": [
+    "Qué preguntas importan, qué métodos son válidos y qué cuenta como evidencia",
+    "El precio de las revistas",
+    "El horario de clases",
+    "El tamaño de la muestra"
+   ],
+   "a": 0,
+   "e": "Personas de formaciones distintas deben ponerse de acuerdo."
+  },
+  {
+   "q": "¿Qué puede aportar la psicología a la matemática educativa?",
+   "o": [
+    "Conceptos sobre cómo se piensa y se aprende",
+    "Demostraciones de teoremas",
+    "Tablas de logaritmos",
+    "Normas de citación"
+   ],
+   "a": 0,
+   "e": "Aporta teorías del aprendizaje y del pensamiento."
+  }
+ ],
+ "Líneas de investigación en matemática educativa": [
+  {
+   "q": "Una línea de investigación agrupa estudios que comparten…",
+   "o": [
+    "Un problema o fenómeno de interés y, a menudo, un marco teórico",
+    "El mismo apellido de autor",
+    "La misma editorial",
+    "El mismo año"
+   ],
+   "a": 0,
+   "e": "Se desarrolla a lo largo del tiempo con una comunidad."
+  },
+  {
+   "q": "Un marco teórico decide…",
+   "o": [
+    "Qué observar, cómo interpretarlo y qué preguntas son válidas",
+    "El número de páginas",
+    "El idioma de la revista",
+    "El costo del estudio"
+   ],
+   "a": 0,
+   "e": "Muchas líneas se identifican por su marco."
+  },
+  {
+   "q": "Dos líneas pueden distinguirse porque difieren en…",
+   "o": [
+    "El fenómeno que priorizan y el marco con que lo miran",
+    "El color de sus portadas",
+    "El tamaño de sus países",
+    "La hora de sus congresos"
+   ],
+   "a": 0,
+   "e": "Problema y marco son los ejes que las separan."
+  }
+ ],
+ "Tendencias actuales": [
+  {
+   "q": "Una tendencia de investigación es un tema o enfoque que…",
+   "o": [
+    "Crece de forma sostenida en la literatura o se señala como prioritario",
+    "Nunca aparece en revistas",
+    "Ya no se estudia",
+    "Es obligatorio por ley"
+   ],
+   "a": 0,
+   "e": "Se identifica por presencia creciente o por señalamiento de la comunidad."
+  },
+  {
+   "q": "Una revisión del estado del arte sirve para…",
+   "o": [
+    "Describir qué se sabe, con qué métodos y qué falta",
+    "Calificar a los estudiantes",
+    "Reemplazar el marco teórico",
+    "Elegir un instrumento"
+   ],
+   "a": 0,
+   "e": "Reúne, organiza y evalúa lo publicado sobre un tema."
+  },
+  {
+   "q": "Para hablar de tendencias conviene apoyarse en…",
+   "o": [
+    "Revisiones y estudios publicados, no solo en impresiones",
+    "Una sola anécdota",
+    "Rumores",
+    "Opiniones sin fuente"
+   ],
+   "a": 0,
+   "e": "Las afirmaciones sobre el campo deben tener evidencia."
+  }
+ ],
+ "Revistas en español": [
+  {
+   "q": "Una revista arbitrada publica artículos que antes…",
+   "o": [
+    "Fueron evaluados por especialistas externos",
+    "Fueron aprobados por el director",
+    "Se pagaron por adelantado",
+    "Se leyeron en un congreso"
+   ],
+   "a": 0,
+   "e": "Es la revisión por pares."
+  },
+  {
+   "q": "Un artículo en acceso abierto puede leerse…",
+   "o": [
+    "Sin pago ni suscripción",
+    "Solo con suscripción",
+    "Solo en papel",
+    "Solo en bibliotecas"
+   ],
+   "a": 0,
+   "e": "Una licencia abierta además indica qué se puede hacer con el texto."
+  },
+  {
+   "q": "Una licencia Creative Commons indica…",
+   "o": [
+    "Qué se puede hacer con el texto, como compartirlo con atribución",
+    "Cuánto cuesta el artículo",
+    "Quién lo revisó",
+    "En qué idioma está"
+   ],
+   "a": 0,
+   "e": "Establece permisos y condiciones de uso."
+  }
+ ],
+ "Revistas en inglés": [
+  {
+   "q": "Una revista internacional suele…",
+   "o": [
+    "Recibir trabajos de autores de muchos países y aceptar manuscritos en inglés",
+    "Publicar solo autores locales",
+    "Aceptar solo manuscritos a mano",
+    "No tener revisión"
+   ],
+   "a": 0,
+   "e": "Circula entre comunidades de distintas regiones."
+  },
+  {
+   "q": "Un APC es…",
+   "o": [
+    "El pago que cobran algunas revistas de acceso abierto para publicar",
+    "Un tipo de licencia",
+    "Un índice de citas",
+    "Un estilo de cita"
+   ],
+   "a": 0,
+   "e": "Article processing charge; lo paga el autor o su institución."
+  },
+  {
+   "q": "Al elegir revista para un manuscrito conviene revisar…",
+   "o": [
+    "Alcance, idioma, revisión por pares y costos",
+    "Solo el color de la página",
+    "Solo el nombre",
+    "Solo la ciudad de la editorial"
+   ],
+   "a": 0,
+   "e": "El alcance y los costos condicionan el envío."
+  }
+ ],
+ "Índices y bases de datos (Scopus, WoS, Google Scholar)": [
+  {
+   "q": "Un índice o base de datos bibliográfica reúne…",
+   "o": [
+    "Metadatos de artículos de un conjunto de revistas",
+    "Los exámenes de los estudiantes",
+    "Libros de texto escolares",
+    "Solo videos"
+   ],
+   "a": 0,
+   "e": "Título, autores, resumen y referencias; permite buscar y contar citas."
+  },
+  {
+   "q": "La cobertura de un índice es…",
+   "o": [
+    "La parte de la literatura que realmente incluye",
+    "El número de usuarios",
+    "El costo de acceso",
+    "La calidad del diseño"
+   ],
+   "a": 0,
+   "e": "Por revistas, años, idiomas o disciplinas."
+  },
+  {
+   "q": "Dos índices pueden dar cifras de citas distintas porque…",
+   "o": [
+    "Cubren conjuntos diferentes de la literatura",
+    "Calculan con distinta moneda",
+    "Usan distinto teclado",
+    "Son de distinto color"
+   ],
+   "a": 0,
+   "e": "La cobertura difiere."
+  }
+ ],
+ "Investigación teórica: marcos conceptuales y construcción de categorías": [
+  {
+   "q": "La investigación teórica se distingue porque su aporte central…",
+   "o": [
+    "No es un conjunto de datos recolectados",
+    "Siempre es un experimento",
+    "Es una encuesta",
+    "Es un censo"
+   ],
+   "a": 0,
+   "e": "Construye, compara o critica conceptos, marcos y argumentos."
+  },
+  {
+   "q": "Una categoría de análisis es…",
+   "o": [
+    "Un concepto con definición explícita para clasificar y comparar observaciones",
+    "Un tipo de revista",
+    "Un estilo de cita",
+    "Una prueba estadística"
+   ],
+   "a": 0,
+   "e": "Puede venir de la teoría o surgir de los datos."
+  },
+  {
+   "q": "Una categoría deductiva viene…",
+   "o": [
+    "De la teoría",
+    "Solo de los datos",
+    "Del azar",
+    "De la bibliografía vacía"
+   ],
+   "a": 0,
+   "e": "La inductiva surge de los datos."
+  }
+ ],
+ "Investigación empírica: cualitativa, cuantitativa y mixta": [
+  {
+   "q": "La investigación cualitativa describe e interpreta…",
+   "o": [
+    "Significados, procesos y casos a partir de datos no numéricos",
+    "Solo promedios",
+    "Solo tablas",
+    "Únicamente costos"
+   ],
+   "a": 0,
+   "e": "Usa entrevistas, observaciones y textos."
+  },
+  {
+   "q": "La investigación cuantitativa se caracteriza por…",
+   "o": [
+    "Medir variables y analizar relaciones con datos numéricos",
+    "Evitar toda medición",
+    "Usar solo narraciones",
+    "No tener muestra"
+   ],
+   "a": 0,
+   "e": "Mide y analiza estadísticamente."
+  },
+  {
+   "q": "La investigación mixta…",
+   "o": [
+    "Combina ambos tipos de datos y análisis en un mismo estudio",
+    "Solo usa encuestas",
+    "Evita los datos",
+    "Es lo mismo que teórica"
+   ],
+   "a": 0,
+   "e": "Cada enfoque complementa al otro."
+  }
+ ],
+ "Diferencias, alcances y limitaciones": [
+  {
+   "q": "El alcance de un estudio indica…",
+   "o": [
+    "Hasta dónde pueden extenderse legítimamente las conclusiones",
+    "Cuánto duró el estudio",
+    "Cuántos autores tiene",
+    "Su costo"
+   ],
+   "a": 0,
+   "e": "A los participantes, a un contexto parecido o a una población más amplia."
+  },
+  {
+   "q": "Una limitación es…",
+   "o": [
+    "Una característica del diseño que restringe lo que se puede concluir",
+    "Un error del lector",
+    "Un tipo de gráfico",
+    "Una licencia"
+   ],
+   "a": 0,
+   "e": "Muestra, instrumento, tiempo o contexto."
+  },
+  {
+   "q": "Declarar las limitaciones honestamente…",
+   "o": [
+    "Forma parte del rigor",
+    "Debilita siempre el estudio",
+    "Es opcional y debe evitarse",
+    "Sustituye a los resultados"
+   ],
+   "a": 0,
+   "e": "Es una práctica de transparencia."
+  }
+ ],
+ "Características de una buena pregunta": [
+  {
+   "q": "Una pregunta de investigación es…",
+   "o": [
+    "La interrogante precisa que el estudio se propone responder con evidencia",
+    "Cualquier tema general",
+    "Una opinión",
+    "Un título"
+   ],
+   "a": 0,
+   "e": "Orienta el diseño, los datos y el análisis."
+  },
+  {
+   "q": "Una pregunta cerrada admite…",
+   "o": [
+    "Una respuesta de sí o no",
+    "Una descripción extensa",
+    "Una explicación",
+    "Una narración"
+   ],
+   "a": 0,
+   "e": "La abierta pide describir, explicar o comprender."
+  },
+  {
+   "q": "Una buena pregunta debe poder responderse con…",
+   "o": [
+    "Evidencia",
+    "Solo creencias",
+    "Solo suerte",
+    "Ningún dato"
+   ],
+   "a": 0,
+   "e": "La evidencia la hace investigable."
+  }
+ ],
+ "Tipos de preguntas: exploratorias, descriptivas y explicativas": [
+  {
+   "q": "Una pregunta exploratoria se hace cuando…",
+   "o": [
+    "Se sabe poco sobre el fenómeno y se quieren identificar sus rasgos",
+    "Ya se conocen todas las causas",
+    "Se quiere probar una ley",
+    "No hay fenómeno"
+   ],
+   "a": 0,
+   "e": "Identifica temas, rasgos o dimensiones."
+  },
+  {
+   "q": "Una pregunta descriptiva busca…",
+   "o": [
+    "Caracterizar cómo es o cómo ocurre algo",
+    "Explicar causas",
+    "Predecir el futuro",
+    "Evaluar el costo"
+   ],
+   "a": 0,
+   "e": "Cuánto, quiénes, cómo, con qué frecuencia."
+  },
+  {
+   "q": "Una pregunta explicativa pregunta por…",
+   "o": [
+    "Por qué ocurre algo o cómo se relacionan variables",
+    "El nombre de los participantes",
+    "El color de las tablas",
+    "La fecha del estudio"
+   ],
+   "a": 0,
+   "e": "Busca entender razones y relaciones."
+  }
+ ],
+ "Relación entre problema, objetivos y preguntas": [
+  {
+   "q": "Un problema de investigación es…",
+   "o": [
+    "Una situación sin explicación suficiente o solución conocida que justifica un estudio",
+    "Un ejercicio de álgebra",
+    "Un error tipográfico",
+    "Una duda sin importancia"
+   ],
+   "a": 0,
+   "e": "Un vacío de conocimiento o una necesidad de la práctica."
+  },
+  {
+   "q": "Un objetivo se enuncia con…",
+   "o": [
+    "Un verbo de acción como describir, analizar, comparar o explicar",
+    "Una pregunta",
+    "Una cita textual",
+    "Un número"
+   ],
+   "a": 0,
+   "e": "Las preguntas lo concretan."
+  },
+  {
+   "q": "Responder las preguntas permite…",
+   "o": [
+    "Alcanzar el objetivo",
+    "Cambiar el problema",
+    "Evitar el método",
+    "Sustituir la bibliografía"
+   ],
+   "a": 0,
+   "e": "Problema, objetivo y preguntas deben alinearse."
+  }
+ ],
+ "Diseño metodológico": [
+  {
+   "q": "El diseño metodológico es…",
+   "o": [
+    "El plan de un estudio: enfoque, participantes, técnicas y procedimientos",
+    "Solo la portada",
+    "El resumen",
+    "El estilo de cita"
+   ],
+   "a": 0,
+   "e": "Define cómo se obtendrá y analizará la evidencia."
+  },
+  {
+   "q": "En un muestreo probabilístico…",
+   "o": [
+    "Todos tienen una probabilidad conocida de ser elegidos",
+    "Se elige solo a conocidos",
+    "No hay selección",
+    "Se elige por conveniencia"
+   ],
+   "a": 0,
+   "e": "El no probabilístico, por ejemplo, es por conveniencia."
+  },
+  {
+   "q": "El muestreo es…",
+   "o": [
+    "El procedimiento para elegir a los participantes",
+    "Una prueba de validez",
+    "Un estilo de redacción",
+    "Una revisión sistemática"
+   ],
+   "a": 0,
+   "e": "Condiciona el alcance de las conclusiones."
+  }
+ ],
+ "Relación entre pregunta, método y evidencia": [
+  {
+   "q": "La evidencia es…",
+   "o": [
+    "El conjunto de datos y análisis que respalda una afirmación",
+    "Una opinión del autor",
+    "Una cita larga",
+    "El título"
+   ],
+   "a": 0,
+   "e": "Permite a otra persona revisar por qué se concluye lo que se concluye."
+  },
+  {
+   "q": "Un estudio es coherente cuando…",
+   "o": [
+    "El método genera datos que permiten responder la pregunta",
+    "Usa muchas tablas",
+    "Cita mucho",
+    "Tiene muchas páginas"
+   ],
+   "a": 0,
+   "e": "Y las conclusiones no afirman más de lo que sostienen los datos."
+  },
+  {
+   "q": "Si la pregunta es sobre cómo piensan los estudiantes, conviene un método que…",
+   "o": [
+    "Capture sus razonamientos, como entrevistas o producciones",
+    "Solo cuente asistencia",
+    "Solo mida la estatura",
+    "Ignore sus respuestas"
+   ],
+   "a": 0,
+   "e": "El método debe ajustarse a la pregunta."
+  }
+ ],
+ "Validez y confiabilidad (nociones básicas)": [
+  {
+   "q": "La validez indica en qué medida un instrumento…",
+   "o": [
+    "Mide o describe realmente lo que se propone",
+    "Es barato",
+    "Es breve",
+    "Es popular"
+   ],
+   "a": 0,
+   "e": "También se refiere a si las conclusiones están bien respaldadas."
+  },
+  {
+   "q": "La confiabilidad se refiere a…",
+   "o": [
+    "La consistencia de los resultados",
+    "El color del instrumento",
+    "El número de preguntas",
+    "El nombre del autor"
+   ],
+   "a": 0,
+   "e": "Si un instrumento da resultados estables."
+  },
+  {
+   "q": "Un instrumento puede ser confiable pero no válido cuando…",
+   "o": [
+    "Mide de forma consistente algo distinto de lo que se quería medir",
+    "Es muy largo",
+    "Tiene errores de ortografía",
+    "No tiene título"
+   ],
+   "a": 0,
+   "e": "Consistencia no garantiza que mida lo correcto."
+  }
+ ],
+ "Tipos de revisión: narrativa y sistemática (introductoria)": [
+  {
+   "q": "Una revisión narrativa se caracteriza por…",
+   "o": [
+    "Ser flexible: el autor decide qué incluir y sintetiza de forma descriptiva",
+    "Seguir un protocolo reproducible estricto",
+    "Usar solo estadísticas",
+    "No usar literatura"
+   ],
+   "a": 0,
+   "e": "Organiza los trabajos por temas o ideas."
+  },
+  {
+   "q": "Una revisión sistemática responde una pregunta con…",
+   "o": [
+    "Un protocolo explícito y reproducible",
+    "Una opinión",
+    "Una sola fuente",
+    "Ninguna búsqueda"
+   ],
+   "a": 0,
+   "e": "Define bases de datos, cadenas, criterios y selección en etapas."
+  },
+  {
+   "q": "La principal ventaja de la sistemática frente a la narrativa es…",
+   "o": [
+    "Que su proceso se puede reproducir",
+    "Que es más corta",
+    "Que no requiere búsqueda",
+    "Que no tiene criterios"
+   ],
+   "a": 0,
+   "e": "La reproducibilidad."
+  }
+ ],
+ "Estrategias de búsqueda": [
+  {
+   "q": "Una cadena de búsqueda combina…",
+   "o": [
+    "Términos con operadores lógicos, comodines y campos",
+    "Solo nombres de autores",
+    "Solo fechas",
+    "Solo imágenes"
+   ],
+   "a": 0,
+   "e": "Por ejemplo AND, OR y comodines como educat*."
+  },
+  {
+   "q": "Los criterios de inclusión y exclusión se definen…",
+   "o": [
+    "Antes de seleccionar los trabajos",
+    "Después de leer las conclusiones",
+    "Al azar",
+    "Cuando termina la revisión"
+   ],
+   "a": 0,
+   "e": "Evitan seleccionar según convenga."
+  },
+  {
+   "q": "El operador OR sirve para…",
+   "o": [
+    "Ampliar la búsqueda con sinónimos",
+    "Restringir a un solo término",
+    "Eliminar resultados",
+    "Ordenar por año"
+   ],
+   "a": 0,
+   "e": "Une términos alternativos."
+  }
+ ],
+ "Lectura crítica de artículos": [
+  {
+   "q": "La lectura crítica consiste en…",
+   "o": [
+    "Identificar pregunta, método y conclusiones y valorar si la evidencia las sostiene",
+    "Leer solo el título",
+    "Memorizar el resumen",
+    "Contar páginas"
+   ],
+   "a": 0,
+   "e": "También valora límites y aportes."
+  },
+  {
+   "q": "El sesgo de publicación es la tendencia a…",
+   "o": [
+    "Publicar más los estudios con resultados positivos o novedosos",
+    "Publicar solo estudios negativos",
+    "No publicar nada",
+    "Publicar solo revisiones"
+   ],
+   "a": 0,
+   "e": "Distorsiona lo que vemos en la literatura."
+  },
+  {
+   "q": "Al leer críticamente conviene preguntarse…",
+   "o": [
+    "Si las conclusiones están respaldadas por la evidencia",
+    "Si el artículo es largo",
+    "Si tiene muchas figuras",
+    "Si es de moda"
+   ],
+   "a": 0,
+   "e": "La evidencia es el criterio central."
+  }
+ ],
+ "Gestión de referencias (Zotero, Mendeley)": [
+  {
+   "q": "Un gestor de referencias permite…",
+   "o": [
+    "Guardar datos bibliográficos, organizarlos e insertarlos como citas",
+    "Corregir cálculos",
+    "Grabar videos",
+    "Medir validez"
+   ],
+   "a": 0,
+   "e": "Zotero y Mendeley son ejemplos."
+  },
+  {
+   "q": "Un estilo de cita, como APA 7, es…",
+   "o": [
+    "El conjunto de reglas para citas y lista de referencias",
+    "Un tipo de revista",
+    "Una base de datos",
+    "Una licencia"
+   ],
+   "a": 0,
+   "e": "Un gestor puede cambiarlo sin reescribir a mano."
+  },
+  {
+   "q": "Una ventaja de usar un gestor es…",
+   "o": [
+    "Mantener coherencia entre citas y lista de referencias",
+    "Evitar leer los artículos",
+    "Reemplazar el método",
+    "Escribir el marco teórico"
+   ],
+   "a": 0,
+   "e": "Reduce errores de formato."
+  }
+ ],
+ "Introducción": [
+  {
+   "q": "La introducción de un artículo termina con…",
+   "o": [
+    "El objetivo y las preguntas",
+    "Las conclusiones",
+    "La bibliografía",
+    "Los agradecimientos"
+   ],
+   "a": 0,
+   "e": "Presenta el tema, lo que se sabe y el vacío."
+  },
+  {
+   "q": "Un vacío de conocimiento es…",
+   "o": [
+    "Lo que la literatura no ha respondido o respondió de forma insuficiente",
+    "Un error tipográfico",
+    "Una sección faltante",
+    "Una cita incompleta"
+   ],
+   "a": 0,
+   "e": "Justifica el estudio."
+  },
+  {
+   "q": "La introducción cumple su función si el lector entiende…",
+   "o": [
+    "Por qué importa el tema y qué problema atiende el estudio",
+    "El detalle del análisis",
+    "Los datos completos",
+    "La lista de referencias"
+   ],
+   "a": 0,
+   "e": "Orienta lo que sigue."
+  }
+ ],
+ "Marco teórico": [
+  {
+   "q": "El marco teórico en un artículo…",
+   "o": [
+    "Presenta conceptos, teorías y estudios previos y define los términos del análisis",
+    "Presenta los resultados",
+    "Es la lista de participantes",
+    "Solo es el título"
+   ],
+   "a": 0,
+   "e": "Fundamenta el trabajo."
+  },
+  {
+   "q": "Un constructo es…",
+   "o": [
+    "Un concepto abstracto definido con precisión para estudiarlo o medirlo",
+    "Un edificio",
+    "Un tipo de muestra",
+    "Una tabla"
+   ],
+   "a": 0,
+   "e": "Por ejemplo, identidad matemática."
+  },
+  {
+   "q": "Definir los constructos en el marco teórico ayuda a…",
+   "o": [
+    "Que el análisis use los términos de forma consistente",
+    "Alargar el texto",
+    "Evitar la discusión",
+    "Eliminar el método"
+   ],
+   "a": 0,
+   "e": "Evita ambigüedad."
+  }
+ ],
+ "Método": [
+  {
+   "q": "La sección de método describe…",
+   "o": [
+    "Enfoque, diseño, participantes, instrumentos, procedimiento y análisis",
+    "Solo la conclusión",
+    "Solo la introducción",
+    "Solo agradecimientos"
+   ],
+   "a": 0,
+   "e": "Debe permitir entender cómo se obtuvo la evidencia."
+  },
+  {
+   "q": "Un estudio es replicable cuando…",
+   "o": [
+    "Su descripción es tan precisa que otro equipo podría repetirlo",
+    "Se publica en inglés",
+    "Tiene muchas citas",
+    "Es muy corto"
+   ],
+   "a": 0,
+   "e": "Y comprobar si obtiene resultados parecidos."
+  },
+  {
+   "q": "Una sección de método clara ayuda a que el lector…",
+   "o": [
+    "Juzgue la calidad y el alcance del estudio",
+    "Ignore los datos",
+    "Salte los resultados",
+    "Cambie el tema"
+   ],
+   "a": 0,
+   "e": "Transparencia metodológica."
+  }
+ ],
+ "Resultados": [
+  {
+   "q": "La sección de resultados presenta…",
+   "o": [
+    "Los hallazgos del análisis, organizados por pregunta",
+    "Las opiniones del autor",
+    "La bibliografía",
+    "El objetivo"
+   ],
+   "a": 0,
+   "e": "Con apoyo de tablas, figuras o citas de participantes."
+  },
+  {
+   "q": "En resultados, lo adecuado es…",
+   "o": [
+    "Mostrar lo encontrado sin mezclarlo con interpretaciones extensas",
+    "Interpretar todo en profundidad",
+    "Omitir datos",
+    "Repetir el marco teórico"
+   ],
+   "a": 0,
+   "e": "La interpretación va principalmente en la discusión."
+  },
+  {
+   "q": "Organizar los resultados por pregunta permite…",
+   "o": [
+    "Ver qué se encontró para cada pregunta",
+    "Eliminar preguntas",
+    "Ocultar datos",
+    "Reducir la muestra"
+   ],
+   "a": 0,
+   "e": "Facilita la lectura."
+  }
+ ],
+ "Discusión": [
+  {
+   "q": "La discusión interpreta los resultados a la luz de…",
+   "o": [
+    "La pregunta y la literatura",
+    "El título",
+    "El número de páginas",
+    "El precio"
+   ],
+   "a": 0,
+   "e": "Señala aportes, implicaciones y límites."
+  },
+  {
+   "q": "Las implicaciones son…",
+   "o": [
+    "Consecuencias de los resultados para la teoría, la investigación futura o la práctica",
+    "Errores del método",
+    "Partes del título",
+    "Datos crudos"
+   ],
+   "a": 0,
+   "e": "Orientan qué hacer con lo encontrado."
+  },
+  {
+   "q": "Una discusión sólida evita…",
+   "o": [
+    "Afirmar más de lo que los datos sostienen",
+    "Citar literatura",
+    "Mencionar limitaciones",
+    "Responder a la pregunta"
+   ],
+   "a": 0,
+   "e": "Se conecta con la coherencia del estudio."
+  }
+ ],
+ "Función de cada sección": [
+  {
+   "q": "IMRyD significa…",
+   "o": [
+    "Introducción, Método, Resultados y Discusión",
+    "Idea, Marco, Resultados y Datos",
+    "Investigación, Muestra, Respuesta y Diseño",
+    "Introducción, Marco, Revisión y Datos"
+   ],
+   "a": 0,
+   "e": "Es una convención de los artículos empíricos."
+  },
+  {
+   "q": "Con frecuencia a IMRyD se añade…",
+   "o": [
+    "Un apartado de marco teórico o revisión de la literatura",
+    "Un apartado de recetas",
+    "Un apartado de chistes",
+    "Una portada"
+   ],
+   "a": 0,
+   "e": "Fundamenta el estudio."
+  },
+  {
+   "q": "Conocer la función de cada sección sirve para…",
+   "o": [
+    "Leer y escribir con un propósito claro en cada parte",
+    "Alargar el artículo",
+    "Evitar la introducción",
+    "Suprimir el método"
+   ],
+   "a": 0,
+   "e": "Cada sección responde una necesidad del lector."
+  }
+ ],
+ "Coherencia interna del artículo": [
+  {
+   "q": "La coherencia interna es la correspondencia entre…",
+   "o": [
+    "Las partes del artículo: problema, objetivos, preguntas, método y conclusiones",
+    "El título y el autor",
+    "La portada y la contraportada",
+    "La editorial y la revista"
+   ],
+   "a": 0,
+   "e": "Todo debe encajar."
+  },
+  {
+   "q": "Una matriz de consistencia es…",
+   "o": [
+    "Una tabla que alinea problema, objetivo, pregunta, método y evidencia",
+    "Un tipo de gráfico",
+    "Una base de datos",
+    "Un estilo de cita"
+   ],
+   "a": 0,
+   "e": "Revisa que no haya piezas sueltas."
+  },
+  {
+   "q": "Si una conclusión no responde a ninguna pregunta, hay…",
+   "o": [
+    "Una falta de coherencia",
+    "Un acierto",
+    "Más validez",
+    "Una limitación del índice"
+   ],
+   "a": 0,
+   "e": "Las conclusiones deben responder a las preguntas."
+  }
+ ],
+ "Diseño de intervención (si aplica)": [
+  {
+   "q": "Una intervención didáctica es…",
+   "o": [
+    "Una propuesta de enseñanza, recurso o modelo de evaluación introducido deliberadamente para estudiar sus efectos",
+    "Un examen",
+    "Una revista",
+    "Un instrumento de citación"
+   ],
+   "a": 0,
+   "e": "Se introduce en un contexto educativo."
+  },
+  {
+   "q": "La investigación basada en diseño desarrolla…",
+   "o": [
+    "Intervenciones y teorías locales mediante ciclos iterativos",
+    "Solo encuestas",
+    "Solo revisiones",
+    "Solo estadísticas"
+   ],
+   "a": 0,
+   "e": "Con investigación empírica y análisis retrospectivo."
+  },
+  {
+   "q": "Una característica de los ciclos de diseño es que…",
+   "o": [
+    "Se mejoran iterativamente según la evidencia",
+    "Nunca cambian",
+    "Se hacen una sola vez",
+    "No usan datos"
+   ],
+   "a": 0,
+   "e": "Aprender de cada ciclo."
+  }
+ ],
+ "Implementación y evidencias": [
+  {
+   "q": "La implementación es…",
+   "o": [
+    "Llevar una intervención a la práctica en un contexto real y estudiar cómo se aplica",
+    "Diseñar la portada",
+    "Escribir la bibliografía",
+    "Elegir un índice"
+   ],
+   "a": 0,
+   "e": "Con docentes, grupos, tiempos y recursos."
+  },
+  {
+   "q": "La fidelidad de implementación indica…",
+   "o": [
+    "En qué medida la intervención se aplica como fue diseñada",
+    "El precio de la intervención",
+    "El número de autores",
+    "El idioma de la intervención"
+   ],
+   "a": 0,
+   "e": "Las desviaciones pueden afectar los resultados."
+  },
+  {
+   "q": "Una desviación del diseño original puede ser…",
+   "o": [
+    "Una adaptación útil o un problema, según afecte las ideas centrales",
+    "Siempre un error",
+    "Nunca relevante",
+    "Una licencia"
+   ],
+   "a": 0,
+   "e": "Hay que documentarla."
+  }
+ ]
+}

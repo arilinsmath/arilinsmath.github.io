@@ -1,0 +1,416 @@
+{
+ "terms": [
+  {
+   "t": "Matemática educativa",
+   "d": "La matemática educativa es una disciplina científica joven, consolidada en la segunda mitad del siglo XX, que estudia los fenómenos didácticos ligados al saber matemático: cómo se construye, se comunica, se enseña y se…",
+   "u": "1.1"
+  },
+  {
+   "t": "Campo de investigación",
+   "d": "Un campo de investigación es una comunidad con problemas reconocidos, teorías y métodos propios, espacios donde se discuten los resultados (revistas, congresos, asociaciones) y criterios compartidos para decidir qué cuenta…",
+   "u": "1.1"
+  },
+  {
+   "t": "Enseñar matemáticas",
+   "d": "Enseñar matemáticas es organizar situaciones y apoyos para que un grupo concreto aprenda un contenido en un tiempo y contexto determinados; su criterio principal es que los estudiantes aprendan.",
+   "u": "1.2"
+  },
+  {
+   "t": "Investigar la enseñanza de las matemáticas",
+   "d": "Investigar la enseñanza de las matemáticas es producir, de manera sistemática y pública, afirmaciones sustentadas en evidencia y en un marco teórico sobre cómo se enseña y se aprende, de modo que otras personas puedan…",
+   "u": "1.2"
+  },
+  {
+   "t": "Propósito básico y propósito aplicado",
+   "d": "Schoenfeld (2000) distingue dos propósitos que se refuerzan: el básico, comprender la naturaleza del pensamiento matemático, la enseñanza y el aprendizaje; y el aplicado, usar esa comprensión para mejorar la enseñanza.",
+   "u": "1.2"
+  },
+  {
+   "t": "Problema central del campo",
+   "d": "Un problema central de un campo es una cuestión que muchas investigaciones comparten o en torno a la cual se organizan las discusiones: qué debe enseñarse y con qué metas, cómo se aprende, cómo se enseña, qué papel tienen los…",
+   "u": "1.3"
+  },
+  {
+   "t": "Agenda de investigación",
+   "d": "Una agenda de investigación es el conjunto de temas y preguntas que una comunidad considera prioritarios para un periodo, y que orienta el trabajo de grupos, revistas y financiamiento.",
+   "u": "1.3"
+  },
+  {
+   "t": "Interdisciplinariedad",
+   "d": "Un campo es interdisciplinario cuando integra conceptos, métodos y preguntas de varias disciplinas para estudiar un fenómeno que una sola no puede abordar por completo.",
+   "u": "1.4"
+  },
+  {
+   "t": "Cruce de fronteras disciplinarias",
+   "d": "El cruce de fronteras es el trabajo conjunto de personas formadas en disciplinas distintas, que obliga a negociar qué preguntas importan, qué métodos son válidos y qué cuenta como evidencia.",
+   "u": "1.4"
+  },
+  {
+   "t": "Línea de investigación",
+   "d": "Una línea de investigación es un conjunto de estudios que comparten un problema o fenómeno de interés y, con frecuencia, un marco teórico y una comunidad que los discute a lo largo del tiempo.",
+   "u": "2.1"
+  },
+  {
+   "t": "Marco teórico",
+   "d": "Un marco teórico es el conjunto de ideas y conceptos con el que una investigación decide qué observar, cómo interpretarlo y qué preguntas son válidas.",
+   "u": "2.1"
+  },
+  {
+   "t": "Tendencia de investigación",
+   "d": "Una tendencia es un tema, enfoque o método cuya presencia en la literatura crece de forma sostenida o que una comunidad señala como prioritario para los próximos años.",
+   "u": "2.2"
+  },
+  {
+   "t": "Revisión del estado del arte",
+   "d": "Una revisión del estado del arte es un estudio que reúne, organiza y evalúa lo publicado sobre un tema para describir qué se sabe, con qué métodos, y qué falta.",
+   "u": "2.2"
+  },
+  {
+   "t": "Revista arbitrada",
+   "d": "Una revista arbitrada publica artículos que antes fueron evaluados por especialistas externos (revisión por pares), quienes recomiendan aceptarlos, corregirlos o rechazarlos.",
+   "u": "3.1"
+  },
+  {
+   "t": "Acceso abierto",
+   "d": "Un artículo en acceso abierto puede leerse sin pago ni suscripción.",
+   "u": "3.1"
+  },
+  {
+   "t": "Revista internacional",
+   "d": "Una revista internacional recibe y publica trabajos de autores de muchos países, suele aceptar manuscritos en inglés y circula entre comunidades de distintas regiones.",
+   "u": "3.2"
+  },
+  {
+   "t": "Cargo por procesamiento (APC)",
+   "d": "Un APC (article processing charge) es el pago que algunas revistas de acceso abierto cobran al autor, o a su institución, para publicar el artículo.",
+   "u": "3.2"
+  },
+  {
+   "t": "Índice o base de datos bibliográfica",
+   "d": "Un índice (o base de datos) reúne los metadatos de artículos de un conjunto de revistas (título, autores, resumen, referencias) y permite buscarlos y contar sus citas.",
+   "u": "3.3"
+  },
+  {
+   "t": "Cobertura",
+   "d": "La cobertura de un índice es la parte de la literatura (por revistas, años, idiomas o disciplinas) que realmente incluye.",
+   "u": "3.3"
+  },
+  {
+   "t": "Investigación teórica",
+   "d": "La investigación teórica construye, compara o critica conceptos, marcos y argumentos, apoyándose en la literatura y en ejemplos, sin que su aporte central sea un conjunto de datos recolectados en una muestra.",
+   "u": "4.1"
+  },
+  {
+   "t": "Categoría de análisis",
+   "d": "Una categoría es un concepto con definición explícita que sirve para clasificar y comparar observaciones.",
+   "u": "4.1"
+  },
+  {
+   "t": "Investigación cualitativa y cuantitativa",
+   "d": "La investigación cualitativa describe e interpreta significados, procesos y casos a partir de datos no numéricos (entrevistas, observaciones, textos).",
+   "u": "4.2"
+  },
+  {
+   "t": "Investigación mixta",
+   "d": "La investigación mixta combina ambos tipos de datos y de análisis dentro de un mismo estudio, con el fin de que cada enfoque complemente al otro.",
+   "u": "4.2"
+  },
+  {
+   "t": "Alcance de un estudio",
+   "d": "El alcance es hasta dónde pueden extenderse legítimamente las conclusiones: a los participantes, a un contexto parecido o a una población más amplia.",
+   "u": "4.3"
+  },
+  {
+   "t": "Limitación",
+   "d": "Una limitación es una característica del diseño (muestra, instrumento, tiempo, contexto) que restringe lo que se puede concluir.",
+   "u": "4.3"
+  },
+  {
+   "t": "Pregunta de investigación",
+   "d": "Una pregunta de investigación es la interrogante precisa que un estudio se propone responder con evidencia, y que orienta su diseño, sus datos y su análisis.",
+   "u": "5.1"
+  },
+  {
+   "t": "Pregunta abierta y pregunta cerrada",
+   "d": "Una pregunta cerrada admite una respuesta de sí o no («¿Mejoran los videos el aprendizaje?»).",
+   "u": "5.1"
+  },
+  {
+   "t": "Pregunta exploratoria",
+   "d": "Una pregunta exploratoria se hace cuando se sabe poco sobre un fenómeno y se quiere identificar sus rasgos, temas o dimensiones principales (por ejemplo, «¿qué temas deberían atenderse en la próxima década?»).",
+   "u": "5.2"
+  },
+  {
+   "t": "Pregunta descriptiva",
+   "d": "Una pregunta descriptiva busca caracterizar cómo es o cómo ocurre algo: cuánto, quiénes, cómo lo hacen, con qué frecuencia (por ejemplo, «¿cómo describen los profesores su práctica?»).",
+   "u": "5.2"
+  },
+  {
+   "t": "Pregunta explicativa",
+   "d": "Una pregunta explicativa (o relacional) busca entender por qué ocurre algo o cómo se relacionan variables: por qué, de qué depende, qué papel juega un factor.",
+   "u": "5.2"
+  },
+  {
+   "t": "Problema de investigación",
+   "d": "Un problema de investigación es una situación que carece de explicación suficiente o de solución conocida y que justifica un estudio: un vacío en el conocimiento o una necesidad de la práctica.",
+   "u": "5.3"
+  },
+  {
+   "t": "Objetivo de investigación",
+   "d": "Un objetivo enuncia, con un verbo de acción (describir, analizar, comparar, explicar), lo que el estudio pretende lograr.",
+   "u": "5.3"
+  },
+  {
+   "t": "Diseño metodológico",
+   "d": "El diseño metodológico es el plan de un estudio: enfoque (cualitativo, cuantitativo o mixto), participantes y forma de elegirlos, técnicas e instrumentos de recolección de datos, y procedimientos de análisis.",
+   "u": "6.1"
+  },
+  {
+   "t": "Muestreo",
+   "d": "El muestreo es el procedimiento para elegir a los participantes.",
+   "u": "6.1"
+  },
+  {
+   "t": "Evidencia",
+   "d": "La evidencia es el conjunto de datos y de análisis que respalda una afirmación de un estudio.",
+   "u": "6.2"
+  },
+  {
+   "t": "Coherencia entre pregunta, método y evidencia",
+   "d": "Un estudio es coherente cuando el método elegido genera datos que permiten responder la pregunta y las conclusiones no afirman más de lo que esos datos sostienen.",
+   "u": "6.2"
+  },
+  {
+   "t": "Validez",
+   "d": "La validez indica en qué medida un instrumento o un procedimiento mide o describe realmente lo que se propone, y en qué medida las conclusiones están bien respaldadas.",
+   "u": "6.3"
+  },
+  {
+   "t": "Confiabilidad",
+   "d": "La confiabilidad indica qué tan consistentes son los resultados: si un instrumento da resultados estables o si sus elementos miden de forma coherente un mismo constructo.",
+   "u": "6.3"
+  },
+  {
+   "t": "Revisión narrativa",
+   "d": "Una revisión narrativa reúne y discute estudios sobre un tema de forma flexible: el autor decide qué incluir, organiza los trabajos por temas o ideas y los sintetiza de manera descriptiva, sin seguir un protocolo estricto de…",
+   "u": "7.1"
+  },
+  {
+   "t": "Revisión sistemática",
+   "d": "Una revisión sistemática responde una pregunta con un protocolo explícito y reproducible: bases de datos y cadenas de búsqueda definidas, criterios de inclusión y exclusión, selección en etapas y evaluación de la calidad de…",
+   "u": "7.1"
+  },
+  {
+   "t": "Cadena de búsqueda",
+   "d": "Una cadena de búsqueda combina términos con operadores lógicos (AND, OR), comodines (como educat*) y campos de búsqueda (título, resumen) para encontrar los trabajos sobre un tema en una base de datos.",
+   "u": "7.2"
+  },
+  {
+   "t": "Criterios de inclusión y exclusión",
+   "d": "Los criterios de inclusión y exclusión son las reglas, definidas antes de seleccionar, que deciden qué trabajos entran en la revisión (tema, población, tipo de documento, idioma, periodo, revista arbitrada).",
+   "u": "7.2"
+  },
+  {
+   "t": "Lectura crítica",
+   "d": "La lectura crítica de un artículo consiste en identificar su pregunta, su método y sus conclusiones, y valorar si la evidencia las sostiene, qué límites tiene y qué aporta a la discusión del tema.",
+   "u": "7.3"
+  },
+  {
+   "t": "Sesgo de publicación",
+   "d": "El sesgo de publicación es la tendencia a que se publiquen más los estudios con resultados positivos o novedosos que los que no encuentran efectos o encuentran resultados desfavorables, por lo que la literatura puede dar una…",
+   "u": "7.3"
+  },
+  {
+   "t": "Gestor de referencias",
+   "d": "Un gestor de referencias es un programa que guarda los datos bibliográficos de las obras (autores, año, título, DOI), permite organizarlas en colecciones y etiquetas, y las inserta como citas y bibliografía en un procesador de…",
+   "u": "7.4"
+  },
+  {
+   "t": "Estilo de cita",
+   "d": "Un estilo de cita (por ejemplo, APA 7) es el conjunto de reglas con que se escriben las citas en el texto y la lista de referencias.",
+   "u": "7.4"
+  },
+  {
+   "t": "Introducción de un artículo",
+   "d": "La introducción presenta el tema y su importancia, resume lo que se sabe, señala el vacío o problema que el estudio atiende, y termina con el objetivo y las preguntas.",
+   "u": "8.1"
+  },
+  {
+   "t": "Vacío de conocimiento",
+   "d": "Un vacío de conocimiento es lo que la literatura no ha respondido o ha respondido de forma insuficiente, y que justifica el estudio.",
+   "u": "8.1"
+  },
+  {
+   "t": "Marco teórico en un artículo",
+   "d": "El marco teórico (o revisión de la literatura) presenta los conceptos, teorías y estudios previos que fundamentan el trabajo y define los términos que se usarán en el análisis.",
+   "u": "8.2"
+  },
+  {
+   "t": "Constructo",
+   "d": "Un constructo es un concepto abstracto que se define con precisión para poder estudiarlo o medirlo, como «identidad matemática» o «aprendizaje autorregulado».",
+   "u": "8.2"
+  },
+  {
+   "t": "Sección de método",
+   "d": "La sección de método describe el enfoque y el diseño, los participantes y su selección, los instrumentos, el procedimiento de recolección y el análisis de los datos.",
+   "u": "8.3"
+  },
+  {
+   "t": "Replicabilidad",
+   "d": "Un estudio es replicable cuando su descripción es tan precisa que otro equipo podría repetirlo en condiciones comparables y comprobar si obtiene resultados parecidos.",
+   "u": "8.3"
+  },
+  {
+   "t": "Sección de resultados",
+   "d": "La sección de resultados presenta los hallazgos del análisis, organizados de forma que se pueda ver qué se encontró para cada pregunta, con apoyo de tablas, figuras, citas de los participantes o estadísticos.",
+   "u": "8.4"
+  },
+  {
+   "t": "Discusión",
+   "d": "La discusión interpreta los resultados a la luz de la pregunta y de la literatura, señala qué aportan, qué implicaciones tienen y cuáles son sus límites.",
+   "u": "8.5"
+  },
+  {
+   "t": "Implicaciones",
+   "d": "Las implicaciones son las consecuencias de los resultados para la teoría, la investigación futura o la práctica docente.",
+   "u": "8.5"
+  },
+  {
+   "t": "Estructura IMRyD",
+   "d": "La estructura IMRyD organiza un artículo empírico en Introducción, Método, Resultados y Discusión; con frecuencia se añade un apartado de marco teórico o revisión de la literatura.",
+   "u": "8.6"
+  },
+  {
+   "t": "Coherencia interna",
+   "d": "La coherencia interna de un artículo es la correspondencia entre sus partes: el problema justifica los objetivos, los objetivos se concretan en preguntas, el método produce evidencia para responderlas y las conclusiones se…",
+   "u": "8.7"
+  },
+  {
+   "t": "Matriz de consistencia",
+   "d": "Una matriz de consistencia es una tabla que alinea problema, objetivo, pregunta, método y evidencia para revisar que no haya piezas sueltas.",
+   "u": "8.7"
+  },
+  {
+   "t": "Intervención didáctica",
+   "d": "Una intervención didáctica es una propuesta de enseñanza, un recurso o un modelo de evaluación que se introduce de forma deliberada en un contexto educativo para estudiar sus efectos o su funcionamiento.",
+   "u": "9.1"
+  },
+  {
+   "t": "Investigación basada en diseño",
+   "d": "La investigación basada en diseño desarrolla intervenciones y teorías locales sobre cómo apoyar el aprendizaje de un tema, mediante ciclos iterativos de investigación empírica y análisis retrospectivo.",
+   "u": "9.1"
+  },
+  {
+   "t": "Implementación",
+   "d": "La implementación es el proceso de llevar una intervención a la práctica en un contexto real, con sus docentes, grupos, tiempos y recursos, y de estudiar cómo se aplica y qué factores influyen.",
+   "u": "9.2"
+  },
+  {
+   "t": "Fidelidad de implementación",
+   "d": "La fidelidad indica en qué medida una intervención se aplica como fue diseñada.",
+   "u": "9.2"
+  }
+ ],
+ "edges": [
+  {
+   "a": "1.1",
+   "b": "1.2",
+   "l": "Entender qué es el campo ayuda a distinguir investigar de enseñar"
+  },
+  {
+   "a": "1.1",
+   "b": "1.3",
+   "l": "Un campo se organiza en torno a problemas centrales"
+  },
+  {
+   "a": "1.1",
+   "b": "1.4",
+   "l": "La disciplina es interdisciplinaria"
+  },
+  {
+   "a": "1.3",
+   "b": "2.1",
+   "l": "Los problemas centrales dan origen a líneas de investigación"
+  },
+  {
+   "a": "2.1",
+   "b": "2.2",
+   "l": "De las líneas a las tendencias actuales"
+  },
+  {
+   "a": "2.2",
+   "b": "3.1",
+   "l": "Las tendencias se leen en las revistas"
+  },
+  {
+   "a": "3.1",
+   "b": "3.3",
+   "l": "Las revistas se buscan en índices y bases de datos"
+  },
+  {
+   "a": "4.1",
+   "b": "4.2",
+   "l": "Dos grandes modos de investigar"
+  },
+  {
+   "a": "4.2",
+   "b": "4.3",
+   "l": "Cada tipo de estudio tiene alcances y límites"
+  },
+  {
+   "a": "5.1",
+   "b": "5.2",
+   "l": "Una buena pregunta puede ser de distintos tipos"
+  },
+  {
+   "a": "5.3",
+   "b": "6.1",
+   "l": "Del problema y las preguntas al diseño metodológico"
+  },
+  {
+   "a": "6.2",
+   "b": "6.3",
+   "l": "Que haya evidencia suficiente requiere validez y confiabilidad"
+  },
+  {
+   "a": "7.1",
+   "b": "7.2",
+   "l": "Cada tipo de revisión se apoya en la búsqueda"
+  },
+  {
+   "a": "7.2",
+   "b": "3.3",
+   "l": "La búsqueda ocurre en índices y bases de datos"
+  },
+  {
+   "a": "7.3",
+   "b": "7.4",
+   "l": "Al leer críticamente se organizan las referencias"
+  },
+  {
+   "a": "8.1",
+   "b": "8.2",
+   "l": "La introducción abre paso al marco teórico"
+  },
+  {
+   "a": "8.3",
+   "b": "8.4",
+   "l": "El método determina qué resultados se obtienen"
+  },
+  {
+   "a": "8.4",
+   "b": "8.5",
+   "l": "La discusión interpreta los resultados"
+  },
+  {
+   "a": "8.7",
+   "b": "5.3",
+   "l": "La coherencia interna alinea problema, objetivo y preguntas"
+  },
+  {
+   "a": "9.1",
+   "b": "9.2",
+   "l": "La intervención diseñada se lleva a la práctica"
+  }
+ ]
+}
