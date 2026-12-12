@@ -635,5 +635,26 @@
   "tema": "Diferencias, alcances y limitaciones",
   "video": 0,
   "slug": "diferencias-alcances-limitaciones"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 5,
+  "tema": "Características de una buena pregunta",
+  "video": 0,
+  "slug": "caracteristicas-buena-pregunta"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 5,
+  "tema": "Tipos de preguntas: exploratorias, descriptivas y explicativas",
+  "video": 0,
+  "slug": "tipos-de-preguntas"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 5,
+  "tema": "Relación entre problema, objetivos y preguntas",
+  "video": 0,
+  "slug": "problema-objetivos-preguntas"
  }
 ]
