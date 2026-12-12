@@ -656,5 +656,26 @@
   "tema": "Relación entre problema, objetivos y preguntas",
   "video": 0,
   "slug": "problema-objetivos-preguntas"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 6,
+  "tema": "Diseño metodológico",
+  "video": 0,
+  "slug": "diseno-metodologico"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 6,
+  "tema": "Relación entre pregunta, método y evidencia",
+  "video": 0,
+  "slug": "pregunta-metodo-evidencia"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 6,
+  "tema": "Validez y confiabilidad (nociones básicas)",
+  "video": 0,
+  "slug": "validez-confiabilidad-basicas"
  }
 ]
