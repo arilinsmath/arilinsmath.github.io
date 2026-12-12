@@ -768,5 +768,19 @@
   "tema": "Implementación y evidencias",
   "video": 0,
   "slug": "implementacion-evidencias"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 4,
+  "tema": "Afecto, creencias y ansiedad matemática",
+  "video": 0,
+  "slug": "afecto-creencias-ansiedad"
+ },
+ {
+  "curso": "fundamentos-matematica-educativa",
+  "unidad": 4,
+  "tema": "Identidad matemática",
+  "video": 0,
+  "slug": "identidad-matematica"
  }
 ]
