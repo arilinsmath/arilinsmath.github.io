@@ -66,6 +66,7 @@ Tabla generada por `crear` y `enganchar` (no editar a mano; las notas sin enganc
 | Introducción a la investigación en matemática educativa | 4. Tipos de investigación: teórica y empírica | `investigacion-teorica` (Video 0; 4.1 a 4.2), `investigacion-empirica` (Video 0; 4.3 a 4.4), `diferencias-alcances-limitaciones` (Video 0; 4.5 a 4.6) | 4.7 |
 | Introducción a la investigación en matemática educativa | 5. Preguntas de investigación | `caracteristicas-buena-pregunta` (Video 0; 5.1 a 5.2), `tipos-de-preguntas` (Video 0; 5.3 a 5.5), `problema-objetivos-preguntas` (Video 0; 5.6 a 5.7) | 5.8 |
 | Introducción a la investigación en matemática educativa | 6. ¿Cómo responder preguntas de investigación? | `diseno-metodologico` (Video 0; 6.1 a 6.2), `pregunta-metodo-evidencia` (Video 0; 6.3 a 6.4), `validez-confiabilidad-basicas` (Video 0; 6.5 a 6.6) | 6.7 |
+| Introducción a la investigación en matemática educativa | 7. Revisión bibliográfica | `tipos-de-revision` (Video 0; 7.1 a 7.2), `estrategias-de-busqueda` (Video 0; 7.3 a 7.4), `lectura-critica-articulos` (Video 0; 7.5 a 7.6), `gestion-referencias` (Video 0; 7.7 a 7.8) | 7.9 |
 <!-- /tabla-numeracion -->
 
 ## Notación

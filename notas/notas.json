@@ -677,5 +677,33 @@
   "tema": "Validez y confiabilidad (nociones básicas)",
   "video": 0,
   "slug": "validez-confiabilidad-basicas"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 7,
+  "tema": "Tipos de revisión: narrativa y sistemática (introductoria)",
+  "video": 0,
+  "slug": "tipos-de-revision"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 7,
+  "tema": "Estrategias de búsqueda",
+  "video": 0,
+  "slug": "estrategias-de-busqueda"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 7,
+  "tema": "Lectura crítica de artículos",
+  "video": 0,
+  "slug": "lectura-critica-articulos"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 7,
+  "tema": "Gestión de referencias (Zotero, Mendeley)",
+  "video": 0,
+  "slug": "gestion-referencias"
  }
 ]
