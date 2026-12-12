@@ -63,6 +63,7 @@ Tabla generada por `crear` y `enganchar` (no editar a mano; las notas sin enganc
 | Introducción a la investigación en matemática educativa | 1. ¿Qué es la Matemática Educativa como campo de investigación? | `naturaleza-matematica-educativa` (Video 0; 1.1 a 1.2), `ensenar-vs-investigar` (Video 0; 1.3 a 1.5), `problemas-centrales-campo` (Video 0; 1.6 a 1.7), `relacion-otras-disciplinas` (Video 0; 1.8 a 1.9) | 1.10 |
 | Introducción a la investigación en matemática educativa | 2. Líneas de investigación en matemática educativa | `lineas-investigacion` (Video 0; 2.1 a 2.2), `tendencias-actuales` (Video 0; 2.3 a 2.4) | 2.5 |
 | Introducción a la investigación en matemática educativa | 3. Ecosistema de publicación académica | `revistas-espanol` (Video 0; 3.1 a 3.2), `revistas-ingles` (Video 0; 3.3 a 3.4), `indices-bases-datos` (Video 0; 3.5 a 3.6) | 3.7 |
+| Introducción a la investigación en matemática educativa | 4. Tipos de investigación: teórica y empírica | `investigacion-teorica` (Video 0; 4.1 a 4.2), `investigacion-empirica` (Video 0; 4.3 a 4.4), `diferencias-alcances-limitaciones` (Video 0; 4.5 a 4.6) | 4.7 |
 <!-- /tabla-numeracion -->
 
 ## Notación

@@ -614,5 +614,26 @@
   "tema": "Índices y bases de datos (Scopus, WoS, Google Scholar)",
   "video": 0,
   "slug": "indices-bases-datos"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 4,
+  "tema": "Investigación teórica: marcos conceptuales y construcción de categorías",
+  "video": 0,
+  "slug": "investigacion-teorica"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 4,
+  "tema": "Investigación empírica: cualitativa, cuantitativa y mixta",
+  "video": 0,
+  "slug": "investigacion-empirica"
+ },
+ {
+  "curso": "introduccion-investigacion-matematica-educativa",
+  "unidad": 4,
+  "tema": "Diferencias, alcances y limitaciones",
+  "video": 0,
+  "slug": "diferencias-alcances-limitaciones"
  }
 ]
