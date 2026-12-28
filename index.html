@@ -1752,6 +1752,8 @@ document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('clic
   const f=b.dataset.f;
   M.querySelectorAll('.js-grid .course').forEach(c=>c.classList.toggle('hidden',f!=='all'&&c.dataset.c!==f));
 }));
+function exRows(u){return `<div class="nbw">${u.ex.map(e=>`<div class="nbrow"><button type="button" class="nbt" aria-expanded="false" data-src="${esc(e.src)}">📝 ${e.k==='ex'?tr('Examen de la unidad','Unit exam'):tr('Respuestas del examen','Exam answers')}</button><a class="nbpdf" href="${esc(e.pdf)}" target="_blank" rel="noopener">⬇ ${tr('Descargar PDF','Download PDF')}</a></div><div class="nbp" hidden></div>`).join('')}${L==='en'?'<small class="langnote">The exams are in Spanish.</small>':''}</div>`}
+function exBox(u){return `<div class="ubox"><div class="lab">${tr('Examen de la unidad (con taxonomía MATH)','Unit exam (with the MATH taxonomy)')}</div>${exRows(u)}</div>`}
 function nbHTML(t){if(!t.nb||!t.nb.length)return '';const nv=t.res.filter(r=>r.k==='v').length;
   return `<div class="nbw">${t.nb.map(n=>`<div class="nbrow"><button type="button" class="nbt" aria-expanded="false" data-src="${esc(n.src)}">📝 ${n.video===0?tr('Notas del tema','Notes for the topic'):nv>1?tr('Notas del video','Notes for video')+' '+n.video:nv===1?tr('Notas del video','Notes for the video'):tr('Notas del tema','Notes for the topic')}</button><a class="nbpdf" href="${esc(n.pdf)}" target="_blank" rel="noopener">⬇ ${tr('Descargar PDF','Download PDF')}</a></div><div class="nbp" hidden></div>`).join('')}${L==='en'?'<small class="langnote">The notes are in Spanish.</small>':''}</div>`}
 let KX=null;function katexReady(){if(KX)return KX;const B='https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/';
@@ -1928,6 +1930,7 @@ function studyMain(c,sel){const k=studyPick(c,sel),ks=studyKeys(c),[ui,ti]=k.spl
   if(oth.length)h+=`<section class="st-card"><h3>✍ ${tr('Ejercicios y recursos','Exercises and resources')}</h3><div class="chips">${oth.map(chip).join('')}</div></section>`;
   const um=[...u.mat,...u.act].filter(r=>r.k!=='q');
   if(um.length&&ti===0)h+=`<section class="st-card"><h3>📚 ${tr('Material de la unidad','Unit materials')}</h3><div class="chips">${um.map(chip).join('')}</div></section>`;
+  if(u.ex&&u.ex.length&&ti===0)h+=`<section class="st-card"><h3>📝 ${tr('Examen de la unidad (con taxonomía MATH)','Unit exam (with the MATH taxonomy)')}</h3>${exRows(u)}</section>`;
   if(!vids.length&&!nts.length&&!qzs.length&&!(t.nb&&t.nb.length)&&!(t.qz&&t.qz.length)&&!oth.length&&!t.gm)h+=`<p class="empty">${tr('Material en preparación para este tema.','Material in preparation for this topic.')}</p>`;
   h+=`<div class="st-nav">${pv?`<a class="btn ghost" href="#curso-${c.id}-estudiar-${pv}">← ${esc(topicOf(pv).title)}</a>`:'<span></span>'}<button type="button" class="btn st-mark${p[k]?' on':''}" data-c="${c.id}" data-k="${k}">${p[k]?tr('✓ Tema visto','✓ Topic seen'):tr('Marcar como visto','Mark as seen')}</button>${nx?`<a class="btn primary" href="#curso-${c.id}-estudiar-${nx}">${esc(topicOf(nx).title)} →</a>`:'<span></span>'}</div></article>`;
   return h}
@@ -1975,7 +1978,7 @@ function renderCourse(id,tab){
       u.notes.forEach(n=>inner+=`<p class="unote">${n}</p>`);
       if(u.mat.length)inner+=`<div class="ubox"><div class="lab">${tr('Material de la unidad','Unit materials')}</div><div class="chips">${u.mat.map(chip).join('')}</div></div>`;
       if(u.act.length)inner+=`<div class="ubox"><div class="lab">${tr('Actividades, preguntas y retos','Activities, questions and challenges')}</div><div class="chips">${u.act.map(chip).join('')}</div></div>`;
-      if(u.ex&&u.ex.length)inner+=`<div class="ubox"><div class="lab">${tr('Examen de la unidad (con taxonomía MATH)','Unit exam (with the MATH taxonomy)')}</div><div class="nbw">${u.ex.map(e=>`<div class="nbrow"><button type="button" class="nbt" aria-expanded="false" data-src="${esc(e.src)}">📝 ${e.k==='ex'?tr('Examen de la unidad','Unit exam'):tr('Respuestas del examen','Exam answers')}</button><a class="nbpdf" href="${esc(e.pdf)}" target="_blank" rel="noopener">⬇ ${tr('Descargar PDF','Download PDF')}</a></div><div class="nbp" hidden></div>`).join('')}${L==='en'?'<small class="langnote">The exams are in Spanish.</small>':''}</div></div>`;
+      if(u.ex&&u.ex.length)inner+=exBox(u);
       if(u.auto&&u.auto.length)inner+=`<div class="ubox"><div class="lab">${tr('Autoevaluación de la unidad (por Vanessa Álvarez Navarro)','Unit self-assessment (by Vanessa Álvarez Navarro)')}</div><div class="chips">${u.auto.map(chip).join('')}<a class="chip2 k-n" href="#recurso-autoevaluacion-as1">${tr('Ver todo el material →','See all the material →')}</a></div></div>`;
       h+=unitBlock(c,u,i,inner,`${plural(u.topics.length,tr('tema','topic'),tr('temas','topics'))}${nv?` · ${nv} videos`:''}`);
     });
@@ -1987,6 +1990,7 @@ function renderCourse(id,tab){
       u.topics.forEach((t,j)=>{const rs=t.res.filter(r=>has(r,k));if(!rs.length)return;n+=rs.length;inner+=`<div class="topic rrow" data-s="${esc(t.title.toLowerCase())}"><span class="tn">${i+1}.${j+1}</span><h3>${esc(t.title)}</h3><div class="chips">${rs.map(chip).join('')}</div></div>`});
       const um=[...u.mat,...u.act].filter(r=>hasU(r,k));
       if(um.length){n+=um.length;inner+=`<div class="ubox"><div class="lab">${tr('De la unidad','From the unit')}</div><div class="chips">${um.map(chip).join('')}</div></div>`}
+      if(u.ex&&u.ex.length&&k.includes('e')){n+=u.ex.length;inner+=exBox(u)}
       if(!n)return;any=true;
       h+=unitBlock(c,u,i,inner,`${n} ${T[1].toLowerCase()}`);
     });
