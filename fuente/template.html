@@ -1343,6 +1343,7 @@ function studyMain(c,sel){const k=studyPick(c,sel),ks=studyKeys(c),[ui,ti]=k.spl
   const um=[...u.mat,...u.act].filter(r=>r.k!=='q');
   if(um.length&&ti===0)h+=`<section class="st-card"><h3>📚 ${tr('Material de la unidad','Unit materials')}</h3><div class="chips">${um.map(chip).join('')}</div></section>`;
   if(u.ex&&u.ex.length&&ti===0)h+=`<section class="st-card"><h3>📝 ${tr('Examen de la unidad (con taxonomía MATH)','Unit exam (with the MATH taxonomy)')}</h3>${exRows(u)}</section>`;
+  if(u.auto&&u.auto.length&&ti===0)h+=`<section class="st-card"><h3>✓ ${tr('Autoevaluación de la unidad (por Vanessa Álvarez Navarro)','Unit self-assessment (by Vanessa Álvarez Navarro)')}</h3><div class="chips">${u.auto.map(chip).join('')}<a class="chip2 k-n" href="#recurso-autoevaluacion-as1">${tr('Ver todo el material →','See all the material →')}</a></div></section>`;
   if(!vids.length&&!nts.length&&!qzs.length&&!(t.nb&&t.nb.length)&&!(t.qz&&t.qz.length)&&!oth.length&&!t.gm)h+=`<p class="empty">${tr('Material en preparación para este tema.','Material in preparation for this topic.')}</p>`;
   h+=`<div class="st-nav">${pv?`<a class="btn ghost" href="#curso-${c.id}-estudiar-${pv}">← ${esc(topicOf(pv).title)}</a>`:'<span></span>'}<button type="button" class="btn st-mark${p[k]?' on':''}" data-c="${c.id}" data-k="${k}">${p[k]?tr('✓ Tema visto','✓ Topic seen'):tr('Marcar como visto','Mark as seen')}</button>${nx?`<a class="btn primary" href="#curso-${c.id}-estudiar-${nx}">${esc(topicOf(nx).title)} →</a>`:'<span></span>'}</div></article>`;
   return h}
@@ -1403,6 +1404,7 @@ function renderCourse(id,tab){
       const um=[...u.mat,...u.act].filter(r=>hasU(r,k));
       if(um.length){n+=um.length;inner+=`<div class="ubox"><div class="lab">${tr('De la unidad','From the unit')}</div><div class="chips">${um.map(chip).join('')}</div></div>`}
       if(u.ex&&u.ex.length&&k.includes('e')){n+=u.ex.length;inner+=exBox(u)}
+      if(u.auto&&u.auto.length&&k.includes('e')){n+=u.auto.length;inner+=`<div class="ubox"><div class="lab">${tr('Autoevaluación de la unidad (por Vanessa Álvarez Navarro)','Unit self-assessment (by Vanessa Álvarez Navarro)')}</div><div class="chips">${u.auto.map(chip).join('')}<a class="chip2 k-n" href="#recurso-autoevaluacion-as1">${tr('Ver todo el material →','See all the material →')}</a></div></div>`}
       if(!n)return;any=true;
       h+=unitBlock(c,u,i,inner,`${n} ${T[1].toLowerCase()}`);
     });
