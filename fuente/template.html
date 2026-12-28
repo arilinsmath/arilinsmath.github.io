@@ -223,6 +223,21 @@ section.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom
 .k-a{background:#ebe8f3;color:#4b4470}
 .k-e{background:#e9efe1;color:#4f6b2c}
 .soonx{font-size:.8rem;color:var(--muted);font-style:italic}
+.rubw{margin-top:44px}
+.rubw h3.rub{font-family:var(--serif);font-size:1.5rem;margin-bottom:6px}
+.rubw .rubp{color:var(--muted);margin-bottom:18px;max-width:62ch}
+.ruc{display:block;text-decoration:none;color:inherit;background:var(--card,#fff);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:12px;transition:.2s}
+.ruc:hover{border-color:var(--gold);transform:translateY(-2px)}
+.ruc .rut{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.ruc h4{font-family:var(--sans);font-size:1.05rem;font-weight:700;margin:4px 0 8px}
+.ruc .stats{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.85rem;color:var(--muted)}
+.ruc .go{display:inline-block;margin-top:8px;color:var(--gold);font-weight:600;font-size:.9rem}
+.rusec{margin-top:26px}
+.rusrc{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:18px 0 2px}
+.tp-u{background:#e4ecfa;color:#2b5aa8}
+.rugrp .grid{margin-top:0}
+.rusec>h2{font-family:var(--serif);font-size:1.3rem;margin-bottom:4px}
+.rusec .ubox:first-of-type{margin-top:8px}
 .ubox{margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--bg);border:1px dashed var(--line)}
 .ubox .lab{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
 .ubox .chips{margin:0}
@@ -346,7 +361,7 @@ body.rv-lock{overflow:hidden}
 .origin b{color:var(--ink)}
 .tpill{display:inline-block;font-size:.7rem;font-weight:600;padding:3px 10px;border-radius:999px;margin-bottom:12px;align-self:flex-start}
 .tp-s{background:var(--tealsoft);color:var(--teal)}.tp-t{background:var(--rosesoft);color:var(--rose)}.tp-p{background:var(--goldsoft);color:var(--gold)}
-.types{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 30px}
+.types{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 30px}
 .types div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:.88rem;color:var(--muted)}
 .types .tpill{margin-bottom:6px}
 @media (max-width:900px){.types{grid-template-columns:1fr}.origin{grid-template-columns:1fr}}
@@ -760,6 +775,7 @@ body{position:relative;z-index:0}
       <div><span class="tpill tp-p">Material propio</span><br>Recursos que diseñé y elaboré yo.</div>
       <div><span class="tpill tp-s">Servicio social asesorado</span><br>Creados por estudiantes durante su servicio social, con mi asesoría y tutoría.</div>
       <div><span class="tpill tp-t">Proyecto de titulación asesorado</span><br>Resultado de tesis y proyectos de titulación que dirigí o asesoré.</div>
+      <div><span class="tpill tp-u">Material por unidad temática</span><br>Videos, notas, cuestionarios, actividades y exámenes de una unidad, reunidos en un solo lugar.</div>
     </div>
     <label class="search"><span>🔎</span><input type="search" class="gs" autocomplete="off"></label>
     <p class="gs-none" hidden>No encontré nada con esa búsqueda. Prueba con otra palabra.</p>
@@ -796,9 +812,11 @@ body{position:relative;z-index:0}
         <span class="go">Ver el material →</span></a>
       <div class="course soon c-alg"><span class="pill">Muy pronto</span><div class="ico">+</div><div class="tag">Recursos</div><h3>Más recursos</h3><p>Pronto se sumarán más materiales propios y de proyectos que he asesorado.</p></div>
     </div>
+    <div class="rubw js-cv" id="ru-idx"></div>
   </div>
 </section>
 </div>
+<div class="page" data-page="recurso-unidad" data-nav="recursos"><section id="recurso-unidad"><div class="wrap js-cv" id="ru"></div></section></div>
 <div class="page" data-page="recurso-geogebra-nem" data-nav="recursos">
 <section id="recurso-s" style="padding:40px 0 90px">
   <div class="wrap">
@@ -1168,7 +1186,7 @@ document.addEventListener('input',e=>{const i=e.target.closest&&e.target.closest
   const S=i.closest('section'),q=gsN(i.value).trim().split(/\s+/).filter(Boolean);
   const cs=S.querySelectorAll('.course');let n=0;
   cs.forEach(c=>{const ok=!q.length||q.every(w=>gsN(c.textContent+' '+(c.dataset.k||'')).includes(w));c.classList.toggle('sh',!ok);if(ok)n++});
-  S.querySelectorAll('.boxsec,.edusec').forEach(b=>b.classList.toggle('sh',q.length>0&&!b.querySelector('.course:not(.sh)')));
+  S.querySelectorAll('.boxsec,.edusec,.rugrp').forEach(b=>b.classList.toggle('sh',q.length>0&&!b.querySelector('.course:not(.sh)')));
   const z=S.querySelector('.gs-none');if(z)z.hidden=!(q.length&&!n)});
 document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
   const M=b.closest('main');
@@ -1431,7 +1449,71 @@ function renderCourse(id,tab){
     cv.querySelectorAll('.unit').forEach(u=>{let any=false;u.querySelectorAll('.topic').forEach(t=>{const ok=!q||norm(t.dataset.s).includes(q);t.classList.toggle('hide',!ok);any=any||ok});u.classList.toggle('hide',!!q&&!any)})});
   return true;
 }
-const PAGES=['inicio','sobre-mi','cv','cursos','recursos','recurso-geogebra-nem','recurso-geometria-analitica','recurso-python','recurso-finanzas','recurso-autoevaluacion-as1','divulgacion','contacto'];
+
+/* ===== Material por unidad temática: se dibuja con los mismos datos (COURSES) y funciones que la página del curso ===== */
+/* parte = [curso, unidad(1..n), temas(índices 0..)|null, conMaterialDeUnidad] ; los espacios con varias partes reúnen el mismo tema de varios cursos */
+const RU=[
+ {id:'logica-demostraciones',p:[['algebra-superior-1',1]]},
+ {id:'conjuntos-relaciones',es:'Conjuntos y relaciones',en:'Sets and relations',p:[['algebra-superior-1',2],['algebra-fisica',1]]},
+ {id:'funciones-cardinalidad',es:'Funciones y cardinalidad',en:'Functions and cardinality',p:[['algebra-superior-1',3],['algebra-fisica',2]]},
+ {id:'induccion-combinatoria',es:'Inducción y combinatoria',en:'Induction and combinatorics',p:[['algebra-superior-1',4],['algebra-superior-2',1,[2]]]},
+ {id:'sistemas-ecuaciones-matrices',es:'Sistemas de ecuaciones y matrices',en:'Systems of equations and matrices',p:[['algebra-superior-1',5,[0,1,2,3],1],['algebra-fisica',3],['algebra-fisica',4],['algebra-fisica',5],['algebra-ingenieria',5],['algebra-ingenieria',6]]},
+ {id:'espacios-vectoriales',es:'Espacios vectoriales',en:'Vector spaces',p:[['geometria-analitica-1',3],['algebra-superior-1',5,[4],0]]},
+ {id:'trigonometria',es:'Trigonometría y sistemas de coordenadas',en:'Trigonometry and coordinate systems',p:[['algebra-ingenieria',1],['geometria-analitica-1',2]]},
+ {id:'numeros-complejos',es:'Números complejos',en:'Complex numbers',p:[['algebra-superior-2',4],['algebra-fisica',6],['algebra-ingenieria',3]]},
+ {id:'polinomios',es:'Polinomios',en:'Polynomials',p:[['algebra-superior-2',5],['algebra-fisica',7],['algebra-ingenieria',4]]},
+ {id:'numeros-reales',p:[['algebra-ingenieria',2]]},
+ {id:'numeros-enteros',p:[['algebra-superior-2',1,[0,1,3],1]]},
+ {id:'divisibilidad',p:[['algebra-superior-2',2]]},
+ {id:'congruencias',p:[['algebra-superior-2',3]]},
+ {id:'plano-espacio-cartesiano',p:[['geometria-analitica-1',1]]},
+ {id:'rectas-planos',p:[['geometria-analitica-1',4]]},
+ {id:'conicas',p:[['geometria-analitica-1',5]]},
+ ...[1,2,3,4,5].map(n=>({id:'grupos-u'+n,p:[['teoria-de-grupos',n]]})),
+ ...[1,2].map(n=>({id:'latex-u'+n,p:[['latex-en-overleaf',n]]})),
+ ...[1,2,3,4].map(n=>({id:'evaluacion-u'+n,p:[['evaluacion',n]]})),
+ ...[1,2,3,4,5,6,7].map(n=>({id:'fundamentos-u'+n,p:[['fundamentos-matematica-educativa',n]]})),
+ ...[1,2,3,4,5,6,7,8,9].map(n=>({id:'iime-u'+n,p:[['introduccion-investigacion-matematica-educativa',n]]}))];
+function ruParts(s){return s.p.map(([cid,n,ts,wu])=>{const c=COURSES.find(x=>x.id===cid),u=c&&c.units[n-1];if(!u)return null;
+  return {c,n,u,ts:(ts||u.topics.map((_,j)=>j)).map(j=>[u.topics[j],j]),wu:ts?!!wu:true}}).filter(Boolean)}
+function ruTitle(s,ps){return s.es?tr(s.es,s.en):ps[0].u.title}
+function ruStats(ps){const s={v:0,n:0,q:0,g:0,e:0};ps.forEach(({u,ts,wu})=>{ts.forEach(([t])=>{t.res.forEach(r=>{if(r.k==='v')s.v++;else if(r.k==='n')s.n++;else if(r.k==='q')s.q++});if(t.qz)s.q++;if(t.nb)s.n+=t.nb.length;if(t.gm)s.g++});
+  if(wu){[...u.mat,...u.act].forEach(r=>{if(r.k==='q')s.q++;else if(r.k==='e')s.e++;else if(r.k==='a')s.g++});s.e+=(u.ex||[]).filter(x=>x.k==='ex').length}});return s}
+const RU_GRP=[['alg','Matemáticas: álgebra','Mathematics: algebra'],['geo','Matemáticas: geometría','Mathematics: geometry'],['edu','Matemática educativa','Mathematics education'],['tool','Herramientas','Tools']];
+function renderRuIdx(){const el=$id('ru-idx');if(!el)return;
+  const items=RU.map(s=>({s,ps:ruParts(s)})).filter(x=>x.ps.length);
+  const grp=x=>x.ps[0].c.area;
+  let h=`<h3 class="rub">${tr('Material por unidad temática','Material by thematic unit')}</h3><p class="rubp">${tr('Todo el material de una unidad reunido en un solo lugar: videos, notas, cuestionarios, actividades y exámenes. Cuando un tema se estudia en varios cursos, aparece una sola vez y reúne el material de todos ellos.','All the material of a unit in one place: videos, notes, quizzes, activities and exams. When a topic is studied in several courses, it appears only once and gathers the material from all of them.')}</p>`;
+  RU_GRP.forEach(([a,es,en])=>{const xs=items.filter(x=>grp(x)===a);if(!xs.length)return;
+    h+=`<div class="rugrp"><div class="eyebrow" style="margin:22px 0 10px">${tr(es,en)}</div><div class="grid">`+xs.map(({s,ps})=>{const st=ruStats(ps),tit=ruTitle(s,ps);
+      const cs=ps.map(p=>`${esc(F(p.c,'title'))}${ps.filter(q=>q.c===p.c).length>1||ps.length===1?'':''}`).filter((v,i,A)=>A.indexOf(v)===i);
+      return `<a class="course ${AREA[a]}" href="#recursos-${s.id}" data-k="${esc(ps.map(p=>p.c.title).join(' '))}"><span class="tpill tp-u">${tr('Material por unidad temática','Material by thematic unit')}</span><div class="ico">${esc(ps[0].c.ico)}</div><div class="tag">${cs.join(' · ')}</div><h3>${esc(tit)}</h3>
+      <div class="stats">${st.v?`<span>▶ ${st.v} videos</span>`:''}${st.n?`<span>📄 ${st.n} ${tr('notas','notes')}</span>`:''}${st.q?`<span>✎ ${st.q} ${tr('cuestionarios','quizzes')}</span>`:''}${st.g?`<span>🎮 ${st.g} ${tr('actividades y juegos','activities and games')}</span>`:''}${st.e?`<span>✍ ${st.e} ${tr('ejercicios y exámenes','exercises and exams')}</span>`:''}</div><span class="go">${tr('Ver el material →','See the material →')}</span></a>`}).join('')+`</div></div>`});
+  el.innerHTML=h}
+function renderRuUnit(id){const s=RU.find(x=>x.id===id);if(!s)return false;const ps=ruParts(s);if(!ps.length)return false;const multi=ps.length>1,tit=ruTitle(s,ps);
+  const lab=p=>multi?`<div class="rusrc">${esc(F(p.c,'title'))} · ${tr('Unidad','Unit')} ${p.n}${p.wu?'':` (${tr('solo el tema indicado','only the topic shown')})`}</div>`:'';
+  const topicRows=(f,kinds)=>ps.map(p=>{let o='';p.ts.forEach(([t,j])=>{const rs=t.res.filter(r=>kinds.includes(r.k));const ex=f?f(t):'';if(!rs.length&&!ex)return;
+    o+=`<div class="topic"><span class="tn">${p.n}.${j+1}</span><h3>${esc(t.title)}</h3>${rs.length?`<div class="chips">${rs.map(chip).join('')}</div>`:''}${ex}</div>`});return o?lab(p)+o:''}).join('');
+  const sec=(ico,es,en,inner)=>inner?`<div class="rusec"><h2>${ico} ${tr(es,en)}</h2><div class="ubody" style="padding:0">${inner}</div></div>`:'';
+  const unitBox=(es,en,f)=>ps.map(p=>{if(!p.wu)return '';const rs=f(p.u);return rs.length?lab(p)+`<div class="ubox"><div class="lab">${tr(es,en)}</div><div class="chips">${rs.map(chip).join('')}</div></div>`:''}).join('');
+  const cour=ps.map(p=>p.c).filter((c,i,A)=>A.indexOf(c)===i);
+  let h=`<div class="crumb"><a href="#recursos">${tr('← Recursos didácticos','← Teaching resources')}</a> &nbsp;/&nbsp; ${tr('Material por unidad temática','Material by thematic unit')}</div>
+  <div class="cv-head"><svg class="sier" viewBox="0 0 512 444" aria-hidden="true"><use href="#sier" fill="#e8c98a"/></svg>
+    <div class="eyebrow" style="position:relative">${cour.map(c=>esc(F(c,'title'))).join(' · ')}</div><h1>${esc(tit)}</h1>
+    <p>${multi?tr('Este tema se estudia en varios cursos. Aquí está reunido el material de todos, separado por curso. Es el mismo de las páginas de los cursos: si se corrige o se agrega algo allá, aquí aparece también.','This topic is studied in several courses. Here is the material from all of them, separated by course. It is the same as on the course pages: if something is fixed or added there, it shows up here too.'):tr('Todo el material de esta unidad en un solo lugar. Es el mismo de la página del curso: si se corrige o se agrega algo allá, aquí aparece también.','All the material of this unit in one place. It is the same as on the course page: if something is fixed or added there, it shows up here too.')}</p>
+    <div class="btns">${cour.map(c=>`<a class="btn ghost" href="#curso-${c.id}">${tr('Ver el curso','See the course')}: ${esc(F(c,'title'))}</a>`).join('')}</div></div>
+  ${L==='en'?'<div class="langnote">🇲🇽 The course materials (videos, notes and quizzes) are in Spanish.</div>':''}`;
+  h+=sec('▶','Videos','Videos',topicRows(null,'v'));
+  h+=sec('📄','Notas','Notes',topicRows(t=>nbHTML(t),'n')+unitBox('De la unidad','From the unit',u=>u.mat.filter(r=>r.k==='n')));
+  h+=sec('✎','Cuestionarios','Quizzes',topicRows(t=>qzHTML(t),'q')+unitBox('De la unidad','From the unit',u=>u.mat.filter(r=>r.k==='q')));
+  const gm=ps.map(p=>{const g=p.ts.map(([t])=>gmHTML(t)).join('');return g?lab(p)+g:''}).join('');
+  h+=sec('🎮','Actividades y juegos','Activities and games',unitBox('Actividades, preguntas y retos','Activities, questions and challenges',u=>u.act)+gm);
+  h+=sec('✍','Ejercicios','Exercises',unitBox('Ejercicios de la unidad','Unit exercises',u=>u.mat.filter(r=>r.k==='e'||r.k==='a'))+unitBox('Autoevaluación de la unidad','Unit self-assessment',u=>u.auto||[])+topicRows(null,'e'));
+  h+=sec('📝','Exámenes','Exams',ps.map(p=>p.wu&&p.u.ex&&p.u.ex.length?lab(p)+`<div class="ubox"><div class="lab">${tr('Examen de la unidad (con taxonomía MATH)','Unit exam (with the MATH taxonomy)')}</div>${exRows(p.u)}</div>`:'').join(''));
+  const i=RU.indexOf(s),nx=RU[i+1];
+  h+=`<div class="cv-nav"><a class="btn ghost" href="#recursos">← ${tr('Recursos didácticos','Teaching resources')}</a></div>`;
+  $id('ru').innerHTML=h;return true}
+const PAGES=['inicio','sobre-mi','cv','cursos','recursos','recurso-geogebra-nem','recurso-geometria-analitica','recurso-python','recurso-finanzas','recurso-autoevaluacion-as1','recurso-unidad','divulgacion','contacto'];
 function show(p){const M=activeMain();M.querySelectorAll('.page').forEach(x=>x.classList.toggle('on',x.dataset.page===p));
   const pg=M.querySelector(`.page[data-page="${p}"]`);const nav=p==='curso'?'cursos':(pg&&pg.dataset.nav)||p;document.querySelectorAll('.menu a[data-nav]').forEach(a=>a.classList.toggle('on',a.dataset.nav===nav));
   M.querySelectorAll('.page.on .reveal').forEach(el=>el.classList.add('in'));}
@@ -1443,8 +1525,9 @@ function route(){
     if(c){const tab=rest.slice(c.id.length+1);const same=lastCourse===c.id;renderCourse(c.id,tab);lastCourse=c.id;show('curso');
       document.title=F(c,'title')+' · Arilín Haro';if(!same)window.scrollTo(0,0);else{const tb=activeMain().querySelector('.tabs');if(tb&&tb.getBoundingClientRect().top<0)tb.scrollIntoView()}return}
   }
+  if(h.startsWith('recursos-')&&renderRuUnit(h.slice(9))){lastCourse=null;show('recurso-unidad');const s=RU.find(x=>x.id===h.slice(9));document.title=tr('Material por unidad temática · ','Material by thematic unit · ')+ruTitle(s,ruParts(s))+' · Arilín Haro';window.scrollTo(0,0);return}
   lastCourse=null;
-  const p=PAGES.includes(h)?h:'inicio';if(p==='cursos'){renderGrid();document.querySelectorAll('input.gs').forEach(i=>{if(i.value)i.dispatchEvent(new Event('input',{bubbles:true}))})}show(p);
+  const p=PAGES.includes(h)?h:'inicio';if(p==='recursos')renderRuIdx();if(p==='cursos'){renderGrid();document.querySelectorAll('input.gs').forEach(i=>{if(i.value)i.dispatchEvent(new Event('input',{bubbles:true}))})}show(p);
   const na=document.querySelector(`.menu a[data-nav="${p}"]`);document.title=(p==='recurso-geogebra-nem'?tr('Clases de GeoGebra · ','GeoGebra lessons · '):p==='recurso-geometria-analitica'?tr('Actividades de Geometría Analítica · ','Analytic Geometry activities · '):p==='recurso-python'?tr('Matemáticas con Python · ','Mathematics with Python · '):p==='recurso-finanzas'?tr('Finanzas con propósito · ','Finance with Purpose · '):p==='recurso-autoevaluacion-as1'?tr('Autoevaluación de Álgebra Superior I · ','Self-assessment for Algebra I · '):(p==='inicio'||!na)?'':na.textContent+' · ')+'Arilín Haro';
   window.scrollTo(0,0);
 }

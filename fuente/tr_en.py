@@ -106,6 +106,8 @@ TR = {
 'Servicio social asesorado':'Supervised social service',
 'Creados por estudiantes durante su servicio social, con mi asesoría y tutoría.':'Created by students during their social service, under my supervision and mentoring.',
 'Proyecto de titulación asesorado':'Supervised thesis project',
+'Material por unidad temática':'Material by thematic unit',
+'Videos, notas, cuestionarios, actividades y exámenes de una unidad, reunidos en un solo lugar.':'Videos, notes, quizzes, activities and exams of a unit, gathered in one place.',
 'Resultado de tesis y proyectos de titulación que dirigí o asesoré.':'Outcomes of theses and degree projects that I directed or advised.',
 'Python · Bachillerato y universidad':'Python · High school and university',
 'Matemáticas con Python':'Mathematics with Python',
