@@ -1,5 +1,7 @@
 <!-- Fragmento de las notas de polinomios-division (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
 <p>Dividir polinomios se parece a dividir enteros: hay un cociente y un residuo menor que el divisor. De ahí salen dos teoremas que conectan raíces y factores.</p>
+<h4>Para qué sirve</h4>
+<p>La división de polinomios y el teorema del factor permiten simplificar expresiones racionales, que son las funciones de transferencia de los sistemas de control y de los filtros electrónicos. La división sintética evalúa un polinomio con pocas operaciones, lo que se usa en programas (regla de Horner) para calcular rápido y con menos error.</p>
 <h4>1. Algoritmo de la división</h4>
 <div class="thm"><b>Teorema 4.4 (Algoritmo de la división).</b> <i>Si \(f\) y \(d\) son polinomios con \(d\ne0\), existen polinomios únicos \(q\) (cociente) y \(r\) (residuo) tales que \(f=d\cdot q+r\), donde \(r=0\) o \(\operatorname{gr}r&lt;\operatorname{gr}d\).</i></div>
 <p>La existencia se prueba con el propio procedimiento de división larga: en cada paso se elimina el término de mayor grado del dividendo restando un múltiplo de \(d\), y el grado baja hasta ser menor que el de \(d\).</p>

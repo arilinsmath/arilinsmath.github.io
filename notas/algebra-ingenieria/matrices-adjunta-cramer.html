@@ -1,5 +1,7 @@
 <!-- Fragmento de las notas de matrices-adjunta-cramer (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
 <p>El determinante y los cofactores dan una fórmula explícita para la inversa y para la solución de un sistema cuadrado.</p>
+<h4>Para qué sirve</h4>
+<p>La regla de Cramer da la solución de un sistema como cociente de determinantes: sirve para obtener fórmulas simbólicas, por ejemplo la corriente de un circuito en función de sus resistencias, y para estudiar cómo cambia una incógnita si cambia un parámetro. Para sistemas grandes se prefiere la eliminación de Gauss, pero Cramer permite razonar con la fórmula completa.</p>
 <h4>1. La adjunta</h4>
 <div class="def"><b>Definición 6.24 (Matriz adjunta).</b> La adjunta de \(A\) es la transpuesta de la matriz de cofactores: \(\operatorname{adj}A=(C_{ij})^T\), es decir, \((\operatorname{adj}A)_{ij}=C_{ji}\).</div>
 <div class="thm"><b>Teorema 6.25 (Inversa por la adjunta).</b> <i>Para toda matriz cuadrada, \(A\cdot\operatorname{adj}A=\operatorname{adj}A\cdot A=\det A\cdot I\). Por tanto, si \(\det A\ne0\), \(A^{-1}=\dfrac1{\det A}\operatorname{adj}A\).</i></div>

@@ -1,5 +1,7 @@
 <!-- Fragmento de las notas de determinantes (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
 <p>El determinante asigna a cada matriz cuadrada un número que dice, entre otras cosas, si la matriz es invertible. Aquí se ven sus propiedades y tres formas de calcularlo.</p>
+<h4>Para qué sirve</h4>
+<p>El determinante es una prueba rápida de invertibilidad: si es cero, el sistema no tiene solución única o el mecanismo está en una posición singular. Mide también cómo una transformación cambia áreas y volúmenes (se usa en el cambio de variable de integrales dobles y triples) y aparece en las condiciones de estabilidad de sistemas de control y en el cálculo de los modos de vibración.</p>
 <h4>1. Definición por cofactores</h4>
 <div class="def"><b>Definición 6.21 (Determinante de orden 1, 2 y 3).</b> \(\det(a)=a\) y \(\det\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}=ad-bc\). Para \(n\ge2\), el <i>menor</i> \(M_{ij}\) es el determinante de la submatriz que resulta de quitar el renglón \(i\) y la columna \(j\), y el <i>cofactor</i> es \(C_{ij}=(-1)^{i+j}M_{ij}\). El determinante se define como la expansión por cofactores del primer renglón: \(\det A=\sum_{j=1}^na_{1j}C_{1j}\).</div>
 <div class="thm"><b>Teorema 6.22 (Expansión por cualquier renglón o columna).</b> <i>Para cualquier \(i\): \(\det A=\sum_ja_{ij}C_{ij}\), y para cualquier columna \(j\): \(\det A=\sum_ia_{ij}C_{ij}\).</i></div>

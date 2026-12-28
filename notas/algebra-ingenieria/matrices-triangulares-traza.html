@@ -1,5 +1,7 @@
 <!-- Fragmento de las notas de matrices-triangulares-traza (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
 <p>Hay matrices cuya forma hace más fáciles los cálculos: las diagonales y las triangulares. La traza, además, resume la diagonal en un solo número.</p>
+<h4>Para qué sirve</h4>
+<p>Las matrices triangulares y diagonales son las más baratas de manejar: invertirlas o resolver sistemas con ellas es inmediato, y por eso los programas transforman las demás matrices hacia esa forma (factorizaciones LU). La traza es un número que se conserva al cambiar de coordenadas, y aparece en mecánica de materiales (el primer invariante de un tensor de esfuerzos) y en estadística.</p>
 <h4>1. Matrices diagonales y triangulares</h4>
 <div class="def"><b>Definición 6.9 (Diagonal y triangulares).</b> Una matriz cuadrada \(A=(a_{ij})\) es <i>diagonal</i> si \(a_{ij}=0\) para \(i\ne j\); <i>triangular superior</i> si \(a_{ij}=0\) para \(i&gt;j\); y <i>triangular inferior</i> si \(a_{ij}=0\) para \(i&lt;j\).</div>
 <div class="thm"><b>Proposición 6.10 (Producto de triangulares).</b> <i>El producto de dos matrices triangulares superiores es triangular superior, y su diagonal es el producto de las diagonales. Lo mismo vale para las inferiores. En particular, para matrices diagonales, \(\operatorname{diag}(d_1,\dots,d_n)\operatorname{diag}(e_1,\dots,e_n)=\operatorname{diag}(d_1e_1,\dots,d_ne_n)\), y las diagonales conmutan entre sí.</i></div>

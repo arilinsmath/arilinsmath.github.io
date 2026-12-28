@@ -1,5 +1,7 @@
 <!-- Fragmento de las notas de polinomios-metodos (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
 <p>No hay una fórmula general para las raíces de cualquier polinomio, pero dos resultados ayudan a encontrar las que son racionales y a saber cuántas son reales.</p>
+<h4>Para qué sirve</h4>
+<p>Cuando un polinomio de grado alto aparece en un problema real (la ecuación característica de un sistema, la condición de equilibrio de una estructura), buscar sus raíces racionales y saber cuántas son positivas o negativas reduce el problema a uno más pequeño. Ayuda a proponer valores iniciales para los métodos numéricos que usan los programas de cálculo.</p>
 <h4>1. Raíces racionales</h4>
 <div class="thm"><b>Teorema 4.11 (Teorema de las raíces racionales).</b> <i>Sea \(f=a_nx^n+\cdots+a_0\) con coeficientes enteros, \(a_n\ne0\) y \(a_0\ne0\). Si \(p/q\) es una raíz racional en forma irreducible, entonces \(p\) divide a \(a_0\) y \(q\) divide a \(a_n\).</i></div>
 <p><i>Demostración.</i> De \(f(p/q)=0\), al multiplicar por \(q^n\): \(a_np^n+a_{n-1}p^{n-1}q+\cdots+a_0q^n=0\). Todos los términos salvo el último tienen a \(p\) como factor, así que \(p\mid a_0q^n\). Como \(p\) y \(q\) no tienen factores comunes, \(p\mid a_0\). Análogamente, todos los términos salvo el primero son múltiplos de \(q\), así que \(q\mid a_np^n\) y entonces \(q\mid a_n\). &#8718;</p>

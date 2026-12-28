@@ -1,5 +1,7 @@
 <!-- Fragmento de las notas de numeros-naturales (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
 <p>Los números naturales \(\mathbb N=\{1,2,3,\dots\}\) son el punto de partida de todos los demás. Peano los describió con cinco axiomas, de los que se deducen las operaciones, el orden y la inducción.</p>
+<h4>Para qué sirve</h4>
+<p>La inducción matemática es la herramienta para demostrar que un algoritmo o una fórmula funciona para todos los casos. En computación sirve para probar que un ciclo termina y que un programa recursivo es correcto; en ingeniería, para justificar fórmulas de sumas que aparecen al estimar costos o tiempos de ejecución.</p>
 <h4>1. Los postulados de Peano</h4>
 <div class="def"><b>Definición 2.1 (Postulados de Peano).</b> Los naturales son un conjunto \(\mathbb N\) con un elemento \(1\) y una función sucesor \(s:\mathbb N\to\mathbb N\) tales que: (1) \(1\in\mathbb N\); (2) todo \(n\in\mathbb N\) tiene un sucesor \(s(n)\in\mathbb N\); (3) \(1\) no es sucesor de ningún natural; (4) si \(s(m)=s(n)\) entonces \(m=n\); (5) <i>inducción</i>: si un conjunto \(S\subseteq\mathbb N\) contiene a \(1\) y contiene a \(s(n)\) siempre que contiene a \(n\), entonces \(S=\mathbb N\).</div>
 <p>Peano también escribió versiones que empiezan en \(0\); aquí se empieza en \(1\), como en el temario. Los axiomas (3) y (4) impiden que la sucesión \(1,s(1),s(s(1)),\dots\) se repita o se cierre en un ciclo, y el (5) dice que no hay más naturales que esos.</p>
