@@ -75,6 +75,25 @@ Con la misma \(A\): los menores \(2\times2\) consecutivos dan la matriz \(\begin
 
 \section*{Ejemplos de aplicación}
 
+% <fig:triangulo-terreno>
+\begin{center}
+\begin{tikzpicture}[x=0.85cm,y=0.85cm]
+\draw[tinta!45,line width=0.64pt] (1.1,0.6) -- (8.1,0.6);
+\draw[tinta!45,line width=0.64pt] (1.5,0.2) -- (1.5,6.8);
+\draw[tinta!45,line width=0.8pt,dash pattern=on 3pt off 2.5pt] (1.5,0.6) -- (5.5,1.6) -- (7.5,6.6) -- (3.5,5.6) -- cycle;
+\fill[verdeazul,opacity=0.2] (1.5,0.6) -- (5.5,1.6) -- (3.5,5.6) -- cycle;
+\draw[verdeazul,line width=1.04pt] (1.5,0.6) -- (5.5,1.6) -- (3.5,5.6) -- cycle;
+\draw[rosa,line width=1.28pt,-{Stealth[length=2.2mm,width=1.6mm]}] (1.5,0.6) -- (5.5,1.6);
+\draw[oro,line width=1.28pt,-{Stealth[length=2.2mm,width=1.6mm]}] (1.5,0.6) -- (3.5,5.6);
+\node[right,text=rosa,inner sep=2pt] at (5.5,1.6) {\small $(4,1)$};
+\node[above left,text=oro,inner sep=2pt] at (3.5,5.6) {\small $(2,5)$};
+\node[below left,text=tinta,inner sep=2pt] at (1.5,0.6) {\small $(0,0)$};
+\node[text=verdeazul,inner sep=2pt] at (3.5,2.6) {\small 9 m²};
+\end{tikzpicture}
+\\[2pt]{\small\emph{El área del triángulo es la mitad del valor absoluto del determinante: 9 m$^2$.}}
+\end{center}
+% </fig:triangulo-terreno>
+
 \begin{ejem}[Aplicación: Área de un terreno triangular]
 Un terreno tiene vértices \((0,0)\), \((4,1)\) y \((2,5)\) (en metros). Su área es \(\tfrac12\left|\det\begin{pmatrix}4&1\\2&5\end{pmatrix}\right|=\tfrac12|20-2|=9\) m\(^2\). El determinante mide el área del paralelogramo que forman los dos vectores desde el origen, y el triángulo es su mitad.
 \end{ejem}

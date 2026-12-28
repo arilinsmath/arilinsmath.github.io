@@ -55,6 +55,36 @@ La matriz identidad \(I_n\) es la cuadrada de \(n\times n\) con unos en la diago
 \((AI_n)_{ij}=\sum_ka_{ik}\delta_{kj}=a_{ij}\), pues \(\delta_{kj}\) vale \(1\) si \(k=j\) y \(0\) en los otros casos. Igual con \(I_mA\).
 \end{proof}
 
+% <fig:matriz-esquema>
+\begin{center}
+\begin{tikzpicture}[x=0.95cm,y=0.95cm]
+\fill[oro,opacity=0.28] (4.6,2.9) -- (5.6,2.9) -- (5.6,1.9) -- (4.6,1.9) -- cycle;
+\node[text=tinta,inner sep=2pt] at (3.1,3.4) {\small $a_{11}$};
+\node[text=tinta,inner sep=2pt] at (4.1,3.4) {\small $a_{12}$};
+\node[text=tinta,inner sep=2pt] at (5.1,3.4) {\small $a_{13}$};
+\node[text=tinta,inner sep=2pt] at (6.1,3.4) {\small $a_{14}$};
+\node[text=tinta,inner sep=2pt] at (3.1,2.4) {\small $a_{21}$};
+\node[text=tinta,inner sep=2pt] at (4.1,2.4) {\small $a_{22}$};
+\node[text=oro,inner sep=2pt] at (5.1,2.4) {\small $a_{23}$};
+\node[text=tinta,inner sep=2pt] at (6.1,2.4) {\small $a_{24}$};
+\node[text=tinta,inner sep=2pt] at (3.1,1.4) {\small $a_{31}$};
+\node[text=tinta,inner sep=2pt] at (4.1,1.4) {\small $a_{32}$};
+\node[text=tinta,inner sep=2pt] at (5.1,1.4) {\small $a_{33}$};
+\node[text=tinta,inner sep=2pt] at (6.1,1.4) {\small $a_{34}$};
+\draw[tinta,line width=1.04pt] (2.55,4) -- (2.55,0.8);
+\draw[tinta,line width=1.04pt] (2.55,4) -- (2.8,4);
+\draw[tinta,line width=1.04pt] (2.55,0.8) -- (2.8,0.8);
+\draw[tinta,line width=1.04pt] (6.65,4) -- (6.65,0.8);
+\draw[tinta,line width=1.04pt] (6.65,4) -- (6.4,4);
+\draw[tinta,line width=1.04pt] (6.65,0.8) -- (6.4,0.8);
+\node[left,text=rosa,inner sep=2pt] at (2.35,2.4) {\small renglón 2};
+\node[above,text=verdeazul,inner sep=2pt] at (5.1,4.1) {\small columna 3};
+\node[text=tinta!45,inner sep=2pt] at (4.6,0.5) {\small matriz de $3\times4$: $m=3$, $n=4$};
+\end{tikzpicture}
+\\[2pt]{\small\emph{Una matriz de m $\times$ n tiene m renglones y n columnas; la entrada resaltada está en el renglón 2 y la columna 3.}}
+\end{center}
+% </fig:matriz-esquema>
+
 \begin{ejem}[Producto de rectangulares]
 Si \(A=\)\(\begin{pmatrix}1&0&2\\-1&3&1\end{pmatrix}\) (de \(2\times3\)) y \(B=\)\(\begin{pmatrix}2&1\\0&-1\\3&0\end{pmatrix}\) (de \(3\times2\)), entonces \(AB\) es de \(2\times2\): \(AB=\)\(\begin{pmatrix}8&1\\1&-4\end{pmatrix}\). Por ejemplo, \((AB)_{11}=1\cdot2+0\cdot0+2\cdot3=8\).
 \end{ejem}

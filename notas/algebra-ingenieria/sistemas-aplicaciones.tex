@@ -23,6 +23,40 @@ Un sistema lineal es el modelo más usado de la ingeniería: las leyes de Kirchh
 
 Las leyes de Kirchhoff dicen que en cada nodo la suma de corrientes que entran es igual a la que sale, y que en cada malla la suma de las caídas de voltaje (\(V=IR\)) es igual a la fuente.
 
+% <fig:circuito-paralelo>
+\begin{center}
+\begin{tikzpicture}[x=0.9cm,y=0.9cm]
+\draw[tinta,line width=0.8pt] (1.7,0.5) -- (1.7,1.9);
+\draw[tinta,line width=0.8pt] (1.7,2.2) -- (1.7,3.5);
+\draw[tinta,line width=1.28pt] (1.4,2.17) -- (2,2.17);
+\draw[tinta,line width=1.28pt] (1.52,1.93) -- (1.88,1.93);
+\draw[tinta,line width=0.8pt] (1.7,3.5) -- (3.1,3.5);
+\draw[tinta,line width=0.8pt] (3.1,3.5) -- (3.324,3.5) -- (3.42,3.64) -- (3.516,3.36) -- (3.612,3.64) -- (3.708,3.36) -- (3.804,3.64) -- (3.9,3.36) -- (3.996,3.64) -- (4.092,3.36) -- (4.188,3.64) -- (4.284,3.36) -- (4.38,3.64) -- (4.476,3.5) -- (4.7,3.5);
+\draw[tinta,line width=0.8pt] (4.7,3.5) -- (7.4,3.5);
+\draw[tinta,line width=0.8pt] (5.4,3.5) -- (5.4,2.9);
+\draw[tinta,line width=0.8pt] (5.4,2.9) -- (5.4,2.648) -- (5.54,2.54) -- (5.26,2.432) -- (5.54,2.324) -- (5.26,2.216) -- (5.54,2.108) -- (5.26,2) -- (5.54,1.892) -- (5.26,1.784) -- (5.54,1.676) -- (5.26,1.568) -- (5.54,1.46) -- (5.4,1.352) -- (5.4,1.1);
+\draw[tinta,line width=0.8pt] (5.4,1.1) -- (5.4,0.5);
+\draw[tinta,line width=0.8pt] (7.4,3.5) -- (7.4,2.9);
+\draw[tinta,line width=0.8pt] (7.4,2.9) -- (7.4,2.648) -- (7.54,2.54) -- (7.26,2.432) -- (7.54,2.324) -- (7.26,2.216) -- (7.54,2.108) -- (7.26,2) -- (7.54,1.892) -- (7.26,1.784) -- (7.54,1.676) -- (7.26,1.568) -- (7.54,1.46) -- (7.4,1.352) -- (7.4,1.1);
+\draw[tinta,line width=0.8pt] (7.4,1.1) -- (7.4,0.5);
+\draw[tinta,line width=0.8pt] (1.7,0.5) -- (7.4,0.5);
+\fill[tinta] (5.4,3.5) circle (2.3pt);
+\fill[tinta] (5.4,0.5) circle (2.3pt);
+\node[left,text=tinta,inner sep=2pt] at (1.5,2.05) {\small 12 V};
+\node[above,text=tinta,inner sep=2pt] at (3.9,3.65) {\small $2\ \Omega$};
+\node[left,text=tinta,inner sep=2pt] at (5.15,2) {\small $3\ \Omega$};
+\node[left,text=tinta,inner sep=2pt] at (7.15,2) {\small $6\ \Omega$};
+\draw[oro,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (2.1,3.8) -- (2.7,3.8);
+\node[above,text=oro,inner sep=2pt] at (2.4,3.85) {\small $I_1$};
+\draw[oro,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (5.7,3.2) -- (5.7,2.65);
+\node[right,text=oro,inner sep=2pt] at (5.75,2.95) {\small $I_2$};
+\draw[oro,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (7.7,3.2) -- (7.7,2.65);
+\node[right,text=oro,inner sep=2pt] at (7.75,2.95) {\small $I_3$};
+\end{tikzpicture}
+\\[2pt]{\small\emph{Fuente de 12 V, resistencia de 2 $\Omega$ en serie y dos ramas en paralelo (3 $\Omega$ y 6 $\Omega$); I$_1$ es la corriente total.}}
+\end{center}
+% </fig:circuito-paralelo>
+
 \begin{ejem}[Circuito con resistencias en paralelo]
 Una fuente de \(12\) V alimenta una resistencia de \(2\ \Omega\) en serie con dos ramas en paralelo, de \(3\ \Omega\) y \(6\ \Omega\). Con corrientes \(I_1\) (total), \(I_2\) y \(I_3\) (ramas): nodo, \(I_1-I_2-I_3=0\); malla con la rama de \(3\ \Omega\), \(2I_1+3I_2=12\); malla entre las ramas, \(3I_2-6I_3=0\). De la última, \(I_2=2I_3\); del nodo, \(I_1=3I_3\); en la segunda, \(6I_3+6I_3=12\). Resulta \(I_3=1\) A, \(I_2=2\) A, \(I_1=3\) A.
 \end{ejem}
@@ -34,6 +68,25 @@ Se busca \(a\,\mathrm{C_3H_8}+b\,\mathrm{O_2}\to c\,\mathrm{CO_2}+d\,\mathrm{H_2
 \end{ejem}
 
 \section*{3. Interpolación polinomial}
+
+% <fig:parabola-tres-puntos>
+\begin{center}
+\begin{tikzpicture}[x=1.1cm,y=0.5cm]
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (0.4,0.7) -- (5,0.7);
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (0.9,0.2) -- (0.9,9.7);
+\node[below right,text=tinta,inner sep=2pt] at (5,0.7) {\small x};
+\node[above right,text=tinta,inner sep=2pt] at (0.9,9.7) {\small y};
+\draw[verdeazul,line width=1.04pt] (0.55,4.5225) -- (0.6006,4.3884) -- (0.6513,4.2594) -- (0.7019,4.1355) -- (0.7525,4.0168) -- (0.8031,3.9031) -- (0.8538,3.7946) -- (0.9044,3.6913) -- (0.955,3.593) -- (1.0056,3.4999) -- (1.0562,3.4119) -- (1.1069,3.329) -- (1.1575,3.2513) -- (1.2081,3.1787) -- (1.2588,3.1112) -- (1.3094,3.0488) -- (1.36,2.9916) -- (1.4106,2.9395) -- (1.4612,2.8925) -- (1.5119,2.8506) -- (1.5625,2.8139) -- (1.6131,2.7823) -- (1.6638,2.7558) -- (1.7144,2.7345) -- (1.765,2.7182) -- (1.8156,2.7071) -- (1.8662,2.7011) -- (1.9169,2.7003) -- (1.9675,2.7046) -- (2.0181,2.714) -- (2.0688,2.7285) -- (2.1194,2.7481) -- (2.17,2.7729) -- (2.2206,2.8028) -- (2.2712,2.8378) -- (2.3219,2.878) -- (2.3725,2.9233) -- (2.4231,2.9737) -- (2.4737,3.0292) -- (2.5244,3.0898) -- (2.575,3.1556) -- (2.6256,3.2265) -- (2.6762,3.3026) -- (2.7269,3.3837) -- (2.7775,3.47) -- (2.8281,3.5614) -- (2.8787,3.658) -- (2.9294,3.7596) -- (2.98,3.8664) -- (3.0306,3.9783) -- (3.0812,4.0954) -- (3.1319,4.2175) -- (3.1825,4.3448) -- (3.2331,4.4772) -- (3.2837,4.6148) -- (3.3344,4.7574) -- (3.385,4.9052) -- (3.4356,5.0581) -- (3.4862,5.2162) -- (3.5369,5.3794) -- (3.5875,5.5477) -- (3.6381,5.7211) -- (3.6887,5.8996) -- (3.7394,6.0833) -- (3.79,6.2721) -- (3.8406,6.466) -- (3.8912,6.6651) -- (3.9419,6.8693) -- (3.9925,7.0786) -- (4.0431,7.293) -- (4.0938,7.5125) -- (4.1444,7.7372) -- (4.195,7.967) -- (4.2456,8.202) -- (4.2962,8.442) -- (4.3469,8.6872) -- (4.3975,8.9375) -- (4.4481,9.1929) -- (4.4987,9.4535) -- (4.5494,9.7192) -- (4.6,9.99);
+\fill[rosa] (1.9,2.7) circle (2.3pt);
+\node[below right,text=rosa,inner sep=2pt] at (1.9,2.7) {\small (1, 2)};
+\fill[rosa] (2.9,3.7) circle (2.3pt);
+\node[right,text=rosa,inner sep=2pt] at (2.9,3.7) {\small (2, 3)};
+\fill[rosa] (3.9,6.7) circle (2.3pt);
+\node[below left,text=rosa,inner sep=2pt] at (3.9,6.7) {\small (3, 6)};
+\end{tikzpicture}
+\\[2pt]{\small\emph{La parábola y = x$^2$ $-$ 2x + 3 pasa por los tres puntos dados.}}
+\end{center}
+% </fig:parabola-tres-puntos>
 
 \begin{ejem}[Parábola por tres puntos]
 Se busca \(y=ax^2+bx+c\) por \((1,2)\), \((2,3)\), \((3,6)\): \(a+b+c=2\), \(4a+2b+c=3\), \(9a+3b+c=6\). Restando la primera de la segunda y la segunda de la tercera: \(3a+b=1\) y \(5a+b=3\), así que \(a=1\), \(b=-2\), \(c=3\). La parábola es \(y=x^2-2x+3\).

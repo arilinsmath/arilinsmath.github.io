@@ -95,9 +95,47 @@ Con \(J=\)\(\begin{pmatrix}0&-1\\1&0\end{pmatrix}\): \(J^2=-I\), \(J^3=-J\), \(J
 
 \section*{Ejemplos de aplicación}
 
+% <fig:giro-30>
+\begin{center}
+\begin{tikzpicture}[x=1.6cm,y=1.6cm]
+\draw[tinta!45,line width=0.64pt] (0.2,0.5) -- (3.1,0.5);
+\draw[tinta!45,line width=0.64pt] (0.5,0.2) -- (0.5,2);
+\draw[verdeazul,line width=1.28pt,-{Stealth[length=2.2mm,width=1.6mm]}] (0.5,0.5) -- (2.5,0.5);
+\draw[oro,line width=1.28pt,-{Stealth[length=2.2mm,width=1.6mm]}] (0.5,0.5) -- (2.2321,1.5);
+\draw[rosa,line width=0.8pt] (1.4,0.5) arc (0:30:0.9);
+\node[text=rosa,inner sep=2pt] at (1.55,0.7) {\small $30^\circ$};
+\node[below right,text=verdeazul,inner sep=2pt] at (2.5,0.48) {\small $(2,0)$};
+\node[right,text=oro,inner sep=2pt] at (2.2321,1.5) {\small $(\sqrt3,1)$};
+\end{tikzpicture}
+\\[2pt]{\small\emph{La matriz de giro R de 30$^\circ$ lleva (2, 0) a ($\sqrt{}$3, 1); la longitud se conserva.}}
+\end{center}
+% </fig:giro-30>
+
 \begin{ejem}[Aplicación: Giro como matriz ortogonal]
 La matriz de giro de \(30^\circ\) es \(R=\begin{pmatrix}\cos30^\circ&-\operatorname{sen}30^\circ\\\operatorname{sen}30^\circ&\cos30^\circ\end{pmatrix}=\begin{pmatrix}\tfrac{\sqrt3}2&-\tfrac12\\\tfrac12&\tfrac{\sqrt3}2\end{pmatrix}\) y cumple \(R^TR=I\) (por \(\cos^2+\operatorname{sen}^2=1\)), es decir, \(R\) es ortogonal y \(R^{-1}=R^T\), el giro de \(-30^\circ\). Aplicada a \((2,0)\) da \((\sqrt3,1)\), cuya longitud es \(\sqrt{3+1}=2\): el giro no deforma ni cambia longitudes.
 \end{ejem}
+
+% <fig:markov-maquina>
+\begin{center}
+\begin{tikzpicture}[x=0.95cm,y=0.95cm]
+\fill[verdeazul,opacity=0.15] (2.4,1.2) circle (0.85);
+\draw[verdeazul,line width=1.04pt] (2.4,1.2) circle (0.85);
+\node[text=tinta,inner sep=2pt] at (2.4,1.2) {\small funciona};
+\fill[rosa,opacity=0.15] (6.4,1.2) circle (0.85);
+\draw[rosa,line width=1.04pt] (6.4,1.2) circle (0.85);
+\node[text=tinta,inner sep=2pt] at (6.4,1.2) {\small reparación};
+\draw[verdeazul,line width=0.8pt] (1.3,1.2) circle (0.3);
+\node[left,text=verdeazul,inner sep=2pt] at (0.9,1.2) {\small 0,9};
+\draw[rosa,line width=0.8pt] (7.55,1.2) circle (0.3);
+\node[right,text=rosa,inner sep=2pt] at (7.95,1.2) {\small 0,4};
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (3.25,1.5) -- (5.55,1.5);
+\node[above,text=tinta,inner sep=2pt] at (4.4,1.52) {\small 0,1};
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (5.55,0.9) -- (3.25,0.9);
+\node[below,text=tinta,inner sep=2pt] at (4.4,0.88) {\small 0,6};
+\end{tikzpicture}
+\\[2pt]{\small\emph{Cada día la máquina cambia de estado con las probabilidades indicadas; las columnas de la matriz P suman 1.}}
+\end{center}
+% </fig:markov-maquina>
 
 \begin{ejem}[Aplicación: Una máquina que pasa de funcionar a reparación]
 Cada día, una máquina que funciona sigue funcionando con probabilidad \(0.9\), y una en reparación vuelve a funcionar con probabilidad \(0.6\). Con el estado \(x=(\text{funciona},\text{reparación})^T\) y \(P=\begin{pmatrix}0.9&0.6\\0.1&0.4\end{pmatrix}\), \(x_{n+1}=Px_n\). Si hoy funciona, \(x_0=(1,0)^T\): \(x_1=(0.9,0.1)^T\) y \(x_2=P^2x_0=(0.87,0.13)^T\). A largo plazo, el estado estacionario cumple \(0.1f=0.6r\), \(f+r=1\): \(f=\tfrac67\approx85.7\%\) del tiempo en funcionamiento.

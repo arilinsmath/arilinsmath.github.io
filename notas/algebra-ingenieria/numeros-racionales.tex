@@ -39,6 +39,39 @@ Un número es racional si y solo si su expansión decimal es finita o periódica
 (\(\Rightarrow\)) Al dividir \(p\) entre \(q\) cada residuo está entre \(0\) y \(q-1\); como solo hay \(q\) residuos posibles, alguno se repite en a lo sumo \(q\) pasos, y desde ahí las cifras se repiten. (\(\Leftarrow\)) Si \(x=0.\overline{a_1\dots a_k}\), entonces \(10^kx-x=a_1\dots a_k\), así que \(x\) es una fracción. Un decimal finito es una fracción con denominador \(10^m\).
 \end{proof}
 
+% <fig:recta-racionales>
+\begin{center}
+\begin{tikzpicture}[x=7.2cm,y=2cm]
+\draw[tinta,line width=0.96pt] (0.06,1.6) -- (1.06,1.6);
+\draw[tinta,line width=0.8pt] (0.06,1.54) -- (0.06,1.66);
+\node[below,text=tinta,inner sep=2pt] at (0.06,1.53) {\small 0};
+\draw[tinta,line width=0.8pt] (0.31,1.54) -- (0.31,1.66);
+\node[below,text=tinta,inner sep=2pt] at (0.31,1.53) {\small $\frac14$};
+\draw[tinta,line width=0.8pt] (0.56,1.54) -- (0.56,1.66);
+\node[below,text=tinta,inner sep=2pt] at (0.56,1.53) {\small $\frac12$};
+\draw[tinta,line width=0.8pt] (0.81,1.54) -- (0.81,1.66);
+\node[below,text=tinta,inner sep=2pt] at (0.81,1.53) {\small $\frac34$};
+\draw[tinta,line width=0.8pt] (1.06,1.54) -- (1.06,1.66);
+\node[below,text=tinta,inner sep=2pt] at (1.06,1.53) {\small 1};
+\fill[rosa] (0.3933,1.6) circle (2.3pt);
+\node[above left,text=rosa,inner sep=2pt] at (0.3883,1.67) {\small $\frac13$};
+\fill[verdeazul] (0.4767,1.6) circle (2.3pt);
+\node[above right,text=verdeazul,inner sep=2pt] at (0.4817,1.67) {\small $\frac5{12}$};
+\draw[tinta!45,line width=0.8pt,dash pattern=on 3pt off 2.5pt] (0.3933,1.6) -- (0.12,0.6);
+\draw[tinta!45,line width=0.8pt,dash pattern=on 3pt off 2.5pt] (0.56,1.6) -- (1,0.6);
+\draw[tinta,line width=0.96pt] (0.12,0.6) -- (1,0.6);
+\fill[rosa] (0.12,0.6) circle (2.3pt);
+\fill[verdeazul] (0.56,0.6) circle (2.3pt);
+\fill[tinta] (1,0.6) circle (2.3pt);
+\node[below,text=rosa,inner sep=2pt] at (0.12,0.55) {\small $\frac13$};
+\node[below,text=verdeazul,inner sep=2pt] at (0.56,0.55) {\small $\frac5{12}$};
+\node[below,text=tinta,inner sep=2pt] at (1,0.55) {\small $\frac12$};
+\node[text=tinta!45,inner sep=2pt] at (0.56,1.1) {\small ampliación};
+\end{tikzpicture}
+\\[2pt]{\small\emph{Entre dos racionales siempre hay otro: el punto medio de 1/3 y 1/2 es 5/12, y el proceso nunca termina.}}
+\end{center}
+% </fig:recta-racionales>
+
 \begin{ejem}[De decimal a fracción]
 Si \(x=0.\overline{36}\), entonces \(100x=36.\overline{36}\), luego \(99x=36\) y \(x=\tfrac{36}{99}=\tfrac4{11}\). Si \(y=2.1\overline{6}\), entonces \(100y-10y=216.\overline6-21.\overline6=195\), y \(y=\tfrac{195}{90}=\tfrac{13}6\).
 \end{ejem}

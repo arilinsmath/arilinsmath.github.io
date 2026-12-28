@@ -43,6 +43,32 @@ Para ahorrar escritura, el sistema se representa con su \emph{matriz aumentada}:
 
 El método tiene dos fases. En la \emph{eliminación hacia adelante} se usan las operaciones para que cada renglón empiece con más ceros que el anterior (forma escalonada). En la \emph{sustitución hacia atrás} se despejan las incógnitas de abajo hacia arriba. Si se continúa hasta que cada columna pivote tenga un solo \(1\), se obtiene la forma reducida (eliminación de Gauss-Jordan).
 
+% <fig:flujo-gauss>
+\begin{center}
+\begin{tikzpicture}[x=0.85cm,y=0.85cm]
+\fill[verdeazul,opacity=0.15] (0.2,5.9) -- (4.6,5.9) -- (4.6,6.9) -- (0.2,6.9) -- cycle;
+\draw[verdeazul,line width=0.96pt] (0.2,5.9) -- (4.6,5.9) -- (4.6,6.9) -- (0.2,6.9) -- cycle;
+\node[text=tinta,inner sep=2pt] at (2.4,6.4) {\small Sistema de ecuaciones};
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (2.4,5.85) -- (2.4,5.1);
+\node[right,text=tinta!45,inner sep=2pt] at (2.55,5.48) {\small coeficientes y constantes};
+\fill[oro,opacity=0.15] (0.2,4.05) -- (4.6,4.05) -- (4.6,5.05) -- (0.2,5.05) -- cycle;
+\draw[oro,line width=0.96pt] (0.2,4.05) -- (4.6,4.05) -- (4.6,5.05) -- (0.2,5.05) -- cycle;
+\node[text=tinta,inner sep=2pt] at (2.4,4.55) {\small Matriz aumentada};
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (2.4,4) -- (2.4,3.25);
+\node[right,text=tinta!45,inner sep=2pt] at (2.55,3.63) {\small operaciones elementales};
+\fill[rosa,opacity=0.15] (0.2,2.2) -- (4.6,2.2) -- (4.6,3.2) -- (0.2,3.2) -- cycle;
+\draw[rosa,line width=0.96pt] (0.2,2.2) -- (4.6,2.2) -- (4.6,3.2) -- (0.2,3.2) -- cycle;
+\node[text=tinta,inner sep=2pt] at (2.4,2.7) {\small Forma escalonada};
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (2.4,2.15) -- (2.4,1.4);
+\node[right,text=tinta!45,inner sep=2pt] at (2.55,1.78) {\small de abajo hacia arriba};
+\fill[verdeazul,opacity=0.15] (0.2,0.35) -- (4.6,0.35) -- (4.6,1.35) -- (0.2,1.35) -- cycle;
+\draw[verdeazul,line width=0.96pt] (0.2,0.35) -- (4.6,0.35) -- (4.6,1.35) -- (0.2,1.35) -- cycle;
+\node[text=tinta,inner sep=2pt] at (2.4,0.85) {\small Sustitución hacia atrás};
+\end{tikzpicture}
+\\[2pt]{\small\emph{Etapas de la eliminación de Gauss.}}
+\end{center}
+% </fig:flujo-gauss>
+
 \begin{ejem}[Solución única]
 \(x+y+z=6\), \(2x-y+z=3\), \(x+2y-z=2\). Con \(R_2\leftarrow R_2-2R_1\) y \(R_3\leftarrow R_3-R_1\): \(-3y-z=-9\) y \(y-2z=-4\). De la última, \(y=2z-4\); al sustituir, \(-6z+12-z=-9\), \(z=3\), \(y=2\), \(x=1\). Se comprueba: \(1+2+3=6\), \(2-2+3=3\), \(1+4-3=2\).
 \end{ejem}

@@ -40,6 +40,10 @@ La página se genera con `fuente/build.py` a partir de `fuente/courses.json`. La
 6. **Borrador:** mostrar a Arilín el PDF y una captura de cómo se ve en la página, y esperar su aprobación. Nada se sube a `main` antes.
 7. Con la aprobación: `python3 tools/nueva-nota.py enganchar --curso ... --slug ...`, verificar de nuevo, subir a `main` y comprobar la página en línea.
 
+## Figuras
+
+Las figuras de las notas de Álgebra para Ingeniería se definen una sola vez en `tools/figuras-aing.py` (con la biblioteca `tools/figuras.py`), que escribe el TikZ en el `.tex` y el SVG en el `.html` entre marcas `% <fig:id>` y `<!-- fig:id -->`. Para cambiar una figura se edita ahí y se vuelve a ejecutar `python3 tools/figuras-aing.py` (o `--solo id`) y se recompila el PDF.
+
 ## Numeración de enunciados por unidad
 
 Definiciones, proposiciones, teoremas, lemas y corolarios comparten **un solo contador por curso y unidad** (1.1, 1.2, ...), para poder hacer referencias cruzadas. La unidad es la del curso en la página (Unidad 1, 2, ... en el orden en que aparecen). `crear` calcula el primer número libre; las notas de una unidad deben escribirse en el orden del curso, y si se escribe una nota intermedia después, hay que renumerar las que le siguen. Los ejemplos (`ejem`) no usan este contador.

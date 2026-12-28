@@ -65,6 +65,50 @@ Se demuestra que \(6\) divide a \(n^3-n\). Base: \(1-1=0\). Paso: \((n+1)^3-(n+1
 Un programa ejecuta un ciclo en el que el paso \(i\) cuesta \(i\) operaciones. El total es \(1+2+\cdots+n=\tfrac{n(n+1)}2\). Se demuestra por inducción: para \(n=1\), \(1=\tfrac{1\cdot2}2\); si vale para \(n\), \(\tfrac{n(n+1)}2+(n+1)=\tfrac{(n+1)(n+2)}2\). Para \(n=1000\) son \(500\,500\) operaciones: el costo crece como \(n^2\), no como \(n\).
 \end{ejem}
 
+% <fig:capas-impares>
+\begin{center}
+\begin{tikzpicture}[x=0.62cm,y=0.62cm]
+\fill[oro,opacity=0.38] (0.3,0.3) -- (1.3,0.3) -- (1.3,1.3) -- (0.3,1.3) -- cycle;
+\draw[tinta,line width=0.64pt] (0.3,0.3) -- (1.3,0.3) -- (1.3,1.3) -- (0.3,1.3) -- cycle;
+\fill[verdeazul,opacity=0.38] (0.3,1.3) -- (1.3,1.3) -- (1.3,2.3) -- (0.3,2.3) -- cycle;
+\draw[tinta,line width=0.64pt] (0.3,1.3) -- (1.3,1.3) -- (1.3,2.3) -- (0.3,2.3) -- cycle;
+\fill[rosa,opacity=0.38] (0.3,2.3) -- (1.3,2.3) -- (1.3,3.3) -- (0.3,3.3) -- cycle;
+\draw[tinta,line width=0.64pt] (0.3,2.3) -- (1.3,2.3) -- (1.3,3.3) -- (0.3,3.3) -- cycle;
+\fill[tinta!45,opacity=0.38] (0.3,3.3) -- (1.3,3.3) -- (1.3,4.3) -- (0.3,4.3) -- cycle;
+\draw[tinta,line width=0.64pt] (0.3,3.3) -- (1.3,3.3) -- (1.3,4.3) -- (0.3,4.3) -- cycle;
+\fill[verdeazul,opacity=0.38] (1.3,0.3) -- (2.3,0.3) -- (2.3,1.3) -- (1.3,1.3) -- cycle;
+\draw[tinta,line width=0.64pt] (1.3,0.3) -- (2.3,0.3) -- (2.3,1.3) -- (1.3,1.3) -- cycle;
+\fill[verdeazul,opacity=0.38] (1.3,1.3) -- (2.3,1.3) -- (2.3,2.3) -- (1.3,2.3) -- cycle;
+\draw[tinta,line width=0.64pt] (1.3,1.3) -- (2.3,1.3) -- (2.3,2.3) -- (1.3,2.3) -- cycle;
+\fill[rosa,opacity=0.38] (1.3,2.3) -- (2.3,2.3) -- (2.3,3.3) -- (1.3,3.3) -- cycle;
+\draw[tinta,line width=0.64pt] (1.3,2.3) -- (2.3,2.3) -- (2.3,3.3) -- (1.3,3.3) -- cycle;
+\fill[tinta!45,opacity=0.38] (1.3,3.3) -- (2.3,3.3) -- (2.3,4.3) -- (1.3,4.3) -- cycle;
+\draw[tinta,line width=0.64pt] (1.3,3.3) -- (2.3,3.3) -- (2.3,4.3) -- (1.3,4.3) -- cycle;
+\fill[rosa,opacity=0.38] (2.3,0.3) -- (3.3,0.3) -- (3.3,1.3) -- (2.3,1.3) -- cycle;
+\draw[tinta,line width=0.64pt] (2.3,0.3) -- (3.3,0.3) -- (3.3,1.3) -- (2.3,1.3) -- cycle;
+\fill[rosa,opacity=0.38] (2.3,1.3) -- (3.3,1.3) -- (3.3,2.3) -- (2.3,2.3) -- cycle;
+\draw[tinta,line width=0.64pt] (2.3,1.3) -- (3.3,1.3) -- (3.3,2.3) -- (2.3,2.3) -- cycle;
+\fill[rosa,opacity=0.38] (2.3,2.3) -- (3.3,2.3) -- (3.3,3.3) -- (2.3,3.3) -- cycle;
+\draw[tinta,line width=0.64pt] (2.3,2.3) -- (3.3,2.3) -- (3.3,3.3) -- (2.3,3.3) -- cycle;
+\fill[tinta!45,opacity=0.38] (2.3,3.3) -- (3.3,3.3) -- (3.3,4.3) -- (2.3,4.3) -- cycle;
+\draw[tinta,line width=0.64pt] (2.3,3.3) -- (3.3,3.3) -- (3.3,4.3) -- (2.3,4.3) -- cycle;
+\fill[tinta!45,opacity=0.38] (3.3,0.3) -- (4.3,0.3) -- (4.3,1.3) -- (3.3,1.3) -- cycle;
+\draw[tinta,line width=0.64pt] (3.3,0.3) -- (4.3,0.3) -- (4.3,1.3) -- (3.3,1.3) -- cycle;
+\fill[tinta!45,opacity=0.38] (3.3,1.3) -- (4.3,1.3) -- (4.3,2.3) -- (3.3,2.3) -- cycle;
+\draw[tinta,line width=0.64pt] (3.3,1.3) -- (4.3,1.3) -- (4.3,2.3) -- (3.3,2.3) -- cycle;
+\fill[tinta!45,opacity=0.38] (3.3,2.3) -- (4.3,2.3) -- (4.3,3.3) -- (3.3,3.3) -- cycle;
+\draw[tinta,line width=0.64pt] (3.3,2.3) -- (4.3,2.3) -- (4.3,3.3) -- (3.3,3.3) -- cycle;
+\fill[tinta!45,opacity=0.38] (3.3,3.3) -- (4.3,3.3) -- (4.3,4.3) -- (3.3,4.3) -- cycle;
+\draw[tinta,line width=0.64pt] (3.3,3.3) -- (4.3,3.3) -- (4.3,4.3) -- (3.3,4.3) -- cycle;
+\node[right,text=oro,inner sep=2pt] at (4.55,0.8) {\small capa 1: 1};
+\node[right,text=verdeazul,inner sep=2pt] at (4.55,1.8) {\small capa 2: 3};
+\node[right,text=rosa,inner sep=2pt] at (4.55,2.8) {\small capa 3: 5};
+\node[right,text=tinta!45,inner sep=2pt] at (4.55,3.8) {\small capa 4: 7};
+\end{tikzpicture}
+\\[2pt]{\small\emph{Cada capa en L agrega un número impar de cuadros: 1 + 3 + 5 + 7 = 16 = 4$^2$.}}
+\end{center}
+% </fig:capas-impares>
+
 \begin{ejem}[Aplicación: Capas de un arreglo cuadrado]
 Un arreglo cuadrado de \(n\times n\) paneles solares se arma agregando \guillemotleft{}capas\guillemotright{} en forma de L, con \(1,3,5,\dots,2n-1\) paneles. La inducción prueba que \(1+3+\cdots+(2n-1)=n^2\): para \(n=1\) es \(1=1^2\), y si vale para \(n\), al agregar la capa de \(2n+1\) paneles se tiene \(n^2+2n+1=(n+1)^2\). Así, un arreglo de \(8\times8\) necesita \(1+3+\cdots+15=64\) paneles.
 \end{ejem}

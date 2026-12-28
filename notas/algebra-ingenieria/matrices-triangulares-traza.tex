@@ -35,6 +35,111 @@ Si \(A,B\) son triangulares superiores y \(i>j\), \((AB)_{ij}=\sum_ka_{ik}b_{kj}
 
 Una consecuencia: las potencias de una diagonal son diagonales, \(\operatorname{diag}(d_i)^m=\operatorname{diag}(d_i^m)\). Además, el determinante de una matriz triangular o diagonal es el producto de las entradas de su diagonal, y por tanto es invertible si y solo si ninguna de ellas es \(0\).
 
+% <fig:patrones-matrices>
+\begin{center}
+\begin{tikzpicture}[x=0.95cm,y=0.95cm]
+\fill[verdeazul,opacity=0.4] (0.3,3.1) -- (0.8,3.1) -- (0.8,2.6) -- (0.3,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (0.3,3.1) -- (0.8,3.1) -- (0.8,2.6) -- (0.3,2.6) -- cycle;
+\fill[verdeazul,opacity=0.4] (0.8,3.1) -- (1.3,3.1) -- (1.3,2.6) -- (0.8,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (0.8,3.1) -- (1.3,3.1) -- (1.3,2.6) -- (0.8,2.6) -- cycle;
+\fill[verdeazul,opacity=0.4] (1.3,3.1) -- (1.8,3.1) -- (1.8,2.6) -- (1.3,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (1.3,3.1) -- (1.8,3.1) -- (1.8,2.6) -- (1.3,2.6) -- cycle;
+\fill[verdeazul,opacity=0.4] (1.8,3.1) -- (2.3,3.1) -- (2.3,2.6) -- (1.8,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (1.8,3.1) -- (2.3,3.1) -- (2.3,2.6) -- (1.8,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (0.3,2.6) -- (0.8,2.6) -- (0.8,2.1) -- (0.3,2.1) -- cycle;
+\fill[verdeazul,opacity=0.4] (0.8,2.6) -- (1.3,2.6) -- (1.3,2.1) -- (0.8,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (0.8,2.6) -- (1.3,2.6) -- (1.3,2.1) -- (0.8,2.1) -- cycle;
+\fill[verdeazul,opacity=0.4] (1.3,2.6) -- (1.8,2.6) -- (1.8,2.1) -- (1.3,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (1.3,2.6) -- (1.8,2.6) -- (1.8,2.1) -- (1.3,2.1) -- cycle;
+\fill[verdeazul,opacity=0.4] (1.8,2.6) -- (2.3,2.6) -- (2.3,2.1) -- (1.8,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (1.8,2.6) -- (2.3,2.6) -- (2.3,2.1) -- (1.8,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (0.3,2.1) -- (0.8,2.1) -- (0.8,1.6) -- (0.3,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (0.8,2.1) -- (1.3,2.1) -- (1.3,1.6) -- (0.8,1.6) -- cycle;
+\fill[verdeazul,opacity=0.4] (1.3,2.1) -- (1.8,2.1) -- (1.8,1.6) -- (1.3,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (1.3,2.1) -- (1.8,2.1) -- (1.8,1.6) -- (1.3,1.6) -- cycle;
+\fill[verdeazul,opacity=0.4] (1.8,2.1) -- (2.3,2.1) -- (2.3,1.6) -- (1.8,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (1.8,2.1) -- (2.3,2.1) -- (2.3,1.6) -- (1.8,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (0.3,1.6) -- (0.8,1.6) -- (0.8,1.1) -- (0.3,1.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (0.8,1.6) -- (1.3,1.6) -- (1.3,1.1) -- (0.8,1.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (1.3,1.6) -- (1.8,1.6) -- (1.8,1.1) -- (1.3,1.1) -- cycle;
+\fill[verdeazul,opacity=0.4] (1.8,1.6) -- (2.3,1.6) -- (2.3,1.1) -- (1.8,1.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (1.8,1.6) -- (2.3,1.6) -- (2.3,1.1) -- (1.8,1.1) -- cycle;
+\node[below,text=tinta,inner sep=2pt] at (1.3,1.1) {\small superior};
+\fill[rosa,opacity=0.4] (2.8,3.1) -- (3.3,3.1) -- (3.3,2.6) -- (2.8,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (2.8,3.1) -- (3.3,3.1) -- (3.3,2.6) -- (2.8,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (3.3,3.1) -- (3.8,3.1) -- (3.8,2.6) -- (3.3,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (3.8,3.1) -- (4.3,3.1) -- (4.3,2.6) -- (3.8,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (4.3,3.1) -- (4.8,3.1) -- (4.8,2.6) -- (4.3,2.6) -- cycle;
+\fill[rosa,opacity=0.4] (2.8,2.6) -- (3.3,2.6) -- (3.3,2.1) -- (2.8,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (2.8,2.6) -- (3.3,2.6) -- (3.3,2.1) -- (2.8,2.1) -- cycle;
+\fill[rosa,opacity=0.4] (3.3,2.6) -- (3.8,2.6) -- (3.8,2.1) -- (3.3,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (3.3,2.6) -- (3.8,2.6) -- (3.8,2.1) -- (3.3,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (3.8,2.6) -- (4.3,2.6) -- (4.3,2.1) -- (3.8,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (4.3,2.6) -- (4.8,2.6) -- (4.8,2.1) -- (4.3,2.1) -- cycle;
+\fill[rosa,opacity=0.4] (2.8,2.1) -- (3.3,2.1) -- (3.3,1.6) -- (2.8,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (2.8,2.1) -- (3.3,2.1) -- (3.3,1.6) -- (2.8,1.6) -- cycle;
+\fill[rosa,opacity=0.4] (3.3,2.1) -- (3.8,2.1) -- (3.8,1.6) -- (3.3,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (3.3,2.1) -- (3.8,2.1) -- (3.8,1.6) -- (3.3,1.6) -- cycle;
+\fill[rosa,opacity=0.4] (3.8,2.1) -- (4.3,2.1) -- (4.3,1.6) -- (3.8,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (3.8,2.1) -- (4.3,2.1) -- (4.3,1.6) -- (3.8,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (4.3,2.1) -- (4.8,2.1) -- (4.8,1.6) -- (4.3,1.6) -- cycle;
+\fill[rosa,opacity=0.4] (2.8,1.6) -- (3.3,1.6) -- (3.3,1.1) -- (2.8,1.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (2.8,1.6) -- (3.3,1.6) -- (3.3,1.1) -- (2.8,1.1) -- cycle;
+\fill[rosa,opacity=0.4] (3.3,1.6) -- (3.8,1.6) -- (3.8,1.1) -- (3.3,1.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (3.3,1.6) -- (3.8,1.6) -- (3.8,1.1) -- (3.3,1.1) -- cycle;
+\fill[rosa,opacity=0.4] (3.8,1.6) -- (4.3,1.6) -- (4.3,1.1) -- (3.8,1.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (3.8,1.6) -- (4.3,1.6) -- (4.3,1.1) -- (3.8,1.1) -- cycle;
+\fill[rosa,opacity=0.4] (4.3,1.6) -- (4.8,1.6) -- (4.8,1.1) -- (4.3,1.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (4.3,1.6) -- (4.8,1.6) -- (4.8,1.1) -- (4.3,1.1) -- cycle;
+\node[below,text=tinta,inner sep=2pt] at (3.8,1.1) {\small inferior};
+\fill[oro,opacity=0.4] (5.3,3.1) -- (5.8,3.1) -- (5.8,2.6) -- (5.3,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (5.3,3.1) -- (5.8,3.1) -- (5.8,2.6) -- (5.3,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (5.8,3.1) -- (6.3,3.1) -- (6.3,2.6) -- (5.8,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (6.3,3.1) -- (6.8,3.1) -- (6.8,2.6) -- (6.3,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (6.8,3.1) -- (7.3,3.1) -- (7.3,2.6) -- (6.8,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (5.3,2.6) -- (5.8,2.6) -- (5.8,2.1) -- (5.3,2.1) -- cycle;
+\fill[oro,opacity=0.4] (5.8,2.6) -- (6.3,2.6) -- (6.3,2.1) -- (5.8,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (5.8,2.6) -- (6.3,2.6) -- (6.3,2.1) -- (5.8,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (6.3,2.6) -- (6.8,2.6) -- (6.8,2.1) -- (6.3,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (6.8,2.6) -- (7.3,2.6) -- (7.3,2.1) -- (6.8,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (5.3,2.1) -- (5.8,2.1) -- (5.8,1.6) -- (5.3,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (5.8,2.1) -- (6.3,2.1) -- (6.3,1.6) -- (5.8,1.6) -- cycle;
+\fill[oro,opacity=0.4] (6.3,2.1) -- (6.8,2.1) -- (6.8,1.6) -- (6.3,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (6.3,2.1) -- (6.8,2.1) -- (6.8,1.6) -- (6.3,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (6.8,2.1) -- (7.3,2.1) -- (7.3,1.6) -- (6.8,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (5.3,1.6) -- (5.8,1.6) -- (5.8,1.1) -- (5.3,1.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (5.8,1.6) -- (6.3,1.6) -- (6.3,1.1) -- (5.8,1.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (6.3,1.6) -- (6.8,1.6) -- (6.8,1.1) -- (6.3,1.1) -- cycle;
+\fill[oro,opacity=0.4] (6.8,1.6) -- (7.3,1.6) -- (7.3,1.1) -- (6.8,1.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (6.8,1.6) -- (7.3,1.6) -- (7.3,1.1) -- (6.8,1.1) -- cycle;
+\node[below,text=tinta,inner sep=2pt] at (6.3,1.1) {\small diagonal};
+\fill[oro,opacity=0.4] (7.8,3.1) -- (8.3,3.1) -- (8.3,2.6) -- (7.8,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (7.8,3.1) -- (8.3,3.1) -- (8.3,2.6) -- (7.8,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (8.3,3.1) -- (8.8,3.1) -- (8.8,2.6) -- (8.3,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (8.8,3.1) -- (9.3,3.1) -- (9.3,2.6) -- (8.8,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (9.3,3.1) -- (9.8,3.1) -- (9.8,2.6) -- (9.3,2.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (7.8,2.6) -- (8.3,2.6) -- (8.3,2.1) -- (7.8,2.1) -- cycle;
+\fill[oro,opacity=0.4] (8.3,2.6) -- (8.8,2.6) -- (8.8,2.1) -- (8.3,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (8.3,2.6) -- (8.8,2.6) -- (8.8,2.1) -- (8.3,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (8.8,2.6) -- (9.3,2.6) -- (9.3,2.1) -- (8.8,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (9.3,2.6) -- (9.8,2.6) -- (9.8,2.1) -- (9.3,2.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (7.8,2.1) -- (8.3,2.1) -- (8.3,1.6) -- (7.8,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (8.3,2.1) -- (8.8,2.1) -- (8.8,1.6) -- (8.3,1.6) -- cycle;
+\fill[oro,opacity=0.4] (8.8,2.1) -- (9.3,2.1) -- (9.3,1.6) -- (8.8,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (8.8,2.1) -- (9.3,2.1) -- (9.3,1.6) -- (8.8,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (9.3,2.1) -- (9.8,2.1) -- (9.8,1.6) -- (9.3,1.6) -- cycle;
+\draw[tinta!45,line width=0.56pt] (7.8,1.6) -- (8.3,1.6) -- (8.3,1.1) -- (7.8,1.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (8.3,1.6) -- (8.8,1.6) -- (8.8,1.1) -- (8.3,1.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (8.8,1.6) -- (9.3,1.6) -- (9.3,1.1) -- (8.8,1.1) -- cycle;
+\fill[oro,opacity=0.4] (9.3,1.6) -- (9.8,1.6) -- (9.8,1.1) -- (9.3,1.1) -- cycle;
+\draw[tinta!45,line width=0.56pt] (9.3,1.6) -- (9.8,1.6) -- (9.8,1.1) -- (9.3,1.1) -- cycle;
+\node[below,text=tinta,inner sep=2pt] at (8.8,1.1) {\small traza};
+\node[below,text=oro,inner sep=2pt] at (5.3,0.65) {\small $\operatorname{tr}A=a_{11}+\cdots+a_{nn}$};
+\end{tikzpicture}
+\\[2pt]{\small\emph{Zonas posiblemente no nulas de una matriz triangular superior, triangular inferior y diagonal; la traza es la suma de la diagonal.}}
+\end{center}
+% </fig:patrones-matrices>
+
 \begin{ejem}[Producto de triangulares]
 \(\begin{pmatrix}1&2\\0&3\end{pmatrix}\)\(\begin{pmatrix}4&1\\0&-2\end{pmatrix}\)\(=\)\(\begin{pmatrix}4&-3\\0&-6\end{pmatrix}\). La diagonal es \((1\cdot4,\ 3\cdot(-2))\).
 \end{ejem}

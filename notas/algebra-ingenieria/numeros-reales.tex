@@ -65,6 +65,30 @@ Para la desigualdad del triángulo, \(-|x|\le x\le|x|\) y \(-|y|\le y\le|y|\); a
 Si \(a<b\) entonces \(a+c<b+c\); si \(c>0\), \(ac<bc\); si \(c<0\), \(ac>bc\). Para \(k>0\): \(|x|<k\iff-k<x<k\) y \(|x|>k\iff x<-k\) o \(x>k\).
 \end{prop}
 
+% <fig:raiz-dos>
+\begin{center}
+\begin{tikzpicture}[x=2.3cm,y=2.3cm]
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (0.1,0.5) -- (2.55,0.5);
+\fill[verdeazul,opacity=0.12] (0.4,0.5) -- (1.4,0.5) -- (1.4,1.5) -- (0.4,1.5) -- cycle;
+\draw[tinta,line width=0.8pt] (0.4,0.5) -- (1.4,0.5) -- (1.4,1.5) -- (0.4,1.5) -- cycle;
+\draw[oro,line width=1.2pt] (0.4,0.5) -- (1.4,1.5);
+\draw[rosa,line width=0.8pt,dash pattern=on 3pt off 2.5pt] (1.4,1.5) arc (45:0:1.4142);
+\fill[rosa] (1.8142,0.5) circle (2.3pt);
+\draw[tinta,line width=0.8pt] (0.4,0.47) -- (0.4,0.53);
+\node[below,text=tinta,inner sep=2pt] at (0.4,0.46) {\small 0};
+\draw[tinta,line width=0.8pt] (1.4,0.47) -- (1.4,0.53);
+\node[below,text=tinta,inner sep=2pt] at (1.4,0.46) {\small 1};
+\draw[tinta,line width=0.8pt] (2.4,0.47) -- (2.4,0.53);
+\node[below,text=tinta,inner sep=2pt] at (2.4,0.46) {\small 2};
+\node[below,text=rosa,inner sep=2pt] at (1.8142,0.46) {\small $\sqrt2$};
+\node[below right,text=oro,inner sep=2pt] at (0.9,1) {\small $\sqrt2$};
+\node[above,text=tinta,inner sep=2pt] at (0.9,1.5) {\small 1};
+\node[left,text=tinta,inner sep=2pt] at (0.4,1) {\small 1};
+\end{tikzpicture}
+\\[2pt]{\small\emph{La diagonal del cuadrado de lado 1 mide $\sqrt{}$2; con un compás se traslada a la recta numérica.}}
+\end{center}
+% </fig:raiz-dos>
+
 \begin{ejem}[Una desigualdad lineal]
 \(3-2x\le7\iff-2x\le4\iff x\ge-2\); al dividir entre \(-2\) la desigualdad se invierte. La solución es \([-2,\infty)\).
 \end{ejem}
@@ -78,6 +102,27 @@ Si \(a<b\) entonces \(a+c<b+c\); si \(c>0\), \(ac<bc\); si \(c<0\), \(ac>bc\). P
 \end{ejem}
 
 \section*{Ejemplos de aplicación}
+
+% <fig:tolerancia>
+\begin{center}
+\begin{tikzpicture}[x=52cm,y=2cm]
+\fill[verdeazul,opacity=0.22] (0.015,0.63) -- (0.115,0.63) -- (0.115,0.87) -- (0.015,0.87) -- cycle;
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (0.005,0.75) -- (0.14,0.75);
+\draw[tinta,line width=0.8pt] (0.015,0.69) -- (0.015,0.81);
+\node[below,text=tinta,inner sep=2pt] at (0.015,0.67) {\small 24,95};
+\draw[tinta,line width=0.8pt] (0.065,0.69) -- (0.065,0.81);
+\node[below,text=tinta,inner sep=2pt] at (0.065,0.67) {\small 25};
+\draw[tinta,line width=0.8pt] (0.115,0.69) -- (0.115,0.81);
+\node[below,text=tinta,inner sep=2pt] at (0.115,0.67) {\small 25,05};
+\fill[verdeazul] (0.025,0.75) circle (2.3pt);
+\node[above,text=verdeazul,inner sep=2pt] at (0.025,0.85) {\small 24,96};
+\fill[rosa] (0.127,0.75) circle (2.3pt);
+\node[above,text=rosa,inner sep=2pt] at (0.127,0.85) {\small 25,062};
+\node[text=verdeazul,inner sep=2pt] at (0.065,1.37) {\small se acepta};
+\end{tikzpicture}
+\\[2pt]{\small\emph{Intervalo $|d-25|$ $\le$ 0,05 (en mm): la pieza de 24,96 se acepta y la de 25,062 se rechaza.}}
+\end{center}
+% </fig:tolerancia>
 
 \begin{ejem}[Aplicación: Tolerancia de una pieza]
 Un eje debe medir \(25\pm0.05\) mm, es decir, \(|d-25|\le0.05\), o sea, \(24.95\le d\le25.05\). Una pieza de \(25.062\) mm se rechaza porque \(|25.062-25|=0.062>0.05\), y una de \(24.96\) mm se acepta. Si el agujero donde entra mide \(25.10\pm0.04\) mm, la holgura es al menos \(25.06-25.05=0.01\) mm y a lo más \(25.14-24.95=0.19\) mm.

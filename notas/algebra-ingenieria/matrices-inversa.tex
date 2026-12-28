@@ -39,6 +39,28 @@ Para hallar \(A^{-1}\) se forma la matriz \([A\mid I]\) y se aplican operaciones
 
 Se justifica así: cada operación elemental equivale a multiplicar por una matriz \(E\) a la izquierda. Si \(E_k\cdots E_1A=I\), entonces \(E_k\cdots E_1=A^{-1}\), y esa misma lista de operaciones aplicada a \(I\) produce \(E_k\cdots E_1I=A^{-1}\).
 
+% <fig:caja-inversa>
+\begin{center}
+\begin{tikzpicture}[x=0.9cm,y=0.9cm]
+\node[text=tinta,inner sep=2pt] at (0.6,2.6) {\small $\mathbf x$};
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (0.95,2.6) -- (2.2,2.6);
+\fill[oro,opacity=0.18] (2.25,2.2) -- (3.85,2.2) -- (3.85,3) -- (2.25,3) -- cycle;
+\draw[oro,line width=0.96pt] (2.25,2.2) -- (3.85,2.2) -- (3.85,3) -- (2.25,3) -- cycle;
+\node[text=tinta,inner sep=2pt] at (3.05,2.6) {\small $A$};
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (3.9,2.6) -- (5.15,2.6);
+\node[text=tinta,inner sep=2pt] at (5.5,2.6) {\small $\mathbf y$};
+\node[text=tinta,inner sep=2pt] at (0.6,0.8) {\small $\mathbf y$};
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (0.95,0.8) -- (2.2,0.8);
+\fill[verdeazul,opacity=0.18] (2.25,0.4) -- (3.85,0.4) -- (3.85,1.2) -- (2.25,1.2) -- cycle;
+\draw[verdeazul,line width=0.96pt] (2.25,0.4) -- (3.85,0.4) -- (3.85,1.2) -- (2.25,1.2) -- cycle;
+\node[text=tinta,inner sep=2pt] at (3.05,0.8) {\small $A^{-1}$};
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (3.9,0.8) -- (5.15,0.8);
+\node[text=tinta,inner sep=2pt] at (5.5,0.8) {\small $\mathbf x$};
+\end{tikzpicture}
+\\[2pt]{\small\emph{La inversa deshace la transformación: A lleva x a y y A$^{-1}$ lleva y de vuelta a x.}}
+\end{center}
+% </fig:caja-inversa>
+
 \begin{ejem}[Matriz de \(2\times2\)]
 Para \(A=\)\(\begin{pmatrix}2&1\\5&3\end{pmatrix}\): \(\left(\begin{array}{cc|cc}2&1&1&0\\5&3&0&1\end{array}\right)\). \(R_1\leftarrow\tfrac12R_1\): \((1,\tfrac12\mid\tfrac12,0)\). \(R_2\leftarrow R_2-5R_1\): \((0,\tfrac12\mid-\tfrac52,1)\). \(R_2\leftarrow2R_2\): \((0,1\mid-5,2)\). \(R_1\leftarrow R_1-\tfrac12R_2\): \((1,0\mid3,-1)\). Entonces \(A^{-1}=\)\(\begin{pmatrix}3&-1\\-5&2\end{pmatrix}\).
 \end{ejem}

@@ -57,6 +57,28 @@ Por De Moivre, \(z=r(\cos\theta+i\operatorname{sen}\theta)\) cumple \(z^n=w\) si
 
 Las \(n\) raíces están en una circunferencia de radio \(\sqrt[n]\rho\) y son los vértices de un polígono regular de \(n\) lados.
 
+% <fig:plano-polar>
+\begin{center}
+\begin{tikzpicture}[x=1.15cm,y=1.15cm]
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (0.2,0.5) -- (5.1,0.5);
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (0.5,0.2) -- (0.5,3.5);
+\node[below right,text=tinta,inner sep=2pt] at (5.1,0.5) {\small Re};
+\node[above right,text=tinta,inner sep=2pt] at (0.5,3.5) {\small Im};
+\draw[tinta!45,line width=0.8pt,dash pattern=on 3pt off 2.5pt] (3.5,0.5) -- (3.5,2.5);
+\draw[tinta!45,line width=0.8pt,dash pattern=on 3pt off 2.5pt] (0.5,2.5) -- (3.5,2.5);
+\draw[oro,line width=1.28pt] (0.5,0.5) -- (3.5,2.5);
+\draw[rosa,line width=0.8pt] (1.3,0.5) arc (0:33.6901:0.8);
+\node[text=rosa,inner sep=2pt] at (1.6,0.77) {\small $\theta$};
+\fill[oro] (3.5,2.5) circle (2.3pt);
+\node[above,text=tinta,inner sep=2pt] at (3.8,2.62) {\small $z=r(\cos\theta+i\operatorname{sen}\theta)$};
+\node[above left,text=oro,inner sep=2pt] at (1.9,1.5) {\small $r$};
+\node[below,text=tinta,inner sep=2pt] at (2,0.5) {\small $r\cos\theta$};
+\node[right,text=tinta,inner sep=2pt] at (3.55,1.5) {\small $r\operatorname{sen}\theta$};
+\end{tikzpicture}
+\\[2pt]{\small\emph{Forma polar: z = r(cos $\theta$ + i sen $\theta$), con r = |z| y $\theta$ el ángulo con el eje real positivo.}}
+\end{center}
+% </fig:plano-polar>
+
 \begin{ejem}[Pasar a polar]
 \(z=1+i\): \(r=\sqrt2\) y \(\theta=\tfrac\pi4\), así que \(z=\sqrt2(\cos\tfrac\pi4+i\operatorname{sen}\tfrac\pi4)\). Para \(z=-\sqrt3+i\): \(r=2\) y el punto está en el segundo cuadrante con ángulo de referencia \(\tfrac\pi6\), de modo que \(\theta=\tfrac{5\pi}6\).
 \end{ejem}
@@ -74,6 +96,21 @@ Las raíces cuartas de \(-16\): \(\rho=16\), \(\varphi=\pi\), así que \(z_k=2\b
 \end{ejem}
 
 \section*{Ejemplos de aplicación}
+
+% <fig:fasores>
+\begin{center}
+\begin{tikzpicture}[x=0.95cm,y=0.95cm]
+\draw[tinta!45,line width=0.64pt] (0.1,2.9) -- (4.7,2.9);
+\draw[rosa,line width=1.28pt,-{Stealth[length=2.2mm,width=1.6mm]}] (0.3,2.9) -- (4.8,2.9);
+\draw[verdeazul,line width=1.28pt,-{Stealth[length=2.2mm,width=1.6mm]}] (0.3,2.9) -- (1.92,0.74);
+\draw[tinta,line width=0.8pt] (1.5,2.9) arc (0:-53.13:1.2);
+\node[text=tinta,inner sep=2pt] at (1.8,2.5) {\small $53{,}13^\circ$};
+\node[above right,text=rosa,inner sep=2pt] at (4.8,2.9) {\small $V=120\angle0^\circ$ V};
+\node[below right,text=verdeazul,inner sep=2pt] at (1.92,0.74) {\small $I=2{,}4\angle-53{,}13^\circ$ A};
+\end{tikzpicture}
+\\[2pt]{\small\emph{Diagrama de fasores: la corriente está atrasada 53,13$^\circ$ respecto del voltaje (las longitudes no usan la misma escala).}}
+\end{center}
+% </fig:fasores>
 
 \begin{ejem}[Aplicación: Corriente y desfase]
 Con un voltaje \(V=120\angle0^\circ\) V y la impedancia \(Z=30+40j=50\angle53.13^\circ\ \Omega\), la corriente es \(I=\dfrac VZ=\dfrac{120}{50}\angle(0^\circ-53.13^\circ)=2.4\angle-53.13^\circ\) A. En forma polar se dividen los módulos y se restan los argumentos: la corriente es de \(2.4\) A y está atrasada \(53.13^\circ\) respecto del voltaje.

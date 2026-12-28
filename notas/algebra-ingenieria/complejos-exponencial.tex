@@ -67,6 +67,32 @@ Son las propias reglas del producto, cociente, potencias y raíces de la forma p
 Si la corriente es \(i(t)=\operatorname{Re}\!\left(Ie^{j\omega t}\right)\), la derivada \(\tfrac{di}{dt}\) corresponde a multiplicar por \(j\omega\), porque \(\tfrac d{dt}e^{j\omega t}=j\omega e^{j\omega t}\). Para una bobina, \(v=L\tfrac{di}{dt}\) se vuelve \(V=j\omega L\,I\). Con \(L=0.1\) H y \(\omega=377\) rad/s (red de \(60\) Hz), \(X_L=\omega L=37.7\ \Omega\) y \(V=j\,37.7\,I\): el voltaje se adelanta \(90^\circ\) a la corriente, ya que \(j=e^{j\pi/2}\).
 \end{ejem}
 
+% <fig:raices-unidad>
+\begin{center}
+\begin{tikzpicture}[x=1.4cm,y=1.4cm]
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (0.6,1.4) -- (3.4,1.4);
+\draw[tinta,line width=0.8pt,-{Stealth[length=2.2mm,width=1.6mm]}] (1.9,0.15) -- (1.9,2.65);
+\draw[tinta!45,line width=0.8pt] (1.9,1.4) circle (1);
+\fill[verdeazul,opacity=0.1] (2.9,1.4) -- (1.4,2.266) -- (1.4,0.534) -- cycle;
+\draw[tinta!45,line width=0.8pt,dash pattern=on 3pt off 2.5pt] (2.9,1.4) -- (1.4,2.266) -- (1.4,0.534) -- cycle;
+\draw[oro,line width=1.04pt] (1.9,1.4) -- (2.9,1.4);
+\fill[oro] (2.9,1.4) circle (2.3pt);
+\draw[rosa,line width=1.04pt] (1.9,1.4) -- (1.4,2.266);
+\fill[rosa] (1.4,2.266) circle (2.3pt);
+\draw[verdeazul,line width=1.04pt] (1.9,1.4) -- (1.4,0.534);
+\fill[verdeazul] (1.4,0.534) circle (2.3pt);
+\node[above right,text=oro,inner sep=2pt] at (2.9,1.4) {\small $1$};
+\node[above left,text=rosa,inner sep=2pt] at (1.4,2.266) {\small $e^{j2\pi/3}$};
+\node[below left,text=verdeazul,inner sep=2pt] at (1.4,0.534) {\small $e^{j4\pi/3}$};
+\draw[tinta,line width=0.8pt] (2.25,1.4) arc (0:120:0.35);
+\node[text=tinta,inner sep=2pt] at (2.45,1.82) {\small $120^\circ$};
+\node[below right,text=tinta,inner sep=2pt] at (3.4,1.4) {\small Re};
+\node[above right,text=tinta,inner sep=2pt] at (1.9,2.65) {\small Im};
+\end{tikzpicture}
+\\[2pt]{\small\emph{Las tres tensiones de un sistema trifásico están a 120$^\circ$ una de otra y son los vértices de un triángulo equilátero.}}
+\end{center}
+% </fig:raices-unidad>
+
 \begin{ejem}[Aplicación: Sistema trifásico]
 Las tres tensiones de un sistema trifásico están desfasadas \(120^\circ\): corresponden a \(1\), \(e^{j2\pi/3}=-\tfrac12+\tfrac{\sqrt3}2j\) y \(e^{j4\pi/3}=-\tfrac12-\tfrac{\sqrt3}2j\), que son las raíces cúbicas de \(1\). Su suma es \(1-\tfrac12-\tfrac12+\left(\tfrac{\sqrt3}2-\tfrac{\sqrt3}2\right)j=0\), por lo que, con cargas iguales, el neutro no lleva corriente.
 \end{ejem}
