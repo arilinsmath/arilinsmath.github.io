@@ -1,0 +1,85 @@
+\documentclass[11pt]{article}
+\input{../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\newcommand{\muestra}[1]{\fcolorbox{black!55}{lv#1}{\rule{0pt}{2.6ex}\hspace{2.2em}}}
+\setcounter{secnumdepth}{0}
+\curso{guia-colores}
+\title{Guía de colores de la taxonomía MATH}
+\author{Arilín Haro\\[2pt]\small Respuestas de los exámenes de unidad}
+\date{}
+\begin{document}
+\maketitle
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+En las respuestas de los exámenes, cada paso va en un recuadro del color de la categoría de la taxonomía MATH que pone en juego. Esta guía explica el código y cómo usarlo para autoevaluar tu propia solución.
+
+\section*{1. Cómo se usa}
+\begin{enumerate}
+\item Lee esta guía y, en cada problema del examen, piensa qué categorías debería mostrar una respuesta completa (el examen tiene un problema de cada tipo).
+\item Resuelve el examen por tu cuenta, sin ver las respuestas.
+\item Abre las respuestas. Cada paso está en un recuadro del color de su categoría y lleva su nombre entre corchetes.
+\item En tu propia hoja, colorea los pasos que coinciden con los de la solución modelo.
+\item Compara: los colores presentes son las categorías que tu respuesta pone en juego; los que faltan son las que debes hacer explícitas.
+\item Clasifica tu respuesta. Completa y correcta: muestra las categorías esperadas y llega al resultado. Incompleta: llega al resultado, pero le faltan categorías. Incorrecta: el resultado es erróneo o el procedimiento no es adecuado.
+\item Escribe una reflexión breve: ?`qué categorías estaban presentes y cuáles faltaron?, ?`cómo mejorarías la respuesta?
+\end{enumerate}
+
+\newpage
+\section*{2. Los colores}
+{\small\renewcommand{\arraystretch}{1.35}\begin{longtable}{@{}c>{\raggedright\arraybackslash}p{3.1cm}c>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{2.6cm}@{}}
+\textbf{Color} & \textbf{Categoría} & \textbf{Grupo} & \textbf{Qué haces} & \textbf{Si no distingues colores}\\\hline\endhead
+\muestra{factual} & \textbf{Conocimiento factual}\newline{\scriptsize Amarillo} & A & Recuerda definiciones, fórmulas o teoremas.\newline{\scriptsize\emph{Ejemplo:} Escribir el teorema de Pitágoras o la fórmula de la distancia.} & línea continua fina\\\hline
+\muestra{comprension} & \textbf{Comprensión}\newline{\scriptsize Rosa} & A & Entiende el significado de los símbolos y reconoce ejemplos y contraejemplos.\newline{\scriptsize\emph{Ejemplo:} Sustituir los datos en una fórmula sabiendo qué representa cada símbolo.} & línea punteada\\\hline
+\muestra{rutinario} & \textbf{Uso rutinario de procedimientos}\newline{\scriptsize Azul} & A & Aplica algoritmos ya practicados en clase.\newline{\scriptsize\emph{Ejemplo:} Resolver un ejercicio casi idéntico a otro ya resuelto en el aula.} & línea continua gruesa\\\hline
+\muestra{transferencia} & \textbf{Transferencia de información}\newline{\scriptsize Morado} & B & Pasa la información de una representación a otra: verbal, simbólica, gráfica o tabular.\newline{\scriptsize\emph{Ejemplo:} Dibujar el triángulo a partir de las coordenadas de sus vértices.} & línea discontinua (guiones)\\\hline
+\muestra{aplicacion} & \textbf{Aplicación en situaciones nuevas}\newline{\scriptsize Verde} & B & Elige y aplica un método en un problema que no ha visto.\newline{\scriptsize\emph{Ejemplo:} Plantear un problema con enunciado verbal que no se parece a los de clase.} & línea doble\\\hline
+\muestra{justificacion} & \textbf{Justificación e interpretación}\newline{\scriptsize Naranja} & C & Justifica pasos y resultados e interpreta lo que significan.\newline{\scriptsize\emph{Ejemplo:} Explicar por qué un paso es válido o qué significa la solución en el problema.} & guion y punto alternados\\\hline
+\muestra{implicaciones} & \textbf{Implicaciones, conjeturas y comparaciones}\newline{\scriptsize Azul claro} & C & Formula conjeturas e implicaciones y compara enfoques.\newline{\scriptsize\emph{Ejemplo:} Buscar un contraejemplo o comparar dos maneras de resolver.} & línea ondulada\\\hline
+\muestra{evaluacion} & \textbf{Evaluación}\newline{\scriptsize Gris} & C & Juzga métodos o soluciones con criterios.\newline{\scriptsize\emph{Ejemplo:} Revisar el propio resultado o decir si un razonamiento es correcto.} & línea en zigzag\\\hline
+\muestra{coherencia} & \textbf{Coherencia y orden}\newline{\scriptsize Verde olivo} & — & Texto que da orden y sentido a la respuesta (no es una categoría de la taxonomía).\newline{\scriptsize\emph{Ejemplo:} Frases que anuncian lo que se hará y enlazan un paso con el siguiente.} & subrayado de dos trazos cortos\\\hline
+\end{longtable}}
+
+\textbf{Los grupos.} \textbf{A:} Conocimiento factual, comprensión y uso rutinario de procedimientos. \textbf{B:} Transferencia de información y aplicación en situaciones nuevas. \textbf{C:} Justificación e interpretación; implicaciones, conjeturas y comparaciones; evaluación.
+
+La taxonomía ordena las actividades por su naturaleza, no por su dificultad: en un extremo están las que admiten un enfoque superficial y en el otro las que exigen uno profundo.
+
+\section*{3. Qué debes tener presente}
+\begin{itemize}
+\item Esta actividad no se califica: sirve para que juzgues la calidad de tu solución con criterios matemáticos, y no solo por si el resultado coincide.
+\item Un mismo paso puede mezclar más de una categoría; se colorea por la que predomina. La categoría depende de lo que hayas practicado: si el problema se parece a uno resuelto en clase, es uso rutinario; si no se parece a ninguno, es aplicación en situaciones nuevas.
+\item No dependas solo del color: cada recuadro lleva el nombre de la categoría. Si no distingues bien algunos colores, escribe el nombre o marca cada categoría con un tipo de línea distinto (última columna de la tabla).
+\item El color verde olivo no es una categoría de la taxonomía: se usa en tu propia hoja para el texto que da orden y sentido a la respuesta (\guillemotleft{}Primero calculemos…\guillemotright{}, \guillemotleft{}Por lo tanto…\guillemotright{}).
+\end{itemize}
+
+\section*{4. Un ejemplo}
+\textbf{Ejercicio.} Resuelve \(|x-2|\ge3\), expresa el conjunto solución con intervalos y represéntalo en la recta numérica.
+
+\begin{paso}{comprension}
+\textbf{[Comprensión]} \(|X|\ge k\) equivale a \(X\le-k\) o \(X\ge k\). Se escribe \(x-2\le-3\) o \(x-2\ge3\).
+\end{paso}
+\begin{paso}{rutinario}
+\textbf{[Uso rutinario]} Se obtiene \(x\le-1\) o \(x\ge5\): el conjunto es \((-\infty,-1]\cup[5,\infty)\).
+\end{paso}
+\begin{paso}{transferencia}
+\textbf{[Transferencia de información: de lo simbólico a lo gráfico]} En la recta se marcan \(-1\) y \(5\) con círculos rellenos y se sombrean las semirrectas hacia la izquierda de \(-1\) y hacia la derecha de \(5\).
+\end{paso}
+
+Un estudiante que solo escribiera \guillemotleft{}\(x\le-1\) o \(x\ge5\)\guillemotright{} tendría el azul, pero no el rosa ni el morado: llegó al resultado sin explicar el paso de la desigualdad y sin la representación en la recta.
+
+\section*{Referencia}
+Smith, G., Wood, L., Coupland, M., Stephenson, B., Crawford, K. y Ball, G. (1996). Constructing mathematical examinations to assess a range of knowledge and skills. \emph{International Journal of Mathematical Education in Science and Technology, 27}(1), 65--77. \url{https://doi.org/10.1080/0020739960270109}
+
+Colores: paleta del material de Geometría Analítica I, usada igual en todos los cursos.
+\end{document}

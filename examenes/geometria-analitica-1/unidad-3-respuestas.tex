@@ -1,10 +1,22 @@
 \documentclass[11pt]{article}
 \input{../../notas/preambulo}
 \usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
 \providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
 \providecommand{\pandocbounded}[1]{#1}
 \setcounter{secnumdepth}{0}
-\newcommand{\nivel}[1]{\textbf{\textcolor{verdeazul}{[#1]}}\,}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
 \curso{geometria-analitica-1}
 \title{Respuestas del examen de la Unidad 3}
 \author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
@@ -13,6 +25,10 @@
 \maketitle
 {\small\noindent Geometría analítica 1, Unidad 3. Espacios vectoriales. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+\textbf{Colores.} Cada paso está en un recuadro del color de su
+categoría y lleva su nombre entre corchetes; la guía de colores explica
+el código.
 
 En cada paso se indica entre corchetes la categoría de la taxonomía MATH
 que se pone en juego. \textbf{Grupo A:} conocimiento factual,
@@ -41,10 +57,12 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \hypertarget{problema-1}{%
 \section{Problema 1}\label{problema-1}}
 
+\begin{paso}{factual}
 \textbf{(a) 10 puntos.} \nivel{Conocimiento factual} Un conjunto
 \(\{v_1,\dots,v_n\}\) es linealmente independiente si la única
 combinación lineal que da el vector cero es la trivial:
 \(c_1v_1+\dots+c_nv_n=0\) implica \(c_1=\dots=c_n=0\).
+\end{paso}
 
 \textbf{(b) 10 puntos.}
 
@@ -52,21 +70,29 @@ combinación lineal que da el vector cero es la trivial:
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Conocimiento factual} Una base de \(V\) es un conjunto
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{factual}
+\nivel{Conocimiento factual} Una base de \(V\) es un conjunto
   linealmente independiente que genera a \(V\), es decir, todo vector de
   \(V\) es combinación lineal de sus elementos. (5 puntos)
+\end{paso}
 \item
-  \nivel{Conocimiento factual} La dimensión de \(V\) es el número de
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{factual}
+\nivel{Conocimiento factual} La dimensión de \(V\) es el número de
   elementos de una base (es el mismo para todas las bases). (5 puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-2}{%
 \section{Problema 2}\label{problema-2}}
 
+\begin{paso}{rutinario}
 \textbf{(a) 8 puntos.} \nivel{Uso rutinario} Se desarrolla por la
 primera fila: \[
 \det A=1\begin{vmatrix}-1&2\\4&1\end{vmatrix}-2\begin{vmatrix}3&2\\0&1\end{vmatrix}+0=1(-1-8)-2(3-0)=-9-6=-15.
 \]
+\end{paso}
 
 \textbf{(b) 12 puntos.}
 
@@ -74,14 +100,20 @@ primera fila: \[
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Uso rutinario}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
   \(u\times v=(2\cdot(-1)-3\cdot1,\;3\cdot0-1\cdot(-1),\;1\cdot1-2\cdot0)=(-5,1,1)\).
   (6 puntos)
+\end{paso}
 \item
-  \nivel{Comprensión} Dos vectores son ortogonales si su producto punto
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Dos vectores son ortogonales si su producto punto
   es cero. \((u\times v)\cdot u=-5+2+3=0\) y
   \((u\times v)\cdot v=0+1-1=0\). Se cumple, como debe ser: el producto
   cruz es perpendicular a ambos factores. (6 puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-3}{%
@@ -93,18 +125,27 @@ primera fila: \[
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas} Se identifica la estrategia:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} Se identifica la estrategia:
   el volumen del tetraedro es un sexto del volumen del paralelepípedo
   formado por los vectores \(OA\), \(OB\) y \(OC\), que es el valor
   absoluto del producto triple. (4 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Se calcula el determinante de las filas \(A\),
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se calcula el determinante de las filas \(A\),
   \(B\), \(C\): \[
   \begin{vmatrix}1&2&0\\0&1&3\\2&0&1\end{vmatrix}=1(1-0)-2(0-6)+0=1+12=13.
   \] (5 puntos)
+\end{paso}
 \item
-  \nivel{Aplicación en situaciones nuevas} \(V=\frac{13}{6}\approx2.17\)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} \(V=\frac{13}{6}\approx2.17\)
   unidades cúbicas. (3 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 8 puntos.}
@@ -113,16 +154,25 @@ primera fila: \[
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas} La cara \(OAB\) es la mitad
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} La cara \(OAB\) es la mitad
   de un paralelogramo, así que su área es \(\frac12\|A\times B\|\). (3
   puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
   \(A\times B=(2\cdot3-0\cdot1,\;0\cdot0-1\cdot3,\;1\cdot1-2\cdot0)=(6,-3,1)\),
   con \(\|A\times B\|=\sqrt{36+9+1}=\sqrt{46}\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Área \(=\frac{\sqrt{46}}{2}\approx3.39\)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Área \(=\frac{\sqrt{46}}{2}\approx3.39\)
   unidades cuadradas. (2 puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-4}{%
@@ -132,24 +182,39 @@ primera fila: \[
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Comprensión} Se traduce lo que hay que demostrar: si
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se traduce lo que hay que demostrar: si
   \(a(u+v)+b(v+w)+c(u+w)=0\), hay que concluir que \(a=b=c=0\). (4
   puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Se reagrupa en la base original:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Se reagrupa en la base original:
   \((a+c)u+(a+b)v+(b+c)w=0\). (4 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Como \(\{u,v,w\}\) es linealmente
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Como \(\{u,v,w\}\) es linealmente
   independiente, los tres coeficientes son cero: \(a+c=0\), \(a+b=0\),
   \(b+c=0\). (4 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Se restan las dos últimas ecuaciones:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Se restan las dos últimas ecuaciones:
   \((a+b)-(b+c)=a-c=0\), así que \(a=c\). Con \(a+c=0\) se obtiene
   \(2a=0\), luego \(a=0\), \(c=0\) y, de \(a+b=0\), \(b=0\). (6 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Se concluye que la única combinación
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Se concluye que la única combinación
   lineal nula es la trivial, por lo que \(\{u+v,\,v+w,\,u+w\}\) es
   linealmente independiente. \(\blacksquare\) (2 puntos)
+\end{paso}
 \end{enumerate}
 
 Nota: la división entre 2 usa que en \(\mathbb{R}\), \(2\ne0\).
@@ -163,16 +228,22 @@ Nota: la división entre 2 usa que en \(\mathbb{R}\), \(2\ne0\).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Uso rutinario} Ana: el determinante de las filas \((1,1,0)\),
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Ana: el determinante de las filas \((1,1,0)\),
   \((0,1,1)\), \((1,0,1)\) es
   \(1(1\cdot1-1\cdot0)-1(0\cdot1-1\cdot1)+0=1+1=2\ne0\). (5 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Beto: el sistema es \(c_1+c_3=x\),
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Beto: el sistema es \(c_1+c_3=x\),
   \(c_1+c_2=y\), \(c_2+c_3=z\). Sumando las tres ecuaciones,
   \(c_1+c_2+c_3=\frac{x+y+z}{2}\). Restando cada ecuación de esa suma:
   \[
   c_1=\frac{x+y-z}{2},\qquad c_2=\frac{y+z-x}{2},\qquad c_3=\frac{x+z-y}{2}.
   \] (5 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 10 puntos.}
@@ -181,24 +252,33 @@ Nota: la división entre 2 usa que en \(\mathbb{R}\), \(2\ne0\).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Evaluación} Ambos métodos son correctos. Tres vectores de
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} Ambos métodos son correctos. Tres vectores de
   \(\mathbb{R}^3\) con determinante distinto de cero son linealmente
   independientes, y como la dimensión de \(\mathbb{R}^3\) es \(3\),
   forman una base. El método de Beto también prueba que \(\mathcal{B}\)
   es base: para cada \((x,y,z)\) existe una única solución, es decir,
   \(\mathcal{B}\) genera \(\mathbb{R}^3\) y es independiente (con
   \((x,y,z)=0\) sale \(c=0\)). (4 puntos)
+\end{paso}
 \item
-  \nivel{Evaluación} Comparación: el método de Ana es más corto y solo
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} Comparación: el método de Ana es más corto y solo
   responde si es base. El de Beto es más largo, pero da además las
   coordenadas de cualquier vector en la base \(\mathcal{B}\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Evaluación} Criterio: para escribir un vector arbitrario en la
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} Criterio: para escribir un vector arbitrario en la
   base, el resultado de Beto sirve de fórmula general (por ejemplo, para
   \((1,2,3)\) se obtiene \(c_1=0\), \(c_2=2\), \(c_3=1\), y en efecto
   \(0(1,1,0)+2(0,1,1)+1(1,0,1)=(1,2,3)\)); con Ana habría que resolver
   un sistema para cada vector. Si solo se pide verificar que es base, se
   prefiere el determinante por su rapidez. (3 puntos)
+\end{paso}
 \end{enumerate}
 
 \end{document}

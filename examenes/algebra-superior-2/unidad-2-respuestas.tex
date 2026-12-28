@@ -1,10 +1,22 @@
 \documentclass[11pt]{article}
 \input{../../notas/preambulo}
 \usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
 \providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
 \providecommand{\pandocbounded}[1]{#1}
 \setcounter{secnumdepth}{0}
-\newcommand{\nivel}[1]{\textbf{\textcolor{verdeazul}{[#1]}}\,}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
 \curso{algebra-superior-2}
 \title{Respuestas del examen de la Unidad 2}
 \author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
@@ -13,6 +25,10 @@
 \maketitle
 {\small\noindent Álgebra Superior II, Unidad 2. Divisibilidad. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+\textbf{Colores.} Cada paso está en un recuadro del color de su
+categoría y lleva su nombre entre corchetes; la guía de colores explica
+el código.
 
 En cada paso se indica entre corchetes la categoría de la taxonomía MATH
 que se pone en juego. \textbf{Grupo A:} conocimiento factual,
@@ -41,19 +57,27 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \hypertarget{problema-1}{%
 \section{Problema 1}\label{problema-1}}
 
+\begin{paso}{factual}
 \textbf{(a) 4 puntos.} \nivel{Conocimiento factual} \(a\mid b\) si
 existe \(k\in\mathbb Z\) tal que \(b=ak\).
+\end{paso}
 
+\begin{paso}{factual}
 \textbf{(b) 5 puntos.} \nivel{Conocimiento factual} Si
 \(a,b\in\mathbb Z\) y \(b>0\), existen enteros únicos \(q,r\) tales que
 \(a=bq+r\) con \(0\le r<b\).
+\end{paso}
 
+\begin{paso}{factual}
 \textbf{(c) 5 puntos.} \nivel{Conocimiento factual} Si
 \(d=\operatorname{mcd}(a,b)\), existen enteros \(x,y\) con \(ax+by=d\).
+\end{paso}
 
+\begin{paso}{factual}
 \textbf{(d) 6 puntos.} \nivel{Conocimiento factual} Todo entero mayor
 que \(1\) es producto de primos, y esa factorización es única salvo el
 orden de los factores.
+\end{paso}
 
 \hypertarget{problema-2}{%
 \section{Problema 2}\label{problema-2}}
@@ -64,15 +88,27 @@ orden de los factores.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Uso rutinario} \(252=1\cdot198+54\). (2 puntos)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(252=1\cdot198+54\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(198=3\cdot54+36\). (2 puntos)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(198=3\cdot54+36\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(54=1\cdot36+18\) y \(36=2\cdot18+0\). (2
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(54=1\cdot36+18\) y \(36=2\cdot18+0\). (2
   puntos)
+\end{paso}
 \item
-  \nivel{Comprensión} El último residuo distinto de cero es \(18\):
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} El último residuo distinto de cero es \(18\):
   \(\operatorname{mcd}(252,198)=18\). (2 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 6 puntos.}
@@ -81,16 +117,28 @@ orden de los factores.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Uso rutinario} Se despeja hacia atrás: \(18=54-36\). (2 puntos)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se despeja hacia atrás: \(18=54-36\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Como \(36=198-3\cdot54\),
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Como \(36=198-3\cdot54\),
   \(18=54-(198-3\cdot54)=4\cdot54-198\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Como \(54=252-198\),
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Como \(54=252-198\),
   \(18=4(252-198)-198=4\cdot252-5\cdot198\). (1 punto)
+\end{paso}
 \item
-  \nivel{Evaluación: revisar el propio resultado} \(1008-990=18\). (1
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación: revisar el propio resultado} \(1008-990=18\). (1
   punto)
+\end{paso}
 \end{enumerate}
 
 \textbf{(c) 6 puntos.}
@@ -99,12 +147,18 @@ orden de los factores.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Comprensión} Se usa
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se usa
   \(\operatorname{mcd}(a,b)\cdot\operatorname{mcm}(a,b)=ab\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
   \(\operatorname{mcm}=\tfrac{252\cdot198}{18}=14\cdot198=2772\). (4
   puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-3}{%
@@ -116,16 +170,25 @@ orden de los factores.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Transferencia de información: de la factorización al mcd} El
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de la factorización al mcd} El
   mcd toma cada primo con el menor exponente: \(2^2\cdot3\cdot5=60\). (3
   puntos)
+\end{paso}
 \item
-  \nivel{Transferencia de información: de la factorización al mcm} El
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de la factorización al mcm} El
   mcm toma cada primo con el mayor exponente:
   \(2^3\cdot3^2\cdot5^2\cdot7=12600\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Evaluación: revisar el propio resultado}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación: revisar el propio resultado}
   \(60\cdot12600=756000\) y \(ab=600\cdot1260=756000\). (4 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 6 puntos.}
@@ -134,19 +197,30 @@ orden de los factores.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Comprensión} \(\operatorname{mcd}(14,21)=7\) divide a \(35\),
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} \(\operatorname{mcd}(14,21)=7\) divide a \(35\),
   así que hay soluciones. Se divide entre \(7\): \(2x+3y=5\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Una solución particular es \((1,1)\). (1 punto)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Una solución particular es \((1,1)\). (1 punto)
+\end{paso}
 \item
-  \nivel{Transferencia de información: de la ecuación a la familia de soluciones}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de la ecuación a la familia de soluciones}
   La solución general es \(x=1+3t\), \(y=1-2t\), con \(t\in\mathbb Z\).
   (3 puntos)
+\end{paso}
 \end{enumerate}
 
+\begin{paso}{justificacion}
 \textbf{(c) 4 puntos.} \nivel{Justificar e interpretar} \(1+3t>0\) da
 \(t\ge0\), y \(1-2t>0\) da \(t\le0\). Entonces \(t=0\) y la única
 solución positiva es \((1,1)\).
+\end{paso}
 
 \hypertarget{problema-4}{%
 \section{Problema 4}\label{problema-4}}
@@ -157,19 +231,31 @@ solución positiva es \((1,1)\).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas} El lado debe dividir a
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} El lado debe dividir a
   \(360\) y a \(504\), y ser lo mayor posible: es el
   \(\operatorname{mcd}(360,504)\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(504=1\cdot360+144\), \(360=2\cdot144+72\) y
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(504=1\cdot360+144\), \(360=2\cdot144+72\) y
   \(144=2\cdot72\). Entonces el mcd es \(72\). (4 puntos)
+\end{paso}
 \item
-  \nivel{Aplicación en situaciones nuevas} Caben \(360/72=5\) losetas a
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} Caben \(360/72=5\) losetas a
   lo ancho y \(504/72=7\) a lo largo: \(35\) losetas. (3 puntos)
+\end{paso}
 \item
-  \nivel{Evaluación: revisar el propio resultado} Área del piso:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación: revisar el propio resultado} Área del piso:
   \(360\cdot504=181\,440\); área total de las losetas:
   \(35\cdot72^2=181\,440\). (2 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 8 puntos.}
@@ -178,13 +264,19 @@ solución positiva es \((1,1)\).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas} Coinciden en los tiempos que
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} Coinciden en los tiempos que
   son múltiplos de \(12\) y de \(18\) a la vez; la primera vez es el
   mínimo común múltiplo. (4 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(12=2^2\cdot3\) y \(18=2\cdot3^2\), así que
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(12=2^2\cdot3\) y \(18=2\cdot3^2\), así que
   \(\operatorname{mcm}=2^2\cdot3^2=36\). Coinciden a los \(36\) s. (4
   puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-5}{%
@@ -196,15 +288,24 @@ solución positiva es \((1,1)\).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Comprensión} Por la identidad de Bézout, existen \(x,y\) con
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Por la identidad de Bézout, existen \(x,y\) con
   \(ax+by=1\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Aplicación en situaciones nuevas} Se multiplica por \(c\):
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} Se multiplica por \(c\):
   \(c=acx+bcy\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} \(a\) divide a \(acx\) y, por
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} \(a\) divide a \(acx\) y, por
   hipótesis, a \(bcy\). Entonces \(a\) divide a la suma, que es \(c\).
   (4 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 10 puntos.}
@@ -213,17 +314,26 @@ solución positiva es \((1,1)\).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Evaluación} La afirmación es falsa en general. (2 puntos)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} La afirmación es falsa en general. (2 puntos)
+\end{paso}
 \item
-  \nivel{Implicaciones, conjeturas y comparaciones} Contraejemplo:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{implicaciones}
+\nivel{Implicaciones, conjeturas y comparaciones} Contraejemplo:
   \(a=6\), \(b=2\), \(c=3\). Se tiene \(6\mid bc=6\), pero \(6\nmid2\) y
   \(6\nmid3\). (4 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} La afirmación sí es cierta si \(a\)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} La afirmación sí es cierta si \(a\)
   es primo: si \(a\nmid b\), entonces \(\operatorname{mcd}(a,b)=1\) (los
   únicos divisores positivos de \(a\) son \(1\) y \(a\)) y por el inciso
   (a), \(a\mid c\). Con \(a=6\) el contraejemplo funciona justo porque
   \(6\) no es primo. (4 puntos)
+\end{paso}
 \end{enumerate}
 
 \end{document}

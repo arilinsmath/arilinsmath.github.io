@@ -1,10 +1,22 @@
 \documentclass[11pt]{article}
 \input{../../notas/preambulo}
 \usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
 \providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
 \providecommand{\pandocbounded}[1]{#1}
 \setcounter{secnumdepth}{0}
-\newcommand{\nivel}[1]{\textbf{\textcolor{verdeazul}{[#1]}}\,}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
 \curso{geometria-analitica-1}
 \title{Respuestas del examen de la Unidad 5}
 \author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
@@ -13,6 +25,10 @@
 \maketitle
 {\small\noindent Geometría analítica 1, Unidad 5. Cónicas. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+\textbf{Colores.} Cada paso está en un recuadro del color de su
+categoría y lleva su nombre entre corchetes; la guía de colores explica
+el código.
 
 En cada paso se indica entre corchetes la categoría de la taxonomía MATH
 que se pone en juego. \textbf{Grupo A:} conocimiento factual,
@@ -60,13 +76,19 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Conocimiento factual} Parábola: conjunto de puntos del plano
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{factual}
+\nivel{Conocimiento factual} Parábola: conjunto de puntos del plano
   que equidistan de un punto fijo (foco) y de una recta fija (directriz)
   que no lo contiene. (5 puntos)
+\end{paso}
 \item
-  \nivel{Conocimiento factual} Elipse: conjunto de puntos del plano cuya
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{factual}
+\nivel{Conocimiento factual} Elipse: conjunto de puntos del plano cuya
   suma de distancias a dos puntos fijos (focos) es constante e igual a
   \(2a\), con \(2a\) mayor que la distancia entre los focos. (5 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 10 puntos.}
@@ -75,13 +97,19 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Conocimiento factual} Ecuación canónica y relación entre los
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{factual}
+\nivel{Conocimiento factual} Ecuación canónica y relación entre los
   parámetros: \[
   \frac{x^2}{a^2}+\frac{y^2}{b^2}=1,\qquad a>b>0,\qquad c^2=a^2-b^2.
   \] (6 puntos)
+\end{paso}
 \item
-  \nivel{Conocimiento factual} Los focos son \((\pm c,0)\) y la
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{factual}
+\nivel{Conocimiento factual} Los focos son \((\pm c,0)\) y la
   excentricidad es \(e=\frac{c}{a}\), con \(0\le e<1\). (4 puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-2}{%
@@ -93,17 +121,26 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Comprensión} El vértice está a la mitad entre el foco y la
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} El vértice está a la mitad entre el foco y la
   directriz: \((0,0)\), y \(p=3\) (distancia del vértice al foco). La
   parábola abre hacia arriba. (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Se usa la forma canónica \(x^2=4py=12y\). (3
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se usa la forma canónica \(x^2=4py=12y\). (3
   puntos)
+\end{paso}
 \item
-  \nivel{Comprensión} Comprobación con la definición:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Comprobación con la definición:
   \(d(P,\text{foco})^2=x^2+(y-3)^2\) y
   \(d(P,\text{directriz})^2=(y+3)^2\). Igualarlas da \(x^2=12y\). (2
   puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 12 puntos.}
@@ -112,20 +149,35 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Uso rutinario} Se divide entre \(144\):
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se divide entre \(144\):
   \(\frac{x^2}{16}-\frac{y^2}{9}=1\). Entonces \(a^2=16\), \(b^2=9\),
   \(a=4\), \(b=3\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(c^2=a^2+b^2=25\), \(c=5\). (2 puntos)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(c^2=a^2+b^2=25\), \(c=5\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Centro \((0,0)\); vértices \((\pm4,0)\); focos
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Centro \((0,0)\); vértices \((\pm4,0)\); focos
   \((\pm5,0)\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Asíntotas \(y=\pm\frac{b}{a}x=\pm\frac34x\). (2
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Asíntotas \(y=\pm\frac{b}{a}x=\pm\frac34x\). (2
   puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Excentricidad \(e=\frac{c}{a}=\frac54>1\). (2
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Excentricidad \(e=\frac{c}{a}=\frac54>1\). (2
   puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-3}{%
@@ -137,16 +189,25 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Transferencia de información: de la ecuación general a la canónica}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de la ecuación general a la canónica}
   Se agrupan términos: \(4(x^2-4x)+9(y^2+2y)=11\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Se completan cuadrados:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se completan cuadrados:
   \(4(x-2)^2-16+9(y+1)^2-9=11\), es decir, \(4(x-2)^2+9(y+1)^2=36\). (4
   puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Se divide entre \(36\): \[
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se divide entre \(36\): \[
   \frac{(x-2)^2}{9}+\frac{(y+1)^2}{4}=1.
   \] (3 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 10 puntos.}
@@ -155,16 +216,25 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Transferencia de información: de la forma canónica a la gráfica}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de la forma canónica a la gráfica}
   Es una elipse con eje mayor horizontal, porque el denominador mayor,
   \(9\), acompaña a \(x\). Centro \((2,-1)\); \(a=3\), \(b=2\). (4
   puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Vértices \((2\pm3,-1)=(5,-1)\) y \((-1,-1)\);
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Vértices \((2\pm3,-1)=(5,-1)\) y \((-1,-1)\);
   extremos del eje menor \((2,-1\pm2)=(2,1)\) y \((2,-3)\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(c^2=9-4=5\), por lo que los focos son
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(c^2=9-4=5\), por lo que los focos son
   \((2\pm\sqrt5,-1)\). (3 puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-4}{%
@@ -176,17 +246,26 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas: modelar} Se coloca el vértice
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas: modelar} Se coloca el vértice
   en \((0,0)\) y el eje de la antena sobre el eje \(y\), abriendo hacia
   arriba. Su ecuación es \(x^2=4py\), con \(p\) por determinar. (3
   puntos)
+\end{paso}
 \item
-  \nivel{Aplicación en situaciones nuevas} El borde de la antena está a
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} El borde de la antena está a
   \(0.5\) m de profundidad y a \(1\) m del eje (la mitad del diámetro):
   el punto \((1,0.5)\) está en la parábola. (2 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Se sustituye: \(1^2=4p(0.5)=2p\), de donde
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se sustituye: \(1^2=4p(0.5)=2p\), de donde
   \(p=0.5\). La ecuación es \(x^2=2y\). (3 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 6 puntos.}
@@ -195,11 +274,17 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Comprensión} El receptor va en el foco, que está a distancia
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} El receptor va en el foco, que está a distancia
   \(p\) del vértice, en \((0,p)\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(p=0.5\) m. El receptor va a \(0.5\) m del
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(p=0.5\) m. El receptor va a \(0.5\) m del
   vértice, justo a la altura del borde de la antena. (3 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(c) 6 puntos.}
@@ -208,15 +293,24 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas} \guillemotleft{}A \(0.25\) m de profundidad\guillemotright{}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} \guillemotleft{}A \(0.25\) m de profundidad\guillemotright{}
   significa \(y=0.25\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(x^2=2(0.25)=0.5\), de donde
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(x^2=2(0.25)=0.5\), de donde
   \(x=\pm\sqrt{0.5}\approx\pm0.707\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Comprensión} El diámetro es \(2(0.707)=\sqrt2\approx1.41\) m,
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} El diámetro es \(2(0.707)=\sqrt2\approx1.41\) m,
   que es menor que los \(2\) m del borde, como se espera porque la
   antena se estrecha hacia el vértice. (2 puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-5}{%
@@ -228,21 +322,33 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Implicaciones, conjeturas y comparaciones} Se buscan ejemplos
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{implicaciones}
+\nivel{Implicaciones, conjeturas y comparaciones} Se buscan ejemplos
   con \(B^2-4AC<0\) de distintos tipos. Para cada uno, \(A=1\), \(B=0\),
   \(C>0\), así que \(B^2-4AC=-4C<0\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Comprensión} Ejemplo que apoya la afirmación: \(x^2+4y^2=4\),
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Ejemplo que apoya la afirmación: \(x^2+4y^2=4\),
   es decir, \(\frac{x^2}{4}+y^2=1\), que es una elipse. (3 puntos)
+\end{paso}
 \item
-  \nivel{Implicaciones, conjeturas y comparaciones} Ejemplo que la
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{implicaciones}
+\nivel{Implicaciones, conjeturas y comparaciones} Ejemplo que la
   contradice: \(x^2+y^2+1=0\). Aquí \(B^2-4AC=-4<0\), pero
   \(x^2+y^2=-1\) no tiene soluciones reales: la gráfica es vacía. (3
   puntos)
+\end{paso}
 \item
-  \nivel{Implicaciones, conjeturas y comparaciones} Otro ejemplo que la
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{implicaciones}
+\nivel{Implicaciones, conjeturas y comparaciones} Otro ejemplo que la
   contradice: \(x^2+2y^2=0\). Tiene \(B^2-4AC=-8<0\), pero solo se
   cumple en \((0,0)\): la gráfica es un punto. (2 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 10 puntos.}
@@ -251,22 +357,31 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Evaluación} La afirmación es falsa tal como está dicha, porque
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} La afirmación es falsa tal como está dicha, porque
   los ejemplos del inciso (a) la contradicen. La palabra \guillemotleft{}siempre\guillemotright{} es la
   que falla: el discriminante clasifica el tipo de la ecuación, pero no
   garantiza que existan puntos reales. (4 puntos)
+\end{paso}
 \item
-  \nivel{Evaluación} Se identifica el patrón: \(x^2+y^2=r\) con \(r>0\),
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} Se identifica el patrón: \(x^2+y^2=r\) con \(r>0\),
   \(r=0\) y \(r<0\) tienen el mismo discriminante y dan,
   respectivamente, una circunferencia, un punto y el conjunto vacío. Son
   las llamadas cónicas degeneradas. (3 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Afirmación correcta: si
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Afirmación correcta: si
   \(B^2-4AC<0\), la gráfica es una elipse (la circunferencia es un caso
   particular), un punto o el conjunto vacío. De manera análoga, si
   \(B^2-4AC=0\) es una parábola, una recta, dos rectas paralelas o el
   vacío; y si \(B^2-4AC>0\), una hipérbola o dos rectas que se cortan.
   (3 puntos)
+\end{paso}
 \end{enumerate}
 
 \end{document}

@@ -1,10 +1,22 @@
 \documentclass[11pt]{article}
 \input{../../notas/preambulo}
 \usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
 \providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
 \providecommand{\pandocbounded}[1]{#1}
 \setcounter{secnumdepth}{0}
-\newcommand{\nivel}[1]{\textbf{\textcolor{verdeazul}{[#1]}}\,}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
 \curso{algebra-ingenieria}
 \title{Respuestas del examen de la Unidad 1}
 \author{Arilín Haro\\[2pt]\small Facultad de Ingeniería, UNAM}
@@ -13,6 +25,10 @@
 \maketitle
 {\small\noindent Álgebra para Ingeniería, Unidad 1. Trigonometría. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+\textbf{Colores.} Cada paso está en un recuadro del color de su
+categoría y lleva su nombre entre corchetes; la guía de colores explica
+el código.
 
 En cada paso se indica entre corchetes la categoría de la taxonomía MATH
 que se pone en juego. \textbf{Grupo A:} conocimiento factual,
@@ -41,21 +57,29 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \hypertarget{problema-1}{%
 \section{Problema 1}\label{problema-1}}
 
+\begin{paso}{factual}
 \textbf{(a) 10 puntos.} \nivel{Conocimiento factual} Recordar las
 definiciones: \[
 \operatorname{sen}\theta=\frac yr,\qquad\cos\theta=\frac xr,\qquad\tan\theta=\frac yx\ (x\ne0).
 \]
+\end{paso}
 
 \textbf{(b) 10 puntos.}
 
 \begin{itemize}
 \tightlist
 \item
-  \nivel{Conocimiento factual} Identidad pitagórica:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{factual}
+\nivel{Conocimiento factual} Identidad pitagórica:
   \(\operatorname{sen}^2\theta+\cos^2\theta=1\). (5 puntos)
+\end{paso}
 \item
-  \nivel{Conocimiento factual} Ley de los cosenos:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{factual}
+\nivel{Conocimiento factual} Ley de los cosenos:
   \(a^2=b^2+c^2-2bc\cos\alpha\). (5 puntos)
+\end{paso}
 \end{itemize}
 
 \hypertarget{problema-2}{%
@@ -67,17 +91,23 @@ definiciones: \[
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Comprensión} Se identifica el ángulo de referencia y el signo
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se identifica el ángulo de referencia y el signo
   de cada función. \(150^\circ\) está en el cuadrante II con referencia
   \(30^\circ\), donde el seno es positivo. \(225^\circ\) está en el
   cuadrante III con referencia \(45^\circ\), donde el coseno es
   negativo. \(300^\circ\) está en el cuadrante IV con referencia
   \(60^\circ\), donde la tangente es negativa. (4 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Se sustituyen los valores de la tabla de ángulos
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se sustituyen los valores de la tabla de ángulos
   notables: \[
   \operatorname{sen}150^\circ=\tfrac12,\qquad\cos225^\circ=-\tfrac{\sqrt2}2,\qquad\tan300^\circ=-\sqrt3.
   \] (8 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 8 puntos.}
@@ -86,21 +116,29 @@ definiciones: \[
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Uso rutinario} El cateto opuesto a \(30^\circ\) mide
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} El cateto opuesto a \(30^\circ\) mide
   \(10\operatorname{sen}30^\circ=5\). (4 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} El cateto adyacente mide
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} El cateto adyacente mide
   \(10\cos30^\circ=5\sqrt3\approx8.66\). (4 puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-3}{%
 \section{Problema 3}\label{problema-3}}
 
+\begin{paso}{transferencia}
 \textbf{(a) 6 puntos.}
 \nivel{Transferencia de información: de lo simbólico a lo gráfico} Como
 \(\tan\theta<0\) y \(\operatorname{sen}\theta>0\), el ángulo está en el
 cuadrante II: \(x<0\), \(y>0\). Se marca el punto \((-4,3)\), porque
 \(y/x=-\tfrac34\).
+\end{paso}
 
 \textbf{(b) 10 puntos.}
 
@@ -108,17 +146,25 @@ cuadrante II: \(x<0\), \(y>0\). Se marca el punto \((-4,3)\), porque
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Comprensión} Con \(P=(-4,3)\), \(r=\sqrt{16+9}=5\). (3 puntos)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Con \(P=(-4,3)\), \(r=\sqrt{16+9}=5\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Se aplican las definiciones: \[
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se aplican las definiciones: \[
   \operatorname{sen}\theta=\tfrac35,\ \cos\theta=-\tfrac45,\ \tan\theta=-\tfrac34,\ \csc\theta=\tfrac53,\ \sec\theta=-\tfrac54,\ \cot\theta=-\tfrac43.
   \] (7 puntos)
+\end{paso}
 \end{enumerate}
 
+\begin{paso}{transferencia}
 \textbf{(c) 4 puntos.}
 \nivel{Transferencia de información: de las razones al ángulo} El ángulo
 de referencia es \(36.9^\circ\) y \(\theta\) está en el cuadrante II,
 así que \(\theta=180^\circ-36.9^\circ=143.1^\circ\).
+\end{paso}
 
 \hypertarget{problema-4}{%
 \section{Problema 4}\label{problema-4}}
@@ -129,18 +175,27 @@ así que \(\theta=180^\circ-36.9^\circ=143.1^\circ\).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas} Se plantea el triángulo
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} Se plantea el triángulo
   \(ABC\) con \(AB=600\), \(A=50^\circ\), \(B=70^\circ\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Comprensión} El tercer ángulo es
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} El tercer ángulo es
   \(C=180^\circ-50^\circ-70^\circ=60^\circ\), y el lado conocido es
   opuesto a \(C\): se usa la ley de los senos. (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
   \(AC=\dfrac{600\operatorname{sen}70^\circ}{\operatorname{sen}60^\circ}\approx\dfrac{600(0.940)}{0.866}\approx651\)
   m y
   \(BC=\dfrac{600\operatorname{sen}50^\circ}{\operatorname{sen}60^\circ}\approx\dfrac{600(0.766)}{0.866}\approx531\)
   m. (6 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 8 puntos.}
@@ -149,16 +204,25 @@ así que \(\theta=180^\circ-36.9^\circ=143.1^\circ\).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas} La distancia del barco a la
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} La distancia del barco a la
   línea \(AB\) es la altura \(h\) del triángulo desde \(C\). En el
   triángulo rectángulo formado con \(A\),
   \(h=AC\operatorname{sen}50^\circ\). (4 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(h\approx651(0.766)\approx499\) m. (2 puntos)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(h\approx651(0.766)\approx499\) m. (2 puntos)
+\end{paso}
 \item
-  \nivel{Evaluación: revisar el propio resultado} Con el otro triángulo,
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación: revisar el propio resultado} Con el otro triángulo,
   \(h=BC\operatorname{sen}70^\circ\approx531(0.940)\approx499\) m. Ambos
   valores coinciden. (2 puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-5}{%
@@ -170,19 +234,28 @@ así que \(\theta=180^\circ-36.9^\circ=143.1^\circ\).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Comprensión} Se escribe todo en términos de seno y coseno:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se escribe todo en términos de seno y coseno:
   \(\tan\theta+\cot\theta=\dfrac{\operatorname{sen}\theta}{\cos\theta}+\dfrac{\cos\theta}{\operatorname{sen}\theta}\).
   (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Se suma con denominador común:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se suma con denominador común:
   \(\dfrac{\operatorname{sen}^2\theta+\cos^2\theta}{\operatorname{sen}\theta\cos\theta}\).
   (3 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Por la identidad pitagórica el
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Por la identidad pitagórica el
   numerador es \(1\), y
   \(\dfrac1{\operatorname{sen}\theta\cos\theta}=\dfrac1{\cos\theta}\cdot\dfrac1{\operatorname{sen}\theta}=\sec\theta\csc\theta\).
   Se trabajó solo con el lado izquierdo, sin suponer la igualdad. (4
   puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 10 puntos.}
@@ -191,19 +264,28 @@ así que \(\theta=180^\circ-36.9^\circ=143.1^\circ\).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Evaluación} El procedimiento es incorrecto: al dividir entre
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} El procedimiento es incorrecto: al dividir entre
   \(\operatorname{sen}x\) se supone \(\operatorname{sen}x\ne0\), y se
   pierden las soluciones donde \(\operatorname{sen}x=0\). (4 puntos)
+\end{paso}
 \item
-  \nivel{Aplicación en situaciones nuevas} Se resuelve sin dividir:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} Se resuelve sin dividir:
   \(\operatorname{sen}x-\operatorname{sen}x\cos x=0\), es decir,
   \(\operatorname{sen}x(1-\cos x)=0\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Entonces \(\operatorname{sen}x=0\),
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Entonces \(\operatorname{sen}x=0\),
   que da \(x=0^\circ\) o \(x=180^\circ\), o bien \(\cos x=1\), que da
   \(x=0^\circ\). Las soluciones en \([0^\circ,360^\circ)\) son
   \(0^\circ\) y \(180^\circ\); el estudiante perdió \(180^\circ\). (3
   puntos)
+\end{paso}
 \end{enumerate}
 
 \end{document}

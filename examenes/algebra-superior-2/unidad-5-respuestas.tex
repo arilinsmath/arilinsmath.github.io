@@ -1,10 +1,22 @@
 \documentclass[11pt]{article}
 \input{../../notas/preambulo}
 \usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
 \providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
 \providecommand{\pandocbounded}[1]{#1}
 \setcounter{secnumdepth}{0}
-\newcommand{\nivel}[1]{\textbf{\textcolor{verdeazul}{[#1]}}\,}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
 \curso{algebra-superior-2}
 \title{Respuestas del examen de la Unidad 5}
 \author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
@@ -13,6 +25,10 @@
 \maketitle
 {\small\noindent Álgebra Superior II, Unidad 5. Polinomios. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+\textbf{Colores.} Cada paso está en un recuadro del color de su
+categoría y lleva su nombre entre corchetes; la guía de colores explica
+el código.
 
 En cada paso se indica entre corchetes la categoría de la taxonomía MATH
 que se pone en juego. \textbf{Grupo A:} conocimiento factual,
@@ -41,22 +57,30 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \hypertarget{problema-1}{%
 \section{Problema 1}\label{problema-1}}
 
+\begin{paso}{factual}
 \textbf{(a) 5 puntos.} \nivel{Conocimiento factual} Si \(f,g\in K[x]\)
 con \(g\ne0\), existen polinomios únicos \(q,r\in K[x]\) tales que
 \(f=gq+r\), con \(r=0\) o \(\operatorname{gr}r<\operatorname{gr}g\).
+\end{paso}
 
+\begin{paso}{factual}
 \textbf{(b) 5 puntos.} \nivel{Conocimiento factual} Teorema del residuo:
 el residuo de dividir \(f\) entre \(x-a\) es \(f(a)\). Teorema del
 factor: \(x-a\) divide a \(f\) si y solo si \(f(a)=0\).
+\end{paso}
 
+\begin{paso}{factual}
 \textbf{(c) 5 puntos.} \nivel{Conocimiento factual} Todo polinomio no
 constante con coeficientes complejos tiene al menos una raíz en
 \(\mathbb C\).
+\end{paso}
 
+\begin{paso}{factual}
 \textbf{(d) 5 puntos.} \nivel{Conocimiento factual} Un polinomio no
 constante \(p\in K[x]\) es irreducible sobre \(K\) si no se puede
 escribir como producto de dos polinomios de grado menor, ambos en
 \(K[x]\).
+\end{paso}
 
 \hypertarget{problema-2}{%
 \section{Problema 2}\label{problema-2}}
@@ -67,19 +91,31 @@ escribir como producto de dos polinomios de grado menor, ambos en
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Uso rutinario} \(x^4\div x^2=x^2\); se resta
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(x^4\div x^2=x^2\); se resta
   \(x^2(x^2-x+1)=x^4-x^3+x^2\) y queda \(x^3-4x^2+2x-1\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(x^3\div x^2=x\); se resta
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(x^3\div x^2=x\); se resta
   \(x(x^2-x+1)=x^3-x^2+x\) y queda \(-3x^2+x-1\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(-3x^2\div x^2=-3\); se resta \(-3(x^2-x+1)\) y
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(-3x^2\div x^2=-3\); se resta \(-3(x^2-x+1)\) y
   queda \(-2x+2\), de grado menor que \(2\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Evaluación: revisar el propio resultado} Cociente \(x^2+x-3\) y
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación: revisar el propio resultado} Cociente \(x^2+x-3\) y
   residuo \(-2x+2\). Se comprueba que
   \((x^2-x+1)(x^2+x-3)=x^4-3x^2+4x-3\) y al sumar \(-2x+2\) resulta
   \(x^4-3x^2+2x-1\). (2 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 10 puntos.}
@@ -88,15 +124,24 @@ escribir como producto de dos polinomios de grado menor, ambos en
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Comprensión} El divisor es \(x-2\), así que \(a=2\); los
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} El divisor es \(x-2\), así que \(a=2\); los
   coeficientes son \(2,-5,1,6\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Se baja el \(2\); \(-5+2\cdot2=-1\);
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se baja el \(2\); \(-5+2\cdot2=-1\);
   \(1+2\cdot(-1)=-1\); \(6+2\cdot(-1)=4\). (4 puntos)
+\end{paso}
 \item
-  \nivel{Comprensión} Cociente \(2x^2-x-1\) y residuo \(4\), que
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Cociente \(2x^2-x-1\) y residuo \(4\), que
   coincide con \(f(2)=16-20+2+6=4\) por el teorema del residuo. (3
   puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-3}{%
@@ -108,17 +153,29 @@ escribir como producto de dos polinomios de grado menor, ambos en
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Transferencia de información: de las raíces al polinomio}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de las raíces al polinomio}
   \(f=(x-1)^2(x-(2+i))(x-(2-i))\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \((x-2-i)(x-2+i)=(x-2)^2+1=x^2-4x+5\) y
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \((x-2-i)(x-2+i)=(x-2)^2+1=x^2-4x+5\) y
   \((x-1)^2=x^2-2x+1\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \((x^2-2x+1)(x^2-4x+5)=x^4-6x^3+14x^2-14x+5\).
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \((x^2-2x+1)(x^2-4x+5)=x^4-6x^3+14x^2-14x+5\).
   (3 puntos)
+\end{paso}
 \item
-  \nivel{Evaluación: revisar el propio resultado} Se verifica
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación: revisar el propio resultado} Se verifica
   \(f(1)=1-6+14-14+5=0\). (1 punto)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 10 puntos.}
@@ -127,19 +184,31 @@ escribir como producto de dos polinomios de grado menor, ambos en
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas} Se completa un cuadrado:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} Se completa un cuadrado:
   \(x^4+4=(x^2+2)^2-4x^2\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Es una diferencia de cuadrados:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Es una diferencia de cuadrados:
   \((x^2+2-2x)(x^2+2+2x)=(x^2-2x+2)(x^2+2x+2)\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Ambos factores tienen discriminante
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Ambos factores tienen discriminante
   \(4-8=-4<0\), así que no tienen raíces reales y son irreducibles sobre
   \(\mathbb R\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Transferencia de información: de los reales a los complejos}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de los reales a los complejos}
   Sobre \(\mathbb C\), las raíces son \(\pm1\pm i\), y
   \(x^4+4=(x-1-i)(x-1+i)(x+1-i)(x+1+i)\). (2 puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-4}{%
@@ -151,19 +220,31 @@ escribir como producto de dos polinomios de grado menor, ambos en
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas} Por el teorema de las raíces
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} Por el teorema de las raíces
   racionales, las raíces \(p/q\) cumplen \(p\mid6\) y \(q\mid2\):
   \(\pm1,\pm2,\pm3,\pm6,\pm\tfrac12,\pm\tfrac32\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(f(3)=54-27-33+6=0\), así que \(x-3\) es
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(f(3)=54-27-33+6=0\), así que \(x-3\) es
   factor. (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} División sintética con \(3\): coeficientes
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} División sintética con \(3\): coeficientes
   \(2,-3,-11,6\) dan \(2,3,-2,0\). El cociente es
   \(2x^2+3x-2=(2x-1)(x+2)\). (4 puntos)
+\end{paso}
 \item
-  \nivel{Comprensión} Entonces \(f=(x-3)(2x-1)(x+2)\) y las raíces
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Entonces \(f=(x-3)(2x-1)(x+2)\) y las raíces
   racionales son \(3\), \(\tfrac12\) y \(-2\). (2 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 8 puntos.}
@@ -172,15 +253,24 @@ escribir como producto de dos polinomios de grado menor, ambos en
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas} \(1\) es raíz de
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} \(1\) es raíz de
   multiplicidad al menos \(2\) si \(f(1)=0\) y \(f'(1)=0\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(f(1)=1-3+k=0\) da \(k=2\). (2 puntos)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(f(1)=1-3+k=0\) da \(k=2\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} \(f'(x)=3x^2-3\) y \(f'(1)=0\), que
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} \(f'(x)=3x^2-3\) y \(f'(1)=0\), que
   se cumple sin importar \(k\). Con \(k=2\):
   \(f(x)=x^3-3x+2=(x-1)^2(x+2)\), así que \(1\) es raíz doble. (3
   puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-5}{%
@@ -192,20 +282,32 @@ escribir como producto de dos polinomios de grado menor, ambos en
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Comprensión} Se hace inducción sobre \(n\). Si \(n=0\), \(f\)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se hace inducción sobre \(n\). Si \(n=0\), \(f\)
   es una constante no nula y no tiene raíces. (2 puntos)
+\end{paso}
 \item
-  \nivel{Aplicación en situaciones nuevas} Para \(n\ge1\), si \(f\) no
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} Para \(n\ge1\), si \(f\) no
   tiene raíces, ya terminamos. Si \(a\) es una raíz, por el teorema del
   factor \(f=(x-a)g\) con \(\operatorname{gr}g=n-1\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Si \(b\) es otra raíz,
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Si \(b\) es otra raíz,
   \(0=f(b)=(b-a)g(b)\). Como \(K\) es campo (no tiene divisores de cero)
   y \(b\ne a\), \(g(b)=0\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Por hipótesis de inducción \(g\)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Por hipótesis de inducción \(g\)
   tiene a lo más \(n-1\) raíces; entonces \(f\) tiene a lo más
   \(1+(n-1)=n\). (2 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 10 puntos.}
@@ -214,20 +316,29 @@ escribir como producto de dos polinomios de grado menor, ambos en
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Evaluación} La afirmación es falsa. Que no tenga raíces reales
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} La afirmación es falsa. Que no tenga raíces reales
   basta para que un polinomio de grado \(2\) o \(3\) sea irreducible,
   pero no para grado \(4\): puede factorizarse en dos cuadráticas sin
   tener factores lineales. (4 puntos)
+\end{paso}
 \item
-  \nivel{Implicaciones, conjeturas y comparaciones}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{implicaciones}
+\nivel{Implicaciones, conjeturas y comparaciones}
   \(x^4+1=(x^2+1)^2-2x^2=(x^2+\sqrt2x+1)(x^2-\sqrt2x+1)\), con
   coeficientes reales. (4 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Cada factor es irreducible sobre
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Cada factor es irreducible sobre
   \(\mathbb R\) (discriminante \(2-4<0\)); por el teorema fundamental
   del álgebra, los irreducibles sobre \(\mathbb R\) tienen grado \(1\) o
   \(2\), de modo que ningún polinomio de grado \(\ge3\) lo es. (2
   puntos)
+\end{paso}
 \end{enumerate}
 
 \end{document}

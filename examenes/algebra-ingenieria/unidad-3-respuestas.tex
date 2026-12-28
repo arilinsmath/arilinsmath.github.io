@@ -1,10 +1,22 @@
 \documentclass[11pt]{article}
 \input{../../notas/preambulo}
 \usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
 \providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
 \providecommand{\pandocbounded}[1]{#1}
 \setcounter{secnumdepth}{0}
-\newcommand{\nivel}[1]{\textbf{\textcolor{verdeazul}{[#1]}}\,}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
 \curso{algebra-ingenieria}
 \title{Respuestas del examen de la Unidad 3}
 \author{Arilín Haro\\[2pt]\small Facultad de Ingeniería, UNAM}
@@ -13,6 +25,10 @@
 \maketitle
 {\small\noindent Álgebra para Ingeniería, Unidad 3. Números complejos. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+\textbf{Colores.} Cada paso está en un recuadro del color de su
+categoría y lleva su nombre entre corchetes; la guía de colores explica
+el código.
 
 En cada paso se indica entre corchetes la categoría de la taxonomía MATH
 que se pone en juego. \textbf{Grupo A:} conocimiento factual,
@@ -41,20 +57,28 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \hypertarget{problema-1}{%
 \section{Problema 1}\label{problema-1}}
 
+\begin{paso}{factual}
 \textbf{(a) 6 puntos.} \nivel{Conocimiento factual} El módulo es
 \(|z|=\sqrt{a^2+b^2}\) y el conjugado es \(\bar z=a-bi\).
+\end{paso}
 
+\begin{paso}{factual}
 \textbf{(b) 7 puntos.} \nivel{Conocimiento factual}
 \([r(\cos\theta+i\operatorname{sen}\theta)]^n=r^n(\cos n\theta+i\operatorname{sen}n\theta)\).
+\end{paso}
 
+\begin{paso}{factual}
 \textbf{(c) 7 puntos.} \nivel{Conocimiento factual}
 \(e^{i\theta}=\cos\theta+i\operatorname{sen}\theta\).
+\end{paso}
 
 \hypertarget{problema-2}{%
 \section{Problema 2}\label{problema-2}}
 
+\begin{paso}{rutinario}
 \textbf{(a) 5 puntos.} \nivel{Uso rutinario}
 \((3-2i)(1+4i)=3+12i-2i-8i^2=3+10i+8=11+10i\).
+\end{paso}
 
 \textbf{(b) 5 puntos.}
 
@@ -62,16 +86,24 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Comprensión} Se multiplica numerador y denominador por el
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se multiplica numerador y denominador por el
   conjugado del denominador, \(1-3i\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
   \(\dfrac{(2-i)(1-3i)}{(1+3i)(1-3i)}=\dfrac{2-6i-i+3i^2}{1+9}=\dfrac{-1-7i}{10}=-\dfrac1{10}-\dfrac7{10}i\).
   (3 puntos)
+\end{paso}
 \end{enumerate}
 
+\begin{paso}{comprension}
 \textbf{(c) 3 puntos.} \nivel{Comprensión} Las potencias de \(i\) se
 repiten con periodo \(4\). Como \(102=4\cdot25+2\), \(i^{102}=i^2=-1\).
+\end{paso}
 
 \textbf{(d) 7 puntos.}
 
@@ -79,14 +111,23 @@ repiten con periodo \(4\). Como \(102=4\cdot25+2\), \(i^{102}=i^2=-1\).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Uso rutinario} \(|z|=\sqrt{3+1}=2\). (2 puntos)
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(|z|=\sqrt{3+1}=2\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Comprensión} El punto \((-\sqrt3,1)\) está en el cuadrante II y
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} El punto \((-\sqrt3,1)\) está en el cuadrante II y
   el ángulo de referencia cumple \(\tan\alpha=\tfrac1{\sqrt3}\), o sea
   \(\alpha=\tfrac\pi6\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} El argumento principal es
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} El argumento principal es
   \(\pi-\tfrac\pi6=\tfrac{5\pi}6\). (2 puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-3}{%
@@ -98,26 +139,36 @@ repiten con periodo \(4\). Como \(102=4\cdot25+2\), \(i^{102}=i^2=-1\).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Transferencia de información: de rectangular a polar}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de rectangular a polar}
   \(|1-i|=\sqrt2\) y el punto \((1,-1)\) está en el cuadrante IV con
   ángulo de referencia \(\tfrac\pi4\), así que el argumento principal es
   \(-\tfrac\pi4\). Forma polar:
   \(\sqrt2\left[\cos\left(-\tfrac\pi4\right)+i\operatorname{sen}\left(-\tfrac\pi4\right)\right]\).
   (5 puntos)
+\end{paso}
 \item
-  \nivel{Transferencia de información: de polar a exponencial} Forma
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de polar a exponencial} Forma
   exponencial: \(\sqrt2\,e^{-i\pi/4}\). (3 puntos)
+\end{paso}
 \end{enumerate}
 
+\begin{paso}{transferencia}
 \textbf{(b) 6 puntos.}
 \nivel{Transferencia de información: de lo simbólico a lo gráfico} Se
 grafican \(z=2+i\) en \((2,1)\), \(\bar z=2-i\) en \((2,-1)\) (reflejo
 respecto al eje real) y \(-z=-2-i\) en \((-2,-1)\) (reflejo respecto al
 origen).
+\end{paso}
 
+\begin{paso}{transferencia}
 \textbf{(c) 6 puntos.}
 \nivel{Transferencia de información: de exponencial a rectangular}
 \(4e^{i\pi/3}=4\left(\cos\tfrac\pi3+i\operatorname{sen}\tfrac\pi3\right)=4\left(\tfrac12+\tfrac{\sqrt3}2i\right)=2+2\sqrt3\,i\).
+\end{paso}
 
 \hypertarget{problema-4}{%
 \section{Problema 4}\label{problema-4}}
@@ -128,11 +179,17 @@ origen).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas} En serie las impedancias se
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} En serie las impedancias se
   suman: \(Z=(3+4j)+(1-2j)=4+2j\ \Omega\). (4 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
   \(|Z|=\sqrt{16+4}=\sqrt{20}=2\sqrt5\approx4.47\ \Omega\). (4 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 12 puntos.}
@@ -141,15 +198,24 @@ origen).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas} Se calcula el numerador:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} Se calcula el numerador:
   \(Z_1Z_2=(3+4j)(1-2j)=3-6j+4j-8j^2=11-2j\). (4 puntos)
+\end{paso}
 \item
-  \nivel{Aplicación en situaciones nuevas} El denominador es
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} El denominador es
   \(Z_1+Z_2=4+2j\). (2 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Se divide con el conjugado:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se divide con el conjugado:
   \(\dfrac{(11-2j)(4-2j)}{(4+2j)(4-2j)}=\dfrac{44-22j-8j+4j^2}{20}=\dfrac{40-30j}{20}=2-\tfrac32j\ \Omega\).
   (6 puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-5}{%
@@ -161,18 +227,27 @@ origen).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Comprensión} Se parte de
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se parte de
   \(|z_1z_2|^2=(z_1z_2)\overline{(z_1z_2)}\), por la propiedad
   \(z\bar z=|z|^2\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Como el conjugado de un producto es
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Como el conjugado de un producto es
   el producto de los conjugados,
   \((z_1z_2)(\bar z_1\bar z_2)=(z_1\bar z_1)(z_2\bar z_2)=|z_1|^2|z_2|^2\).
   (5 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Entonces
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Entonces
   \(|z_1z_2|^2=(|z_1||z_2|)^2\) y, como ambos módulos son no negativos,
   \(|z_1z_2|=|z_1||z_2|\). (2 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 10 puntos.}
@@ -181,18 +256,27 @@ origen).
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas} \(-8=8e^{i\pi}\), así que las
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} \(-8=8e^{i\pi}\), así que las
   raíces cúbicas son \(z_k=2e^{i(\pi+2\pi k)/3}\), \(k=0,1,2\). (3
   puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(z_0=2e^{i\pi/3}=1+\sqrt3\,i\),
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(z_0=2e^{i\pi/3}=1+\sqrt3\,i\),
   \(z_1=2e^{i\pi}=-2\) y \(z_2=2e^{i5\pi/3}=1-\sqrt3\,i\). (3 puntos)
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} Las distancias entre ellas son
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Las distancias entre ellas son
   \(|z_0-z_2|=|2\sqrt3\,i|=2\sqrt3\),
   \(|z_0-z_1|=|3+\sqrt3\,i|=\sqrt{9+3}=2\sqrt3\) y
   \(|z_1-z_2|=|-3-\sqrt3\,i|=2\sqrt3\). Los tres lados son iguales, así
   que el triángulo es equilátero. (4 puntos)
+\end{paso}
 \end{enumerate}
 
 \end{document}

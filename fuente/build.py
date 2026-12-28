@@ -200,6 +200,9 @@ for c in d:
                 for ext in ('html','pdf'):
                     if not os.path.exists(P('../'+ruta+f+'.'+ext)):raise SystemExit('Falta '+ruta+f+'.'+ext+' (python3 examenes/construir.py '+carpeta+')')
                 ex.append({'t':lab,'k':k,'src':ruta+f+'.html','pdf':ruta+f+'.pdf'})
+            for ext in ('html','pdf'):
+                if not os.path.exists(P('../examenes/guia-colores-taxonomia-math.'+ext)):raise SystemExit('Falta examenes/guia-colores-taxonomia-math.'+ext+' (python3 examenes/guia-colores.py)')
+            ex.append({'t':'Guía de colores','k':'gc','src':'examenes/guia-colores-taxonomia-math.html','pdf':'examenes/guia-colores-taxonomia-math.pdf'})
         units.append({'title':re.sub(r'^Unidad \d+\.\s*','',u['title']),'topics':u['topics'],'mat':u['material'],'act':u['activities'],'notes':notes,'auto':auto,**({'ex':ex} if ex else {})})
     out.append({'id':m['slug'],'title':TITLES.get(c['id'],c['title']),'area':m['area'],'ico':m['ico'],'tag':m['tag'],'level':m['level'],'by':m['by'],
       'study':True,'intro':m['intro'],'video':c['video'],'src':m['src'],'credits':m.get('credits') or [md(x) for x in c['credits']],'units':units,'en':EN[c['id']],**({'gl':GL} if GL else {})})

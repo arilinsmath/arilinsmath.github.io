@@ -1,10 +1,22 @@
 \documentclass[11pt]{article}
 \input{../../notas/preambulo}
 \usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
 \providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
 \providecommand{\pandocbounded}[1]{#1}
 \setcounter{secnumdepth}{0}
-\newcommand{\nivel}[1]{\textbf{\textcolor{verdeazul}{[#1]}}\,}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
 \curso{geometria-analitica-1}
 \title{Respuestas del examen de la Unidad 2}
 \author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
@@ -13,6 +25,10 @@
 \maketitle
 {\small\noindent Geometría analítica 1, Unidad 2. Trigonometría y más sistemas de coordenadas: polares, cilíndricas y esféricas. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+\textbf{Colores.} Cada paso está en un recuadro del color de su
+categoría y lleva su nombre entre corchetes; la guía de colores explica
+el código.
 
 En cada paso se indica entre corchetes la categoría de la taxonomía MATH
 que se pone en juego. \textbf{Grupo A:} conocimiento factual,
@@ -60,14 +76,20 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Uso rutinario}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
   \(\frac{5\pi}{6}\text{ rad}=\frac{5\pi}{6}\cdot\frac{180^\circ}{\pi}=150^\circ\).
   (4 puntos)
+\end{paso}
 \item
-  \nivel{Comprensión} Un radián es el ángulo central que abarca, sobre
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Un radián es el ángulo central que abarca, sobre
   una circunferencia, un arco de longitud igual al radio. Por eso una
   vuelta completa mide \(2\pi\) radianes y media vuelta, \(\pi\)
   radianes. (4 puntos)
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 12 puntos.}
@@ -76,22 +98,31 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Conocimiento factual} Se recuerda el triángulo rectángulo con
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{factual}
+\nivel{Conocimiento factual} Se recuerda el triángulo rectángulo con
   ángulos de \(30^\circ\) y \(60^\circ\) (\(\frac{\pi}{6}\) y
   \(\frac{\pi}{3}\)), cuyos lados miden \(1\), \(\sqrt3\) y \(2\)
   (cateto corto, cateto largo, hipotenusa). (3 puntos)
+\end{paso}
 \item
-  \nivel{Comprensión} Se leen las razones:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se leen las razones:
   \(\operatorname{sen}30^\circ=\frac{\text{cateto opuesto}}{\text{hipotenusa}}=\frac12\);
   \(\cos60^\circ=\frac{\text{cateto adyacente}}{\text{hipotenusa}}=\frac12\).
   Con el triángulo rectángulo isósceles de ángulos de \(45^\circ\),
   \(\tan45^\circ=\frac11=1\). Las tres son verdaderas. (5 puntos)
+\end{paso}
 \item
-  \nivel{Comprensión} La falsa es
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} La falsa es
   \(\operatorname{sen}\frac{\pi}{3}=\frac12\): el cateto opuesto a
   \(60^\circ\) es \(\sqrt3\), así que
   \(\operatorname{sen}60^\circ=\frac{\sqrt3}{2}\approx0.866\), no
   \(\frac12\). (4 puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-2}{%
@@ -103,11 +134,17 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Uso rutinario} Se aplica la ley de cosenos: \[
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se aplica la ley de cosenos: \[
   c^2=a^2+b^2-2ab\cos C=49+81-2(7)(9)\cos60^\circ=130-63=67.
   \]
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(c=\sqrt{67}\approx8.19\).
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(c=\sqrt{67}\approx8.19\).
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 12 puntos.}
@@ -116,19 +153,31 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Uso rutinario} Se aplica la ley de senos:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se aplica la ley de senos:
   \(\operatorname{sen}A=\frac{a\operatorname{sen}C}{c}=\frac{7\left(\sqrt3/2\right)}{\sqrt{67}}\approx0.7406\).
+\end{paso}
 \item
-  \nivel{Comprensión} Como \(\operatorname{sen}A=0.7406\) tiene dos
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Como \(\operatorname{sen}A=0.7406\) tiene dos
   ángulos posibles (agudo y obtuso), se decide: \(a=7\) es el lado menor
   del triángulo (\(7<8.19<9\)), por lo que \(A\) es agudo. Entonces
   \(A\approx47.8^\circ\).
+\end{paso}
 \item
-  \nivel{Uso rutinario} \(B=180^\circ-60^\circ-47.8^\circ=72.2^\circ\).
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(B=180^\circ-60^\circ-47.8^\circ=72.2^\circ\).
+\end{paso}
 \item
-  \nivel{Comprensión} Comprobación con la ley de cosenos:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Comprobación con la ley de cosenos:
   \(\cos A=\frac{b^2+c^2-a^2}{2bc}=\frac{99}{2\cdot9\cdot8.185}\approx0.672\),
   que corresponde a \(47.8^\circ\).
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-3}{%
@@ -140,19 +189,28 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Transferencia de información: de polar a cartesiana} Se usan
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de polar a cartesiana} Se usan
   \(x=r\cos\theta\), \(y=r\operatorname{sen}\theta\), \(x^2+y^2=r^2\).
   Se multiplica la ecuación por \(r\): \(r^2=4r\cos\theta\), es decir,
   \(x^2+y^2=4x\). (La multiplicación puede agregar el origen \(r=0\),
   pero el origen sí está en la curva: \(r=0\) cuando
   \(\theta=\frac{\pi}{2}\).)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Se completa el cuadrado: \(x^2-4x+y^2=0\),
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se completa el cuadrado: \(x^2-4x+y^2=0\),
   \((x-2)^2+y^2=4\).
+\end{paso}
 \item
-  \nivel{Transferencia de información: de lo simbólico a lo geométrico}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo simbólico a lo geométrico}
   Es la circunferencia de centro \((2,0)\) y radio \(2\), que pasa por
   el origen.
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 8 puntos.}
@@ -161,21 +219,31 @@ problema idéntico se resolvió en el aula, baja a uso rutinario.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Uso rutinario} \(r=\sqrt{(-1)^2+(\sqrt3)^2}=\sqrt4=2\).
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(r=\sqrt{(-1)^2+(\sqrt3)^2}=\sqrt4=2\).
+\end{paso}
 \item
-  \nivel{Transferencia de información} Como \(x<0\) y \(y>0\), el punto
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información} Como \(x<0\) y \(y>0\), el punto
   está en el segundo cuadrante. Se tiene
   \(\tan\theta=\frac{y}{x}=-\sqrt3\), con ángulo de referencia
   \(\frac{\pi}{3}\) (\(60^\circ\)), por lo que
   \(\theta=\pi-\frac{\pi}{3}=\frac{2\pi}{3}\).
+\end{paso}
 \item
-  \nivel{Uso rutinario} Resultado:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Resultado:
   \((r,\theta)=\left(2,\frac{2\pi}{3}\right)\).
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-4}{%
 \section{Problema 4}\label{problema-4}}
 
+\begin{paso}{aplicacion}
 \textbf{(a) 5 puntos.}
 \nivel{Aplicación en situaciones nuevas: modelar con triángulos} Sea
 \(T\) el pie de la torre, \(P\) su punta, \(h\) su altura y \(x\) la
@@ -183,6 +251,7 @@ distancia de \(B\) a \(T\). Hay dos triángulos rectángulos con cateto
 vertical \(h\): el triángulo \(BTP\), con ángulo de \(50^\circ\) en
 \(B\) y cateto horizontal \(x\), y el triángulo \(ATP\), con ángulo de
 \(35^\circ\) en \(A\) y cateto horizontal \(x+40\).
+\end{paso}
 
 \textbf{(b) 15 puntos.}
 
@@ -190,20 +259,32 @@ vertical \(h\): el triángulo \(BTP\), con ángulo de \(50^\circ\) en
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Aplicación en situaciones nuevas: plantear el sistema} De los
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas: plantear el sistema} De los
   dos triángulos: \(h=x\tan50^\circ\) y \(h=(x+40)\tan35^\circ\). (5
   puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario} Se iguala y se despeja \(x\): \[
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se iguala y se despeja \(x\): \[
   x\tan50^\circ=(x+40)\tan35^\circ\;\Rightarrow\;x=\frac{40\tan35^\circ}{\tan50^\circ-\tan35^\circ}\approx\frac{40(0.7002)}{1.1918-0.7002}\approx57.0.
   \] (5 puntos)
+\end{paso}
 \item
-  \nivel{Uso rutinario}
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
   \(h=x\tan50^\circ\approx57.0(1.1918)\approx67.9\) m. (3 puntos)
+\end{paso}
 \item
-  \nivel{Comprensión} Comprobación:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Comprobación:
   \((57.0+40)\tan35^\circ\approx97.0(0.7002)\approx67.9\) m, el mismo
   valor. (2 puntos)
+\end{paso}
 \end{enumerate}
 
 \hypertarget{problema-5}{%
@@ -215,14 +296,20 @@ vertical \(h\): el triángulo \(BTP\), con ángulo de \(50^\circ\) en
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Transferencia de información} \(r=2\operatorname{sen}\theta\):
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información} \(r=2\operatorname{sen}\theta\):
   se multiplica por \(r\), \(r^2=2r\operatorname{sen}\theta\), así que
   \(x^2+y^2=2y\), es decir, \(x^2+(y-1)^2=1\). Es la circunferencia de
   centro \((0,1)\) y radio \(1\).
+\end{paso}
 \item
-  \nivel{Transferencia de información} \(r=2\cos\theta\): igual,
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información} \(r=2\cos\theta\): igual,
   \(x^2+y^2=2x\), es decir, \((x-1)^2+y^2=1\). Es la circunferencia de
   centro \((1,0)\) y radio \(1\).
+\end{paso}
 \end{enumerate}
 
 \textbf{(b) 6 puntos.}
@@ -231,17 +318,26 @@ vertical \(h\): el triángulo \(BTP\), con ángulo de \(50^\circ\) en
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Implicaciones, conjeturas y comparaciones} Si \((x,y)\) está en
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{implicaciones}
+\nivel{Implicaciones, conjeturas y comparaciones} Si \((x,y)\) está en
   ambas, entonces \(2y=x^2+y^2=2x\), por lo que \(y=x\).
+\end{paso}
 \item
-  \nivel{Uso rutinario} Se sustituye en \(x^2+y^2=2x\): \(2x^2=2x\), así
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Se sustituye en \(x^2+y^2=2x\): \(2x^2=2x\), así
   que \(x=0\) o \(x=1\). Los puntos son \((0,0)\) y \((1,1)\). Hay dos
   puntos en común, no uno.
+\end{paso}
 \item
-  \nivel{Comprensión} Se comprueba con las distancias entre centros: la
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se comprueba con las distancias entre centros: la
   distancia entre \((0,1)\) y \((1,0)\) es \(\sqrt2\), que es menor que
   \(1+1\) y mayor que \(0\), por lo que las circunferencias se cortan en
   dos puntos.
+\end{paso}
 \end{enumerate}
 
 \textbf{(c) 6 puntos.}
@@ -250,23 +346,32 @@ vertical \(h\): el triángulo \(BTP\), con ángulo de \(50^\circ\) en
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \nivel{Evaluación} Igualar \(r_1(\theta)=r_2(\theta)\) solo detecta
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} Igualar \(r_1(\theta)=r_2(\theta)\) solo detecta
   puntos que ambas curvas alcanzan con el mismo ángulo \(\theta\). El
   argumento del compañero es válido para \((1,1)\), pero incompleto.
+\end{paso}
 \item
-  \nivel{Justificar e interpretar} El origen pertenece a ambas curvas,
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} El origen pertenece a ambas curvas,
   pero la primera lo alcanza en \(\theta=0\)
   (\(r=2\operatorname{sen}0=0\)) y la segunda en
   \(\theta=\frac{\pi}{2}\) (\(r=2\cos\frac{\pi}{2}=0\)). Como en polares
   un mismo punto tiene muchas representaciones (todas con \(r=0\)
   describen el origen), la igualdad con el mismo \(\theta\) lo pierde.
+\end{paso}
 \item
-  \nivel{Implicaciones, conjeturas y comparaciones} Conclusión general:
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{implicaciones}
+\nivel{Implicaciones, conjeturas y comparaciones} Conclusión general:
   para hallar intersecciones en polares hay que resolver
   \(r_1(\theta)=r_2(\theta)\), considerar las representaciones
   equivalentes \((r,\theta)\sim(-r,\theta+\pi)\) y revisar aparte si
   ambas curvas pasan por el origen. Pasar a cartesianas evita el
   problema.
+\end{paso}
 \end{enumerate}
 
 \end{document}
