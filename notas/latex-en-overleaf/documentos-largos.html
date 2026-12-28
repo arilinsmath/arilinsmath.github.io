@@ -1,0 +1,135 @@
+<!-- Fragmento de las notas de documentos-largos (curso latex-en-overleaf, sin video). Mismo contenido que el .tex. -->
+<h4>Para qué sirve</h4>
+<p>Una tesis o un libro puede tener cientos de páginas. Si todo vive en un solo archivo, encontrar un párrafo es lento, cada compilación tarda más y es fácil romper algo sin darse cuenta. La solución es la que usan los libros reales: <b>un archivo por capítulo</b> y un <b>archivo principal</b> que los va llamando. Así puedes editar el capítulo 3 sin tocar el 2, repartir capítulos entre coautores, y compilar solo la parte que estás escribiendo.</p>
+<h4>1. La idea: un archivo principal y muchos archivos de contenido</h4>
+<div class="def"><b>Definición 2.1 (Archivo principal).</b> El <i>archivo principal</i> (en Overleaf, el <i>Main document</i>) es el único que contiene <code>\documentclass</code>, el preámbulo y el entorno <code>document</code>. Es el que se compila. Los demás archivos contienen solo el texto de una parte (un capítulo, un apéndice, la portada) y se insertan en él con una instrucción.</div>
+<figure><svg viewBox="0 0 760 220" role="img" aria-label="El archivo principal main.tex llama a macros.sty, la portada, los capítulos, el apéndice y la bibliografía"><text x="380" y="16" text-anchor="middle" class="t-tinta" font-size="12">archivo principal (el que se compila)</text><rect x="280" y="26" width="200" height="38" rx="8" fill="none" class="s-tinta" stroke-width="2"/><text x="380" y="51" text-anchor="middle" class="t-tinta" font-size="16" font-weight="700">main.tex</text><path d="M380 64 L65 150" fill="none" class="s-oro" stroke-width="1.6"/><rect x="152" y="101" width="104" height="16" rx="3" fill="#fff"/><text x="204" y="113" text-anchor="middle" class="t-oro" font-size="11" font-weight="700">\usepackage</text><rect x="10" y="150" width="110" height="40" rx="6" fill="none" class="s-oro" stroke-width="2"/><text x="65" y="175" text-anchor="middle" class="t-tinta" font-size="12">macros.sty</text><path d="M380 64 L190 150" fill="none" class="s-verdeazul" stroke-width="1.6"/><rect x="222" y="101" width="104" height="16" rx="3" fill="#fff"/><text x="274" y="113" text-anchor="middle" class="t-verdeazul" font-size="11" font-weight="700">\input</text><rect x="135" y="150" width="110" height="40" rx="6" fill="none" class="s-verdeazul" stroke-width="2"/><text x="190" y="175" text-anchor="middle" class="t-tinta" font-size="12">portada.tex</text><path d="M380 64 L315 150" fill="none" class="s-verdeazul" stroke-width="1.6"/><rect x="292" y="101" width="104" height="16" rx="3" fill="#fff"/><text x="344" y="113" text-anchor="middle" class="t-verdeazul" font-size="11" font-weight="700">\include</text><rect x="260" y="150" width="110" height="40" rx="6" fill="none" class="s-verdeazul" stroke-width="2"/><text x="315" y="175" text-anchor="middle" class="t-tinta" font-size="12">cap01-…</text><path d="M380 64 L440 150" fill="none" class="s-verdeazul" stroke-width="1.6"/><rect x="361" y="101" width="104" height="16" rx="3" fill="#fff"/><text x="413" y="113" text-anchor="middle" class="t-verdeazul" font-size="11" font-weight="700">\include</text><rect x="385" y="150" width="110" height="40" rx="6" fill="none" class="s-verdeazul" stroke-width="2"/><text x="440" y="175" text-anchor="middle" class="t-tinta" font-size="12">cap02-…</text><path d="M380 64 L565 150" fill="none" class="s-verdeazul" stroke-width="1.6"/><rect x="431" y="101" width="104" height="16" rx="3" fill="#fff"/><text x="483" y="113" text-anchor="middle" class="t-verdeazul" font-size="11" font-weight="700">\include</text><rect x="510" y="150" width="110" height="40" rx="6" fill="none" class="s-verdeazul" stroke-width="2"/><text x="565" y="175" text-anchor="middle" class="t-tinta" font-size="12">apendice-a</text><path d="M380 64 L690 150" fill="none" class="s-rosa" stroke-width="1.6"/><rect x="501" y="101" width="104" height="16" rx="3" fill="#fff"/><text x="553" y="113" text-anchor="middle" class="t-rosa" font-size="11" font-weight="700">\bibliography</text><rect x="635" y="150" width="110" height="40" rx="6" fill="none" class="s-rosa" stroke-width="2"/><text x="690" y="175" text-anchor="middle" class="t-tinta" font-size="12">referencias.bib</text><text x="380" y="212" text-anchor="middle" class="t-tinta" font-size="11">Los capítulos y el apéndice solo contienen texto: sin \documentclass ni \begin{document}.</text></svg><figcaption>Figura 1. El archivo principal llama a cada pieza con una instrucción distinta.</figcaption></figure>
+<p>Un detalle que causa muchos errores: los archivos que se insertan <b>no llevan</b> <code>\documentclass</code>, <code>\begin{document}</code> ni <code>\end{document}</code>; empiezan directamente con <code>\chapter{...}</code> [1].</p>
+<p>Una organización de carpetas muy usada para una tesis es la siguiente.</p>
+<pre>tesis/
+  main.tex             &lt;- archivo principal (el que se compila)
+  macros.sty           &lt;- paquetes, teoremas y comandos propios
+  portada.tex
+  referencias.bib
+  capitulos/
+    cap01-introduccion.tex
+    cap02-metodos.tex
+    cap03-resultados.tex
+  apendices/
+    apendice-a.tex
+  imagenes/
+    grafica1.pdf</pre>
+<p>Thurnherr recomienda justamente separar el preámbulo y cada capítulo en archivos propios, y guardar las figuras y los capítulos en subcarpetas para no llenar de archivos la carpeta principal [4]. Conviene usar nombres sin espacios ni acentos, y con un número al inicio para que se ordenen solos (esto último es una costumbre práctica, no un requisito de LaTeX).</p>
+<h4>2. Dos formas de insertar un archivo: <code>\input</code> e <code>\include</code></h4>
+<div class="def"><b>Definición 2.2 (<code>\input</code>).</b> <code>\input{archivo}</code> inserta el contenido de <code>archivo.tex</code> justo en ese punto, como si lo hubieras escrito ahí. No cambia de página, y se puede anidar: un archivo insertado con <code>\input</code> puede a su vez insertar otros con <code>\input</code> [1].</div>
+<div class="def"><b>Definición 2.3 (<code>\include</code>).</b> <code>\include{archivo}</code> también inserta el archivo, pero LaTeX comienza una página nueva antes del material. Cada archivo así insertado tiene su propio archivo auxiliar <code>.aux</code>, donde se guardan sus etiquetas y sus entradas del índice. <code>\include</code> <b>no se puede anidar</b> [1].</div>
+<p>En resumen:</p>
+<table>
+<tr><th></th><th><code>\input</code></th><th><code>\include</code></th></tr>
+<tr><td>Salto de página</td><td>No</td><td>Sí, antes del archivo</td></tr>
+<tr><td>Anidar</td><td>Sí</td><td>No</td></tr>
+<tr><td>Se usa para</td><td>Piezas pequeñas: portada, una tabla, el preámbulo, una sección</td><td>Partes grandes: capítulos y apéndices</td></tr>
+<tr><td>Permite <code>\includeonly</code></td><td>No</td><td>Sí</td></tr>
+</table>
+<p>Esta división de tareas (<code>\include</code> para capítulos, <code>\input</code> para piezas más pequeñas) es la misma que explica Thurnherr [4]. Una advertencia práctica: con <code>\include</code> <b>no escribas la extensión</b> <code>.tex</code>, porque entonces el archivo no se lee [1].</p>
+<h4>3. Compilar solo el capítulo en el que trabajas: <code>\includeonly</code></h4>
+<p>Este es el truco que más tiempo ahorra. En el preámbulo se escribe</p>
+<pre>\includeonly{capitulos/cap02-metodos}</pre>
+<div class="def"><b>Definición 2.4 (<code>\includeonly</code>).</b> <code>\includeonly{lista}</code>, en el preámbulo, recibe una lista de archivos separados por comas, <b>sin espacios</b> al inicio ni al final de cada nombre. LaTeX procesa únicamente los archivos de esa lista cuando encuentra un <code>\include</code>; los demás <code>\include</code> se saltan [1].</div>
+<p>Aunque los demás capítulos no se compilen, <b>los números de página y las referencias cruzadas siguen funcionando</b>, porque LaTeX sigue leyendo los archivos <code>.aux</code> que generaron la última vez que se compilaron completos [1]. Por eso conviene hacer primero una compilación completa y después activar <code>\includeonly</code>. Por eso no conviene comentar los <code>\include</code> que no quieres compilar: es mejor dejarlos y controlar todo con la lista de <code>\includeonly</code>. Thurnherr también recomienda cargar solo las partes en las que se está trabajando para reducir el tiempo de proceso [4].</p>
+<p>Dos cuidados:</p>
+<ul>
+<li><code>\includeonly</code> solo afecta a <code>\include</code>. Lo que insertes con <code>\input</code> (por ejemplo la portada) se sigue compilando siempre.</li>
+<li>Si cambias de capítulo y algún número de capítulo, de teorema o de referencia sale como <code>??</code>, haz una compilación completa (comentando <code>\includeonly</code>) para actualizar los archivos auxiliares.</li>
+</ul>
+<h4>4. El archivo principal de una tesis</h4>
+<p>Para un libro o una tesis conviene la clase <code>book</code>, que tiene capítulos y además las instrucciones <code>\frontmatter</code>, <code>\mainmatter</code> y <code>\backmatter</code>, que dividen el documento: la primera usa números romanos para las páginas iniciales (índice, agradecimientos); la segunda reinicia la numeración con arábigos y comienza los capítulos; la tercera quita la numeración de capítulos para la bibliografía [1]. Estas tres instrucciones existen en <code>book</code> pero no en <code>report</code>.</p>
+<pre>\documentclass[12pt,oneside]{book}
+\usepackage{macros}          % el preámbulo vive en macros.sty
+
+% Para trabajar solo un capítulo, quita el % de la línea siguiente:
+%\includeonly{capitulos/cap02-metodos}
+
+\begin{document}
+\input{portada}
+\frontmatter
+\tableofcontents
+\mainmatter
+\include{capitulos/cap01-introduccion}
+\include{capitulos/cap02-metodos}
+\include{capitulos/cap03-resultados}
+\appendix
+\include{apendices/apendice-a}
+\backmatter
+\bibliographystyle{plain}
+\bibliography{referencias}
+\end{document}</pre>
+<p>Cada capítulo es un archivo que solo contiene el texto, por ejemplo <code>capitulos/cap02-metodos.tex</code>:</p>
+<pre>\chapter{Métodos}\label{cap:metodos}
+\section{Preliminares}
+\begin{definicion}\label{def:sucesion}
+Una \emph{sucesión} en $\R$ es una función $a\colon\N\to\R$.
+\end{definicion}
+\begin{teorema}\label{teo:suma}
+Para todo $n\in\N$ se cumple $\displaystyle\sum_{k=1}^{n}(2k-1)=n^2$.
+\end{teorema}
+La definición~\ref{def:sucesion} se usa en el teorema~\ref{teo:suma}.</pre>
+<div class="ej"><b>Ejemplo (un capítulo de matemáticas).</b> El capítulo anterior usa los entornos <code>definicion</code> y <code>teorema</code> y los comandos <code>\R</code> y <code>\N</code>. Ninguno se define en el capítulo: están en <code>macros.sty</code>. Si mañana decides escribir \(\mathbb{R}\) en negritas, cambias <i>una</i> línea del preámbulo y cambian todos los capítulos. Además, como las etiquetas son globales, el capítulo 3 puede escribir <code>\ref{teo:suma}</code> y obtendrá el número del teorema del capítulo 2 (aquí, el Teorema 2.1).</div>
+<figure><img src="notas/latex-en-overleaf/img/compilacion-completa.png" alt="Índice y primera página del capítulo 2 de la tesis de ejemplo, compilada completa" style="max-width:100%"><figcaption>Figura 2. Compilación completa del ejemplo (7 páginas): el índice enumera los capítulos 1 a 3 y el apéndice A, y el capítulo 2 comienza con su definición y su teorema.</figcaption></figure>
+<figure><img src="notas/latex-en-overleaf/img/compilacion-includeonly.png" alt="Índice y capítulo 2 compilados con includeonly" style="max-width:100%"><figcaption>Figura 3. El mismo proyecto con <code>\includeonly{capitulos/cap02-metodos}</code> (4 páginas: portada, índice, capítulo 2 y bibliografía). El índice sigue mostrando todos los capítulos y el capítulo 2 conserva su número y la numeración de sus teoremas.</figcaption></figure>
+<h4>5. El preámbulo en su propio archivo</h4>
+<p>Cuando el preámbulo crece (muchos paquetes, teoremas y comandos propios), conviene sacarlo del archivo principal. Hay dos opciones. La más sencilla es un archivo normal que se carga con <code>\input{preambulo}</code> dentro del preámbulo, pero Overleaf señala que es mejor un archivo de paquete <code>.sty</code>, que empieza con <code>\ProvidesPackage{macros}</code> y se carga con <code>\usepackage{macros}</code>: es más seguro (evita errores si se carga más de una vez) y más flexible, porque puede definir macros y recibir opciones [1]. Este es el esquema que usa el ejemplo de arriba:</p>
+<pre>\ProvidesPackage{macros}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\graphicspath{{imagenes/}}
+\theoremstyle{definition}
+\newtheorem{definicion}{Definición}[chapter]
+\newtheorem{teorema}{Teorema}[chapter]
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\usepackage[colorlinks=true]{hyperref}   % casi al final</pre>
+<p>Thurnherr aconseja además cargar <code>hyperref</code> casi al final, porque suele chocar con otros paquetes [4].</p>
+<h4>6. Rutas de los archivos</h4>
+<p>Las rutas que escribes en <code>\include</code> e <code>\input</code> se cuentan <b>desde la carpeta del archivo principal</b>, no desde la carpeta del capítulo. Por eso se escribe <code>\include{capitulos/cap02-metodos}</code> y, dentro de ese capítulo, una imagen se llama con <code>\includegraphics{grafica1}</code> si en el preámbulo hay un <code>\graphicspath</code> que apunta a <code>imagenes/</code>.</p>
+<p>Si tus capítulos tienen a su vez sub-archivos (una sección por archivo, por ejemplo) y quieres que cada ruta se cuente desde el archivo que la escribe, el paquete <code>import</code> lo resuelve: <code>\import{carpeta/}{archivo}</code> usa una ruta absoluta o relativa al archivo principal, y <code>\subimport{carpeta/}{archivo}</code> la cuenta desde el archivo que contiene la instrucción. Overleaf lo recomienda cuando hay archivos dentro de archivos, para evitar errores [1, 2].</p>
+<h4>7. Compilar un capítulo como documento independiente</h4>
+<p>Otra manera de trabajar un capítulo por separado es el paquete <code>subfiles</code>. El archivo principal lo carga y llama a cada capítulo con <code>\subfile{capitulos/cap02-metodos}</code>; cada capítulo empieza con</p>
+<pre>\documentclass[../main.tex]{subfiles}
+\begin{document}
+\chapter{Métodos}
+...
+\end{document}</pre>
+<p>El argumento entre corchetes apunta al archivo principal, de modo que el capítulo toma de él el preámbulo y se puede compilar solo, produciendo un PDF con ese único capítulo [2]. Overleaf señala que las rutas de imágenes necesitan cuidado cuando los capítulos están en subcarpetas (hay que usar <code>\subfix</code> en <code>\graphicspath</code>), y que algunas funciones, como los glosarios o las rutas de <code>.bib</code>, pueden fallar si compilas archivos fuera de la carpeta raíz [2]. Para una tesis, <code>\includeonly</code> suele bastar y es más simple; <code>subfiles</code> es útil si quieres un PDF de cada capítulo.</p>
+<h4>8. Cómo se hace en Overleaf</h4>
+<ol>
+<li>Crea o sube el proyecto. Overleaf permite crear un proyecto nuevo a partir de un <code>.zip</code>, con todas sus carpetas.</li>
+<li>Los sub-archivos se pueden crear o subir al proyecto y se editan directamente haciendo clic sobre ellos en el árbol de archivos; se llaman desde el archivo principal con <code>\input</code> o <code>\include</code> de la manera habitual [3].</li>
+<li>Revisa en el menú del proyecto que el <i>Main document</i> sea <code>main.tex</code>. Siempre compilas <code>main.tex</code>; lo que cambia es qué capítulos se procesan (con <code>\includeonly</code>).</li>
+<li>Haz una primera compilación completa. Luego activa <code>\includeonly</code> con el capítulo del día.</li>
+<li>Antes de entregar, comenta <code>\includeonly</code> y compila todo, dos o tres veces si hace falta, para que índice, referencias y bibliografía queden al día.</li>
+</ol>
+<p>Con la bibliografía conviene saber que, si usas BibTeX o Biblatex, el archivo <code>.bib</code> se llama una sola vez en el archivo principal (<code>\bibliography{referencias}</code>), y desde cualquier capítulo se cita con <code>\cite{clave}</code>. En el ejemplo, el capítulo 1 cita <code>knuth84</code> y la entrada aparece en la bibliografía del final aunque se compile todo junto.</p>
+<h4>9. Errores frecuentes</h4>
+<ul>
+<li><b>Ponerle <code>\documentclass</code> a un capítulo</b> (sin usar <code>subfiles</code>): LaTeX marca un error porque <code>\documentclass</code> solo puede ir al inicio del archivo principal.</li>
+<li><b>Escribir la extensión en <code>\include</code></b>: el archivo no se lee [1].</li>
+<li><b>Anidar <code>\include</code></b>: no se puede; usa <code>\input</code> dentro de los capítulos [1].</li>
+<li><b>Espacios en <code>\includeonly</code></b>: la lista debe ir sin espacios [1].</li>
+<li><b>Usar <code>\frontmatter</code> con <code>report</code></b>: esas instrucciones son de <code>book</code>; con <code>report</code> marcan <i>Undefined control sequence</i>.</li>
+<li><b><code>??</code> en las referencias</b>: compilaste solo un capítulo sin haber compilado todo antes.</li>
+</ul>
+<h4>Proyecto de ejemplo</h4>
+<p>Puedes descargar el proyecto completo de este tema (portada, tres capítulos, un apéndice, bibliografía y preámbulo en <code>macros.sty</code>) en <a href="notas/latex-en-overleaf/ejemplo-tesis.zip" download>ejemplo-tesis.zip</a> y subirlo a Overleaf con la opción de subir un proyecto, como cualquier <code>.zip</code>. Lo compilé completo y también con <code>\includeonly</code>, y en ambos casos se genera sin errores (figuras 2 y 3). Para usarlo como plantilla de tu tesis, cambia el título en <code>portada.tex</code>, escribe tus capítulos en la carpeta <code>capitulos/</code> y agrega cada uno al archivo principal con <code>\include</code>.</p>
+<h4>Referencias</h4>
+<ol class="refs">
+<li>Overleaf. (s. f.). <i>Management in a large project</i>. Overleaf Documentation. <a href="https://www.overleaf.com/learn/latex/Management_in_a_large_project" target="_blank" rel="noopener">overleaf.com/learn/latex/Management_in_a_large_project</a>. Consultado en diciembre de 2026.</li>
+<li>Overleaf. (s. f.). <i>Multi-file LaTeX projects</i>. Overleaf Documentation. <a href="https://www.overleaf.com/learn/latex/Multi-file_LaTeX_projects" target="_blank" rel="noopener">overleaf.com/learn/latex/Multi-file_LaTeX_projects</a>. Consultado en diciembre de 2026.</li>
+<li>Overleaf. (s. f.). <i>If my LaTeX project is split into multiple tex files, can I edit them all on Overleaf?</i> Overleaf Help. <a href="https://www.overleaf.com/help/31-if-my-latex-project-is-split-into-multiple-tex-files-can-i-edit-them-all-on-overleaf" target="_blank" rel="noopener">overleaf.com/help/31</a>. Consultado en diciembre de 2026.</li>
+<li>Thurnherr, T. (2016). On managing large documents. <i>TUGboat, 37</i>(1). <a href="https://tug.org/TUGboat/tb37-1/tb115thurnherr.pdf" target="_blank" rel="noopener">tug.org/TUGboat/tb37-1/tb115thurnherr.pdf</a>. Consultado en diciembre de 2026.</li>
+</ol>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/latex-en-overleaf/documentos-largos.tex" target="_blank" rel="noopener">documentos-largos.tex</a>.</p>

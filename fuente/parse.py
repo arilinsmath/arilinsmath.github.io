@@ -133,6 +133,8 @@ def latex():
     C['units'][-1]['topics'].append({'title':'Minicurso (2 partes)','res':res(lines[2])})
     new_unit(C,'Por temas')
     for L in lines[4:]:
+        if not L.strip(): continue
+        if '](' not in L: C['units'][-1]['topics'].append({'title':L[2:].strip(),'res':[]}); continue  # tema sin video (solo notas)
         r=res(L[2:]); C['units'][-1]['topics'].append({'title':r[0]['t'],'res':[{'t':'Ver video','u':r[0]['u'],'k':'v'}]})
     return C
 

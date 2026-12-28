@@ -1,0 +1,252 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\usepackage{fancyvrb}
+\usepackage{graphicx}
+\fvset{fontsize=\small,frame=single,framesep=2mm,rulecolor=\color{verdeazul}}
+\newcommand{\cmd}[1]{\texttt{\textbackslash #1}}
+\curso{latex-en-overleaf}
+\unidad{2}{1} % unidad 2 del curso; primer enunciado: 2.1
+
+\title{Documentos largos: tesis o libro con varios archivos}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de LaTeX en Overleaf (sin video). Cómo dividir una tesis o un libro en un archivo por capítulo, llamarlos desde un archivo principal y compilar solo el capítulo en el que estás trabajando.
+\normalsize
+
+\section*{Para qué sirve}
+
+Una tesis o un libro puede tener cientos de páginas. Si todo vive en un solo archivo, encontrar un párrafo es lento, cada compilación tarda más y es fácil romper algo sin darse cuenta. La solución es la que usan los libros reales: \textbf{un archivo por capítulo} y un \textbf{archivo principal} que los va llamando. Así puedes editar el capítulo 3 sin tocar el 2, repartir capítulos entre coautores, y compilar solo la parte que estás escribiendo.
+
+\section*{1. La idea: un archivo principal y muchos archivos de contenido}
+
+\begin{defn}[Archivo principal]
+El \emph{archivo principal} (en Overleaf, el \emph{Main document}) es el único que contiene \cmd{documentclass}, el preámbulo y el entorno \texttt{document}. Es el que se compila. Los demás archivos contienen solo el texto de una parte (un capítulo, un apéndice, la portada) y se insertan en él con una instrucción.
+\end{defn}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,
+  caja/.style={draw,rounded corners=3pt,minimum width=2.3cm,minimum height=0.85cm,thick,align=center},
+  et/.style={fill=white,inner sep=1.5pt,font=\scriptsize\bfseries}]
+\node[caja,draw=tinta,minimum width=4cm] (m) at (7.55,0) {\textbf{main.tex}};
+\node[font=\footnotesize] at (7.55,0.9) {archivo principal (el que se compila)};
+\foreach \i/\n/\c/\col in {0/macros.sty/\textbackslash usepackage/oro,1/portada.tex/\textbackslash input/verdeazul,2/cap01-\ldots/\textbackslash include/verdeazul,3/cap02-\ldots/\textbackslash include/verdeazul,4/apendice-a/\textbackslash include/verdeazul,5/referencias.bib/\textbackslash bibliography/rosa}{
+  \node[caja,draw=\col] (k\i) at ({1.25+\i*2.65},-4) {\footnotesize\texttt{\n}};
+  \draw[\col,thick] (m.south) -- node[et,text=\col,pos=.8] {\texttt{\c}} (k\i.north);
+}
+\end{tikzpicture}
+\caption{El archivo principal llama a cada pieza con una instrucción distinta.}
+\end{figure}
+
+Un detalle que causa muchos errores: los archivos que se insertan \textbf{no llevan} \cmd{documentclass}, \cmd{begin\{document\}} ni \cmd{end\{document\}}; empiezan directamente con \cmd{chapter\{...\}} \cite{overleaf-grande}.
+
+Una organización de carpetas muy usada para una tesis es la siguiente.
+
+\begin{Verbatim}
+tesis/
+  main.tex             <- archivo principal (el que se compila)
+  macros.sty           <- paquetes, teoremas y comandos propios
+  portada.tex
+  referencias.bib
+  capitulos/
+    cap01-introduccion.tex
+    cap02-metodos.tex
+    cap03-resultados.tex
+  apendices/
+    apendice-a.tex
+  imagenes/
+    grafica1.pdf
+\end{Verbatim}
+
+Thurnherr recomienda justamente separar el preámbulo y cada capítulo en archivos propios, y guardar las figuras y los capítulos en subcarpetas para no llenar de archivos la carpeta principal \cite{thurnherr}. Conviene usar nombres sin espacios ni acentos, y con un número al inicio para que se ordenen solos (esto último es una costumbre práctica, no un requisito de LaTeX).
+
+\section*{2. Dos formas de insertar un archivo: \texorpdfstring{\cmd{input}}{input} e \texorpdfstring{\cmd{include}}{include}}
+
+\begin{defn}[\cmd{input}]
+\cmd{input\{archivo\}} inserta el contenido de \texttt{archivo.tex} justo en ese punto, como si lo hubieras escrito ahí. No cambia de página, y se puede anidar: un archivo insertado con \cmd{input} puede a su vez insertar otros con \cmd{input} \cite{overleaf-grande}.
+\end{defn}
+
+\begin{defn}[\cmd{include}]
+\cmd{include\{archivo\}} también inserta el archivo, pero LaTeX comienza una página nueva antes del material. Cada archivo así insertado tiene su propio archivo auxiliar \texttt{.aux}, donde se guardan sus etiquetas y sus entradas del índice. \cmd{include} \textbf{no se puede anidar} \cite{overleaf-grande}.
+\end{defn}
+
+En resumen:
+
+\medskip
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{5.6cm}>{\raggedright\arraybackslash}p{5.6cm}@{}}
+\hline
+ & \textbf{\cmd{input}} & \textbf{\cmd{include}}\\
+\hline
+Salto de página & No & Sí, antes del archivo\\
+\hline
+Anidar & Sí & No\\
+\hline
+Se usa para & Piezas pequeñas: portada, una tabla, el preámbulo, una sección & Partes grandes: capítulos y apéndices\\
+\hline
+Permite \cmd{includeonly} & No & Sí\\
+\hline
+\end{tabular}
+\medskip
+
+Esta división de tareas (\cmd{include} para capítulos, \cmd{input} para piezas más pequeñas) es la misma que explica Thurnherr \cite{thurnherr}. Una advertencia práctica: con \cmd{include} \textbf{no escribas la extensión} \texttt{.tex}, porque entonces el archivo no se lee \cite{overleaf-grande}.
+
+\section*{3. Compilar solo el capítulo en el que trabajas: \texorpdfstring{\cmd{includeonly}}{includeonly}}
+
+Este es el truco que más tiempo ahorra. En el preámbulo se escribe
+
+\begin{Verbatim}
+\includeonly{capitulos/cap02-metodos}
+\end{Verbatim}
+
+\begin{defn}[\cmd{includeonly}]
+\cmd{includeonly\{lista\}}, en el preámbulo, recibe una lista de archivos separados por comas, \textbf{sin espacios} al inicio ni al final de cada nombre. LaTeX procesa únicamente los archivos de esa lista cuando encuentra un \cmd{include}; los demás \cmd{include} se saltan \cite{overleaf-grande}.
+\end{defn}
+
+Aunque los demás capítulos no se compilen, \textbf{los números de página y las referencias cruzadas siguen funcionando}, porque LaTeX sigue leyendo los archivos \texttt{.aux} que generaron la última vez que se compilaron completos \cite{overleaf-grande}. Por eso conviene hacer primero una compilación completa y después activar \cmd{includeonly}. Por eso no conviene comentar los \cmd{include} que no quieres compilar: es mejor dejarlos y controlar todo con la lista de \cmd{includeonly}. Thurnherr también recomienda cargar solo las partes en las que se está trabajando para reducir el tiempo de proceso \cite{thurnherr}.
+
+Dos cuidados:
+\begin{itemize}
+  \item \cmd{includeonly} solo afecta a \cmd{include}. Lo que insertes con \cmd{input} (por ejemplo la portada) se sigue compilando siempre.
+  \item Si cambias de capítulo y algún número de capítulo, de teorema o de referencia sale como \texttt{??}, haz una compilación completa (comentando \cmd{includeonly}) para actualizar los archivos auxiliares.
+\end{itemize}
+
+\section*{4. El archivo principal de una tesis}
+
+Para un libro o una tesis conviene la clase \texttt{book}, que tiene capítulos y además las instrucciones \cmd{frontmatter}, \cmd{mainmatter} y \cmd{backmatter}, que dividen el documento: la primera usa números romanos para las páginas iniciales (índice, agradecimientos); la segunda reinicia la numeración con arábigos y comienza los capítulos; la tercera quita la numeración de capítulos para la bibliografía \cite{overleaf-grande}. Estas tres instrucciones existen en \texttt{book} pero no en \texttt{report}.
+
+\begin{Verbatim}
+\documentclass[12pt,oneside]{book}
+\usepackage{macros}          % el preámbulo vive en macros.sty
+
+% Para trabajar solo un capítulo, quita el % de la línea siguiente:
+%\includeonly{capitulos/cap02-metodos}
+
+\begin{document}
+\input{portada}
+\frontmatter
+\tableofcontents
+\mainmatter
+\include{capitulos/cap01-introduccion}
+\include{capitulos/cap02-metodos}
+\include{capitulos/cap03-resultados}
+\appendix
+\include{apendices/apendice-a}
+\backmatter
+\bibliographystyle{plain}
+\bibliography{referencias}
+\end{document}
+\end{Verbatim}
+
+Cada capítulo es un archivo que solo contiene el texto, por ejemplo \texttt{capitulos/cap02-metodos.tex}:
+
+\begin{Verbatim}
+\chapter{Métodos}\label{cap:metodos}
+\section{Preliminares}
+\begin{definicion}\label{def:sucesion}
+Una \emph{sucesión} en $\R$ es una función $a\colon\N\to\R$.
+\end{definicion}
+\begin{teorema}\label{teo:suma}
+Para todo $n\in\N$ se cumple $\displaystyle\sum_{k=1}^{n}(2k-1)=n^2$.
+\end{teorema}
+La definición~\ref{def:sucesion} se usa en el teorema~\ref{teo:suma}.
+\end{Verbatim}
+
+\begin{ejem}[Un capítulo de matemáticas]
+El capítulo anterior usa los entornos \texttt{definicion} y \texttt{teorema} y los comandos \cmd{R} y \cmd{N}. Ninguno se define en el capítulo: están en \texttt{macros.sty}. Si mañana decides escribir $\mathbb{R}$ en negritas, cambias \emph{una} línea del preámbulo y cambian todos los capítulos. Además, como las etiquetas son globales, el capítulo 3 puede escribir \texttt{\textbackslash ref\{teo:suma\}} y obtendrá el número del teorema del capítulo 2 (aquí, el Teorema 2.1).
+\end{ejem}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{img/compilacion-completa.png}
+\caption{Compilación completa del ejemplo (7 páginas): el índice enumera los capítulos 1 a 3 y el apéndice A, y el capítulo 2 comienza con su definición y su teorema.}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{img/compilacion-includeonly.png}
+\caption{El mismo proyecto con \texttt{\textbackslash includeonly\{capitulos/cap02-metodos\}} (4 páginas: portada, índice, capítulo 2 y bibliografía). El índice sigue mostrando todos los capítulos y el capítulo 2 conserva su número y la numeración de sus teoremas.}
+\end{figure}
+
+\section*{5. El preámbulo en su propio archivo}
+
+Cuando el preámbulo crece (muchos paquetes, teoremas y comandos propios), conviene sacarlo del archivo principal. Hay dos opciones. La más sencilla es un archivo normal que se carga con \cmd{input\{preambulo\}} dentro del preámbulo, pero Overleaf señala que es mejor un archivo de paquete \texttt{.sty}, que empieza con \cmd{ProvidesPackage\{macros\}} y se carga con \cmd{usepackage\{macros\}}: es más seguro (evita errores si se carga más de una vez) y más flexible, porque puede definir macros y recibir opciones \cite{overleaf-grande}. Este es el esquema que usa el ejemplo de arriba:
+
+\begin{Verbatim}
+\ProvidesPackage{macros}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\graphicspath{{imagenes/}}
+\theoremstyle{definition}
+\newtheorem{definicion}{Definición}[chapter]
+\newtheorem{teorema}{Teorema}[chapter]
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\usepackage[colorlinks=true]{hyperref}   % casi al final
+\end{Verbatim}
+
+Thurnherr aconseja además cargar \texttt{hyperref} casi al final, porque suele chocar con otros paquetes \cite{thurnherr}.
+
+\section*{6. Rutas de los archivos}
+
+Las rutas que escribes en \cmd{include} e \cmd{input} se cuentan \textbf{desde la carpeta del archivo principal}, no desde la carpeta del capítulo. Por eso se escribe \cmd{include\{capitulos/cap02-metodos\}} y, dentro de ese capítulo, una imagen se llama con \cmd{includegraphics\{grafica1\}} si en el preámbulo hay un \cmd{graphicspath} que apunta a \texttt{imagenes/}.
+
+Si tus capítulos tienen a su vez sub-archivos (una sección por archivo, por ejemplo) y quieres que cada ruta se cuente desde el archivo que la escribe, el paquete \texttt{import} lo resuelve: \cmd{import\{carpeta/\}\{archivo\}} usa una ruta absoluta o relativa al archivo principal, y \cmd{subimport\{carpeta/\}\{archivo\}} la cuenta desde el archivo que contiene la instrucción. Overleaf lo recomienda cuando hay archivos dentro de archivos, para evitar errores \cite{overleaf-grande,overleaf-multi}.
+
+\section*{7. Compilar un capítulo como documento independiente}
+
+Otra manera de trabajar un capítulo por separado es el paquete \texttt{subfiles}. El archivo principal lo carga y llama a cada capítulo con \cmd{subfile\{capitulos/cap02-metodos\}}; cada capítulo empieza con
+
+\begin{Verbatim}
+\documentclass[../main.tex]{subfiles}
+\begin{document}
+\chapter{Métodos}
+...
+\end{document}
+\end{Verbatim}
+
+El argumento entre corchetes apunta al archivo principal, de modo que el capítulo toma de él el preámbulo y se puede compilar solo, produciendo un PDF con ese único capítulo \cite{overleaf-multi}. Overleaf señala que las rutas de imágenes necesitan cuidado cuando los capítulos están en subcarpetas (hay que usar \cmd{subfix} en \cmd{graphicspath}), y que algunas funciones, como los glosarios o las rutas de \texttt{.bib}, pueden fallar si compilas archivos fuera de la carpeta raíz \cite{overleaf-multi}. Para una tesis, \cmd{includeonly} suele bastar y es más simple; \texttt{subfiles} es útil si quieres un PDF de cada capítulo.
+
+\section*{8. Cómo se hace en Overleaf}
+
+\begin{enumerate}
+  \item Crea o sube el proyecto. Overleaf permite crear un proyecto nuevo a partir de un \texttt{.zip}, con todas sus carpetas.
+  \item Los sub-archivos se pueden crear o subir al proyecto y se editan directamente haciendo clic sobre ellos en el árbol de archivos; se llaman desde el archivo principal con \cmd{input} o \cmd{include} de la manera habitual \cite{overleaf-ayuda}.
+  \item Revisa en el menú del proyecto que el \emph{Main document} sea \texttt{main.tex}. Siempre compilas \texttt{main.tex}; lo que cambia es qué capítulos se procesan (con \cmd{includeonly}).
+  \item Haz una primera compilación completa. Luego activa \cmd{includeonly} con el capítulo del día.
+  \item Antes de entregar, comenta \cmd{includeonly} y compila todo, dos o tres veces si hace falta, para que índice, referencias y bibliografía queden al día.
+\end{enumerate}
+
+Con la bibliografía conviene saber que, si usas BibTeX o Biblatex, el archivo \texttt{.bib} se llama una sola vez en el archivo principal (\cmd{bibliography\{referencias\}}), y desde cualquier capítulo se cita con \cmd{cite\{clave\}}. En el ejemplo, el capítulo 1 cita \texttt{knuth84} y la entrada aparece en la bibliografía del final aunque se compile todo junto.
+
+\section*{9. Errores frecuentes}
+
+\begin{itemize}
+  \item \textbf{Ponerle \cmd{documentclass} a un capítulo} (sin usar \texttt{subfiles}): LaTeX marca un error porque \cmd{documentclass} solo puede ir al inicio del archivo principal.
+  \item \textbf{Escribir la extensión en \cmd{include}}: el archivo no se lee \cite{overleaf-grande}.
+  \item \textbf{Anidar \cmd{include}}: no se puede; usa \cmd{input} dentro de los capítulos \cite{overleaf-grande}.
+  \item \textbf{Espacios en \cmd{includeonly}}: la lista debe ir sin espacios \cite{overleaf-grande}.
+  \item \textbf{Usar \cmd{frontmatter} con \texttt{report}}: esas instrucciones son de \texttt{book}; con \texttt{report} marcan \emph{Undefined control sequence}.
+  \item \textbf{\texttt{??} en las referencias}: compilaste solo un capítulo sin haber compilado todo antes.
+\end{itemize}
+
+\section*{Proyecto de ejemplo}
+
+Puedes descargar el proyecto completo de este tema (portada, tres capítulos, un apéndice, bibliografía y preámbulo en \texttt{macros.sty}) en \url{https://arilinsmath.github.io/notas/latex-en-overleaf/ejemplo-tesis.zip} y subirlo a Overleaf con la opción de subir un proyecto, como cualquier \texttt{.zip}. Lo compilé completo y también con \cmd{includeonly}, y en ambos casos se genera sin errores (figuras 2 y 3). Para usarlo como plantilla de tu tesis, cambia el título en \texttt{portada.tex}, escribe tus capítulos en la carpeta \texttt{capitulos/} y agrega cada uno al archivo principal con \cmd{include}.
+
+\section*{Referencias}
+
+\begin{thebibliography}{9}
+\bibitem{overleaf-grande} Overleaf. (s.\,f.). \emph{Management in a large project}. Overleaf Documentation. \url{https://www.overleaf.com/learn/latex/Management_in_a_large_project}. Consultado en diciembre de 2026.
+\bibitem{overleaf-multi} Overleaf. (s.\,f.). \emph{Multi-file \LaTeX{} projects}. Overleaf Documentation. \url{https://www.overleaf.com/learn/latex/Multi-file_LaTeX_projects}. Consultado en diciembre de 2026.
+\bibitem{overleaf-ayuda} Overleaf. (s.\,f.). \emph{If my \LaTeX{} project is split into multiple tex files, can I edit them all on Overleaf?} Overleaf Help. \url{https://www.overleaf.com/help/31-if-my-latex-project-is-split-into-multiple-tex-files-can-i-edit-them-all-on-overleaf}. Consultado en diciembre de 2026.
+\bibitem{thurnherr} Thurnherr, T. (2016). On managing large documents. \emph{TUGboat, 37}(1). \url{https://tug.org/TUGboat/tb37-1/tb115thurnherr.pdf}. Consultado en diciembre de 2026.
+\end{thebibliography}
+
+\end{document}

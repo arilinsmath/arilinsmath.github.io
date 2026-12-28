@@ -992,5 +992,12 @@
   "tema": "Funciones trigonométricas de ángulos agudos en triángulos rectángulos",
   "video": 0,
   "slug": "trigonometria-triangulos-rectangulos"
+ },
+ {
+  "curso": "latex-en-overleaf",
+  "unidad": 2,
+  "tema": "Documentos largos: tesis o libro con varios archivos",
+  "video": 0,
+  "slug": "documentos-largos"
  }
 ]
