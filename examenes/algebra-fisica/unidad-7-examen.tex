@@ -1,0 +1,93 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{algebra-fisica}
+\title{Examen de la Unidad 7}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Álgebra para Física, Unidad 7. Polinomios. Examen de la unidad, con cinco problemas que cubren categorías distintas de la taxonomía MATH.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\bigskip\par\noindent Nombre: \underline{\hspace{6cm}}\quad Grupo: \underline{\hspace{1.6cm}}\quad Fecha: \underline{\hspace{2.2cm}}\par\medskip
+
+\textbf{Duración:} 120 minutos. \textbf{Valor:} 5 problemas de 20 puntos
+(100 puntos). Justifica cada procedimiento; una respuesta sin desarrollo
+no recibe puntaje completo. No se permite calculadora.
+
+\hypertarget{problema-1-20-puntos}{%
+\section{Problema 1 (20 puntos)}\label{problema-1-20-puntos}}
+
+\textbf{(a)} Define polinomio con coeficientes en un campo y su grado.
+(4 puntos)
+
+\textbf{(b)} Enuncia el algoritmo de la división para polinomios. (4
+puntos)
+
+\textbf{(c)} Enuncia el teorema del residuo y el teorema del factor. (4
+puntos)
+
+\textbf{(d)} ?`Cuántas raíces puede tener un polinomio no nulo de grado
+\(n\)? (4 puntos)
+
+\textbf{(e)} Define raíz de multiplicidad \(m\). (4 puntos)
+
+\hypertarget{problema-2-20-puntos}{%
+\section{Problema 2 (20 puntos)}\label{problema-2-20-puntos}}
+
+\textbf{(a)} Divide \(2x^3-3x^2+x-5\) entre \(x-2\) con división
+sintética y da cociente y residuo. (6 puntos)
+
+\textbf{(b)} Divide \(x^4+x^2+1\) entre \(x^2+x+1\). (6 puntos)
+
+\textbf{(c)} Comprueba que \(1\), \(2\) y \(3\) son raíces de
+\(x^3-6x^2+11x-6\) y factoriza el polinomio. (8 puntos)
+
+\hypertarget{problema-3-20-puntos}{%
+\section{Problema 3 (20 puntos)}\label{problema-3-20-puntos}}
+
+\textbf{(a)} Un polinomio \(p\) de grado \(\le2\) cumple \(p(0)=1\),
+\(p(1)=3\) y \(p(2)=7\). Encuéntralo. (10 puntos)
+
+\textbf{(b)} La gráfica de un polinomio cúbico \(p\) cruza el eje \(x\)
+en \(x=-1\), toca el eje sin cruzarlo en \(x=2\) y corta el eje \(y\) en
+\(8\). Encuentra \(p\). (10 puntos)
+
+\hypertarget{problema-4-20-puntos}{%
+\section{Problema 4 (20 puntos)}\label{problema-4-20-puntos}}
+
+\textbf{(a)} Halla \(k\) para que \(x+2\) divida a \(x^3+kx^2-x-6\) y
+factoriza completamente el polinomio resultante sobre \(\mathbb R\). (10
+puntos)
+
+\textbf{(b)} La posición de una partícula es \(s(t)=t^3-t^2-4t+4\) (en
+metros, \(t\ge0\) en segundos). ?`En qué instantes pasa por el origen?
+(10 puntos)
+
+\hypertarget{problema-5-20-puntos}{%
+\section{Problema 5 (20 puntos)}\label{problema-5-20-puntos}}
+
+\textbf{(a)} Demuestra que si \(p(a)=0\), \(p(b)=0\) y \(a\ne b\),
+entonces \((x-a)(x-b)\) divide a \(p\). (10 puntos)
+
+\textbf{(b)} Un estudiante afirma: \guillemotleft{}si \(p(a)=0\), entonces \((x-a)^2\)
+divide a \(p\)\guillemotright{}. Evalúa la afirmación y di qué condición adicional la
+hace verdadera. (10 puntos)
+
+\end{document}

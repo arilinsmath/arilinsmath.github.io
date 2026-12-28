@@ -1,0 +1,326 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{algebra-fisica}
+\title{Respuestas del examen de la Unidad 6}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Álgebra para Física, Unidad 6. Números complejos. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+\textbf{Colores.} Cada paso está en un recuadro del color de su
+categoría y lleva su nombre entre corchetes; la guía de colores explica
+el código.
+
+En cada paso se indica entre corchetes la categoría de la taxonomía MATH
+que se pone en juego. \textbf{Grupo A:} conocimiento factual,
+comprensión, uso rutinario de procedimientos. \textbf{Grupo B:}
+transferencia de información, aplicación en situaciones nuevas.
+\textbf{Grupo C:} justificar e interpretar, implicaciones, conjeturas y
+comparaciones, evaluación.
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Problema & Categoría predominante & Grupo & Puntos \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Conocimiento factual & A & 20 \\
+2 & Uso rutinario de procedimientos & A & 20 \\
+3 & Transferencia de información & B & 20 \\
+4 & Aplicación en situaciones nuevas & B & 20 \\
+5 & Justificar y evaluar & C & 20 \\
+\end{longtable}
+
+La categoría de un problema depende de lo practicado en clase: si un
+problema idéntico se resolvió en el aula, baja a uso rutinario.
+
+\hypertarget{problema-1}{%
+\section{Problema 1}\label{problema-1}}
+
+\begin{paso}{factual}
+\textbf{(a) 4 puntos.} \nivel{Conocimiento factual} Un complejo es
+\(z=a+bi\) con \(a,b\in\mathbb R\), donde \(i^2=-1\). El conjugado es
+\(\bar z=a-bi\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(b) 4 puntos.} \nivel{Conocimiento factual}
+\(|z|=\sqrt{a^2+b^2}\) y \(z\bar z=|z|^2\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(c) 4 puntos.} \nivel{Conocimiento factual}
+\(z=r(\cos\theta+i\sin\theta)\) con \(r=|z|>0\) y \(\theta\) un
+argumento de \(z\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(d) 4 puntos.} \nivel{Conocimiento factual}
+\([r(\cos\theta+i\sin\theta)]^n=r^n(\cos n\theta+i\sin n\theta)\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(e) 4 puntos.} \nivel{Conocimiento factual} Exactamente \(n\).
+\end{paso}
+
+\hypertarget{problema-2}{%
+\section{Problema 2}\label{problema-2}}
+
+\textbf{(a) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \((2+3i)(1-i)=2-2i+3i-3i^2=2+i+3=5+i\). (3
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
+  \(\dfrac{3+i}{1-2i}=\dfrac{(3+i)(1+2i)}{(1-2i)(1+2i)}=\dfrac{3+7i+2i^2}{5}=\dfrac{1+7i}5\).
+  (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(|-1+i|=\sqrt{1+1}=\sqrt2\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} El punto está en el segundo cuadrante con
+  \(\tan\theta=-1\): \(\theta=\tfrac{3\pi}4\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
+  \(-1+i=\sqrt2\left(\cos\tfrac{3\pi}4+i\sin\tfrac{3\pi}4\right)\). (2
+  puntos)
+\end{paso}
+\end{enumerate}
+
+\begin{paso}{rutinario}
+\textbf{(c) 4 puntos.} \nivel{Uso rutinario} Las potencias de \(i\) se
+repiten cada \(4\): \(2027=4\cdot506+3\), así que \(i^{2027}=i^3=-i\).
+\end{paso}
+
+\begin{paso}{rutinario}
+\textbf{(d) 4 puntos.} \nivel{Uso rutinario}
+\(z=\dfrac{2\pm\sqrt{4-20}}2=\dfrac{2\pm4i}2=1\pm2i\).
+\end{paso}
+
+\hypertarget{problema-3}{%
+\section{Problema 3}\label{problema-3}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo simbólico a lo gráfico} (i)
+  \(|z-i|\) es la distancia de \(z\) al punto \(i=(0,1)\):
+  circunferencia de centro \((0,1)\) y radio \(1\). En coordenadas,
+  \(x^2+(y-1)^2=1\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo simbólico a lo gráfico}
+  (ii) \(x=y\): la recta bisectriz del primer y tercer cuadrantes. (3
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo simbólico a lo gráfico}
+  (iii) \(x^2+y^2<4\): el disco abierto de radio \(2\) con centro en el
+  origen. (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo polar a lo binómico}
+  \(4\cos\frac\pi3=2\) y \(4\sin\frac\pi3=2\sqrt3\): \(2+2\sqrt3\,i\).
+  (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo binómico a lo polar}
+  \(|1-i|=\sqrt2\) y el punto está en el cuarto cuadrante con
+  \(\tan\theta=-1\): \(\theta=-\frac\pi4\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar}
+  \(1-i=\sqrt2\left(\cos\left(-\tfrac\pi4\right)+i\sin\left(-\tfrac\pi4\right)\right)\);
+  el argumento puede darse también como \(\tfrac{7\pi}4\). (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-4}{%
+\section{Problema 4}\label{problema-4}}
+
+\textbf{(a) 8 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas}
+  \(1+i=\sqrt2\left(\cos\tfrac\pi4+i\sin\tfrac\pi4\right)\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas}
+  \((1+i)^8=(\sqrt2)^8\left(\cos2\pi+i\sin2\pi\right)=16\cdot1=16\). (4
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación: revisar el propio resultado} Comprobación:
+  \((1+i)^2=2i\), \((2i)^2=-4\), \((-4)^2=16\). (1 punto)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 12 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} \(8=8(\cos0+i\sin0)\). Las
+  raíces cúbicas tienen módulo \(\sqrt[3]8=2\) y argumentos
+  \(\tfrac{2\pi k}3\), \(k=0,1,2\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(k=0\): \(2\). \(k=1\):
+  \(2\left(\cos\tfrac{2\pi}3+i\sin\tfrac{2\pi}3\right)=-1+\sqrt3\,i\).
+  \(k=2\):
+  \(2\left(\cos\tfrac{4\pi}3+i\sin\tfrac{4\pi}3\right)=-1-\sqrt3\,i\).
+  (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo simbólico a lo gráfico} En
+  el plano, son los vértices de un triángulo equilátero inscrito en la
+  circunferencia de radio \(2\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación: revisar el propio resultado} \((-1+\sqrt3\,i)^3\):
+  módulo \(8\) y argumento \(3\cdot\tfrac{2\pi}3=2\pi\), es decir,
+  \(8\). (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-5}{%
+\section{Problema 5}\label{problema-5}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se usa \(|u|^2=u\bar u\) y
+  \(\overline{zw}=\bar z\,\bar w\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar}
+  \(|zw|^2=(zw)\overline{(zw)}=z w\bar z\bar w=(z\bar z)(w\bar w)=|z|^2|w|^2\).
+  (5 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Como los módulos son no negativos, al
+  sacar raíz cuadrada, \(|zw|=|z||w|\). (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} La afirmación es falsa. (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{implicaciones}
+\nivel{Implicaciones, conjeturas y comparaciones} Contraejemplo:
+  \(z=w=i\). \(zw=-1\), así que \(\operatorname{Re}(zw)=-1\), pero
+  \(\operatorname{Re}z\operatorname{Re}w=0\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Con \(z=a+bi\), \(w=c+di\):
+  \(zw=(ac-bd)+(ad+bc)i\); por tanto
+  \(\operatorname{Re}(zw)=\operatorname{Re}z\operatorname{Re}w-\operatorname{Im}z\operatorname{Im}w\).
+  (4 puntos)
+\end{paso}
+\end{enumerate}
+
+\end{document}

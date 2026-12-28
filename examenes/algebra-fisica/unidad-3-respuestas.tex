@@ -1,0 +1,342 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{algebra-fisica}
+\title{Respuestas del examen de la Unidad 3}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Álgebra para Física, Unidad 3. Matrices y sus operaciones. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+\textbf{Colores.} Cada paso está en un recuadro del color de su
+categoría y lleva su nombre entre corchetes; la guía de colores explica
+el código.
+
+En cada paso se indica entre corchetes la categoría de la taxonomía MATH
+que se pone en juego. \textbf{Grupo A:} conocimiento factual,
+comprensión, uso rutinario de procedimientos. \textbf{Grupo B:}
+transferencia de información, aplicación en situaciones nuevas.
+\textbf{Grupo C:} justificar e interpretar, implicaciones, conjeturas y
+comparaciones, evaluación.
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Problema & Categoría predominante & Grupo & Puntos \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Conocimiento factual & A & 20 \\
+2 & Uso rutinario de procedimientos & A & 20 \\
+3 & Transferencia de información & B & 20 \\
+4 & Aplicación en situaciones nuevas & B & 20 \\
+5 & Justificar y evaluar & C & 20 \\
+\end{longtable}
+
+La categoría de un problema depende de lo practicado en clase: si un
+problema idéntico se resolvió en el aula, baja a uso rutinario.
+
+\hypertarget{problema-1}{%
+\section{Problema 1}\label{problema-1}}
+
+\begin{paso}{factual}
+\textbf{(a) 4 puntos.} \nivel{Conocimiento factual} Una matriz de
+\(m\times n\) es un arreglo rectangular de \(m\) renglones y \(n\)
+columnas; \(a_{ij}\) es la entrada del renglón \(i\) y la columna \(j\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(b) 4 puntos.} \nivel{Conocimiento factual} Cuadrada: \(m=n\).
+Diagonal: \(a_{ij}=0\) si \(i\ne j\). Identidad: diagonal con unos.
+Simétrica: \(A^T=A\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(c) 4 puntos.} \nivel{Conocimiento factual} \(AB\) está definido
+cuando el número de columnas de \(A\) es igual al de renglones de \(B\);
+si \(A\) es \(m\times n\) y \(B\) es \(n\times p\), \(AB\) es
+\(m\times p\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(d) 4 puntos.} \nivel{Conocimiento factual} \((AB)^T=B^TA^T\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(e) 4 puntos.} \nivel{Conocimiento factual} No: en general
+\(AB\ne BA\).
+\end{paso}
+
+\hypertarget{problema-2}{%
+\section{Problema 2}\label{problema-2}}
+
+\textbf{(a) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(A+B=\begin{pmatrix}4&2\\1&3\end{pmatrix}\). (3
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
+  \(2A-B=\begin{pmatrix}2-3&4-0\\0-1&-2-4\end{pmatrix}=\begin{pmatrix}-1&4\\-1&-6\end{pmatrix}\).
+  (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 8 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
+  \(AB=\begin{pmatrix}1\cdot3+2\cdot1&1\cdot0+2\cdot4\\0\cdot3+(-1)\cdot1&0\cdot0+(-1)\cdot4\end{pmatrix}=\begin{pmatrix}5&8\\-1&-4\end{pmatrix}\).
+  (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
+  \(BA=\begin{pmatrix}3\cdot1+0&3\cdot2+0\\1\cdot1+4\cdot0&1\cdot2+4\cdot(-1)\end{pmatrix}=\begin{pmatrix}3&6\\1&-2\end{pmatrix}\).
+  (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} \(AB\ne BA\): el producto no conmuta. (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(c) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(A^T=\begin{pmatrix}1&0\\2&-1\end{pmatrix}\) y
+  \((AB)^T=\begin{pmatrix}5&-1\\8&-4\end{pmatrix}\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(B^T=\begin{pmatrix}3&1\\0&4\end{pmatrix}\) y
+  \(B^TA^T=\begin{pmatrix}3+2&0-1\\0+8&0-4\end{pmatrix}=\begin{pmatrix}5&-1\\8&-4\end{pmatrix}\).
+  (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Coincide con \((AB)^T\). (1 punto)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-3}{%
+\section{Problema 3}\label{problema-3}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo verbal a lo matricial}
+  \(M=\begin{pmatrix}2&1&3\\1&4&2\end{pmatrix}\) (renglón = máquina,
+  columna = producto) y \(x=\begin{pmatrix}10\\20\\5\end{pmatrix}\). (4
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
+  \(Mx=\begin{pmatrix}20+20+15\\10+80+10\end{pmatrix}=\begin{pmatrix}55\\100\end{pmatrix}\).
+  (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} La máquina \(1\) trabaja \(55\) horas
+  y la máquina \(2\), \(100\) horas: cada renglón del resultado es el
+  total de horas de una máquina. (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de la regla a la tabla}
+  \(A=\begin{pmatrix}0&-1&-2\\1&0&-1\\2&1&0\end{pmatrix}\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
+  \(A^T=\begin{pmatrix}0&1&2\\-1&0&1\\-2&-1&0\end{pmatrix}=-A\). (3
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} En general,
+  \((A^T)_{ij}=a_{ji}=j-i=-(i-j)=-a_{ij}\); por eso \(A^T=-A\)
+  (antisimétrica). (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-4}{%
+\section{Problema 4}\label{problema-4}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas}
+  \(R\binom32=\binom{0\cdot3-1\cdot2}{1\cdot3+0\cdot2}=\binom{-2}3\). (3
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas}
+  \(R^2=\begin{pmatrix}-1&0\\0&-1\end{pmatrix}=-I\), y
+  \(R^4=(R^2)^2=I\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Dos rotaciones de \(90^\circ\) dan
+  una de \(180^\circ\), que cambia el signo de cada vector. Cuatro
+  rotaciones dan una vuelta completa: la identidad. (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas}
+  \(\sigma_x\sigma_z=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas}
+  \(\sigma_z\sigma_x=\begin{pmatrix}0&1\\-1&0\end{pmatrix}\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Conmutador:
+  \(\begin{pmatrix}0&-2\\2&0\end{pmatrix}\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Es distinto de la matriz cero, así
+  que \(\sigma_x\) y \(\sigma_z\) no conmutan. (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-5}{%
+\section{Problema 5}\label{problema-5}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Sean \(A\) de \(m\times n\) y \(B\) de
+  \(n\times p\). La entrada \((i,j)\) de \((AB)^T\) es la entrada
+  \((j,i)\) de \(AB\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar}
+  \((AB)_{ji}=\sum_{k=1}^{n}a_{jk}b_{ki}\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar}
+  \((B^TA^T)_{ij}=\sum_k(B^T)_{ik}(A^T)_{kj}=\sum_k b_{ki}a_{jk}\), que
+  es la misma suma. Entonces \((AB)^T=B^TA^T\). (4 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} La afirmación es falsa en general:
+  \((A+B)^2=A^2+AB+BA+B^2\), y \(AB\) no tiene por qué ser igual a
+  \(BA\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{implicaciones}
+\nivel{Implicaciones, conjeturas y comparaciones} Contraejemplo: con
+  \(A=\sigma_x\), \(B=\sigma_z\) se tiene
+  \(A+B=\begin{pmatrix}1&1\\1&-1\end{pmatrix}\) y \((A+B)^2=2I\). Pero
+  \(A^2=B^2=I\) y \(2AB=\begin{pmatrix}0&-2\\2&0\end{pmatrix}\), así que
+  \(A^2+2AB+B^2=\begin{pmatrix}2&-2\\2&2\end{pmatrix}\ne2I\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} La fórmula es cierta si y solo si
+  \(AB=BA\), porque entonces \(AB+BA=2AB\). (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\end{document}

@@ -1,0 +1,95 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{algebra-fisica}
+\title{Examen de la Unidad 5}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Álgebra para Física, Unidad 5. Rango, matrices invertibles y determinantes. Examen de la unidad, con cinco problemas que cubren categorías distintas de la taxonomía MATH.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\bigskip\par\noindent Nombre: \underline{\hspace{6cm}}\quad Grupo: \underline{\hspace{1.6cm}}\quad Fecha: \underline{\hspace{2.2cm}}\par\medskip
+
+\textbf{Duración:} 120 minutos. \textbf{Valor:} 5 problemas de 20 puntos
+(100 puntos). Justifica cada procedimiento; una respuesta sin desarrollo
+no recibe puntaje completo. No se permite calculadora.
+
+\hypertarget{problema-1-20-puntos}{%
+\section{Problema 1 (20 puntos)}\label{problema-1-20-puntos}}
+
+\textbf{(a)} Define el rango de una matriz. (4 puntos)
+
+\textbf{(b)} Define matriz elemental y matriz invertible. (4 puntos)
+
+\textbf{(c)} Enuncia tres propiedades de los determinantes:
+\(\det(AB)\), \(\det(A^T)\) y el efecto de intercambiar dos renglones.
+(4 puntos)
+
+\textbf{(d)} ?`Qué relación hay entre \(\det A\) y la invertibilidad de
+\(A\)? (4 puntos)
+
+\textbf{(e)} ?`Cuál es el rango de una matriz \(n\times n\) invertible?
+(4 puntos)
+
+\hypertarget{problema-2-20-puntos}{%
+\section{Problema 2 (20 puntos)}\label{problema-2-20-puntos}}
+
+\textbf{(a)} Calcula el rango de
+\(\begin{pmatrix}1&2&3\\2&4&6\\1&0&1\end{pmatrix}\). (6 puntos)
+
+\textbf{(b)} Calcula
+\(\det\begin{pmatrix}2&0&1\\1&3&2\\0&1&4\end{pmatrix}\). (6 puntos)
+
+\textbf{(c)} Calcula con Gauss-Jordan la inversa de
+\(\begin{pmatrix}2&1\\5&3\end{pmatrix}\). (8 puntos)
+
+\hypertarget{problema-3-20-puntos}{%
+\section{Problema 3 (20 puntos)}\label{problema-3-20-puntos}}
+
+\textbf{(a)} Escribe la matriz elemental \(E\) de \(3\times3\) que
+realiza \(R_2\leftarrow R_2-2R_1\), su inversa, y calcula
+\(E\begin{pmatrix}1&2\\3&4\\5&6\end{pmatrix}\). (8 puntos)
+
+\textbf{(b)} Sea \(A_t=\begin{pmatrix}1&t\\t&4\end{pmatrix}\). Halla los
+valores de \(t\) para los que \(A_t\) es invertible e interpreta
+geométricamente el caso contrario con las columnas. (12 puntos)
+
+\hypertarget{problema-4-20-puntos}{%
+\section{Problema 4 (20 puntos)}\label{problema-4-20-puntos}}
+
+\textbf{(a)} Resuelve
+\(\begin{pmatrix}2&1\\5&3\end{pmatrix}\binom xy=\binom37\) usando la
+inversa. (8 puntos)
+
+\textbf{(b)} Sea \(A\) de \(3\times3\) con \(\det A=3\). Calcula
+\(\det(2A)\), \(\det(A^{-1})\), \(\det(A^TA)\) y \(\det B\), donde \(B\)
+resulta de intercambiar dos renglones de \(A\) y multiplicar un renglón
+por \(4\). (12 puntos)
+
+\hypertarget{problema-5-20-puntos}{%
+\section{Problema 5 (20 puntos)}\label{problema-5-20-puntos}}
+
+\textbf{(a)} Demuestra que si una matriz cuadrada tiene dos renglones
+iguales, su determinante es \(0\) y no es invertible. (10 puntos)
+
+\textbf{(b)} Un estudiante afirma: \guillemotleft{}\(\det(A+B)=\det A+\det B\)\guillemotright{}. Evalúa
+la afirmación y di qué propiedad sí es cierta. (10 puntos)
+
+\end{document}

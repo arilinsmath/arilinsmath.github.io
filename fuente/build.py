@@ -194,8 +194,8 @@ for c in d:
                 if not os.path.exists(P('../'+ruta+f+'.pdf')):raise SystemExit('Falta '+ruta+f+'.pdf')
                 auto.append({'t':lab,'u':ruta+f+'.pdf','k':k})
         ex=[]
-        if c['id'] in ('ga1','aing','as2','as1'):
-            n=len(units)+1;carpeta={'ga1':'geometria-analitica-1','aing':'algebra-ingenieria','as2':'algebra-superior-2','as1':'algebra-superior-1'}[c['id']];ruta='examenes/%s/unidad-%d-'%(carpeta,n)
+        if c['id'] in ('ga1','aing','as2','as1','afc'):
+            n=len(units)+1;carpeta={'ga1':'geometria-analitica-1','aing':'algebra-ingenieria','as2':'algebra-superior-2','as1':'algebra-superior-1','afc':'algebra-fisica'}[c['id']];ruta='examenes/%s/unidad-%d-'%(carpeta,n)
             for f,lab,k in (('examen','Examen de la unidad','ex'),('respuestas','Respuestas del examen','rs')):
                 for ext in ('html','pdf'):
                     if not os.path.exists(P('../'+ruta+f+'.'+ext)):raise SystemExit('Falta '+ruta+f+'.'+ext+' (python3 examenes/construir.py '+carpeta+')')

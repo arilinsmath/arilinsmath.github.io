@@ -1,0 +1,98 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{algebra-fisica}
+\title{Examen de la Unidad 3}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Álgebra para Física, Unidad 3. Matrices y sus operaciones. Examen de la unidad, con cinco problemas que cubren categorías distintas de la taxonomía MATH.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\bigskip\par\noindent Nombre: \underline{\hspace{6cm}}\quad Grupo: \underline{\hspace{1.6cm}}\quad Fecha: \underline{\hspace{2.2cm}}\par\medskip
+
+\textbf{Duración:} 120 minutos. \textbf{Valor:} 5 problemas de 20 puntos
+(100 puntos). Justifica cada procedimiento; una respuesta sin desarrollo
+no recibe puntaje completo. No se permite calculadora.
+
+\hypertarget{problema-1-20-puntos}{%
+\section{Problema 1 (20 puntos)}\label{problema-1-20-puntos}}
+
+\textbf{(a)} Define una matriz de \(m\times n\) y su entrada \(a_{ij}\).
+(4 puntos)
+
+\textbf{(b)} Define matriz cuadrada, diagonal, identidad y simétrica. (4
+puntos)
+
+\textbf{(c)} ?`Cuándo está definido el producto \(AB\) y de qué tamaño
+es? (4 puntos)
+
+\textbf{(d)} Enuncia la fórmula de \((AB)^T\). (4 puntos)
+
+\textbf{(e)} ?`Es el producto de matrices conmutativo? Enuncia la
+respuesta general. (4 puntos)
+
+\hypertarget{problema-2-20-puntos}{%
+\section{Problema 2 (20 puntos)}\label{problema-2-20-puntos}}
+
+Sean \(A=\begin{pmatrix}1&2\\0&-1\end{pmatrix}\) y
+\(B=\begin{pmatrix}3&0\\1&4\end{pmatrix}\).
+
+\textbf{(a)} Calcula \(A+B\) y \(2A-B\). (6 puntos)
+
+\textbf{(b)} Calcula \(AB\) y \(BA\). (8 puntos)
+
+\textbf{(c)} Calcula \(A^T\) y \((AB)^T\), y comprueba que
+\((AB)^T=B^TA^T\). (6 puntos)
+
+\hypertarget{problema-3-20-puntos}{%
+\section{Problema 3 (20 puntos)}\label{problema-3-20-puntos}}
+
+\textbf{(a)} Una máquina \(1\) usa \(2\), \(1\) y \(3\) horas por unidad
+de los productos \(P_1,P_2,P_3\), y una máquina \(2\) usa \(1\), \(4\) y
+\(2\) horas. Se fabrican \(10\), \(20\) y \(5\) unidades. Escribe la
+situación como producto de una matriz por un vector y calcula las horas
+que usa cada máquina. (10 puntos)
+
+\textbf{(b)} Escribe la matriz \(A\) de \(3\times3\) con \(a_{ij}=i-j\)
+y muestra que \(A^T=-A\). (10 puntos)
+
+\hypertarget{problema-4-20-puntos}{%
+\section{Problema 4 (20 puntos)}\label{problema-4-20-puntos}}
+
+\textbf{(a)} La matriz \(R=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\) rota
+los vectores del plano \(90^\circ\) en sentido antihorario. Calcula
+\(R\binom32\), \(R^2\) y \(R^4\), e interprétalos. (10 puntos)
+
+\textbf{(b)} Sean \(\sigma_x=\begin{pmatrix}0&1\\1&0\end{pmatrix}\) y
+\(\sigma_z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}\) (matrices de Pauli).
+Calcula el conmutador \(\sigma_x\sigma_z-\sigma_z\sigma_x\) y concluye
+si \(\sigma_x\) y \(\sigma_z\) conmutan. (10 puntos)
+
+\hypertarget{problema-5-20-puntos}{%
+\section{Problema 5 (20 puntos)}\label{problema-5-20-puntos}}
+
+\textbf{(a)} Demuestra que \((AB)^T=B^TA^T\) comparando entradas. (10
+puntos)
+
+\textbf{(b)} Un estudiante afirma: \guillemotleft{}\((A+B)^2=A^2+2AB+B^2\) para
+matrices cuadradas\guillemotright{}. Evalúa la afirmación y di cuándo sí es cierta. (10
+puntos)
+
+\end{document}
