@@ -685,5 +685,862 @@
     "notes": []
    }
   ]
+ },
+ {
+  "id": "aing",
+  "title": "Álgebra para Ingeniería",
+  "intro": [],
+  "video": null,
+  "units": [
+   {
+    "title": "Unidad 1. Trigonometría",
+    "topics": [
+     {
+      "title": "Funciones trigonométricas de un ángulo cualquiera",
+      "res": []
+     },
+     {
+      "title": "Funciones trigonométricas de ángulos agudos en triángulos rectángulos",
+      "res": [
+       {
+        "t": "Notas",
+        "u": "https://drive.google.com/file/d/1si9vsNPtK4WRTzOm_GEK4We3KVI-oFAl/view",
+        "k": "n"
+       },
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=c4dWc5yxFF4&t=35s",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=qnGgc0aXGZE",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=bAEdf0zqCL8&t=3s",
+        "k": "v"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSfx8Me0nYQLppQJDfv9eM8Ztwj23hsnPCKLTK_15jqTEyNOdA/viewform",
+        "k": "q"
+       },
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=cmwGL3zURsg",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=Xe9XEyqNMFs",
+        "k": "v"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSfHJx-PNKnuduFY3eMgahvHltHGXxanDaLuY_DJBNUiQyn-QA/viewform",
+        "k": "q"
+       }
+      ]
+     },
+     {
+      "title": "Signos de las funciones trigonométricas en los cuatro cuadrantes",
+      "res": []
+     },
+     {
+      "title": "Valores de las funciones para 30°, 45°, 60° y sus múltiplos",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=NALDXSnZX7I",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=v0SvEtMzstQ",
+        "k": "v"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSfWZzmGZvi_rAuo58O6BxTWnX47_WXFXFxLjARoAOZ-u0Qnfw/viewform",
+        "k": "q"
+       }
+      ]
+     },
+     {
+      "title": "Identidades trigonométricas",
+      "res": []
+     },
+     {
+      "title": "Teorema de Pitágoras",
+      "res": []
+     },
+     {
+      "title": "Leyes de los senos y de los cosenos",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=bmiBxN7rUOM",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=nzHrRvCmTSE",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=dtzG-OIeF2I",
+        "k": "v"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSc-WFxyM7nUf-mGEYnZaN9Hr_UF6T9q5UNg_tA7sQeO4ZEoiA/viewform",
+        "k": "q"
+       }
+      ]
+     },
+     {
+      "title": "Ecuaciones trigonométricas de primer y segundo grado con una incógnita",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Unidad 2. Números reales",
+    "topics": [
+     {
+      "title": "Números naturales: postulados de Peano, operaciones, orden e inducción",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=RzzrQFqE2p0",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=7uJ-Iuj1RKg",
+        "k": "v"
+       },
+       {
+        "t": "Video alternativo 1",
+        "u": "https://www.youtube.com/watch?v=oYRI0dYG1qg",
+        "k": "v"
+       },
+       {
+        "t": "Video alternativo 2",
+        "u": "https://www.youtube.com/watch?v=H7GFElmoMig&t=1012s",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/10tJxbckCflHMZGaXZxsDARS_XOV7ftJp/view",
+        "k": "n"
+       },
+       {
+        "t": "Notas (versión alternativa) 1 y 2",
+        "u": "https://drive.google.com/file/d/1ORg9cWgpwPkLbLMiaUDUwbF1YwmizkAU/view",
+        "k": "n"
+       },
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=7N73ykDWKHI",
+        "k": "v"
+       },
+       {
+        "t": "Sumatoria",
+        "u": "https://www.youtube.com/watch?v=3gq9EjkluqU",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1Gb4N4Pq671v9z0stBxK9R_PCZwVRzBeL/view",
+        "k": "n"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1L-ltIMYpAQlHxc8x0r5AuBSXNWX8SoNS/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSdBtAFvzWoJDDqPeBfPdL0k1IOFgSKSeE9nd4QaoKtJdc6fXQ/viewform",
+        "k": "q"
+       },
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=tCssMboJPkQ",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=ChQSUSdt_aM",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=VJbaPex-uXM",
+        "k": "v"
+       },
+       {
+        "t": "Video 4",
+        "u": "https://www.youtube.com/watch?v=C4KEIzVqZp4",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/18AJk_JZaNZzjwfwEkw4H_PxDleDm5kce/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSelwF88KE_OBjab976Q3jQjUpb99DaT1Ls8hJrZ2-ZK14qwOA/viewform",
+        "k": "q"
+       }
+      ]
+     },
+     {
+      "title": "Números enteros: operaciones, orden y recta numérica",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=rbc6PK21gPs",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=zgy8xksnRH4",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1ulG2UXj_JykGYvipzFUKIGnA20MUDk0N/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSdZb7uedL8TaxXgp-c5X2Pl1ItUCKoYmfs_3XsP_D2pvtdPJw/viewform",
+        "k": "q"
+       },
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=9gAbv1s6OQs",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=JAunY_jyL70",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/19e02jZnQW8_P1zPzgTVQri_iJCUsD1I4/view",
+        "k": "n"
+       },
+       {
+        "t": "Notas 2",
+        "u": "https://drive.google.com/file/d/1GWkpv-FcaEMT77F-uh8VGDUgowgRkJCf/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLScYdFwN9fbH0TtDm0fxJnjUBUlId0V8uZWtVQ4urYxcU5U4zQ/viewform",
+        "k": "q"
+       }
+      ]
+     },
+     {
+      "title": "Números racionales: definición, operaciones, expansión decimal y densidad",
+      "res": []
+     },
+     {
+      "title": "Números reales: irracionales, completitud, valor absoluto y desigualdades",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Unidad 3. Números complejos",
+    "topics": [
+     {
+      "title": "Forma rectangular: definiciones, operaciones, conjugado y gráfica",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=vRJx2LO5ABI",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=fgnb2CTf_Y8",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=YRA1dMnw36Q",
+        "k": "v"
+       },
+       {
+        "t": "Video 4",
+        "u": "https://www.youtube.com/watch?v=tW8q_OQhi2U",
+        "k": "v"
+       },
+       {
+        "t": "Video 5",
+        "u": "https://www.youtube.com/watch?v=VOt3PdN28GQ",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1bK7_4ExKIZLwvLEBX6XzSsMsEq3JQRSN/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSdQVqLawGYZaFBjXKYf5XmNbCaT7th7As8hR28bh3cMPAerXg/viewform",
+        "k": "q"
+       },
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=oynb3gDroSo",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=jiIDIacBVns&t=2s",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=qGWOek5LDSw",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1qGfFUo8vkrfZwo4FyJuGQQUlEMxpILDb/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSeweMxWl8RAj-nP76qCtgWiesTpDzoscOnqCU4spHlpiFY1eg/viewform",
+        "k": "q"
+       }
+      ]
+     },
+     {
+      "title": "Forma polar o trigonométrica: módulo, argumento, operaciones, potencias y raíces",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=dMOYHoMRKDA",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=ssWZwwp4LBs",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=HqHlB8FyrRA",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1R_TEeKdvW5UcYqajLX6N1qftaGBs3sUi/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSfUU99mUkP2qoLbZvJFPAg_I3k-uhR0TUWr64E3LuN7VEdgkQ/viewform",
+        "k": "q"
+       },
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=kZz6w9YkTu4",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=zQynB-vbMQk",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=HkGrTdwbnWw",
+        "k": "v"
+       },
+       {
+        "t": "Video 4",
+        "u": "https://www.youtube.com/watch?v=q7qQBH0E_wU",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1kkbSMxj4gdkrRo5k2SV9u1ZAulmfQ2wu/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSfxJcJEKUgs5KgPFoKn6K33Vl4GL1TtIYgnsdh99h5boszvMg/viewform",
+        "k": "q"
+       }
+      ]
+     },
+     {
+      "title": "Forma exponencial (Euler): operaciones, potencias y raíces",
+      "res": []
+     },
+     {
+      "title": "Ecuaciones con una incógnita en los números complejos",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=oynb3gDroSo",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=jiIDIacBVns&t=2s",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=qGWOek5LDSw",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1qGfFUo8vkrfZwo4FyJuGQQUlEMxpILDb/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSeweMxWl8RAj-nP76qCtgWiesTpDzoscOnqCU4spHlpiFY1eg/viewform",
+        "k": "q"
+       }
+      ]
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Unidad 4. Polinomios",
+    "topics": [
+     {
+      "title": "Definición de polinomio y operaciones",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=1Ath__bxRDg",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=qQRSHg1W_1g",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=ZgqMBN3VVeY&t=2s",
+        "k": "v"
+       },
+       {
+        "t": "Video 4",
+        "u": "https://www.youtube.com/watch?v=rPffB2prdHo",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1q_ihy5zhNuvrONxYK9S8QXX309dzFp9P/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLScXC6gkBC3MYqzUmsxBoANO4zlqBbtg-P8rOFqQYQrksevrJg/viewform",
+        "k": "q"
+       }
+      ]
+     },
+     {
+      "title": "División de polinomios, teoremas del residuo y del factor, división sintética",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=dpUIZqf6RPE",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=bhB9LhQi2VI",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=FqvCpYxwASU",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1ZBiYrceJmhzShHOIfDTGwWAmDY6IF44D/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLScdYZFEk9j39U_l7YGC88mrX-22fnjsj_XwkTaS85E_oX9xEA/viewform",
+        "k": "q"
+       },
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=pxIlyYRQwI8",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=Jr7CPR_5Tzo",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=sOq6-wYFJIY",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1wwcdybKOE6UKhXh-ilFb6WiM-GpdpVE1/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSeDB8FUEqWcFhfo9aQA1ZIv8IkQGy8DK9xnUEOhVkeLvfIErQ/viewform",
+        "k": "q"
+       }
+      ]
+     },
+     {
+      "title": "Raíces, teorema fundamental del álgebra y número de raíces",
+      "res": [
+       {
+        "t": "Notas 1",
+        "u": "https://blog.nekomath.com/algebra-superior-ii-irreducibilidad-y-factorizacion-en-polinomios-reales/",
+        "k": "n"
+       },
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=dlSUvItx8Ws",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=hjWY-ttVXB8",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=wa-_Sb4eIBQ",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1Meniv37kL8qgB4o3F9LwX2MCGMZqmOgT/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSdBxCZ17_F5AFRZQeVvCzCAO_FgCv8hdF1yeZC_tRFNIspmbQ/viewform",
+        "k": "q"
+       }
+      ]
+     },
+     {
+      "title": "Métodos para hallar raíces: raíces racionales y regla de los signos de Descartes",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=WtptN_WzOMA",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=60spcZZsXUU",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=K24dJqyu6Os",
+        "k": "v"
+       },
+       {
+        "t": "Video 4",
+        "u": "https://www.youtube.com/watch?v=dStk-SaPc2Y&t=9s",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1dlV_4hOCKZfAHM3RnemYJltTLwgjDMgA/view",
+        "k": "n"
+       },
+       {
+        "t": "Cuestionario",
+        "u": "https://docs.google.com/forms/d/e/1FAIpQLSeU4GIqbcIi2xgndGxJ7D2HBFBxEwgoKKf5JDTRnUZl4moe3A/viewform",
+        "k": "q"
+       }
+      ]
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Unidad 5. Sistemas de ecuaciones",
+    "topics": [
+     {
+      "title": "Ecuaciones y sistemas lineales, clasificación de soluciones y sistemas homogéneos",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=eAviut3zJMU",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=EgZXv_lwfHk",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1E7X0D7zMJdaIJqr4QnkUbHe_WkhKhOso/view",
+        "k": "n"
+       },
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=zDTjSqWbdXY",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=HjYF57dRS6o",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1jMBRpXbi7LNqDlqtyT0vz7Ipb7UzaqVJ/view",
+        "k": "n"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=JPROTD_eGOQ",
+        "k": "v"
+       },
+       {
+        "t": "Video 4",
+        "u": "https://www.youtube.com/watch?v=VIc-ywne9tc",
+        "k": "v"
+       }
+      ]
+     },
+     {
+      "title": "Sistemas equivalentes, operaciones elementales por renglón y eliminación de Gauss",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=JPROTD_eGOQ",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=VIc-ywne9tc",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1E7X0D7zMJdaIJqr4QnkUbHe_WkhKhOso/view",
+        "k": "n"
+       },
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=-c-Cudqh1vw",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=sV8QAJ1296A",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1BzRIktp7pGeSQXVN5SCl649vejyoNxiA/view",
+        "k": "n"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=zDTjSqWbdXY",
+        "k": "v"
+       },
+       {
+        "t": "Video 4",
+        "u": "https://www.youtube.com/watch?v=HjYF57dRS6o",
+        "k": "v"
+       },
+       {
+        "t": "Notas 2",
+        "u": "https://drive.google.com/file/d/1jMBRpXbi7LNqDlqtyT0vz7Ipb7UzaqVJ/view",
+        "k": "n"
+       }
+      ]
+     },
+     {
+      "title": "Aplicaciones de los sistemas lineales a modelos físicos y matemáticos",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   },
+   {
+    "title": "Unidad 6. Matrices y determinantes",
+    "topics": [
+     {
+      "title": "Definición de matriz, operaciones y matriz identidad",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=8eSPCQdOU-M",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=UBBeBcJGkps",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1qPJhrs5hn6tTiLTjjU0CuHsytKQvwMba/view",
+        "k": "n"
+       },
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=TJxQZu-vjJk",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=lr33ZwVf0ms",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=oOUA0pHHjrY",
+        "k": "v"
+       },
+       {
+        "t": "Video 4",
+        "u": "https://www.youtube.com/watch?v=qEviWv6GjjY&t=1s",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1hO5SvPwnPJgxEIdHjS72BEiLdpZri_v0/view",
+        "k": "n"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=qEviWv6GjjY",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1wNxCoAIeWSBvQA-pVkQh9_JraCZUwN81/view",
+        "k": "n"
+       }
+      ]
+     },
+     {
+      "title": "Matriz inversa y su cálculo por operaciones elementales",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=jsBEHyFcigM",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=__BJ5JMxKjo",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/12d6zBZdZWRmtkNHXMjNWHzJ0l23WZnT8/view",
+        "k": "n"
+       },
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=VMl0gFvyAzc",
+        "k": "v"
+       }
+      ]
+     },
+     {
+      "title": "Ecuaciones matriciales y forma matricial de un sistema lineal",
+      "res": []
+     },
+     {
+      "title": "Matrices triangulares y diagonales; traza",
+      "res": []
+     },
+     {
+      "title": "Transpuesta, simétricas, antisimétricas, ortogonales, hermitianas y unitarias; potencias de matrices",
+      "res": []
+     },
+     {
+      "title": "Determinantes: propiedades, regla de Sarrus, cofactores y condensación",
+      "res": [
+       {
+        "t": "Video 1",
+        "u": "https://www.youtube.com/watch?v=E-4YGsoeO3w&t=2s",
+        "k": "v"
+       },
+       {
+        "t": "Video 2",
+        "u": "https://www.youtube.com/watch?v=WNrYB0fF_IY",
+        "k": "v"
+       },
+       {
+        "t": "Video 3",
+        "u": "https://www.youtube.com/watch?v=_Ahyo-BAatI",
+        "k": "v"
+       },
+       {
+        "t": "Notas 1",
+        "u": "https://drive.google.com/file/d/1zCMBYX7ltkVEq2Dk2-QSSUwgWiyqIOzl/view",
+        "k": "n"
+       }
+      ]
+     },
+     {
+      "title": "Inversa por la adjunta y regla de Cramer",
+      "res": []
+     }
+    ],
+    "material": [],
+    "activities": [],
+    "notes": []
+   }
+  ],
+  "credits": [
+   "Temario: Facultad de Ingeniería, UNAM.",
+   "Videos, notas y cuestionarios tomados de los cursos de Álgebra Superior I y II, Álgebra para Física y Geometría analítica I de esta página; los créditos de cada uno están en su curso."
+  ]
  }
 ]
