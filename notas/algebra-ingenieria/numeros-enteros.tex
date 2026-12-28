@@ -1,0 +1,76 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{2}{5}
+
+\title{Números enteros: operaciones, orden y recta numérica}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Introducen los enteros como cierre de los naturales bajo la resta, prueban la regla de los signos y describen el orden en la recta.
+\normalsize
+
+Los naturales no permiten restar siempre: \(3-5\) no es un natural. Los enteros \(\mathbb Z=\{\dots,-2,-1,0,1,2,\dots\}\) añaden el cero y los opuestos para que la resta siempre se pueda hacer.
+
+\section*{1. Construcción y operaciones}
+
+\begin{defn}[Opuesto]
+Para cada \(a\in\mathbb Z\) existe un único \(-a\) con \(a+(-a)=0\). La resta es \(a-b=a+(-b)\).
+\end{defn}
+
+\begin{prop}[Propiedades de la suma y el producto]
+En \(\mathbb Z\) son válidas la asociatividad y la conmutatividad de la suma y del producto, la distributividad \(a(b+c)=ab+ac\), el neutro aditivo \(0\) y el multiplicativo \(1\). Además, si \(ab=0\) entonces \(a=0\) o \(b=0\).
+\end{prop}
+
+\begin{prop}[Regla de los signos]
+Para todo \(a,b\in\mathbb Z\): \(a\cdot0=0\), \((-a)b=-(ab)\) y \((-a)(-b)=ab\).
+\end{prop}
+
+\begin{proof}[Demostración]
+\(a\cdot0=a(0+0)=a\cdot0+a\cdot0\); al sumar \(-(a\cdot0)\) en ambos lados queda \(0=a\cdot0\). Luego \(ab+(-a)b=(a+(-a))b=0\cdot b=0\), así que \((-a)b\) es el opuesto de \(ab\). Por último, \((-a)(-b)=-(a(-b))=-(-(ab))=ab\), porque el opuesto del opuesto es el número mismo.
+\end{proof}
+
+\section*{2. Orden y recta numérica}
+
+\begin{defn}[Orden en los enteros]
+\(a<b\) si \(b-a\) es un natural. Los enteros positivos son los naturales, y se cumplen la tricotomía (una y solo una de \(a<b\), \(a=b\), \(b<a\)) y la transitividad. Si \(a<b\), entonces \(a+c<b+c\); y si además \(c>0\), entonces \(ac<bc\), pero si \(c<0\) la desigualdad se invierte: \(ac>bc\).
+\end{defn}
+
+En la recta numérica, los enteros se colocan a intervalos iguales, con \(0\) en el origen y los positivos a la derecha. Entonces \(a<b\) significa que \(a\) está a la izquierda de \(b\), y la distancia de \(a\) a \(0\) es su valor absoluto \(|a|\).
+
+\begin{center}
+\begin{tikzpicture}[x=0.9cm]\draw[->](-4.4,0)--(4.6,0);\foreach \x in{-4,...,4}{\draw(\x,.1)--(\x,-.1) node[below]{\small\x};}\fill(-3,0)circle(2pt)(2,0)circle(2pt);\draw[<->](-3,.5)--(2,.5)node[midway,above]{\small distancia 5};\end{tikzpicture}
+\\[2pt]{\small\emph{Recta numérica: la distancia entre \(-3\) y \(2\) es \(5\).}}
+\end{center}
+
+\begin{ejem}[Regla de los signos]
+\((-4)(-3)=12\), \((-4)(3)=-12\), \(-(-7)=7\), \(5-8=-3\) y \(-2-(-6)=4\).
+\end{ejem}
+
+\begin{ejem}[Orden con multiplicación]
+De \(-3<2\), al multiplicar por \(-2\) queda \(6>-4\); la desigualdad se invierte.
+\end{ejem}
+
+\begin{ejem}[Divisibilidad]
+El entero \(a\) divide a \(b\) (\(a\mid b\)) si \(b=ak\) para algún entero \(k\). Así, \(-4\mid12\) porque \(12=(-4)(-3)\). Si \(a\mid b\) y \(a\mid c\), entonces \(a\mid(b+c)\) porque \(b+c=a(k+l)\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Calcula \(-3-(-5)\cdot(-2)\) y \(2(-3+7)-(-4)\).
+\item Demuestra que \(-(a+b)=(-a)+(-b)\).
+\item Ordena de menor a mayor: \(-7,\ 3,\ -1,\ 0,\ -10\), y marca los números en la recta.
+\item Si \(a<b\) y \(c<0\), demuestra que \(ac>bc\).
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (s. f.). Sección 1.1, \guillemotleft{}Real Numbers: Algebra Essentials\guillemotright{}. En \emph{College Algebra}. OpenStax. \url{https://openstax.org/books/college-algebra/pages/1-1-real-numbers-algebra-essentials}
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,63 @@
+<!-- Fragmento de las notas de funciones-angulo-cualquiera (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Para un ángulo agudo, el seno, el coseno y las demás funciones trigonométricas se definen con los lados de un triángulo rectángulo. Pero un ángulo puede medir más de \(90^\circ\), ser negativo o dar varias vueltas. Esta nota extiende las definiciones a cualquier ángulo colocándolo en el plano cartesiano; la definición con triángulos queda como caso particular.</p>
+<h4>1. Ángulos en posición estándar</h4>
+<div class="def"><b>Definición 1.1 (Ángulo en posición estándar).</b> Un ángulo está en <i>posición estándar</i> si su vértice es el origen y su lado inicial es el semieje positivo de las \(x\). El lado terminal se obtiene girando el lado inicial: en sentido contrario a las manecillas del reloj si la medida es positiva y en el mismo sentido si es negativa. Dos ángulos en posición estándar con el mismo lado terminal se llaman <i>coterminales</i>.</div>
+<p>La medida puede darse en grados o en radianes, con \(180^\circ=\pi\) radianes. Los ángulos \(\theta\) y \(\theta+360^\circ k\), con \(k\) entero, son coterminales.</p>
+<h4>2. Las seis funciones</h4>
+<div class="def"><b>Definición 1.2 (Funciones trigonométricas).</b> Sea \(\theta\) un ángulo en posición estándar y sea \(P=(x,y)\) un punto de su lado terminal distinto del origen. Si \(r=\sqrt{x^2+y^2}\), se definen
+\[ \operatorname{sen}\,\theta=\frac{y}{r},\quad \cos\theta=\frac{x}{r},\quad \tan\theta=\frac{y}{x},\quad \csc\theta=\frac{r}{y},\quad \sec\theta=\frac{r}{x},\quad \cot\theta=\frac{x}{y}, \]
+siempre que el denominador no sea cero.</div>
+<div class="thm"><b>Proposición 1.3 (Independencia del punto).</b> <i>Los valores de las seis funciones no dependen del punto \(P\) elegido en el lado terminal.</i></div>
+<p><i>Demostración.</i> Si \(P=(x,y)\) y \(P'=(x',y')\) están en el mismo lado terminal, los triángulos rectángulos que forman con el eje \(x\) son semejantes. Por eso \(y/r=y'/r'\), \(x/r=x'/r'\) y los demás cocientes también coinciden. &#8718;</p>
+<p>En particular, se puede escoger \(P\) con \(r=1\), es decir, en la circunferencia de radio 1 con centro en el origen (el <i>círculo unitario</i>). Entonces las coordenadas de \(P\) son directamente el coseno y el seno del ángulo.</p>
+<figure><svg viewBox="0 0 320 300" width="320" role="img" aria-label="Círculo unitario con un ángulo en posición estándar y el punto P de coordenadas coseno y seno">
+<line x1="15" y1="150" x2="305" y2="150" class="s-tinta" stroke-width="1.2"/><line x1="150" y1="285" x2="150" y2="15" class="s-tinta" stroke-width="1.2"/>
+<circle cx="150" cy="150" r="110" fill="none" class="s-verdeazul" stroke-width="2"/>
+<line x1="150" y1="150" x2="220.7" y2="65.7" class="s-oro" stroke-width="2.5"/>
+<line x1="220.7" y1="65.7" x2="220.7" y2="150" class="s-rosa" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="150" y1="150" x2="220.7" y2="150" class="s-rosa" stroke-width="3"/>
+<path d="M 180 150 A 30 30 0 0 0 169.3 127.0" fill="none" class="s-oro" stroke-width="2"/>
+<circle cx="220.7" cy="65.7" r="4.5" class="t-oro"/>
+<text x="228.7" y="57.7" font-size="14" class="t-tinta">P = (cos θ, sen θ)</text>
+<text x="186" y="141" font-size="14" class="t-oro">θ</text>
+<text x="171.4" y="167" font-size="13" class="t-rosa">cos θ</text>
+<text x="226.7" y="115.9" font-size="13" class="t-rosa">sen θ</text>
+<text x="-100" y="109.2" font-size="13" class="t-oro" transform="rotate(-50 187.8 108.1)" ></text>
+<text x="264" y="166" font-size="12" class="t-tinta">1</text><text x="28" y="166" font-size="12" class="t-tinta">−1</text>
+<text x="156" y="36" font-size="12" class="t-tinta">1</text><text x="156" y="274" font-size="12" class="t-tinta">−1</text>
+<text x="296" y="142" font-size="13" class="t-tinta">x</text><text x="158" y="24" font-size="13" class="t-tinta">y</text>
+</svg><figcaption>El punto del círculo unitario que corresponde al ángulo \(\theta\) tiene coordenadas \((\cos\theta,\operatorname{sen}\theta)\).</figcaption></figure>
+<div class="thm"><b>Corolario 1.4 (Valores acotados).</b> <i>Para todo ángulo \(\theta\) se cumple \(-1\le \operatorname{sen}\,\theta\le 1\) y \(-1\le\cos\theta\le 1\).</i></div>
+<p><i>Demostración.</i> En el círculo unitario \(\cos\theta\) y \(\operatorname{sen}\,\theta\) son las coordenadas de un punto de la circunferencia, y estas están entre \(-1\) y \(1\). &#8718;</p>
+<h4>3. Ejemplos</h4>
+<div class="ej"><b>Ejemplo 1 (Un punto cualquiera del lado terminal).</b> El lado terminal de \(\theta\) pasa por \(P=(-3,4)\). Entonces \(r=\sqrt{9+16}=5\) y
+\[ \operatorname{sen}\,\theta=\tfrac45,\ \cos\theta=-\tfrac35,\ \tan\theta=-\tfrac43,\ \csc\theta=\tfrac54,\ \sec\theta=-\tfrac53,\ \cot\theta=-\tfrac34. \]</div>
+<div class="ej"><b>Ejemplo 2 (Ángulos sobre los ejes).</b> Si \(\theta=90^\circ\), se puede tomar \(P=(0,1)\) y \(r=1\): \(\operatorname{sen}\,\theta=1\), \(\cos\theta=0\) y \(\cot\theta=0\). La tangente y la secante no están definidas, porque tendrían denominador \(x=0\). Procediendo igual con los otros ángulos de los ejes:</div>
+<table>
+<tr><td><b>\(\theta\)</b></td><td><b>\(0^\circ\)</b></td><td><b>\(90^\circ\)</b></td><td><b>\(180^\circ\)</b></td><td><b>\(270^\circ\)</b></td></tr>
+<tr><td>\(\operatorname{sen}\,\theta\)</td><td>0</td><td>1</td><td>0</td><td>\(-1\)</td></tr>
+<tr><td>\(\cos\theta\)</td><td>1</td><td>0</td><td>\(-1\)</td><td>0</td></tr>
+<tr><td>\(\tan\theta\)</td><td>0</td><td>no definida</td><td>0</td><td>no definida</td></tr>
+</table>
+<h4>4. Ángulos coterminales y ángulos negativos</h4>
+<div class="thm"><b>Proposición 1.5 (Periodicidad).</b> <i>Si \(k\) es un entero, \(\operatorname{sen}(\theta+360^\circ k)=\operatorname{sen}\,\theta\) y \(\cos(\theta+360^\circ k)=\cos\theta\). Además \(\tan(\theta+180^\circ k)=\tan\theta\).</i></div>
+<p><i>Demostración.</i> Los ángulos \(\theta\) y \(\theta+360^\circ k\) tienen el mismo lado terminal, así que se calculan con el mismo punto \(P\). Para la tangente, un giro de \(180^\circ\) lleva \((x,y)\) a \((-x,-y)\) y el cociente \(y/x\) no cambia. &#8718;</p>
+<div class="thm"><b>Proposición 1.6 (Ángulos opuestos).</b> <i>\(\operatorname{sen}(-\theta)=-\operatorname{sen}\,\theta\), \(\cos(-\theta)=\cos\theta\) y \(\tan(-\theta)=-\tan\theta\).</i></div>
+<p><i>Demostración.</i> Los lados terminales de \(\theta\) y de \(-\theta\) son simétricos respecto al eje \(x\): si uno pasa por \((x,y)\), el otro pasa por \((x,-y)\), con el mismo \(r\). &#8718;</p>
+<div class="ej"><b>Ejemplo 3 (Un ángulo de varias vueltas).</b> Como \(750^\circ=30^\circ+2\cdot360^\circ\), se cumple \(\operatorname{sen}\,750^\circ=\operatorname{sen}\,30^\circ=\tfrac12\). Y \(\cos(-60^\circ)=\cos60^\circ=\tfrac12\).</div>
+<div class="ej"><b>Ejemplo 4 (Conocer una función y el signo de otra).</b> Si \(\tan\theta=-\tfrac34\) y \(\cos\theta&gt;0\), entonces \(x&gt;0\) y \(y&lt;0\), así que se puede tomar \(P=(4,-3)\) con \(r=5\). Resulta \(\operatorname{sen}\,\theta=-\tfrac35\) y \(\cos\theta=\tfrac45\). La siguiente nota explica por qué los signos de \(x\) y \(y\) determinan los signos de las funciones.</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Calcula las seis funciones de un ángulo cuyo lado terminal pasa por \((5,-12)\).</li>
+<li>Explica con tus palabras por qué la definición con el círculo unitario coincide con la del triángulo rectángulo cuando \(\theta\) es agudo.</li>
+<li>¿Por qué \(\operatorname{sen}\,\theta=2\) no puede cumplirse para ningún ángulo?</li>
+<li>Calcula \(\operatorname{sen}\,(-390^\circ)\) y \(\cos 540^\circ\).</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (s. f.). Sección 7.3, «Unit Circle». En <i>Algebra and Trigonometry</i>. OpenStax. https://openstax.org/books/algebra-and-trigonometry/pages/7-3-unit-circle</li>
+<li>Abramson, J. et al. (2021). Sección 5.4, «Right Triangle Trigonometry». En <i>Precalculus 2e</i>. OpenStax. https://openstax.org/books/precalculus-2e/pages/5-4-right-triangle-trigonometry</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/funciones-angulo-cualquiera.tex" target="_blank" rel="noopener">funciones-angulo-cualquiera.tex</a>.</p>

@@ -1,0 +1,94 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{2}{13}
+
+\title{Números reales: irracionales, completitud, valor absoluto y desigualdades}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Muestran que la raíz de 2 es irracional, presentan la completitud de los reales y estudian el valor absoluto y las desigualdades.
+\normalsize
+
+Los racionales no alcanzan para medir todo: la diagonal de un cuadrado de lado \(1\) no es racional. Los números reales \(\mathbb R\) incorporan esos números y completan la recta numérica.
+
+\section*{1. Irracionales}
+
+\begin{defn}[Número irracional]
+Un número real es \emph{irracional} si no es racional; su expansión decimal no es finita ni periódica.
+\end{defn}
+
+\begin{teo}[\(\sqrt2\) es irracional]
+No existen enteros \(p,q\) con \(q\ne0\) tales que \((p/q)^2=2\).
+\end{teo}
+
+\begin{proof}[Demostración]
+Si \(\sqrt2=p/q\) en forma irreducible, entonces \(p^2=2q^2\), así que \(p^2\) es par y por tanto \(p\) es par, \(p=2k\). Resulta \(4k^2=2q^2\), es decir, \(q^2=2k^2\), y \(q\) también es par. Esto contradice que la fracción sea irreducible.
+\end{proof}
+
+\section*{2. Completitud}
+
+\begin{defn}[Cota superior y supremo]
+Un conjunto \(A\subseteq\mathbb R\) está acotado superiormente si hay \(M\) con \(a\le M\) para todo \(a\in A\). El \emph{supremo} de \(A\) es la menor de sus cotas superiores.
+\end{defn}
+
+\begin{defn}[Axioma de completitud]
+Todo subconjunto no vacío de \(\mathbb R\) acotado superiormente tiene supremo en \(\mathbb R\).
+\end{defn}
+
+Los racionales no cumplen esta propiedad: el conjunto \(\{q\in\mathbb Q:q^2<2\}\) está acotado superiormente, pero su supremo sería \(\sqrt2\notin\mathbb Q\). Esa es la diferencia entre \(\mathbb Q\) y \(\mathbb R\), y es lo que hace que la recta no tenga \guillemotleft{}huecos\guillemotright{}. Los racionales siguen siendo densos en \(\mathbb R\): entre dos reales distintos siempre hay un racional.
+
+\section*{3. Valor absoluto}
+
+\begin{defn}[Valor absoluto]
+\(|x|=x\) si \(x\ge0\) y \(|x|=-x\) si \(x<0\). Es la distancia de \(x\) a \(0\), y \(|x-y|\) es la distancia entre \(x\) y \(y\).
+\end{defn}
+
+\begin{prop}[Propiedades]
+Para todo \(x,y\in\mathbb R\): \(|xy|=|x||y|\), \(|x|\ge0\) con igualdad solo si \(x=0\), y la \emph{desigualdad del triángulo} \(|x+y|\le|x|+|y|\).
+\end{prop}
+
+\begin{proof}[Demostración]
+Para la desigualdad del triángulo, \(-|x|\le x\le|x|\) y \(-|y|\le y\le|y|\); al sumar, \(-(|x|+|y|)\le x+y\le|x|+|y|\), que equivale a \(|x+y|\le|x|+|y|\).
+\end{proof}
+
+\section*{4. Desigualdades}
+
+\begin{prop}[Propiedades del orden]
+Si \(a<b\) entonces \(a+c<b+c\); si \(c>0\), \(ac<bc\); si \(c<0\), \(ac>bc\). Para \(k>0\): \(|x|<k\iff-k<x<k\) y \(|x|>k\iff x<-k\) o \(x>k\).
+\end{prop}
+
+\begin{ejem}[Una desigualdad lineal]
+\(3-2x\le7\iff-2x\le4\iff x\ge-2\); al dividir entre \(-2\) la desigualdad se invierte. La solución es \([-2,\infty)\).
+\end{ejem}
+
+\begin{ejem}[Valor absoluto]
+\(|2x-1|<5\iff-5<2x-1<5\iff-4<2x<6\iff-2<x<3\). Y \(|x+3|\ge2\iff x+3\le-2\) o \(x+3\ge2\), o sea \(x\le-5\) o \(x\ge-1\).
+\end{ejem}
+
+\begin{ejem}[Desigualdad cuadrática]
+\(x^2-x-6>0\iff(x-3)(x+2)>0\). El producto es positivo si ambos factores tienen el mismo signo: \(x<-2\) o \(x>3\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Demuestra que \(\sqrt3\) es irracional con un argumento parecido al de \(\sqrt2\).
+\item Resuelve \(|3x+2|\le7\) y \(\dfrac{x+1}{x-2}\ge0\).
+\item Demuestra que \(\big||x|-|y|\big|\le|x-y|\).
+\item Halla el supremo de \(\{1-\tfrac1n:n\in\mathbb N\}\).
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (s. f.). Sección 1.1, \guillemotleft{}Real Numbers: Algebra Essentials\guillemotright{}. En \emph{College Algebra}. OpenStax. \url{https://openstax.org/books/college-algebra/pages/1-1-real-numbers-algebra-essentials}
+\item Abramson, J. et al. (2021). Sección 2.7, \guillemotleft{}Linear Inequalities and Absolute Value Inequalities\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/2-7-linear-inequalities-and-absolute-value-inequalities}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Real number}. \url{https://en.wikipedia.org/wiki/Real_number}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Least-upper-bound property}. \url{https://en.wikipedia.org/wiki/Least-upper-bound_property}
+\end{itemize}
+
+\end{document}

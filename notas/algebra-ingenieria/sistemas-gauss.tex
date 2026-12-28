@@ -1,0 +1,77 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{5}{7}
+
+\title{Sistemas equivalentes, operaciones elementales por renglón y eliminación de Gauss}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Explican las operaciones elementales por renglón, prueban que conservan las soluciones y resuelven sistemas con la eliminación de Gauss.
+\normalsize
+
+La eliminación de Gauss transforma un sistema en otro más fácil de resolver con las mismas soluciones. Las operaciones permitidas se llaman elementales.
+
+\section*{1. Sistemas equivalentes y operaciones elementales}
+
+\begin{defn}[Sistemas equivalentes]
+Dos sistemas son equivalentes si tienen exactamente las mismas soluciones.
+\end{defn}
+
+\begin{defn}[Operaciones elementales por renglón]
+(1) Intercambiar dos ecuaciones; (2) multiplicar una ecuación por un número \(c\ne0\); (3) sumar a una ecuación un múltiplo de otra.
+\end{defn}
+
+\begin{teo}[Las operaciones elementales conservan las soluciones]
+Si un sistema se obtiene de otro con una operación elemental, ambos son equivalentes.
+\end{teo}
+
+\begin{proof}[Demostración]
+Cada operación se puede deshacer con otra del mismo tipo: (1) intercambiando de nuevo; (2) multiplicando por \(1/c\); (3) restando el mismo múltiplo. Una solución del sistema original satisface todas las ecuaciones nuevas, pues son combinaciones de las anteriores; y como se puede volver al original, vale lo mismo en sentido contrario.
+\end{proof}
+
+Para ahorrar escritura, el sistema se representa con su \emph{matriz aumentada}: cada renglón son los coeficientes de una ecuación y el término independiente, separado por una línea. Por ejemplo, \(x+2y=5\), \(3x-y=1\) es \(\left(\begin{array}{cc|c}1&2&5\\3&-1&1\end{array}\right)\).
+
+\section*{2. Eliminación de Gauss}
+
+El método tiene dos fases. En la \emph{eliminación hacia adelante} se usan las operaciones para que cada renglón empiece con más ceros que el anterior (forma escalonada). En la \emph{sustitución hacia atrás} se despejan las incógnitas de abajo hacia arriba. Si se continúa hasta que cada columna pivote tenga un solo \(1\), se obtiene la forma reducida (eliminación de Gauss-Jordan).
+
+\begin{ejem}[Solución única]
+\(x+y+z=6\), \(2x-y+z=3\), \(x+2y-z=2\). Con \(R_2\leftarrow R_2-2R_1\) y \(R_3\leftarrow R_3-R_1\): \(-3y-z=-9\) y \(y-2z=-4\). De la última, \(y=2z-4\); al sustituir, \(-6z+12-z=-9\), \(z=3\), \(y=2\), \(x=1\). Se comprueba: \(1+2+3=6\), \(2-2+3=3\), \(1+4-3=2\).
+\end{ejem}
+
+\begin{ejem}[Inconsistente]
+\(x+y-z=1\), \(2x+2y-2z=5\): \(R_2\leftarrow R_2-2R_1\) da \(0=3\), imposible. No hay solución.
+\end{ejem}
+
+\begin{ejem}[Infinitas soluciones]
+\(x-y+2z=1\), \(2x-2y+5z=4\): \(R_2\leftarrow R_2-2R_1\) da \(z=2\), y la primera queda \(x-y=-3\). Con \(y=t\): \(x=t-3\). Las soluciones son \((t-3,\ t,\ 2)\).
+\end{ejem}
+
+\begin{prop}[Más incógnitas que ecuaciones (sistemas homogéneos)]
+Un sistema homogéneo con \(m\) ecuaciones y \(n>m\) incógnitas tiene soluciones no triviales.
+\end{prop}
+
+\begin{proof}[Demostración]
+En la forma escalonada hay a lo más \(m\) renglones no nulos, y cada uno tiene un pivote en una columna distinta; como \(n>m\), alguna columna no tiene pivote y su incógnita es libre. Dándole un valor distinto de \(0\) se obtiene una solución no trivial.
+\end{proof}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Resuelve con Gauss: \(x+2y+3z=14\), \(2x-y+z=3\), \(3x+y-2z=-1\).
+\item Determina para qué valores de \(k\) el sistema \(x+y=2\), \(2x+2y=k\) es consistente.
+\item Escribe la matriz aumentada de \(x-z=2\), \(y+2z=0\), \(2x+y=1\) y redúcela.
+\item Resuelve el sistema homogéneo \(x+y+z=0\), \(2x+2y+2z=0\) e indica cuántos parámetros libres tiene.
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (2021). Sección 7.6, \guillemotleft{}Solving Systems with Gaussian Elimination\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/7-6-solving-systems-with-gaussian-elimination}
+\end{itemize}
+
+\end{document}

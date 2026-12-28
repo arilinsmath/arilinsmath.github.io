@@ -1,0 +1,28 @@
+<!-- Fragmento de las notas de numeros-enteros (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Los naturales no permiten restar siempre: \(3-5\) no es un natural. Los enteros \(\mathbb Z=\{\dots,-2,-1,0,1,2,\dots\}\) añaden el cero y los opuestos para que la resta siempre se pueda hacer.</p>
+<h4>1. Construcción y operaciones</h4>
+<div class="def"><b>Definición 2.5 (Opuesto).</b> Para cada \(a\in\mathbb Z\) existe un único \(-a\) con \(a+(-a)=0\). La resta es \(a-b=a+(-b)\).</div>
+<div class="thm"><b>Proposición 2.6 (Propiedades de la suma y el producto).</b> <i>En \(\mathbb Z\) son válidas la asociatividad y la conmutatividad de la suma y del producto, la distributividad \(a(b+c)=ab+ac\), el neutro aditivo \(0\) y el multiplicativo \(1\). Además, si \(ab=0\) entonces \(a=0\) o \(b=0\).</i></div>
+<div class="thm"><b>Proposición 2.7 (Regla de los signos).</b> <i>Para todo \(a,b\in\mathbb Z\): \(a\cdot0=0\), \((-a)b=-(ab)\) y \((-a)(-b)=ab\).</i></div>
+<p><i>Demostración.</i> \(a\cdot0=a(0+0)=a\cdot0+a\cdot0\); al sumar \(-(a\cdot0)\) en ambos lados queda \(0=a\cdot0\). Luego \(ab+(-a)b=(a+(-a))b=0\cdot b=0\), así que \((-a)b\) es el opuesto de \(ab\). Por último, \((-a)(-b)=-(a(-b))=-(-(ab))=ab\), porque el opuesto del opuesto es el número mismo. &#8718;</p>
+<h4>2. Orden y recta numérica</h4>
+<div class="def"><b>Definición 2.8 (Orden en los enteros).</b> \(a&lt;b\) si \(b-a\) es un natural. Los enteros positivos son los naturales, y se cumplen la tricotomía (una y solo una de \(a&lt;b\), \(a=b\), \(b&lt;a\)) y la transitividad. Si \(a&lt;b\), entonces \(a+c&lt;b+c\); y si además \(c&gt;0\), entonces \(ac&lt;bc\), pero si \(c&lt;0\) la desigualdad se invierte: \(ac&gt;bc\).</div>
+<p>En la recta numérica, los enteros se colocan a intervalos iguales, con \(0\) en el origen y los positivos a la derecha. Entonces \(a&lt;b\) significa que \(a\) está a la izquierda de \(b\), y la distancia de \(a\) a \(0\) es su valor absoluto \(|a|\).</p>
+<figure><svg viewBox="0 0 360 90" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Recta numérica con -3 y 2"><line class="s-tinta" x1="10" y1="55" x2="350" y2="55"/><g class="t-tinta" text-anchor="middle" font-size="12"><text x="40" y="78">-4</text><text x="80" y="78">-3</text><text x="120" y="78">-2</text><text x="160" y="78">-1</text><text x="200" y="78">0</text><text x="240" y="78">1</text><text x="280" y="78">2</text><text x="320" y="78">3</text></g><circle class="s-oro" cx="80" cy="55" r="4"/><circle class="s-oro" cx="280" cy="55" r="4"/><line class="s-rosa" x1="80" y1="30" x2="280" y2="30"/><text class="t-rosa" x="180" y="22" text-anchor="middle" font-size="12">distancia 5</text></svg><figcaption>Recta numérica: la distancia entre \(-3\) y \(2\) es \(5\).</figcaption></figure>
+<div class="ej"><b>Ejemplo 1 (Regla de los signos).</b> \((-4)(-3)=12\), \((-4)(3)=-12\), \(-(-7)=7\), \(5-8=-3\) y \(-2-(-6)=4\).</div>
+<div class="ej"><b>Ejemplo 2 (Orden con multiplicación).</b> De \(-3&lt;2\), al multiplicar por \(-2\) queda \(6&gt;-4\); la desigualdad se invierte.</div>
+<div class="ej"><b>Ejemplo 3 (Divisibilidad).</b> El entero \(a\) divide a \(b\) (\(a\mid b\)) si \(b=ak\) para algún entero \(k\). Así, \(-4\mid12\) porque \(12=(-4)(-3)\). Si \(a\mid b\) y \(a\mid c\), entonces \(a\mid(b+c)\) porque \(b+c=a(k+l)\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Calcula \(-3-(-5)\cdot(-2)\) y \(2(-3+7)-(-4)\).</li>
+<li>Demuestra que \(-(a+b)=(-a)+(-b)\).</li>
+<li>Ordena de menor a mayor: \(-7,\ 3,\ -1,\ 0,\ -10\), y marca los números en la recta.</li>
+<li>Si \(a&lt;b\) y \(c&lt;0\), demuestra que \(ac&gt;bc\).</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (s. f.). Sección 1.1, «Real Numbers: Algebra Essentials». En <i>College Algebra</i>. OpenStax. https://openstax.org/books/college-algebra/pages/1-1-real-numbers-algebra-essentials</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/numeros-enteros.tex" target="_blank" rel="noopener">numeros-enteros.tex</a>.</p>

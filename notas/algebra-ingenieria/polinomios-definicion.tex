@@ -1,0 +1,78 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{4}{1}
+
+\title{Definición de polinomio y operaciones}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Definen los polinomios, su grado y sus operaciones, y demuestran cómo se comporta el grado en sumas y productos.
+\normalsize
+
+Un polinomio es una expresión como \(2x^3-5x+1\): una suma de potencias enteras no negativas de una variable con coeficientes fijos. Aquí se fijan los nombres y se verifica que sus operaciones se comportan como las de los enteros.
+
+\section*{1. Definición}
+
+\begin{defn}[Polinomio]
+Un polinomio en \(x\) con coeficientes en \(\mathbb R\) (o en \(\mathbb C\)) es una expresión \(p(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0\). Si \(a_n\ne0\), \(n\) es el \emph{grado} de \(p\), \(\operatorname{gr}p=n\), y \(a_n\) es el \emph{coeficiente principal}. Un polinomio es \emph{mónico} si \(a_n=1\). Los polinomios constantes no nulos tienen grado \(0\); al polinomio \(0\) no se le asigna grado.
+\end{defn}
+
+Dos polinomios son iguales cuando tienen los mismos coeficientes, término a término.
+
+\section*{2. Operaciones}
+
+La suma y la resta se hacen coeficiente a coeficiente. El producto se obtiene con la propiedad distributiva y la regla \(x^m\cdot x^k=x^{m+k}\).
+
+\begin{prop}[Grado de una suma y de un producto]
+Si \(p\) y \(q\) no son nulos, \(\operatorname{gr}(pq)=\operatorname{gr}p+\operatorname{gr}q\) y \(\operatorname{gr}(p+q)\le\max\{\operatorname{gr}p,\operatorname{gr}q\}\).
+\end{prop}
+
+\begin{proof}[Demostración]
+El término de mayor grado de \(pq\) es el producto de los términos de mayor grado de \(p\) y \(q\), \(a_nb_mx^{n+m}\), y \(a_nb_m\ne0\) por ser no nulos los dos factores. Para la suma, ningún término de \(p+q\) supera el mayor grado de ambos; puede ser menor si se cancelan los coeficientes principales.
+\end{proof}
+
+\begin{ejem}[Suma y producto]
+Sean \(p=x^3-2x+1\) y \(q=2x^2+x-3\). Entonces \(p+q=x^3+2x^2-x-2\) y \(pq=2x^5+x^4-4x^3-3x^3+(2-2)x^2+(6+1)x-3=2x^5+x^4-7x^3+7x-3\).
+\end{ejem}
+
+\begin{ejem}[Cancelación de grados]
+Si \(p=x^3+x\) y \(q=-x^3+2\), entonces \(p+q=x+2\) tiene grado \(1<3\).
+\end{ejem}
+
+\begin{ejem}[Igualdad de polinomios]
+Si \(a(x+1)^2+b(x+1)+c=x^2+5x+7\), se desarrolla \(ax^2+(2a+b)x+(a+b+c)\) y se comparan coeficientes: \(a=1\), \(2a+b=5\), \(a+b+c=7\). Resulta \(a=1\), \(b=3\), \(c=3\).
+\end{ejem}
+
+\section*{3. Evaluación}
+
+\begin{defn}[Valor de un polinomio]
+El valor de \(p\) en \(k\) es \(p(k)=a_nk^n+\cdots+a_1k+a_0\). Se dice que \(k\) es una \emph{raíz} (o cero) de \(p\) si \(p(k)=0\).
+\end{defn}
+
+Evaluar es compatible con las operaciones: \((p+q)(k)=p(k)+q(k)\) y \((pq)(k)=p(k)q(k)\). Esto es lo que se usa en la nota siguiente para estudiar divisiones.
+
+\begin{ejem}[Evaluación]
+Si \(p=x^3-4x+2\), entonces \(p(2)=8-8+2=2\) y \(p(-1)=-1+4+2=5\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Calcula \((x^2+x+1)(x^2-x+1)\) e indica su grado.
+\item Halla \(a,b,c\) con \(a(x-1)^2+b(x-1)+c=2x^2-3x+5\).
+\item Si \(\operatorname{gr}p=3\) y \(\operatorname{gr}q=2\), ?`qué grados puede tener \(p+q\)? ?`Y \(p\cdot q\)?
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (2021). Sección 5.4, \guillemotleft{}Dividing Polynomials\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/5-4-dividing-polynomials}
+\item Abramson, J. et al. (2021). Sección 5.5, \guillemotleft{}Zeros of Polynomial Functions\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions}
+\item Abramson, J. et al. (2021). Sección 3.6, \guillemotleft{}Zeros of Polynomial Functions\guillemotright{}. En \emph{Precalculus 2e}. OpenStax. \url{https://openstax.org/books/precalculus-2e/pages/3-6-zeros-of-polynomial-functions}
+\end{itemize}
+
+\end{document}

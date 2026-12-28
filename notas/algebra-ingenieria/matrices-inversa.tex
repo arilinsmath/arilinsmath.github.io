@@ -1,0 +1,67 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{6}{6}
+
+\title{Matriz inversa y su cálculo por operaciones elementales}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Definen la matriz inversa, prueban su unicidad y calculan inversas con operaciones elementales por renglón.
+\normalsize
+
+Una matriz cuadrada se puede \emph{invertir} si existe otra que la \guillemotleft{}deshace\guillemotright{} al multiplicarla. Eso es lo que permite despejar incógnitas matriciales.
+
+\section*{1. Definición y propiedades}
+
+\begin{defn}[Matriz inversa]
+Una matriz cuadrada \(A\) de \(n\times n\) es invertible si existe \(B\) de \(n\times n\) con \(AB=BA=I_n\). Entonces se escribe \(B=A^{-1}\).
+\end{defn}
+
+\begin{prop}[Unicidad y producto]
+(a) La inversa, si existe, es única. (b) Si \(A\) y \(B\) son invertibles, \(AB\) lo es y \((AB)^{-1}=B^{-1}A^{-1}\).
+\end{prop}
+
+\begin{proof}[Demostración]
+(a) Si \(B\) y \(C\) son inversas de \(A\), \(B=BI=B(AC)=(BA)C=IC=C\). (b) \((AB)(B^{-1}A^{-1})=A(BB^{-1})A^{-1}=AA^{-1}=I\), y de igual modo \((B^{-1}A^{-1})(AB)=I\).
+\end{proof}
+
+\section*{2. Cálculo con operaciones elementales}
+
+Para hallar \(A^{-1}\) se forma la matriz \([A\mid I]\) y se aplican operaciones elementales por renglón hasta llevar \(A\) a \(I\); en ese momento, el lado derecho es \(A^{-1}\). Si no se puede llegar a la identidad (aparece un renglón de ceros a la izquierda), \(A\) no es invertible.
+
+Se justifica así: cada operación elemental equivale a multiplicar por una matriz \(E\) a la izquierda. Si \(E_k\cdots E_1A=I\), entonces \(E_k\cdots E_1=A^{-1}\), y esa misma lista de operaciones aplicada a \(I\) produce \(E_k\cdots E_1I=A^{-1}\).
+
+\begin{ejem}[Matriz de \(2\times2\)]
+Para \(A=\)\(\begin{pmatrix}2&1\\5&3\end{pmatrix}\): \(\left(\begin{array}{cc|cc}2&1&1&0\\5&3&0&1\end{array}\right)\). \(R_1\leftarrow\tfrac12R_1\): \((1,\tfrac12\mid\tfrac12,0)\). \(R_2\leftarrow R_2-5R_1\): \((0,\tfrac12\mid-\tfrac52,1)\). \(R_2\leftarrow2R_2\): \((0,1\mid-5,2)\). \(R_1\leftarrow R_1-\tfrac12R_2\): \((1,0\mid3,-1)\). Entonces \(A^{-1}=\)\(\begin{pmatrix}3&-1\\-5&2\end{pmatrix}\).
+\end{ejem}
+
+\begin{ejem}[Matriz de \(3\times3\)]
+La matriz \(A=\)\(\begin{pmatrix}1&2&3\\0&1&4\\5&6&0\end{pmatrix}\) se reduce con el mismo procedimiento y resulta \(A^{-1}=\)\(\begin{pmatrix}-24&18&5\\20&-15&-4\\-5&4&1\end{pmatrix}\). Comprobación de una entrada de \(AA^{-1}\): renglón 1 por columna 1, \(1(-24)+2(20)+3(-5)=1\).
+\end{ejem}
+
+\begin{ejem}[Matriz no invertible]
+\(\left(\begin{array}{cc|cc}1&2&1&0\\2&4&0&1\end{array}\right)\): \(R_2\leftarrow R_2-2R_1\) deja \((0,0\mid-2,1)\), un renglón de ceros a la izquierda. La matriz no es invertible.
+\end{ejem}
+
+Para una matriz de \(2\times2\), \(A=\)\(\begin{pmatrix}a&b\\c&d\end{pmatrix}\) con \(ad-bc\ne0\), vale \(A^{-1}=\dfrac1{ad-bc}\)\(\begin{pmatrix}d&-b\\-c&a\end{pmatrix}\).
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Halla la inversa de \(\begin{pmatrix}1&2\\3&7\end{pmatrix}\) por operaciones elementales.
+\item Comprueba la fórmula de la inversa de \(2\times2\) multiplicando \(AA^{-1}\).
+\item Demuestra que \((A^{-1})^{-1}=A\).
+\item Explica por qué una matriz con un renglón de ceros no puede ser invertible.
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (2021). Sección 7.7, \guillemotleft{}Solving Systems with Inverses\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/7-7-solving-systems-with-inverses}
+\end{itemize}
+
+\end{document}

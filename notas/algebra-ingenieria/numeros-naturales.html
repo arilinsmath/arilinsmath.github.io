@@ -1,0 +1,29 @@
+<!-- Fragmento de las notas de numeros-naturales (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Los números naturales \(\mathbb N=\{1,2,3,\dots\}\) son el punto de partida de todos los demás. Peano los describió con cinco axiomas, de los que se deducen las operaciones, el orden y la inducción.</p>
+<h4>1. Los postulados de Peano</h4>
+<div class="def"><b>Definición 2.1 (Postulados de Peano).</b> Los naturales son un conjunto \(\mathbb N\) con un elemento \(1\) y una función sucesor \(s:\mathbb N\to\mathbb N\) tales que: (1) \(1\in\mathbb N\); (2) todo \(n\in\mathbb N\) tiene un sucesor \(s(n)\in\mathbb N\); (3) \(1\) no es sucesor de ningún natural; (4) si \(s(m)=s(n)\) entonces \(m=n\); (5) <i>inducción</i>: si un conjunto \(S\subseteq\mathbb N\) contiene a \(1\) y contiene a \(s(n)\) siempre que contiene a \(n\), entonces \(S=\mathbb N\).</div>
+<p>Peano también escribió versiones que empiezan en \(0\); aquí se empieza en \(1\), como en el temario. Los axiomas (3) y (4) impiden que la sucesión \(1,s(1),s(s(1)),\dots\) se repita o se cierre en un ciclo, y el (5) dice que no hay más naturales que esos.</p>
+<h4>2. Operaciones y orden</h4>
+<div class="def"><b>Definición 2.2 (Suma y producto).</b> Se definen por recursión sobre el segundo sumando: \(m+1=s(m)\) y \(m+s(n)=s(m+n)\); \(m\cdot1=m\) y \(m\cdot s(n)=m\cdot n+m\). Con estas definiciones se prueban, por inducción, la asociatividad y la conmutatividad de ambas operaciones y la distributividad.</div>
+<div class="def"><b>Definición 2.3 (Orden).</b> \(m&lt;n\) si existe \(k\in\mathbb N\) con \(m+k=n\). Es un orden total: dados \(m,n\) se cumple exactamente una de \(m&lt;n\), \(m=n\), \(n&lt;m\). Además, todo subconjunto no vacío de \(\mathbb N\) tiene un elemento mínimo (principio del buen orden).</div>
+<h4>3. Inducción matemática</h4>
+<div class="thm"><b>Teorema 2.4 (Principio de inducción).</b> <i>Sea \(P(n)\) una afirmación sobre los naturales. Si \(P(1)\) es cierta (<i>base</i>) y, para todo \(n\), \(P(n)\Rightarrow P(n+1)\) (<i>paso inductivo</i>), entonces \(P(n)\) es cierta para todo \(n\in\mathbb N\).</i></div>
+<p><i>Demostración.</i> Sea \(S=\{n:P(n)\text{ es cierta}\}\). La base dice que \(1\in S\) y el paso inductivo que \(n\in S\Rightarrow s(n)\in S\). Por el axioma (5), \(S=\mathbb N\). &#8718;</p>
+<div class="ej"><b>Ejemplo 1 (Suma de los primeros naturales).</b> Se demuestra que \(1+2+\cdots+n=\dfrac{n(n+1)}2\). <i>Base:</i> para \(n=1\), ambos lados valen \(1\). <i>Paso:</i> si es cierto para \(n\), entonces \(1+\cdots+n+(n+1)=\dfrac{n(n+1)}2+(n+1)=\dfrac{(n+1)(n+2)}2\), que es la fórmula para \(n+1\).</div>
+<div class="ej"><b>Ejemplo 2 (Una desigualdad).</b> Se demuestra que \(2^n&gt;n\) para todo \(n\). Base: \(2&gt;1\). Paso: si \(2^n&gt;n\), entonces \(2^{n+1}=2\cdot2^n&gt;2n\ge n+1\), pues \(n\ge1\).</div>
+<div class="ej"><b>Ejemplo 3 (Divisibilidad).</b> Se demuestra que \(6\) divide a \(n^3-n\). Base: \(1-1=0\). Paso: \((n+1)^3-(n+1)=(n^3-n)+3n(n+1)\), y \(n(n+1)\) es par, de modo que \(3n(n+1)\) es múltiplo de \(6\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Demuestra por inducción que \(1+3+5+\cdots+(2n-1)=n^2\).</li>
+<li>Demuestra que \(1^2+2^2+\cdots+n^2=\dfrac{n(n+1)(2n+1)}6\).</li>
+<li>Usando la definición de suma, calcula \(2+2\) y \(2+3\) a partir de \(s(1)=2\), \(s(2)=3\), \(s(3)=4\), \(s(4)=5\).</li>
+<li>Explica qué falla en una «demostración» por inducción que omite la base.</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>MacTutor, Universidad de St Andrews (s. f.). <i>Peano's axioms for the natural numbers</i>. https://mathshistory.st-andrews.ac.uk/Extras/Peano_axioms/</li>
+<li>Abramson, J. et al. (s. f.). Sección 1.1, «Real Numbers: Algebra Essentials». En <i>College Algebra</i>. OpenStax. https://openstax.org/books/college-algebra/pages/1-1-real-numbers-algebra-essentials</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/numeros-naturales.tex" target="_blank" rel="noopener">numeros-naturales.tex</a>.</p>

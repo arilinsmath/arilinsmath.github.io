@@ -1,0 +1,78 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{6}{9}
+
+\title{Matrices triangulares y diagonales; traza}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Estudian las matrices diagonales y triangulares, sus productos y potencias, y la traza con sus propiedades.
+\normalsize
+
+Hay matrices cuya forma hace más fáciles los cálculos: las diagonales y las triangulares. La traza, además, resume la diagonal en un solo número.
+
+\section*{1. Matrices diagonales y triangulares}
+
+\begin{defn}[Diagonal y triangulares]
+Una matriz cuadrada \(A=(a_{ij})\) es \emph{diagonal} si \(a_{ij}=0\) para \(i\ne j\); \emph{triangular superior} si \(a_{ij}=0\) para \(i>j\); y \emph{triangular inferior} si \(a_{ij}=0\) para \(i<j\).
+\end{defn}
+
+\begin{prop}[Producto de triangulares]
+El producto de dos matrices triangulares superiores es triangular superior, y su diagonal es el producto de las diagonales. Lo mismo vale para las inferiores. En particular, para matrices diagonales, \(\operatorname{diag}(d_1,\dots,d_n)\operatorname{diag}(e_1,\dots,e_n)=\operatorname{diag}(d_1e_1,\dots,d_ne_n)\), y las diagonales conmutan entre sí.
+\end{prop}
+
+\begin{proof}[Demostración]
+Si \(A,B\) son triangulares superiores y \(i>j\), \((AB)_{ij}=\sum_ka_{ik}b_{kj}\). Para que \(a_{ik}\ne0\) hace falta \(k\ge i\), y para que \(b_{kj}\ne0\) hace falta \(k\le j\); como \(i>j\), ningún \(k\) cumple las dos y la suma es \(0\). Para \(i=j\) solo sobrevive \(k=i\), con \((AB)_{ii}=a_{ii}b_{ii}\).
+\end{proof}
+
+Una consecuencia: las potencias de una diagonal son diagonales, \(\operatorname{diag}(d_i)^m=\operatorname{diag}(d_i^m)\). Además, el determinante de una matriz triangular o diagonal es el producto de las entradas de su diagonal, y por tanto es invertible si y solo si ninguna de ellas es \(0\).
+
+\begin{ejem}[Producto de triangulares]
+\(\begin{pmatrix}1&2\\0&3\end{pmatrix}\)\(\begin{pmatrix}4&1\\0&-2\end{pmatrix}\)\(=\)\(\begin{pmatrix}4&-3\\0&-6\end{pmatrix}\). La diagonal es \((1\cdot4,\ 3\cdot(-2))\).
+\end{ejem}
+
+\begin{ejem}[Potencia de diagonal]
+\(\operatorname{diag}(2,-1,3)^4=\operatorname{diag}(16,1,81)\).
+\end{ejem}
+
+\section*{2. Traza}
+
+\begin{defn}[Traza]
+La traza de una matriz cuadrada es la suma de los elementos de su diagonal principal, \(\operatorname{tr}A=\sum_{i=1}^na_{ii}\).
+\end{defn}
+
+\begin{prop}[Propiedades de la traza]
+Para matrices cuadradas \(A,B\) del mismo tamaño y un número \(c\): \(\operatorname{tr}(A+B)=\operatorname{tr}A+\operatorname{tr}B\), \(\operatorname{tr}(cA)=c\operatorname{tr}A\), \(\operatorname{tr}(A^{T})=\operatorname{tr}A\) y \(\operatorname{tr}(AB)=\operatorname{tr}(BA)\).
+\end{prop}
+
+\begin{proof}[Demostración]
+Las tres primeras salen de la definición. Para la última, \(\operatorname{tr}(AB)=\sum_i\sum_ka_{ik}b_{ki}\) y \(\operatorname{tr}(BA)=\sum_k\sum_ib_{ki}a_{ik}\); son la misma suma doble, con el orden de los sumandos cambiado.
+\end{proof}
+
+Aunque \(AB\ne BA\) en general, sus trazas coinciden. Por eso no existen matrices con \(AB-BA=I_n\) sobre los reales: la traza del primer miembro sería \(0\) y la del segundo \(n\).
+
+\begin{ejem}[Calcular trazas]
+Para \(A=\)\(\begin{pmatrix}2&1\\5&3\end{pmatrix}\) se tiene \(\operatorname{tr}A=5\). Con \(B=\)\(\begin{pmatrix}0&1\\1&0\end{pmatrix}\) resulta \(AB=\)\(\begin{pmatrix}1&2\\3&5\end{pmatrix}\) y \(BA=\)\(\begin{pmatrix}5&3\\2&1\end{pmatrix}\), y ambas trazas valen \(6\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Calcula el producto de las dos triangulares inferiores \(\begin{pmatrix}2&0\\1&1\end{pmatrix}\) y \(\begin{pmatrix}3&0\\5&-1\end{pmatrix}\).
+\item Demuestra que la inversa de una triangular superior invertible es triangular superior (sugerencia: usa la reducción de \([A\mid I]\)).
+\item Halla \(\operatorname{tr}(A^2)\) si \(A=\)\(\begin{pmatrix}1&2\\3&4\end{pmatrix}\).
+\item Demuestra que \(\operatorname{tr}(ABC)=\operatorname{tr}(CAB)\).
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Trace (linear algebra)}. \url{https://en.wikipedia.org/wiki/Trace_(linear_algebra)}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Determinant}. \url{https://en.wikipedia.org/wiki/Determinant}
+\end{itemize}
+
+\end{document}

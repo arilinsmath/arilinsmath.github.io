@@ -1,0 +1,30 @@
+<!-- Fragmento de las notas de complejos-ecuaciones (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>En \(\mathbb C\) toda ecuación polinomial tiene solución; aquí se resuelven las de segundo grado, las binomias \(z^n=w\) y algunas con conjugado.</p>
+<h4>1. Ecuación cuadrática</h4>
+<div class="thm"><b>Teorema 3.12 (Fórmula general).</b> <i>Las soluciones de \(az^2+bz+c=0\), con \(a\ne0\) y coeficientes reales o complejos, son \(z=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}\), donde \(\sqrt{\ }\) denota cualquiera de las dos raíces cuadradas complejas de \(b^2-4ac\).</i></div>
+<p><i>Demostración.</i> Completando el cuadrado: \(az^2+bz+c=a\Big[\big(z+\tfrac b{2a}\big)^2-\tfrac{b^2-4ac}{4a^2}\Big]\), que es cero si y solo si \(\big(z+\tfrac b{2a}\big)^2=\tfrac{b^2-4ac}{4a^2}\). &#8718;</p>
+<p>Con coeficientes reales, si \(\Delta=b^2-4ac&lt;0\), las soluciones son \(z=\dfrac{-b\pm i\sqrt{-\Delta}}{2a}\), un par de conjugados.</p>
+<div class="ej"><b>Ejemplo 1 (Discriminante negativo).</b> \(z^2-2z+5=0\): \(\Delta=4-20=-16\), \(z=\dfrac{2\pm4i}2=1\pm2i\).</div>
+<div class="ej"><b>Ejemplo 2 (Coeficientes complejos).</b> \(z^2-(3+i)z+(2+i)=0\): \(\Delta=(3+i)^2-4(2+i)=8+6i-8-4i=2i\). Como \((1+i)^2=2i\), \(z=\dfrac{3+i\pm(1+i)}2\), es decir, \(z=2+i\) o \(z=1\).</div>
+<h4>2. Raíces cuadradas y ecuaciones binomias</h4>
+<p>Para hallar \(\sqrt{a+bi}\) en forma rectangular se busca \(x+yi\) con \((x+yi)^2=a+bi\), esto es \(x^2-y^2=a\) y \(2xy=b\).</p>
+<div class="ej"><b>Ejemplo 3 (Raíz cuadrada).</b> \(\sqrt{3+4i}\): \(x^2-y^2=3\), \(2xy=4\). Como \(|3+4i|=5\), se cumple \(x^2+y^2=5\); luego \(x^2=4\), \(y^2=1\) y \(xy&gt;0\). Las raíces son \(\pm(2+i)\).</div>
+<div class="ej"><b>Ejemplo 4 (Ecuación binomia).</b> \(z^4=-16\): por la forma polar, \(z=2e^{i(\pi+2\pi k)/4}\), \(k=0,1,2,3\), es decir, \(\pm\sqrt2\pm\sqrt2\,i\). Y \(z^3=8i\): \(z=2e^{i(\pi/2+2\pi k)/3}\), con soluciones \(\sqrt3+i\), \(-\sqrt3+i\), \(-2i\).</div>
+<h4>3. Ecuaciones con conjugado</h4>
+<div class="ej"><b>Ejemplo 5 (Con \(z\) y \(\bar z\)).</b> Se resuelve \(z^2=\bar z\). Con \(z=x+yi\): \(x^2-y^2=x\) y \(2xy=-y\). Si \(y=0\): \(x^2=x\), así que \(z=0\) o \(z=1\). Si \(y\ne0\): \(x=-\tfrac12\) y \(\tfrac14-y^2=-\tfrac12\), de donde \(y=\pm\tfrac{\sqrt3}2\). Las cuatro soluciones son \(0\), \(1\) y \(-\tfrac12\pm\tfrac{\sqrt3}2i\).</div>
+<div class="ej"><b>Ejemplo 6 (Dos incógnitas).</b> Se resuelve \((1+i)z+2\bar z=3+i\). Con \(z=x+yi\): \((1+i)(x+yi)=(x-y)+(x+y)i\) y \(2\bar z=2x-2yi\). La suma es \((3x-y)+(x-y)i\). Al igualar con \(3+i\): \(3x-y=3\) y \(x-y=1\). Restando, \(2x=2\), así que \(x=1\), \(y=0\) y \(z=1\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Resuelve \(z^2+2z+10=0\) y \(z^2+(1-i)z-i=0\).</li>
+<li>Halla \(\sqrt{-5+12i}\).</li>
+<li>Resuelve \(z^3=-8\) y representa las raíces.</li>
+<li>Resuelve \(z\bar z+2z=3+2i\) (sugerencia: \(z=x+yi\)).</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (2021). Sección 2.4, «Complex Numbers». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/2-4-complex-numbers</li>
+<li>Abramson, J. et al. (2021). Sección 8.5, «Polar Form of Complex Numbers». En <i>Precalculus 2e</i>. OpenStax. https://openstax.org/books/precalculus-2e/pages/8-5-polar-form-of-complex-numbers</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/complejos-ecuaciones.tex" target="_blank" rel="noopener">complejos-ecuaciones.tex</a>.</p>

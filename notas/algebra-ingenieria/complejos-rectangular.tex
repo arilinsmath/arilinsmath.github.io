@@ -1,0 +1,82 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{3}{1}
+
+\title{Forma rectangular: definiciones, operaciones, conjugado y gráfica}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Definen los números complejos, sus operaciones, el conjugado y el módulo, y los representan en el plano.
+\normalsize
+
+La ecuación \(x^2+1=0\) no tiene solución real. Se introduce un número nuevo \(i\) con \(i^2=-1\) y con él se forman los números complejos.
+
+\section*{1. Definición y operaciones}
+
+\begin{defn}[Número complejo]
+Un número complejo es una expresión \(z=a+bi\) con \(a,b\in\mathbb R\) e \(i^2=-1\). Se llama \(a=\operatorname{Re}z\) la parte real y \(b=\operatorname{Im}z\) la parte imaginaria. Dos complejos son iguales cuando coinciden sus partes real e imaginaria. El conjunto de todos ellos es \(\mathbb C\).
+\end{defn}
+
+\begin{defn}[Suma y producto]
+\((a+bi)+(c+di)=(a+c)+(b+d)i\) y \((a+bi)(c+di)=(ac-bd)+(ad+bc)i\). El producto resulta de multiplicar como binomios y usar \(i^2=-1\).
+\end{defn}
+
+Las potencias de \(i\) se repiten con periodo 4: \(i^1=i\), \(i^2=-1\), \(i^3=-i\), \(i^4=1\), y de nuevo \(i^5=i\). Así \(i^{n}=i^{r}\) donde \(r\) es el residuo de \(n\) entre \(4\).
+
+\section*{2. Conjugado y división}
+
+\begin{defn}[Conjugado y módulo]
+El conjugado de \(z=a+bi\) es \(\bar z=a-bi\). Su módulo es \(|z|=\sqrt{a^2+b^2}\).
+\end{defn}
+
+\begin{prop}[Propiedades del conjugado]
+Para \(z,w\in\mathbb C\): \(\overline{z+w}=\bar z+\bar w\), \(\overline{zw}=\bar z\,\bar w\), \(\bar{\bar z}=z\), \(z\bar z=|z|^2\), \(z+\bar z=2\operatorname{Re}z\) y \(z-\bar z=2i\operatorname{Im}z\).
+\end{prop}
+
+\begin{proof}[Demostración]
+Con \(z=a+bi\): \(z\bar z=(a+bi)(a-bi)=a^2-abi+abi-b^2i^2=a^2+b^2\). Las demás se comprueban al escribir \(z\) y \(w\) en forma rectangular y comparar partes real e imaginaria.
+\end{proof}
+
+Para dividir, se multiplica numerador y denominador por el conjugado del denominador: si \(w\ne0\), \(\dfrac zw=\dfrac{z\bar w}{w\bar w}=\dfrac{z\bar w}{|w|^2}\), con denominador real.
+
+\section*{3. El plano complejo}
+
+El complejo \(a+bi\) se representa con el punto \((a,b)\) del plano: el eje horizontal es el eje real y el vertical es el eje imaginario. El módulo es la distancia al origen; el conjugado es el reflejo respecto al eje real; y la suma corresponde a la suma de vectores.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.9]\draw[->](-.5,0)--(4,0)node[right]{\small Re};\draw[->](0,-2.5)--(0,3)node[above]{\small Im};\fill(3,2)circle(2pt)node[above right]{\small \(z=3+2i\)};\fill(3,-2)circle(2pt)node[below right]{\small \(\bar z=3-2i\)};\draw[dashed](0,0)--(3,2);\draw[dashed](0,0)--(3,-2);\end{tikzpicture}
+\\[2pt]{\small\emph{Un complejo y su conjugado en el plano.}}
+\end{center}
+
+\begin{ejem}[Operaciones]
+\((2+3i)+(1-5i)=3-2i\). \((2+3i)(1-5i)=2-10i+3i-15i^2=17-7i\). \(i^{27}=i^3=-i\).
+\end{ejem}
+
+\begin{ejem}[División]
+\(\dfrac{1+2i}{3-i}=\dfrac{(1+2i)(3+i)}{(3-i)(3+i)}=\dfrac{3+i+6i+2i^2}{10}=\dfrac{1+7i}{10}\).
+\end{ejem}
+
+\begin{ejem}[Módulo y conjugado]
+Si \(z=-3+4i\), \(|z|=5\), \(\bar z=-3-4i\) y \(z\bar z=25\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Calcula \((3-2i)^2\) y \(\dfrac{2-i}{1+3i}\).
+\item Demuestra que \(\overline{zw}=\bar z\,\bar w\).
+\item Calcula \(i^{102}\) y \(i^{-3}\).
+\item Representa \(1+i\), \(-2+i\) y sus conjugados en el plano.
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (2021). Sección 2.4, \guillemotleft{}Complex Numbers\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/2-4-complex-numbers}
+\end{itemize}
+
+\end{document}

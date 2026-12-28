@@ -782,5 +782,215 @@
   "tema": "Identidad matemática",
   "video": 0,
   "slug": "identidad-matematica"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 1,
+  "tema": "Valores de las funciones para 30°, 45°, 60° y sus múltiplos",
+  "video": 0,
+  "slug": "angulos-notables"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 3,
+  "tema": "Ecuaciones con una incógnita en los números complejos",
+  "video": 0,
+  "slug": "complejos-ecuaciones"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 3,
+  "tema": "Forma exponencial (Euler): operaciones, potencias y raíces",
+  "video": 0,
+  "slug": "complejos-exponencial"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 3,
+  "tema": "Forma polar o trigonométrica: módulo, argumento, operaciones, potencias y raíces",
+  "video": 0,
+  "slug": "complejos-polar"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 3,
+  "tema": "Forma rectangular: definiciones, operaciones, conjugado y gráfica",
+  "video": 0,
+  "slug": "complejos-rectangular"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 6,
+  "tema": "Determinantes: propiedades, regla de Sarrus, cofactores y condensación",
+  "video": 0,
+  "slug": "determinantes"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 1,
+  "tema": "Ecuaciones trigonométricas de primer y segundo grado con una incógnita",
+  "video": 0,
+  "slug": "ecuaciones-trigonometricas"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 1,
+  "tema": "Funciones trigonométricas de un ángulo cualquiera",
+  "video": 0,
+  "slug": "funciones-angulo-cualquiera"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 1,
+  "tema": "Identidades trigonométricas",
+  "video": 0,
+  "slug": "identidades-trigonometricas"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 1,
+  "tema": "Leyes de los senos y de los cosenos",
+  "video": 0,
+  "slug": "leyes-senos-cosenos"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 6,
+  "tema": "Inversa por la adjunta y regla de Cramer",
+  "video": 0,
+  "slug": "matrices-adjunta-cramer"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 6,
+  "tema": "Definición de matriz, operaciones y matriz identidad",
+  "video": 0,
+  "slug": "matrices-definicion"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 6,
+  "tema": "Ecuaciones matriciales y forma matricial de un sistema lineal",
+  "video": 0,
+  "slug": "matrices-ecuaciones"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 6,
+  "tema": "Matriz inversa y su cálculo por operaciones elementales",
+  "video": 0,
+  "slug": "matrices-inversa"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 6,
+  "tema": "Transpuesta, simétricas, antisimétricas, ortogonales, hermitianas y unitarias; potencias de matrices",
+  "video": 0,
+  "slug": "matrices-transpuesta-potencias"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 6,
+  "tema": "Matrices triangulares y diagonales; traza",
+  "video": 0,
+  "slug": "matrices-triangulares-traza"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 2,
+  "tema": "Números enteros: operaciones, orden y recta numérica",
+  "video": 0,
+  "slug": "numeros-enteros"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 2,
+  "tema": "Números naturales: postulados de Peano, operaciones, orden e inducción",
+  "video": 0,
+  "slug": "numeros-naturales"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 2,
+  "tema": "Números racionales: definición, operaciones, expansión decimal y densidad",
+  "video": 0,
+  "slug": "numeros-racionales"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 2,
+  "tema": "Números reales: irracionales, completitud, valor absoluto y desigualdades",
+  "video": 0,
+  "slug": "numeros-reales"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 4,
+  "tema": "Definición de polinomio y operaciones",
+  "video": 0,
+  "slug": "polinomios-definicion"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 4,
+  "tema": "División de polinomios, teoremas del residuo y del factor, división sintética",
+  "video": 0,
+  "slug": "polinomios-division"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 4,
+  "tema": "Métodos para hallar raíces: raíces racionales y regla de los signos de Descartes",
+  "video": 0,
+  "slug": "polinomios-metodos"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 4,
+  "tema": "Raíces, teorema fundamental del álgebra y número de raíces",
+  "video": 0,
+  "slug": "polinomios-raices"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 1,
+  "tema": "Signos de las funciones trigonométricas en los cuatro cuadrantes",
+  "video": 0,
+  "slug": "signos-cuadrantes"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 5,
+  "tema": "Aplicaciones de los sistemas lineales a modelos físicos y matemáticos",
+  "video": 0,
+  "slug": "sistemas-aplicaciones"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 5,
+  "tema": "Sistemas equivalentes, operaciones elementales por renglón y eliminación de Gauss",
+  "video": 0,
+  "slug": "sistemas-gauss"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 5,
+  "tema": "Ecuaciones y sistemas lineales, clasificación de soluciones y sistemas homogéneos",
+  "video": 0,
+  "slug": "sistemas-lineales-clasificacion"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 1,
+  "tema": "Teorema de Pitágoras",
+  "video": 0,
+  "slug": "teorema-de-pitagoras"
+ },
+ {
+  "curso": "algebra-ingenieria",
+  "unidad": 1,
+  "tema": "Funciones trigonométricas de ángulos agudos en triángulos rectángulos",
+  "video": 0,
+  "slug": "trigonometria-triangulos-rectangulos"
  }
 ]

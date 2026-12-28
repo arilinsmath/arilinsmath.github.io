@@ -1,0 +1,31 @@
+<!-- Fragmento de las notas de matrices-definicion (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Una matriz es un arreglo rectangular de números. Sirve para organizar datos y, como se verá, para escribir sistemas de ecuaciones y transformaciones de forma compacta.</p>
+<h4>1. Definición</h4>
+<div class="def"><b>Definición 6.1 (Matriz).</b> Una matriz de \(m\times n\) es un arreglo de \(m\) renglones y \(n\) columnas de números, \(A=(a_{ij})\), donde \(a_{ij}\) es la entrada del renglón \(i\) y la columna \(j\). Si \(m=n\), la matriz es cuadrada y sus entradas \(a_{11},\dots,a_{nn}\) forman la diagonal principal. Dos matrices son iguales si tienen el mismo tamaño y las mismas entradas.</div>
+<h4>2. Operaciones</h4>
+<div class="def"><b>Definición 6.2 (Suma y múltiplo escalar).</b> Si \(A\) y \(B\) son del mismo tamaño, \(A+B=(a_{ij}+b_{ij})\). Para un número \(c\), \(cA=(ca_{ij})\). No se pueden sumar matrices de distinto tamaño.</div>
+<div class="def"><b>Definición 6.3 (Producto).</b> Si \(A\) es de \(m\times n\) y \(B\) es de \(n\times p\), el producto \(AB\) es la matriz de \(m\times p\) con entradas \((AB)_{ij}=\sum_{k=1}^na_{ik}b_{kj}\), es decir, el renglón \(i\) de \(A\) por la columna \(j\) de \(B\). El producto solo existe cuando el número de columnas de \(A\) es igual al de renglones de \(B\).</div>
+<div class="thm"><b>Proposición 6.4 (Propiedades).</b> <i>Siempre que los tamaños lo permitan: \(A+B=B+A\); \((A+B)+C=A+(B+C)\); \(A(B+C)=AB+AC\); \((A+B)C=AC+BC\); \((AB)C=A(BC)\); \(c(AB)=(cA)B=A(cB)\).</i></div>
+<p><i>Demostración.</i> Se demuestra la asociatividad: la entrada \((i,l)\) de \((AB)C\) es \(\sum_j\big(\sum_ka_{ik}b_{kj}\big)c_{jl}=\sum_{k}\sum_ja_{ik}b_{kj}c_{jl}\), que es la misma suma de \(A(BC)\), \(\sum_ka_{ik}\big(\sum_jb_{kj}c_{jl}\big)\). Las demás se prueban de modo parecido, entrada por entrada. &#8718;</p>
+<p>Hay una diferencia importante con los números: el producto de matrices <i>no es conmutativo</i>, y puede ser que \(AB=0\) con \(A\ne0\) y \(B\ne0\).</p>
+<h4>3. Matriz identidad</h4>
+<div class="def"><b>Definición 6.5 (Matriz identidad).</b> La matriz identidad \(I_n\) es la cuadrada de \(n\times n\) con unos en la diagonal y ceros fuera de ella. Cumple \(AI_n=A\) y \(I_mA=A\) para toda \(A\) de \(m\times n\).</div>
+<p><i>Demostración.</i> \((AI_n)_{ij}=\sum_ka_{ik}\delta_{kj}=a_{ij}\), pues \(\delta_{kj}\) vale \(1\) si \(k=j\) y \(0\) en los otros casos. Igual con \(I_mA\). &#8718;</p>
+<div class="ej"><b>Ejemplo 1 (Producto de rectangulares).</b> Si \(A=\)\(\begin{pmatrix}1&amp;0&amp;2\\-1&amp;3&amp;1\end{pmatrix}\) (de \(2\times3\)) y \(B=\)\(\begin{pmatrix}2&amp;1\\0&amp;-1\\3&amp;0\end{pmatrix}\) (de \(3\times2\)), entonces \(AB\) es de \(2\times2\): \(AB=\)\(\begin{pmatrix}8&amp;1\\1&amp;-4\end{pmatrix}\). Por ejemplo, \((AB)_{11}=1\cdot2+0\cdot0+2\cdot3=8\).</div>
+<div class="ej"><b>Ejemplo 2 (No conmutatividad).</b> Con \(A=\)\(\begin{pmatrix}1&amp;2\\3&amp;4\end{pmatrix}\) y \(B=\)\(\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}\): \(AB=\)\(\begin{pmatrix}2&amp;1\\4&amp;3\end{pmatrix}\) y \(BA=\)\(\begin{pmatrix}3&amp;4\\1&amp;2\end{pmatrix}\). Son distintas.</div>
+<div class="ej"><b>Ejemplo 3 (Divisores de cero).</b> \(\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}\begin{pmatrix}1&amp;-1\\-1&amp;1\end{pmatrix}\) \(=\)\(\begin{pmatrix}0&amp;0\\0&amp;0\end{pmatrix}\). Ningún factor es nulo, pero el producto sí.</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Calcula \(2A-3B\) con \(A=\)\(\begin{pmatrix}1&amp;2\\0&amp;1\end{pmatrix}\) y \(B=\)\(\begin{pmatrix}3&amp;0\\1&amp;-1\end{pmatrix}\).</li>
+<li>Con las mismas matrices, calcula \(AB\) y \(BA\).</li>
+<li>Si \(A\) es de \(3\times2\) y \(B\) de \(2\times4\), ¿qué tamaño tiene \(AB\)? ¿Existe \(BA\)?</li>
+<li>Demuestra que \((A+B)^2=A^2+AB+BA+B^2\) y explica por qué no es \(A^2+2AB+B^2\).</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (2021). Sección 7.5, «Matrices and Matrix Operations». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/7-5-matrices-and-matrix-operations</li>
+<li>Abramson, J. et al. (2021). Sección 7.7, «Solving Systems with Inverses». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/7-7-solving-systems-with-inverses</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/matrices-definicion.tex" target="_blank" rel="noopener">matrices-definicion.tex</a>.</p>

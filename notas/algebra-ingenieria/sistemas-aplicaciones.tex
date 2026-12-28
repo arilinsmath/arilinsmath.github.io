@@ -1,0 +1,62 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{5}{11}
+
+\title{Aplicaciones de los sistemas lineales a modelos físicos y matemáticos}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Plantean y resuelven con sistemas lineales problemas de circuitos, química, interpolación y mezclas.
+\normalsize
+
+Muchos problemas físicos y matemáticos se reducen a un sistema lineal: se escriben las condiciones como ecuaciones, se resuelve con Gauss y se interpreta la respuesta. Aquí hay cuatro modelos.
+
+\section*{1. Circuitos eléctricos}
+
+Las leyes de Kirchhoff dicen que en cada nodo la suma de corrientes que entran es igual a la que sale, y que en cada malla la suma de las caídas de voltaje (\(V=IR\)) es igual a la fuente.
+
+\begin{ejem}[Circuito con resistencias en paralelo]
+Una fuente de \(12\) V alimenta una resistencia de \(2\ \Omega\) en serie con dos ramas en paralelo, de \(3\ \Omega\) y \(6\ \Omega\). Con corrientes \(I_1\) (total), \(I_2\) y \(I_3\) (ramas): nodo, \(I_1-I_2-I_3=0\); malla con la rama de \(3\ \Omega\), \(2I_1+3I_2=12\); malla entre las ramas, \(3I_2-6I_3=0\). De la última, \(I_2=2I_3\); del nodo, \(I_1=3I_3\); en la segunda, \(6I_3+6I_3=12\). Resulta \(I_3=1\) A, \(I_2=2\) A, \(I_1=3\) A.
+\end{ejem}
+
+\section*{2. Balanceo de reacciones químicas}
+
+\begin{ejem}[Combustión del propano]
+Se busca \(a\,\mathrm{C_3H_8}+b\,\mathrm{O_2}\to c\,\mathrm{CO_2}+d\,\mathrm{H_2O}\). Se iguala cada elemento: C, \(3a=c\); H, \(8a=2d\); O, \(2b=2c+d\). Es un sistema homogéneo con una variable libre. Con \(a=1\): \(c=3\), \(d=4\), \(2b=6+4\), \(b=5\). La reacción es \(\mathrm{C_3H_8}+5\,\mathrm{O_2}\to3\,\mathrm{CO_2}+4\,\mathrm{H_2O}\).
+\end{ejem}
+
+\section*{3. Interpolación polinomial}
+
+\begin{ejem}[Parábola por tres puntos]
+Se busca \(y=ax^2+bx+c\) por \((1,2)\), \((2,3)\), \((3,6)\): \(a+b+c=2\), \(4a+2b+c=3\), \(9a+3b+c=6\). Restando la primera de la segunda y la segunda de la tercera: \(3a+b=1\) y \(5a+b=3\), así que \(a=1\), \(b=-2\), \(c=3\). La parábola es \(y=x^2-2x+3\).
+\end{ejem}
+
+\section*{4. Flujo de tráfico o de mezclas}
+
+\begin{ejem}[Mezcla]
+Se quiere obtener \(100\) L de una solución al \(30\%\) mezclando una al \(20\%\) y otra al \(50\%\). Con \(x\) y \(y\) los litros de cada una: \(x+y=100\) y \(0.20x+0.50y=30\). Se sustituye \(x=100-y\): \(20-0.2y+0.5y=30\), \(y=\tfrac{100}3\) y \(x=\tfrac{200}3\) litros.
+\end{ejem}
+
+En todos los casos conviene comprobar que la solución cumple todas las condiciones originales y tiene sentido físico: por ejemplo, que las corrientes o las cantidades salgan positivas cuando así deba ser.
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Balancea \(a\,\mathrm{Fe}+b\,\mathrm{O_2}\to c\,\mathrm{Fe_2O_3}\).
+\item Halla la parábola por \((0,1)\), \((1,0)\) y \((2,3)\).
+\item En un circuito de dos mallas, \(I_1-I_2-I_3=0\), \(I_1+2I_2=10\), \(2I_2-I_3=0\); halla las corrientes.
+\item Plantea y resuelve: un número es el doble de otro y su suma es \(45\).
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (2021). Sección 7.2, \guillemotleft{}Systems of Linear Equations: Three Variables\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/7-2-systems-of-linear-equations-three-variables}
+\item Abramson, J. et al. (2021). Sección 7.6, \guillemotleft{}Solving Systems with Gaussian Elimination\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/7-6-solving-systems-with-gaussian-elimination}
+\end{itemize}
+
+\end{document}

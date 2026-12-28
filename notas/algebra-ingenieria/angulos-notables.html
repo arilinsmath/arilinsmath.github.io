@@ -1,0 +1,31 @@
+<!-- Fragmento de las notas de angulos-notables (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Hay ángulos cuyas funciones trigonométricas se calculan exactamente, sin calculadora: \(30^\circ\), \(45^\circ\) y \(60^\circ\), con los de los ejes. Con la reducción al ángulo de referencia, esos valores bastan para todos los múltiplos de \(30^\circ\) y de \(45^\circ\).</p>
+<h4>1. Los tres ángulos y su tabla</h4>
+<div class="thm"><b>Teorema 1.26 (Valores de \(30^\circ\), \(45^\circ\) y \(60^\circ\)).</b> <i>Los valores del seno, el coseno y la tangente para \(0^\circ\), \(30^\circ\), \(45^\circ\), \(60^\circ\) y \(90^\circ\) son los de la tabla.</i></div>
+<table>
+<tr><td><b>\(\theta\)</b></td><td><b>\(0^\circ\)</b></td><td><b>\(30^\circ\)</b></td><td><b>\(45^\circ\)</b></td><td><b>\(60^\circ\)</b></td><td><b>\(90^\circ\)</b></td></tr>
+<tr><td>\(\operatorname{sen}\theta\)</td><td>\(\tfrac{\sqrt0}2=0\)</td><td>\(\tfrac{\sqrt1}2=\tfrac12\)</td><td>\(\tfrac{\sqrt2}2\)</td><td>\(\tfrac{\sqrt3}2\)</td><td>\(\tfrac{\sqrt4}2=1\)</td></tr>
+<tr><td>\(\cos\theta\)</td><td>1</td><td>\(\tfrac{\sqrt3}2\)</td><td>\(\tfrac{\sqrt2}2\)</td><td>\(\tfrac12\)</td><td>0</td></tr>
+<tr><td>\(\tan\theta\)</td><td>0</td><td>\(\tfrac{\sqrt3}3\)</td><td>1</td><td>\(\sqrt3\)</td><td>no definida</td></tr>
+</table>
+<p><i>Demostración.</i> //Para \(45^\circ\).// Un triángulo rectángulo con un ángulo de \(45^\circ\) tiene otro ángulo de \(45^\circ\), así que es isósceles: catetos \(1\) e hipotenusa \(\sqrt2\) por Pitágoras. Entonces \(\operatorname{sen}45^\circ=\cos45^\circ=\tfrac1{\sqrt2}=\tfrac{\sqrt2}2\) y \(\tan45^\circ=1\). //Para \(30^\circ\) y \(60^\circ\).// Un triángulo equilátero de lado 2 se corta con una altura en dos triángulos rectángulos de hipotenusa 2, base 1 y altura \(\sqrt{4-1}=\sqrt3\), con ángulos de \(30^\circ\) y \(60^\circ\). Así \(\operatorname{sen}30^\circ=\tfrac12\), \(\cos30^\circ=\tfrac{\sqrt3}2\), \(\operatorname{sen}60^\circ=\tfrac{\sqrt3}2\), \(\cos60^\circ=\tfrac12\), y las tangentes son los cocientes. &#8718;</p>
+<p>Una regla para recordar la fila del seno: los valores son \(\tfrac{\sqrt0}2,\tfrac{\sqrt1}2,\tfrac{\sqrt2}2,\tfrac{\sqrt3}2,\tfrac{\sqrt4}2\) para \(0^\circ,30^\circ,45^\circ,60^\circ,90^\circ\); la fila del coseno es la misma al revés.</p>
+<h4>2. Los múltiplos</h4>
+<p>Para un ángulo \(\theta\) que es múltiplo de \(30^\circ\) o de \(45^\circ\) (por ejemplo \(120^\circ\), \(210^\circ\), \(315^\circ\)), se halla el ángulo de referencia \(\alpha\) (que es \(30^\circ\), \(45^\circ\) o \(60^\circ\)), se toma el valor de la tabla y se coloca el signo del cuadrante.</p>
+<div class="ej"><b>Ejemplo 1 (Con ángulo de referencia).</b> \(\operatorname{sen}120^\circ=\operatorname{sen}60^\circ=\tfrac{\sqrt3}2\) (II, seno positivo). \(\cos135^\circ=-\cos45^\circ=-\tfrac{\sqrt2}2\) (II, coseno negativo). \(\tan210^\circ=\tan30^\circ=\tfrac{\sqrt3}3\) (III, tangente positiva). \(\operatorname{sen}330^\circ=-\operatorname{sen}30^\circ=-\tfrac12\) (IV). \(\cos300^\circ=\cos60^\circ=\tfrac12\) (IV). \(\tan225^\circ=\tan45^\circ=1\) (III). \(\operatorname{sen}315^\circ=-\tfrac{\sqrt2}2\) (IV).</div>
+<div class="ej"><b>Ejemplo 2 (Una expresión).</b> \(\operatorname{sen}^260^\circ+\cos^260^\circ=\tfrac34+\tfrac14=1\), como debe ser. Y \(\dfrac{\operatorname{sen}30^\circ+\cos60^\circ}{\tan45^\circ}=\dfrac{\frac12+\frac12}1=1\).</div>
+<div class="ej"><b>Ejemplo 3 (En radianes).</b> Como \(180^\circ=\pi\) rad, \(30^\circ=\tfrac\pi6\), \(45^\circ=\tfrac\pi4\), \(60^\circ=\tfrac\pi3\). Entonces \(\cos\tfrac{2\pi}3=-\cos\tfrac\pi3=-\tfrac12\) y \(\operatorname{sen}\tfrac{7\pi}6=-\operatorname{sen}\tfrac\pi6=-\tfrac12\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Calcula \(\operatorname{sen}240^\circ\), \(\cos150^\circ\) y \(\tan300^\circ\).</li>
+<li>Evalúa \(\cos^2 45^\circ-\operatorname{sen}^2 30^\circ\).</li>
+<li>Explica por qué \(\tan60^\circ=\sqrt3\) a partir del triángulo equilátero.</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (2021). Sección 5.4, «Right Triangle Trigonometry». En <i>Precalculus 2e</i>. OpenStax. https://openstax.org/books/precalculus-2e/pages/5-4-right-triangle-trigonometry</li>
+<li>Abramson, J. et al. (s. f.). Sección 7.3, «Unit Circle». En <i>Algebra and Trigonometry</i>. OpenStax. https://openstax.org/books/algebra-and-trigonometry/pages/7-3-unit-circle</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/angulos-notables.tex" target="_blank" rel="noopener">angulos-notables.tex</a>.</p>

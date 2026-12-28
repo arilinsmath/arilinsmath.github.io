@@ -1,0 +1,103 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{1}{18}
+
+\title{Teorema de Pitágoras}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Enuncian y demuestran el teorema de Pitágoras y su recíproco, y obtienen la fórmula de la distancia y las ternas pitagóricas.
+\normalsize
+
+El teorema de Pitágoras relaciona los lados de un triángulo rectángulo. Es la base de la trigonometría de triángulos, de la fórmula de la distancia y, como se vio en la nota de identidades, de la identidad \(\operatorname{sen}^2\theta+\cos^2\theta=1\).
+
+\section*{1. Enunciado y demostración}
+
+\begin{teo}[Teorema de Pitágoras]
+En un triángulo rectángulo con catetos \(a\) y \(b\) e hipotenusa \(c\) se cumple \(a^2+b^2=c^2\).
+\end{teo}
+
+\begin{proof}[Demostración]
+Se toma un cuadrado de lado \(a+b\) y se colocan en sus esquinas cuatro copias del triángulo, como en la figura. Lo que queda en el centro es un cuadrado de lado \(c\) (sus lados son hipotenusas y sus ángulos suman \(180^\circ\) con los agudos de los triángulos, es decir, son rectos). Comparando áreas, \((a+b)^2=c^2+4\cdot\tfrac{ab}2\). Al desarrollar, \(a^2+2ab+b^2=c^2+2ab\), y cancelando \(2ab\) resulta \(a^2+b^2=c^2\).
+\end{proof}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.55,font=\small]
+  \draw[tinta,thick] (0,0) rectangle (7,7);
+  \draw[oro,very thick] (3,0) -- (7,3) -- (4,7) -- (0,4) -- cycle;
+  \node[below,verdeazul] at (1.5,0) {$a$}; \node[below,rosa] at (5,0) {$b$};
+  \node[right,verdeazul] at (7,1.5) {$a$}; \node[right,rosa] at (7,5) {$b$};
+  \node[oro,below right] at (5.4,1.5) {$c$};
+\end{tikzpicture}
+\\[2pt]{\small\emph{El cuadrado grande tiene lado a + b; el cuadrado inclinado del centro tiene lado c.}}
+\end{center}
+
+\begin{teo}[Recíproco del teorema de Pitágoras]
+Si los lados de un triángulo cumplen \(a^2+b^2=c^2\), el ángulo opuesto al lado \(c\) es recto.
+\end{teo}
+
+\begin{proof}[Demostración]
+Se construye un triángulo rectángulo con catetos \(a\) y \(b\); por el teorema, su hipotenusa \(c'\) cumple \(c'^2=a^2+b^2=c^2\), así que \(c'=c\). Los dos triángulos tienen los tres lados iguales y por lo tanto son congruentes: el original también es rectángulo.
+\end{proof}
+
+\section*{2. Consecuencias}
+
+\begin{prop}[Fórmula de la distancia]
+La distancia entre \(A=(x_1,y_1)\) y \(B=(x_2,y_2)\) es \(d(A,B)=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\).
+\end{prop}
+
+\begin{proof}[Demostración]
+Los puntos \(A\), \(B\) y \(C=(x_2,y_1)\) forman un triángulo rectángulo con catetos de longitud \(|x_2-x_1|\) y \(|y_2-y_1|\) e hipotenusa \(AB\). Se aplica el teorema.
+\end{proof}
+
+\begin{prop}[Ternas pitagóricas]
+Para enteros positivos \(m>n\), los números \(m^2-n^2\), \(2mn\) y \(m^2+n^2\) cumplen el teorema de Pitágoras.
+\end{prop}
+
+\begin{proof}[Demostración]
+\((m^2-n^2)^2+(2mn)^2=m^4-2m^2n^2+n^4+4m^2n^2=m^4+2m^2n^2+n^4=(m^2+n^2)^2\).
+\end{proof}
+
+\section*{3. Ejemplos}
+
+\begin{ejem}[Una escalera]
+Una escalera de 5 m se apoya en una pared con su base a 1.5 m de ella. La altura alcanzada es \(h=\sqrt{5^2-1.5^2}=\sqrt{22.75}\approx4.77\) m.
+\end{ejem}
+
+\begin{ejem}[Distancia entre dos puntos]
+Entre \((-1,2)\) y \((3,5)\): \(d=\sqrt{4^2+3^2}=\sqrt{25}=5\).
+\end{ejem}
+
+\begin{ejem}[Ternas]
+Con \(m=2,\ n=1\) sale \((3,4,5)\); con \(m=3,\ n=2\) sale \((5,12,13)\); con \(m=4,\ n=1\) sale \((15,8,17)\).
+\end{ejem}
+
+\begin{ejem}[Diagonal de un cubo]
+La diagonal de una cara de un cubo de arista \(s\) mide \(s\sqrt2\); la diagonal del cubo es la hipotenusa de un triángulo con catetos \(s\sqrt2\) y \(s\), es decir, \(\sqrt{2s^2+s^2}=s\sqrt3\).
+\end{ejem}
+
+\begin{ejem}[Triángulo de 30° y 60°]
+Un triángulo equilátero de lado 2 se corta con una altura en dos triángulos rectángulos de hipotenusa 2 y un cateto de longitud 1. El otro cateto mide \(\sqrt{4-1}=\sqrt3\), de donde \(\operatorname{sen}\,60^\circ=\tfrac{\sqrt3}2\) y \(\cos60^\circ=\tfrac12\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Decide si un triángulo de lados 8, 15 y 17 es rectángulo.
+\item Halla la distancia entre \((2,-3)\) y \((-4,5)\).
+\item Encuentra otra terna pitagórica con la fórmula de la proposición y verifica que cumple el teorema.
+\item Calcula la diagonal de una caja de \(2\times3\times6\).
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (s. f.). Sección 2.1, \guillemotleft{}The Rectangular Coordinate Systems and Graphs\guillemotright{}. En \emph{Algebra and Trigonometry}. OpenStax. \url{https://openstax.org/books/algebra-and-trigonometry/pages/2-1-the-rectangular-coordinate-systems-and-graphs}
+\item Abramson, J. et al. (2021). Sección 5.4, \guillemotleft{}Right Triangle Trigonometry\guillemotright{}. En \emph{Precalculus 2e}. OpenStax. \url{https://openstax.org/books/precalculus-2e/pages/5-4-right-triangle-trigonometry}
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,76 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{3}{12}
+
+\title{Ecuaciones con una incógnita en los números complejos}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Resuelven ecuaciones cuadráticas, binomias y con conjugado en el campo de los números complejos.
+\normalsize
+
+En \(\mathbb C\) toda ecuación polinomial tiene solución; aquí se resuelven las de segundo grado, las binomias \(z^n=w\) y algunas con conjugado.
+
+\section*{1. Ecuación cuadrática}
+
+\begin{teo}[Fórmula general]
+Las soluciones de \(az^2+bz+c=0\), con \(a\ne0\) y coeficientes reales o complejos, son \(z=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}\), donde \(\sqrt{\ }\) denota cualquiera de las dos raíces cuadradas complejas de \(b^2-4ac\).
+\end{teo}
+
+\begin{proof}[Demostración]
+Completando el cuadrado: \(az^2+bz+c=a\Big[\big(z+\tfrac b{2a}\big)^2-\tfrac{b^2-4ac}{4a^2}\Big]\), que es cero si y solo si \(\big(z+\tfrac b{2a}\big)^2=\tfrac{b^2-4ac}{4a^2}\).
+\end{proof}
+
+Con coeficientes reales, si \(\Delta=b^2-4ac<0\), las soluciones son \(z=\dfrac{-b\pm i\sqrt{-\Delta}}{2a}\), un par de conjugados.
+
+\begin{ejem}[Discriminante negativo]
+\(z^2-2z+5=0\): \(\Delta=4-20=-16\), \(z=\dfrac{2\pm4i}2=1\pm2i\).
+\end{ejem}
+
+\begin{ejem}[Coeficientes complejos]
+\(z^2-(3+i)z+(2+i)=0\): \(\Delta=(3+i)^2-4(2+i)=8+6i-8-4i=2i\). Como \((1+i)^2=2i\), \(z=\dfrac{3+i\pm(1+i)}2\), es decir, \(z=2+i\) o \(z=1\).
+\end{ejem}
+
+\section*{2. Raíces cuadradas y ecuaciones binomias}
+
+Para hallar \(\sqrt{a+bi}\) en forma rectangular se busca \(x+yi\) con \((x+yi)^2=a+bi\), esto es \(x^2-y^2=a\) y \(2xy=b\).
+
+\begin{ejem}[Raíz cuadrada]
+\(\sqrt{3+4i}\): \(x^2-y^2=3\), \(2xy=4\). Como \(|3+4i|=5\), se cumple \(x^2+y^2=5\); luego \(x^2=4\), \(y^2=1\) y \(xy>0\). Las raíces son \(\pm(2+i)\).
+\end{ejem}
+
+\begin{ejem}[Ecuación binomia]
+\(z^4=-16\): por la forma polar, \(z=2e^{i(\pi+2\pi k)/4}\), \(k=0,1,2,3\), es decir, \(\pm\sqrt2\pm\sqrt2\,i\). Y \(z^3=8i\): \(z=2e^{i(\pi/2+2\pi k)/3}\), con soluciones \(\sqrt3+i\), \(-\sqrt3+i\), \(-2i\).
+\end{ejem}
+
+\section*{3. Ecuaciones con conjugado}
+
+\begin{ejem}[Con \(z\) y \(\bar z\)]
+Se resuelve \(z^2=\bar z\). Con \(z=x+yi\): \(x^2-y^2=x\) y \(2xy=-y\). Si \(y=0\): \(x^2=x\), así que \(z=0\) o \(z=1\). Si \(y\ne0\): \(x=-\tfrac12\) y \(\tfrac14-y^2=-\tfrac12\), de donde \(y=\pm\tfrac{\sqrt3}2\). Las cuatro soluciones son \(0\), \(1\) y \(-\tfrac12\pm\tfrac{\sqrt3}2i\).
+\end{ejem}
+
+\begin{ejem}[Dos incógnitas]
+Se resuelve \((1+i)z+2\bar z=3+i\). Con \(z=x+yi\): \((1+i)(x+yi)=(x-y)+(x+y)i\) y \(2\bar z=2x-2yi\). La suma es \((3x-y)+(x-y)i\). Al igualar con \(3+i\): \(3x-y=3\) y \(x-y=1\). Restando, \(2x=2\), así que \(x=1\), \(y=0\) y \(z=1\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Resuelve \(z^2+2z+10=0\) y \(z^2+(1-i)z-i=0\).
+\item Halla \(\sqrt{-5+12i}\).
+\item Resuelve \(z^3=-8\) y representa las raíces.
+\item Resuelve \(z\bar z+2z=3+2i\) (sugerencia: \(z=x+yi\)).
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (2021). Sección 2.4, \guillemotleft{}Complex Numbers\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/2-4-complex-numbers}
+\item Abramson, J. et al. (2021). Sección 8.5, \guillemotleft{}Polar Form of Complex Numbers\guillemotright{}. En \emph{Precalculus 2e}. OpenStax. \url{https://openstax.org/books/precalculus-2e/pages/8-5-polar-form-of-complex-numbers}
+\end{itemize}
+
+\end{document}

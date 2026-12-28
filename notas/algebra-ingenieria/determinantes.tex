@@ -1,0 +1,90 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{6}{21}
+
+\title{Determinantes: propiedades, regla de Sarrus, cofactores y condensación}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Definen el determinante por cofactores, enuncian sus propiedades, usan Sarrus y calculan con las condensaciones de Chió y de Dodgson.
+\normalsize
+
+El determinante asigna a cada matriz cuadrada un número que dice, entre otras cosas, si la matriz es invertible. Aquí se ven sus propiedades y tres formas de calcularlo.
+
+\section*{1. Definición por cofactores}
+
+\begin{defn}[Determinante de orden 1, 2 y 3]
+\(\det(a)=a\) y \(\det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc\). Para \(n\ge2\), el \emph{menor} \(M_{ij}\) es el determinante de la submatriz que resulta de quitar el renglón \(i\) y la columna \(j\), y el \emph{cofactor} es \(C_{ij}=(-1)^{i+j}M_{ij}\). El determinante se define como la expansión por cofactores del primer renglón: \(\det A=\sum_{j=1}^na_{1j}C_{1j}\).
+\end{defn}
+
+\begin{teo}[Expansión por cualquier renglón o columna]
+Para cualquier \(i\): \(\det A=\sum_ja_{ij}C_{ij}\), y para cualquier columna \(j\): \(\det A=\sum_ia_{ij}C_{ij}\).
+\end{teo}
+
+Este resultado se acepta sin demostración. Permite elegir el renglón o la columna con más ceros, lo que reduce el trabajo.
+
+\begin{ejem}[Expansión por una columna]
+Se calcula \(\begin{vmatrix}2&0&1\\1&1&0\\0&1&2\end{vmatrix}\) desarrollando por la tercera columna, donde hay un cero: \(1\cdot(+1)\)\(\begin{vmatrix}1&1\\0&1\end{vmatrix}\)\(+0+2\cdot(+1)\)\(\begin{vmatrix}2&0\\1&1\end{vmatrix}\)\(=1\cdot1+2\cdot2=5\).
+\end{ejem}
+
+\section*{2. Regla de Sarrus}
+
+Solo para matrices de \(3\times3\): se suman los productos de las tres diagonales que bajan hacia la derecha (\(a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}\)) y se restan los de las tres que suben (\(a_{13}a_{22}a_{31}+a_{11}a_{23}a_{32}+a_{12}a_{21}a_{33}\)). Equivale a desarrollar por cofactores.
+
+\begin{ejem}[Sarrus]
+Para la misma matriz: suman \(2\cdot1\cdot2+0\cdot0\cdot0+1\cdot1\cdot1=5\) y restan \(1\cdot1\cdot0+2\cdot0\cdot1+0\cdot1\cdot2=0\). El determinante es \(5\), igual que antes. La regla no se extiende a \(4\times4\).
+\end{ejem}
+
+\section*{3. Propiedades}
+
+\begin{teo}[Propiedades del determinante]
+Sea \(A\) cuadrada. (1) \(\det A^T=\det A\). (2) Intercambiar dos renglones cambia el signo. (3) Multiplicar un renglón por \(c\) multiplica el determinante por \(c\); por tanto \(\det(cA)=c^n\det A\). (4) Sumar a un renglón un múltiplo de otro no cambia el determinante. (5) Si dos renglones son iguales o hay un renglón de ceros, \(\det A=0\). (6) \(\det(AB)=\det A\det B\). (7) \(A\) es invertible si y solo si \(\det A\ne0\), y entonces \(\det A^{-1}=1/\det A\). (8) El determinante de una matriz triangular es el producto de su diagonal.
+\end{teo}
+
+Estas propiedades valen igual para columnas. Se verifica (5) a partir de (2): si dos renglones son iguales, al intercambiarlos la matriz no cambia pero el determinante cambia de signo, así que \(\det A=-\det A\) y \(\det A=0\). De (6) y (7): si \(A\) es invertible, \(\det A\cdot\det A^{-1}=\det I=1\), así que \(\det A\ne0\).
+
+\begin{ejem}[Calcular con operaciones elementales]
+Para \(A=\)\(\begin{pmatrix}1&2&3\\0&1&4\\5&6&0\end{pmatrix}\): \(R_3\leftarrow R_3-5R_1\) da \((0,-4,-15)\); \(R_3\leftarrow R_3+4R_2\) da \((0,0,1)\). Como solo se sumaron múltiplos, \(\det A=1\cdot1\cdot1=1\) (producto de la diagonal triangular).
+\end{ejem}
+
+\begin{ejem}[Propiedad multiplicativa]
+Si \(\det A=3\) y \(\det B=-2\) con \(A,B\) de \(3\times3\): \(\det(AB)=-6\), \(\det(2A)=8\cdot3=24\), \(\det(A^{-1})=\tfrac13\).
+\end{ejem}
+
+\section*{4. Condensación}
+
+Es una familia de métodos que reducen un determinante de orden \(n\) a otro de orden \(n-1\). \emph{Condensación de Chió:} si \(a_{11}\ne0\), se forma la matriz \(B\) de \((n-1)\times(n-1)\) con \(b_{ij}=a_{11}a_{i+1,j+1}-a_{1,j+1}a_{i+1,1}\), y entonces \(\det A=\dfrac{\det B}{a_{11}^{\,n-2}}\).
+
+\begin{ejem}[Chió]
+Sea \(A=\)\(\begin{pmatrix}2&1&3\\1&4&2\\3&1&5\end{pmatrix}\). Con \(a_{11}=2\): \(b_{11}=2\cdot4-1\cdot1=7\), \(b_{12}=2\cdot2-3\cdot1=1\), \(b_{21}=2\cdot1-1\cdot3=-1\), \(b_{22}=2\cdot5-3\cdot3=1\). Entonces \(\det B=7\cdot1-1\cdot(-1)=8\) y \(\det A=\dfrac8{2^{3-2}}=4\). Se comprueba por cofactores: \(2(18)-1(-1)+3(-11)=36+1-33=4\).
+\end{ejem}
+
+\emph{Condensación de Dodgson} (1866, atribuida a Lewis Carroll): se forma la matriz de los determinantes \(2\times2\) de submatrices consecutivas, se reduce una vez más y se divide cada entrada por la entrada central correspondiente de la matriz de dos pasos antes; sirve cuando no hay ceros en el interior.
+
+\begin{ejem}[Dodgson]
+Con la misma \(A\): los menores \(2\times2\) consecutivos dan la matriz \(\begin{pmatrix}7&-10\\-11&18\end{pmatrix}\). El siguiente paso calcula su determinante, \(7\cdot18-(-10)(-11)=16\), y lo divide entre la entrada central de \(A\), \(a_{22}=4\): \(16/4=4=\det A\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Calcula \(\begin{vmatrix}1&2&0\\3&-1&4\\2&0&1\end{vmatrix}\) por Sarrus y por cofactores.
+\item Usa operaciones elementales para calcular \(\begin{vmatrix}1&2&3&4\\0&1&2&3\\0&0&1&2\\2&4&6&9\end{vmatrix}\).
+\item Si \(\det A=5\) con \(A\) de \(4\times4\), ?`cuánto vale \(\det(3A)\)?
+\item Calcula con Chió \(\begin{vmatrix}1&2&1\\3&1&2\\2&4&1\end{vmatrix}\).
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Determinant}. \url{https://en.wikipedia.org/wiki/Determinant}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Minor (linear algebra)}. \url{https://en.wikipedia.org/wiki/Minor_(linear_algebra)}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Dodgson condensation}. \url{https://en.wikipedia.org/wiki/Dodgson_condensation}
+\item Wolfram MathWorld (s. f.). \emph{Chió Pivotal Condensation}. \url{https://mathworld.wolfram.com/ChioPivotalCondensation.html}
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,36 @@
+<!-- Fragmento de las notas de numeros-reales (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Los racionales no alcanzan para medir todo: la diagonal de un cuadrado de lado \(1\) no es racional. Los números reales \(\mathbb R\) incorporan esos números y completan la recta numérica.</p>
+<h4>1. Irracionales</h4>
+<div class="def"><b>Definición 2.13 (Número irracional).</b> Un número real es <i>irracional</i> si no es racional; su expansión decimal no es finita ni periódica.</div>
+<div class="thm"><b>Teorema 2.14 (\(\sqrt2\) es irracional).</b> <i>No existen enteros \(p,q\) con \(q\ne0\) tales que \((p/q)^2=2\).</i></div>
+<p><i>Demostración.</i> Si \(\sqrt2=p/q\) en forma irreducible, entonces \(p^2=2q^2\), así que \(p^2\) es par y por tanto \(p\) es par, \(p=2k\). Resulta \(4k^2=2q^2\), es decir, \(q^2=2k^2\), y \(q\) también es par. Esto contradice que la fracción sea irreducible. &#8718;</p>
+<h4>2. Completitud</h4>
+<div class="def"><b>Definición 2.15 (Cota superior y supremo).</b> Un conjunto \(A\subseteq\mathbb R\) está acotado superiormente si hay \(M\) con \(a\le M\) para todo \(a\in A\). El <i>supremo</i> de \(A\) es la menor de sus cotas superiores.</div>
+<div class="def"><b>Definición 2.16 (Axioma de completitud).</b> Todo subconjunto no vacío de \(\mathbb R\) acotado superiormente tiene supremo en \(\mathbb R\).</div>
+<p>Los racionales no cumplen esta propiedad: el conjunto \(\{q\in\mathbb Q:q^2&lt;2\}\) está acotado superiormente, pero su supremo sería \(\sqrt2\notin\mathbb Q\). Esa es la diferencia entre \(\mathbb Q\) y \(\mathbb R\), y es lo que hace que la recta no tenga «huecos». Los racionales siguen siendo densos en \(\mathbb R\): entre dos reales distintos siempre hay un racional.</p>
+<h4>3. Valor absoluto</h4>
+<div class="def"><b>Definición 2.17 (Valor absoluto).</b> \(|x|=x\) si \(x\ge0\) y \(|x|=-x\) si \(x&lt;0\). Es la distancia de \(x\) a \(0\), y \(|x-y|\) es la distancia entre \(x\) y \(y\).</div>
+<div class="thm"><b>Proposición 2.18 (Propiedades).</b> <i>Para todo \(x,y\in\mathbb R\): \(|xy|=|x||y|\), \(|x|\ge0\) con igualdad solo si \(x=0\), y la <i>desigualdad del triángulo</i> \(|x+y|\le|x|+|y|\).</i></div>
+<p><i>Demostración.</i> Para la desigualdad del triángulo, \(-|x|\le x\le|x|\) y \(-|y|\le y\le|y|\); al sumar, \(-(|x|+|y|)\le x+y\le|x|+|y|\), que equivale a \(|x+y|\le|x|+|y|\). &#8718;</p>
+<h4>4. Desigualdades</h4>
+<div class="thm"><b>Proposición 2.19 (Propiedades del orden).</b> <i>Si \(a&lt;b\) entonces \(a+c&lt;b+c\); si \(c&gt;0\), \(ac&lt;bc\); si \(c&lt;0\), \(ac&gt;bc\). Para \(k&gt;0\): \(|x|&lt;k\iff-k&lt;x&lt;k\) y \(|x|&gt;k\iff x&lt;-k\) o \(x&gt;k\).</i></div>
+<div class="ej"><b>Ejemplo 1 (Una desigualdad lineal).</b> \(3-2x\le7\iff-2x\le4\iff x\ge-2\); al dividir entre \(-2\) la desigualdad se invierte. La solución es \([-2,\infty)\).</div>
+<div class="ej"><b>Ejemplo 2 (Valor absoluto).</b> \(|2x-1|&lt;5\iff-5&lt;2x-1&lt;5\iff-4&lt;2x&lt;6\iff-2&lt;x&lt;3\). Y \(|x+3|\ge2\iff x+3\le-2\) o \(x+3\ge2\), o sea \(x\le-5\) o \(x\ge-1\).</div>
+<div class="ej"><b>Ejemplo 3 (Desigualdad cuadrática).</b> \(x^2-x-6&gt;0\iff(x-3)(x+2)&gt;0\). El producto es positivo si ambos factores tienen el mismo signo: \(x&lt;-2\) o \(x&gt;3\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Demuestra que \(\sqrt3\) es irracional con un argumento parecido al de \(\sqrt2\).</li>
+<li>Resuelve \(|3x+2|\le7\) y \(\dfrac{x+1}{x-2}\ge0\).</li>
+<li>Demuestra que \(\big||x|-|y|\big|\le|x-y|\).</li>
+<li>Halla el supremo de \(\{1-\tfrac1n:n\in\mathbb N\}\).</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (s. f.). Sección 1.1, «Real Numbers: Algebra Essentials». En <i>College Algebra</i>. OpenStax. https://openstax.org/books/college-algebra/pages/1-1-real-numbers-algebra-essentials</li>
+<li>Abramson, J. et al. (2021). Sección 2.7, «Linear Inequalities and Absolute Value Inequalities». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/2-7-linear-inequalities-and-absolute-value-inequalities</li>
+<li>Wikipedia (consultado en diciembre de 2026). <i>Real number</i>. https://en.wikipedia.org/wiki/Real_number</li>
+<li>Wikipedia (consultado en diciembre de 2026). <i>Least-upper-bound property</i>. https://en.wikipedia.org/wiki/Least-upper-bound_property</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/numeros-reales.tex" target="_blank" rel="noopener">numeros-reales.tex</a>.</p>

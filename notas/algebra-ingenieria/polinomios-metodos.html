@@ -1,0 +1,28 @@
+<!-- Fragmento de las notas de polinomios-metodos (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>No hay una fórmula general para las raíces de cualquier polinomio, pero dos resultados ayudan a encontrar las que son racionales y a saber cuántas son reales.</p>
+<h4>1. Raíces racionales</h4>
+<div class="thm"><b>Teorema 4.11 (Teorema de las raíces racionales).</b> <i>Sea \(f=a_nx^n+\cdots+a_0\) con coeficientes enteros, \(a_n\ne0\) y \(a_0\ne0\). Si \(p/q\) es una raíz racional en forma irreducible, entonces \(p\) divide a \(a_0\) y \(q\) divide a \(a_n\).</i></div>
+<p><i>Demostración.</i> De \(f(p/q)=0\), al multiplicar por \(q^n\): \(a_np^n+a_{n-1}p^{n-1}q+\cdots+a_0q^n=0\). Todos los términos salvo el último tienen a \(p\) como factor, así que \(p\mid a_0q^n\). Como \(p\) y \(q\) no tienen factores comunes, \(p\mid a_0\). Análogamente, todos los términos salvo el primero son múltiplos de \(q\), así que \(q\mid a_np^n\) y entonces \(q\mid a_n\). &#8718;</p>
+<div class="ej"><b>Ejemplo 1 (Aplicación).</b> Para \(f=2x^3-3x^2-11x+6\), los candidatos \(p/q\) con \(p\mid6\) y \(q\mid2\) son \(\pm1,\pm2,\pm3,\pm6,\pm\tfrac12,\pm\tfrac32\). Se encuentra \(f(3)=54-27-33+6=0\). La división sintética con \(k=3\) da \(2,3,-2,0\), de modo que \(f=(x-3)(2x^2+3x-2)=(x-3)(2x-1)(x+2)\). Las raíces son \(3,\ \tfrac12,\ -2\).</div>
+<div class="ej"><b>Ejemplo 2 (Sin raíces racionales).</b> \(x^3-2\) tiene candidatos \(\pm1,\pm2\) y ninguno es raíz (\(1-2\), \(-1-2\), \(8-2\), \(-8-2\) son distintos de \(0\)), así que \(\sqrt[3]2\) es irracional.</div>
+<h4>2. Regla de los signos de Descartes</h4>
+<div class="thm"><b>Teorema 4.12 (Regla de los signos de Descartes).</b> <i>Sea \(f\) un polinomio real. El número de raíces reales positivas, contadas con multiplicidad, es igual al número de cambios de signo en la sucesión de coeficientes no nulos de \(f(x)\), o menor que éste en un número par. El número de raíces negativas se obtiene igual con \(f(-x)\).</i></div>
+<p>Este resultado se usa sin demostración. Ayuda a acotar cuántas raíces reales hay de cada signo.</p>
+<div class="ej"><b>Ejemplo 3 (Contar cambios de signo).</b> \(f=2x^3-3x^2-11x+6\): los signos son \(+,-,-,+\), dos cambios, de modo que hay \(2\) o \(0\) raíces positivas. Además \(f(-x)=-2x^3-3x^2+11x+6\) tiene signos \(-,-,+,+\), un cambio, y por tanto exactamente una raíz negativa. Coincide con \(3,\tfrac12\) y \(-2\).</div>
+<div class="ej"><b>Ejemplo 4 (Sin raíces negativas).</b> \(g=x^3-x^2+x-1=(x-1)(x^2+1)\): \(g\) tiene tres cambios de signo (\(3\) o \(1\) raíces positivas) y \(g(-x)=-x^3-x^2-x-1\) no tiene cambios, así que no hay raíces negativas. La única raíz real es \(1\); las otras dos son \(\pm i\).</div>
+<div class="ej"><b>Ejemplo 5 (Estrategia completa).</b> Para \(h=x^4-5x^2+4\): se factoriza con \(u=x^2\), \(u^2-5u+4=(u-1)(u-4)\), y las raíces son \(\pm1,\pm2\). Descartes dice que hay \(2\) o \(0\) positivas y \(2\) o \(0\) negativas; la factorización lo confirma.</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Halla todas las raíces de \(2x^3+x^2-13x+6\).</li>
+<li>Usa el teorema de las raíces racionales para mostrar que \(x^2-3\) no tiene raíces racionales.</li>
+<li>Aplica Descartes a \(x^4+x^3-x-1\) y verifica factorizando.</li>
+<li>Resuelve \(x^4-3x^3-3x^2+11x-6=0\) sabiendo que tiene raíces enteras.</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (2021). Sección 5.5, «Zeros of Polynomial Functions». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions</li>
+<li>Abramson, J. et al. (2021). Sección 3.6, «Zeros of Polynomial Functions». En <i>Precalculus 2e</i>. OpenStax. https://openstax.org/books/precalculus-2e/pages/3-6-zeros-of-polynomial-functions</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/polinomios-metodos.tex" target="_blank" rel="noopener">polinomios-metodos.tex</a>.</p>

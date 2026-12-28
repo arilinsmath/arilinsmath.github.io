@@ -1,0 +1,31 @@
+<!-- Fragmento de las notas de polinomios-definicion (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Un polinomio es una expresión como \(2x^3-5x+1\): una suma de potencias enteras no negativas de una variable con coeficientes fijos. Aquí se fijan los nombres y se verifica que sus operaciones se comportan como las de los enteros.</p>
+<h4>1. Definición</h4>
+<div class="def"><b>Definición 4.1 (Polinomio).</b> Un polinomio en \(x\) con coeficientes en \(\mathbb R\) (o en \(\mathbb C\)) es una expresión \(p(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0\). Si \(a_n\ne0\), \(n\) es el <i>grado</i> de \(p\), \(\operatorname{gr}p=n\), y \(a_n\) es el <i>coeficiente principal</i>. Un polinomio es <i>mónico</i> si \(a_n=1\). Los polinomios constantes no nulos tienen grado \(0\); al polinomio \(0\) no se le asigna grado.</div>
+<p>Dos polinomios son iguales cuando tienen los mismos coeficientes, término a término.</p>
+<h4>2. Operaciones</h4>
+<p>La suma y la resta se hacen coeficiente a coeficiente. El producto se obtiene con la propiedad distributiva y la regla \(x^m\cdot x^k=x^{m+k}\).</p>
+<div class="thm"><b>Proposición 4.2 (Grado de una suma y de un producto).</b> <i>Si \(p\) y \(q\) no son nulos, \(\operatorname{gr}(pq)=\operatorname{gr}p+\operatorname{gr}q\) y \(\operatorname{gr}(p+q)\le\max\{\operatorname{gr}p,\operatorname{gr}q\}\).</i></div>
+<p><i>Demostración.</i> El término de mayor grado de \(pq\) es el producto de los términos de mayor grado de \(p\) y \(q\), \(a_nb_mx^{n+m}\), y \(a_nb_m\ne0\) por ser no nulos los dos factores. Para la suma, ningún término de \(p+q\) supera el mayor grado de ambos; puede ser menor si se cancelan los coeficientes principales. &#8718;</p>
+<div class="ej"><b>Ejemplo 1 (Suma y producto).</b> Sean \(p=x^3-2x+1\) y \(q=2x^2+x-3\). Entonces \(p+q=x^3+2x^2-x-2\) y \(pq=2x^5+x^4-4x^3-3x^3+(2-2)x^2+(6+1)x-3=2x^5+x^4-7x^3+7x-3\).</div>
+<div class="ej"><b>Ejemplo 2 (Cancelación de grados).</b> Si \(p=x^3+x\) y \(q=-x^3+2\), entonces \(p+q=x+2\) tiene grado \(1&lt;3\).</div>
+<div class="ej"><b>Ejemplo 3 (Igualdad de polinomios).</b> Si \(a(x+1)^2+b(x+1)+c=x^2+5x+7\), se desarrolla \(ax^2+(2a+b)x+(a+b+c)\) y se comparan coeficientes: \(a=1\), \(2a+b=5\), \(a+b+c=7\). Resulta \(a=1\), \(b=3\), \(c=3\).</div>
+<h4>3. Evaluación</h4>
+<div class="def"><b>Definición 4.3 (Valor de un polinomio).</b> El valor de \(p\) en \(k\) es \(p(k)=a_nk^n+\cdots+a_1k+a_0\). Se dice que \(k\) es una <i>raíz</i> (o cero) de \(p\) si \(p(k)=0\).</div>
+<p>Evaluar es compatible con las operaciones: \((p+q)(k)=p(k)+q(k)\) y \((pq)(k)=p(k)q(k)\). Esto es lo que se usa en la nota siguiente para estudiar divisiones.</p>
+<div class="ej"><b>Ejemplo 4 (Evaluación).</b> Si \(p=x^3-4x+2\), entonces \(p(2)=8-8+2=2\) y \(p(-1)=-1+4+2=5\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Calcula \((x^2+x+1)(x^2-x+1)\) e indica su grado.</li>
+<li>Halla \(a,b,c\) con \(a(x-1)^2+b(x-1)+c=2x^2-3x+5\).</li>
+<li>Si \(\operatorname{gr}p=3\) y \(\operatorname{gr}q=2\), ¿qué grados puede tener \(p+q\)? ¿Y \(p\cdot q\)?</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (2021). Sección 5.4, «Dividing Polynomials». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/5-4-dividing-polynomials</li>
+<li>Abramson, J. et al. (2021). Sección 5.5, «Zeros of Polynomial Functions». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions</li>
+<li>Abramson, J. et al. (2021). Sección 3.6, «Zeros of Polynomial Functions». En <i>Precalculus 2e</i>. OpenStax. https://openstax.org/books/precalculus-2e/pages/3-6-zeros-of-polynomial-functions</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/polinomios-definicion.tex" target="_blank" rel="noopener">polinomios-definicion.tex</a>.</p>

@@ -1,0 +1,99 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{5}{1}
+
+\title{Ecuaciones y sistemas lineales, clasificación de soluciones y sistemas homogéneos}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Definen los sistemas lineales, demuestran que tienen cero, una o infinitas soluciones y estudian los sistemas homogéneos.
+\normalsize
+
+Un sistema de ecuaciones lineales es un conjunto de ecuaciones en las mismas incógnitas, todas de primer grado. Resolverlo es encontrar los valores que cumplen todas a la vez.
+
+\section*{1. Definiciones}
+
+\begin{defn}[Ecuación y sistema lineal]
+Una ecuación lineal en \(x_1,\dots,x_n\) es \(a_1x_1+\cdots+a_nx_n=b\), con \(a_i,b\) constantes. Un sistema de \(m\) ecuaciones en \(n\) incógnitas es una lista de \(m\) de ellas. Una \emph{solución} es una lista \((s_1,\dots,s_n)\) que satisface todas las ecuaciones.
+\end{defn}
+
+\begin{defn}[Clasificación]
+Un sistema es \emph{inconsistente} si no tiene solución y \emph{consistente} si tiene al menos una. Un sistema consistente es \emph{independiente} si la solución es única y \emph{dependiente} si tiene infinitas soluciones.
+\end{defn}
+
+\begin{teo}[Tres posibilidades]
+Un sistema lineal tiene ninguna solución, una sola o infinitas soluciones; nunca exactamente dos o tres.
+\end{teo}
+
+\begin{proof}[Demostración]
+Supóngase que \(s\) y \(t\) son dos soluciones distintas. Para cada real \(\lambda\), el punto \(u=\lambda s+(1-\lambda)t\) también es solución: en cada ecuación, \(a\cdot u=\lambda(a\cdot s)+(1-\lambda)(a\cdot t)=\lambda b+(1-\lambda)b=b\). Como hay infinitos valores de \(\lambda\) que dan puntos distintos, hay infinitas soluciones.
+\end{proof}
+
+Geométricamente, en dos incógnitas cada ecuación es una recta: si las rectas se cortan en un punto, la solución es única; si coinciden, hay infinitas; si son paralelas y distintas, no hay solución. En tres incógnitas las ecuaciones son planos.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.6]\draw(0,0)--(3,2);\draw(0,2)--(3,0);\node at(1.5,-.6){\small una solución};\begin{scope}[xshift=4.5cm]\draw(0,0.3)--(3,2);\draw(0,1.2)--(3,2.9);\node at(1.5,-.6){\small ninguna};\end{scope}\begin{scope}[xshift=9cm]\draw(0,0.3)--(3,2.3);\draw[dashed](0,0.3)--(3,2.3);\node at(1.5,-.6){\small infinitas};\end{scope}\end{tikzpicture}
+\\[2pt]{\small\emph{Dos ecuaciones con dos incógnitas: rectas que se cortan, paralelas o iguales.}}
+\end{center}
+
+\section*{2. Ejemplos}
+
+\begin{ejem}[Solución única]
+\(x+y=3\), \(x-y=1\): sumando, \(2x=4\); \(x=2\), \(y=1\).
+\end{ejem}
+
+\begin{ejem}[Sin solución]
+\(x+y=3\), \(2x+2y=8\): al dividir la segunda entre \(2\) queda \(x+y=4\), que contradice la primera. Es inconsistente.
+\end{ejem}
+
+\begin{ejem}[Infinitas soluciones]
+\(x+y=3\), \(2x+2y=6\): son la misma recta. Con \(y=t\) libre, \(x=3-t\); las soluciones son \((3-t,\,t)\) con \(t\in\mathbb R\).
+\end{ejem}
+
+\begin{ejem}[Tres incógnitas]
+\(x+y+z=6\), \(x-y=0\): con \(y=t\), \(x=t\) y \(z=6-2t\). Hay una recta de soluciones, \((t,t,6-2t)\).
+\end{ejem}
+
+\section*{3. Sistemas homogéneos}
+
+\begin{defn}[Sistema homogéneo]
+Es un sistema en el que todos los términos independientes son cero, \(a_1x_1+\cdots+a_nx_n=0\) en cada ecuación.
+\end{defn}
+
+\begin{prop}[El sistema homogéneo siempre es consistente]
+Todo sistema homogéneo tiene la solución \emph{trivial} \(x_1=\cdots=x_n=0\). Por tanto, o es la única solución o hay infinitas.
+\end{prop}
+
+\begin{proof}[Demostración]
+Al sustituir ceros, cada ecuación queda \(0=0\). El teorema de las tres posibilidades excluye que haya un número finito mayor que uno de soluciones.
+\end{proof}
+
+\begin{prop}[Más incógnitas que ecuaciones]
+Un sistema homogéneo con más incógnitas que ecuaciones tiene soluciones no triviales. (Se demuestra en la nota siguiente con la eliminación de Gauss, pues el sistema escalonado tiene variables libres.)
+\end{prop}
+
+\begin{ejem}[Homogéneo]
+\(x+2y-z=0\), \(2x+y+z=0\): al restar el doble de la primera a la segunda, \(-3y+3z=0\), así que \(y=z\); entonces \(x=-2y+z=-z\). Las soluciones son \((-t,t,t)\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Clasifica y resuelve \(2x-y=1\), \(4x-2y=2\).
+\item Clasifica \(x+2y=5\), \(3x+6y=10\) y justifica geométricamente.
+\item Resuelve el sistema homogéneo \(x+y+z=0\), \(x-y+z=0\).
+\item Si un sistema tiene soluciones \((1,2)\) y \((3,4)\), halla otra solución distinta.
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (2021). Sección 7.1, \guillemotleft{}Systems of Linear Equations: Two Variables\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/7-1-systems-of-linear-equations-two-variables}
+\item Abramson, J. et al. (2021). Sección 7.2, \guillemotleft{}Systems of Linear Equations: Three Variables\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/7-2-systems-of-linear-equations-three-variables}
+\end{itemize}
+
+\end{document}

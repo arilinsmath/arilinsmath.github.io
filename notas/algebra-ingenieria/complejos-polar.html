@@ -1,0 +1,34 @@
+<!-- Fragmento de las notas de complejos-polar (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Con coordenadas polares los productos, potencias y raíces de complejos se vuelven sencillos: los módulos se multiplican y los ángulos se suman.</p>
+<h4>1. Módulo y argumento</h4>
+<div class="def"><b>Definición 3.5 (Forma polar).</b> Si \(z=a+bi\ne0\), su módulo es \(r=|z|=\sqrt{a^2+b^2}\) y un <i>argumento</i> es un ángulo \(\theta\) con \(a=r\cos\theta\) y \(b=r\operatorname{sen}\theta\). Entonces \(z=r(\cos\theta+i\operatorname{sen}\theta)\), forma polar o trigonométrica, que suele abreviarse \(r\operatorname{cis}\theta\).</div>
+<p>El argumento no es único: \(\theta\) y \(\theta+2\pi k\) dan el mismo complejo. El <i>argumento principal</i> es el único en \((-\pi,\pi]\). Se calcula con \(\tan\theta=b/a\) eligiendo el cuadrante según los signos de \(a\) y \(b\) (nota sobre los signos en los cuadrantes).</p>
+<h4>2. Producto, cociente, potencias</h4>
+<div class="thm"><b>Teorema 3.6 (Producto y cociente).</b> <i>Si \(z_1=r_1(\cos\theta_1+i\operatorname{sen}\theta_1)\) y \(z_2=r_2(\cos\theta_2+i\operatorname{sen}\theta_2)\), entonces \(z_1z_2=r_1r_2\big(\cos(\theta_1+\theta_2)+i\operatorname{sen}(\theta_1+\theta_2)\big)\) y, si \(z_2\ne0\), \(\dfrac{z_1}{z_2}=\dfrac{r_1}{r_2}\big(\cos(\theta_1-\theta_2)+i\operatorname{sen}(\theta_1-\theta_2)\big)\).</i></div>
+<p><i>Demostración.</i> Al multiplicar, la parte real es \(r_1r_2(\cos\theta_1\cos\theta_2-\operatorname{sen}\theta_1\operatorname{sen}\theta_2)=r_1r_2\cos(\theta_1+\theta_2)\) y la imaginaria es \(r_1r_2(\operatorname{sen}\theta_1\cos\theta_2+\cos\theta_1\operatorname{sen}\theta_2)=r_1r_2\operatorname{sen}(\theta_1+\theta_2)\), por las fórmulas de suma de ángulos. El cociente se obtiene porque el recíproco de \(r(\cos\theta+i\operatorname{sen}\theta)\) es \(\frac1r(\cos\theta-i\operatorname{sen}\theta)=\frac1r(\cos(-\theta)+i\operatorname{sen}(-\theta))\). &#8718;</p>
+<div class="thm"><b>Teorema 3.7 (Teorema de De Moivre).</b> <i>Para todo entero \(n\), \(\big[r(\cos\theta+i\operatorname{sen}\theta)\big]^n=r^n(\cos n\theta+i\operatorname{sen}n\theta)\).</i></div>
+<p><i>Demostración.</i> Para \(n\ge1\), se usa inducción con el teorema del producto: la base es trivial y \(z^{n+1}=z^n\cdot z\) suma ángulos, \(n\theta+\theta\). Para \(n=0\) el resultado es \(1\), y para \(n&lt;0\) se aplica el recíproco. &#8718;</p>
+<h4>3. Raíces</h4>
+<div class="thm"><b>Teorema 3.8 (Raíces \(n\)-ésimas).</b> <i>Si \(w=\rho(\cos\varphi+i\operatorname{sen}\varphi)\ne0\), la ecuación \(z^n=w\) tiene exactamente \(n\) soluciones: \(z_k=\sqrt[n]{\rho}\left(\cos\dfrac{\varphi+2\pi k}n+i\operatorname{sen}\dfrac{\varphi+2\pi k}n\right)\), \(k=0,1,\dots,n-1\).</i></div>
+<p><i>Demostración.</i> Por De Moivre, \(z=r(\cos\theta+i\operatorname{sen}\theta)\) cumple \(z^n=w\) si y solo si \(r^n=\rho\) y \(n\theta=\varphi+2\pi k\) para algún entero \(k\). Los valores \(k=0,\dots,n-1\) dan ángulos distintos y a partir de \(k=n\) los ángulos se repiten módulo \(2\pi\). &#8718;</p>
+<p>Las \(n\) raíces están en una circunferencia de radio \(\sqrt[n]\rho\) y son los vértices de un polígono regular de \(n\) lados.</p>
+<div class="ej"><b>Ejemplo 1 (Pasar a polar).</b> \(z=1+i\): \(r=\sqrt2\) y \(\theta=\tfrac\pi4\), así que \(z=\sqrt2(\cos\tfrac\pi4+i\operatorname{sen}\tfrac\pi4)\). Para \(z=-\sqrt3+i\): \(r=2\) y el punto está en el segundo cuadrante con ángulo de referencia \(\tfrac\pi6\), de modo que \(\theta=\tfrac{5\pi}6\).</div>
+<div class="ej"><b>Ejemplo 2 (Potencia).</b> \((1+i)^{8}=(\sqrt2)^8\big(\cos2\pi+i\operatorname{sen}2\pi\big)=16\).</div>
+<div class="ej"><b>Ejemplo 3 (Raíces cúbicas de la unidad).</b> Para \(z^3=1\): \(\rho=1\), \(\varphi=0\), luego \(z_k=\cos\tfrac{2\pi k}3+i\operatorname{sen}\tfrac{2\pi k}3\): \(z_0=1\), \(z_1=-\tfrac12+\tfrac{\sqrt3}2i\), \(z_2=-\tfrac12-\tfrac{\sqrt3}2i\).</div>
+<div class="ej"><b>Ejemplo 4 (Raíces de un complejo).</b> Las raíces cuartas de \(-16\): \(\rho=16\), \(\varphi=\pi\), así que \(z_k=2\big(\cos\tfrac{\pi+2\pi k}4+i\operatorname{sen}\tfrac{\pi+2\pi k}4\big)\), es decir, \(\pm\sqrt2\pm\sqrt2\,i\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Escribe en forma polar \(-2\), \(3i\) y \(1-\sqrt3\,i\).</li>
+<li>Calcula \((\sqrt3+i)^{6}\) con De Moivre.</li>
+<li>Halla las raíces quintas de \(32\) y localízalas en el plano.</li>
+<li>Con \(z_1=2\operatorname{cis}\tfrac\pi3\) y \(z_2=3\operatorname{cis}\tfrac\pi6\), calcula \(z_1z_2\) y \(z_1/z_2\).</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (2021). Sección 8.5, «Polar Form of Complex Numbers». En <i>Precalculus 2e</i>. OpenStax. https://openstax.org/books/precalculus-2e/pages/8-5-polar-form-of-complex-numbers</li>
+<li>Abramson, J. et al. (2021). Sección 2.4, «Complex Numbers». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/2-4-complex-numbers</li>
+<li>Wikipedia (consultado en diciembre de 2026). <i>Euler's formula</i>. https://en.wikipedia.org/wiki/Euler%27s_formula</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/complejos-polar.tex" target="_blank" rel="noopener">complejos-polar.tex</a>.</p>

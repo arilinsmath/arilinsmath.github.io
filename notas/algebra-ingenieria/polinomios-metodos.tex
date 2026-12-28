@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{4}{11}
+
+\title{Métodos para hallar raíces: raíces racionales y regla de los signos de Descartes}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Prueban el teorema de las raíces racionales y usan la regla de Descartes para acotar el número de raíces reales.
+\normalsize
+
+No hay una fórmula general para las raíces de cualquier polinomio, pero dos resultados ayudan a encontrar las que son racionales y a saber cuántas son reales.
+
+\section*{1. Raíces racionales}
+
+\begin{teo}[Teorema de las raíces racionales]
+Sea \(f=a_nx^n+\cdots+a_0\) con coeficientes enteros, \(a_n\ne0\) y \(a_0\ne0\). Si \(p/q\) es una raíz racional en forma irreducible, entonces \(p\) divide a \(a_0\) y \(q\) divide a \(a_n\).
+\end{teo}
+
+\begin{proof}[Demostración]
+De \(f(p/q)=0\), al multiplicar por \(q^n\): \(a_np^n+a_{n-1}p^{n-1}q+\cdots+a_0q^n=0\). Todos los términos salvo el último tienen a \(p\) como factor, así que \(p\mid a_0q^n\). Como \(p\) y \(q\) no tienen factores comunes, \(p\mid a_0\). Análogamente, todos los términos salvo el primero son múltiplos de \(q\), así que \(q\mid a_np^n\) y entonces \(q\mid a_n\).
+\end{proof}
+
+\begin{ejem}[Aplicación]
+Para \(f=2x^3-3x^2-11x+6\), los candidatos \(p/q\) con \(p\mid6\) y \(q\mid2\) son \(\pm1,\pm2,\pm3,\pm6,\pm\tfrac12,\pm\tfrac32\). Se encuentra \(f(3)=54-27-33+6=0\). La división sintética con \(k=3\) da \(2,3,-2,0\), de modo que \(f=(x-3)(2x^2+3x-2)=(x-3)(2x-1)(x+2)\). Las raíces son \(3,\ \tfrac12,\ -2\).
+\end{ejem}
+
+\begin{ejem}[Sin raíces racionales]
+\(x^3-2\) tiene candidatos \(\pm1,\pm2\) y ninguno es raíz (\(1-2\), \(-1-2\), \(8-2\), \(-8-2\) son distintos de \(0\)), así que \(\sqrt[3]2\) es irracional.
+\end{ejem}
+
+\section*{2. Regla de los signos de Descartes}
+
+\begin{teo}[Regla de los signos de Descartes]
+Sea \(f\) un polinomio real. El número de raíces reales positivas, contadas con multiplicidad, es igual al número de cambios de signo en la sucesión de coeficientes no nulos de \(f(x)\), o menor que éste en un número par. El número de raíces negativas se obtiene igual con \(f(-x)\).
+\end{teo}
+
+Este resultado se usa sin demostración. Ayuda a acotar cuántas raíces reales hay de cada signo.
+
+\begin{ejem}[Contar cambios de signo]
+\(f=2x^3-3x^2-11x+6\): los signos son \(+,-,-,+\), dos cambios, de modo que hay \(2\) o \(0\) raíces positivas. Además \(f(-x)=-2x^3-3x^2+11x+6\) tiene signos \(-,-,+,+\), un cambio, y por tanto exactamente una raíz negativa. Coincide con \(3,\tfrac12\) y \(-2\).
+\end{ejem}
+
+\begin{ejem}[Sin raíces negativas]
+\(g=x^3-x^2+x-1=(x-1)(x^2+1)\): \(g\) tiene tres cambios de signo (\(3\) o \(1\) raíces positivas) y \(g(-x)=-x^3-x^2-x-1\) no tiene cambios, así que no hay raíces negativas. La única raíz real es \(1\); las otras dos son \(\pm i\).
+\end{ejem}
+
+\begin{ejem}[Estrategia completa]
+Para \(h=x^4-5x^2+4\): se factoriza con \(u=x^2\), \(u^2-5u+4=(u-1)(u-4)\), y las raíces son \(\pm1,\pm2\). Descartes dice que hay \(2\) o \(0\) positivas y \(2\) o \(0\) negativas; la factorización lo confirma.
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Halla todas las raíces de \(2x^3+x^2-13x+6\).
+\item Usa el teorema de las raíces racionales para mostrar que \(x^2-3\) no tiene raíces racionales.
+\item Aplica Descartes a \(x^4+x^3-x-1\) y verifica factorizando.
+\item Resuelve \(x^4-3x^3-3x^2+11x-6=0\) sabiendo que tiene raíces enteras.
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (2021). Sección 5.5, \guillemotleft{}Zeros of Polynomial Functions\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions}
+\item Abramson, J. et al. (2021). Sección 3.6, \guillemotleft{}Zeros of Polynomial Functions\guillemotright{}. En \emph{Precalculus 2e}. OpenStax. \url{https://openstax.org/books/precalculus-2e/pages/3-6-zeros-of-polynomial-functions}
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,32 @@
+<!-- Fragmento de las notas de polinomios-division (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Dividir polinomios se parece a dividir enteros: hay un cociente y un residuo menor que el divisor. De ahí salen dos teoremas que conectan raíces y factores.</p>
+<h4>1. Algoritmo de la división</h4>
+<div class="thm"><b>Teorema 4.4 (Algoritmo de la división).</b> <i>Si \(f\) y \(d\) son polinomios con \(d\ne0\), existen polinomios únicos \(q\) (cociente) y \(r\) (residuo) tales que \(f=d\cdot q+r\), donde \(r=0\) o \(\operatorname{gr}r&lt;\operatorname{gr}d\).</i></div>
+<p>La existencia se prueba con el propio procedimiento de división larga: en cada paso se elimina el término de mayor grado del dividendo restando un múltiplo de \(d\), y el grado baja hasta ser menor que el de \(d\).</p>
+<div class="ej"><b>Ejemplo 1 (División larga).</b> Se divide \(f=x^4+3x^2-2x+1\) entre \(d=x^2+x+1\). El primer término del cociente es \(x^2\): \(f-x^2d=-x^3+2x^2-2x+1\). Luego \(-x\): se resta \(-x\,d\) y queda \(3x^2-x+1\). Luego \(+3\): se resta \(3d\) y queda \(-4x-2\), de grado menor que \(2\). Entonces \(q=x^2-x+3\) y \(r=-4x-2\). Se comprueba: \((x^2+x+1)(x^2-x+3)-4x-2=x^4+3x^2+2x+3-4x-2=f\).</div>
+<h4>2. División entre \(x-k\)</h4>
+<div class="thm"><b>Teorema 4.5 (Teorema del residuo).</b> <i>El residuo de dividir \(f\) entre \(x-k\) es \(f(k)\).</i></div>
+<p><i>Demostración.</i> Por el algoritmo, \(f(x)=(x-k)q(x)+r\) con \(r\) constante (pues su grado es menor que \(1\)). Al evaluar en \(x=k\), \(f(k)=0\cdot q(k)+r=r\). &#8718;</p>
+<div class="thm"><b>Teorema 4.6 (Teorema del factor).</b> <i>\(x-k\) es factor de \(f\) si y solo si \(f(k)=0\).</i></div>
+<p><i>Demostración.</i> Por el teorema del residuo, \(x-k\) divide a \(f\) (residuo \(0\)) exactamente cuando \(f(k)=0\). &#8718;</p>
+<h4>3. División sintética</h4>
+<p>Para dividir entre \(x-k\) basta trabajar con los coeficientes. Se escribe \(k\) a la izquierda y los coeficientes de \(f\) en una fila; se baja el primero, y cada coeficiente siguiente se obtiene sumando el coeficiente de \(f\) con el producto \(k\cdot(\text{el anterior})\). Los números obtenidos son los coeficientes del cociente y, el último, el residuo.</p>
+<div class="ej"><b>Ejemplo 2 (División sintética).</b> Dividir \(2x^3-3x^2+4x-5\) entre \(x-2\): los coeficientes son \(2,-3,4,-5\) y \(k=2\). Se baja el \(2\); \(-3+2\cdot2=1\); \(4+2\cdot1=6\); \(-5+2\cdot6=7\). Entonces \(q=2x^2+x+6\) y \(r=7\). Comprobación con el teorema del residuo: \(f(2)=16-12+8-5=7\).</div>
+<div class="ej"><b>Ejemplo 3 (Factorizar).</b> Como \(f=x^3-6x^2+11x-6\) cumple \(f(1)=1-6+11-6=0\), \(x-1\) es factor. La división sintética con \(k=1\) da \(1,-5,6,0\), así que \(f=(x-1)(x^2-5x+6)=(x-1)(x-2)(x-3)\).</div>
+<div class="ej"><b>Ejemplo 4 (Dividir entre \(x+3\)).</b> Se usa \(k=-3\). Para \(x^3+2x^2-5x+1\): \(1\); \(2-3=-1\); \(-5+3=-2\); \(1+6=7\). Cociente \(x^2-x-2\), residuo \(7=f(-3)\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Divide \(x^4-2x^3+x-1\) entre \(x^2-1\) y comprueba el resultado.</li>
+<li>Halla el residuo de dividir \(x^{10}-1\) entre \(x-1\) y entre \(x+1\).</li>
+<li>Determina \(a\) para que \(x+2\) sea factor de \(x^3+ax^2-4x+4\).</li>
+<li>Factoriza \(x^3-7x+6\) probando valores enteros.</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (2021). Sección 5.4, «Dividing Polynomials». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/5-4-dividing-polynomials</li>
+<li>Abramson, J. et al. (2021). Sección 5.5, «Zeros of Polynomial Functions». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions</li>
+<li>Abramson, J. et al. (2021). Sección 3.6, «Zeros of Polynomial Functions». En <i>Precalculus 2e</i>. OpenStax. https://openstax.org/books/precalculus-2e/pages/3-6-zeros-of-polynomial-functions</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/polinomios-division.tex" target="_blank" rel="noopener">polinomios-division.tex</a>.</p>

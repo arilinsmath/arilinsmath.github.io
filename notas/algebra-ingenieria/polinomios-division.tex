@@ -1,0 +1,81 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{4}{4}
+
+\title{División de polinomios, teoremas del residuo y del factor, división sintética}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Dividen polinomios, demuestran los teoremas del residuo y del factor y usan la división sintética para factorizar.
+\normalsize
+
+Dividir polinomios se parece a dividir enteros: hay un cociente y un residuo menor que el divisor. De ahí salen dos teoremas que conectan raíces y factores.
+
+\section*{1. Algoritmo de la división}
+
+\begin{teo}[Algoritmo de la división]
+Si \(f\) y \(d\) son polinomios con \(d\ne0\), existen polinomios únicos \(q\) (cociente) y \(r\) (residuo) tales que \(f=d\cdot q+r\), donde \(r=0\) o \(\operatorname{gr}r<\operatorname{gr}d\).
+\end{teo}
+
+La existencia se prueba con el propio procedimiento de división larga: en cada paso se elimina el término de mayor grado del dividendo restando un múltiplo de \(d\), y el grado baja hasta ser menor que el de \(d\).
+
+\begin{ejem}[División larga]
+Se divide \(f=x^4+3x^2-2x+1\) entre \(d=x^2+x+1\). El primer término del cociente es \(x^2\): \(f-x^2d=-x^3+2x^2-2x+1\). Luego \(-x\): se resta \(-x\,d\) y queda \(3x^2-x+1\). Luego \(+3\): se resta \(3d\) y queda \(-4x-2\), de grado menor que \(2\). Entonces \(q=x^2-x+3\) y \(r=-4x-2\). Se comprueba: \((x^2+x+1)(x^2-x+3)-4x-2=x^4+3x^2+2x+3-4x-2=f\).
+\end{ejem}
+
+\section*{2. División entre \(x-k\)}
+
+\begin{teo}[Teorema del residuo]
+El residuo de dividir \(f\) entre \(x-k\) es \(f(k)\).
+\end{teo}
+
+\begin{proof}[Demostración]
+Por el algoritmo, \(f(x)=(x-k)q(x)+r\) con \(r\) constante (pues su grado es menor que \(1\)). Al evaluar en \(x=k\), \(f(k)=0\cdot q(k)+r=r\).
+\end{proof}
+
+\begin{teo}[Teorema del factor]
+\(x-k\) es factor de \(f\) si y solo si \(f(k)=0\).
+\end{teo}
+
+\begin{proof}[Demostración]
+Por el teorema del residuo, \(x-k\) divide a \(f\) (residuo \(0\)) exactamente cuando \(f(k)=0\).
+\end{proof}
+
+\section*{3. División sintética}
+
+Para dividir entre \(x-k\) basta trabajar con los coeficientes. Se escribe \(k\) a la izquierda y los coeficientes de \(f\) en una fila; se baja el primero, y cada coeficiente siguiente se obtiene sumando el coeficiente de \(f\) con el producto \(k\cdot(\text{el anterior})\). Los números obtenidos son los coeficientes del cociente y, el último, el residuo.
+
+\begin{ejem}[División sintética]
+Dividir \(2x^3-3x^2+4x-5\) entre \(x-2\): los coeficientes son \(2,-3,4,-5\) y \(k=2\). Se baja el \(2\); \(-3+2\cdot2=1\); \(4+2\cdot1=6\); \(-5+2\cdot6=7\). Entonces \(q=2x^2+x+6\) y \(r=7\). Comprobación con el teorema del residuo: \(f(2)=16-12+8-5=7\).
+\end{ejem}
+
+\begin{ejem}[Factorizar]
+Como \(f=x^3-6x^2+11x-6\) cumple \(f(1)=1-6+11-6=0\), \(x-1\) es factor. La división sintética con \(k=1\) da \(1,-5,6,0\), así que \(f=(x-1)(x^2-5x+6)=(x-1)(x-2)(x-3)\).
+\end{ejem}
+
+\begin{ejem}[Dividir entre \(x+3\)]
+Se usa \(k=-3\). Para \(x^3+2x^2-5x+1\): \(1\); \(2-3=-1\); \(-5+3=-2\); \(1+6=7\). Cociente \(x^2-x-2\), residuo \(7=f(-3)\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Divide \(x^4-2x^3+x-1\) entre \(x^2-1\) y comprueba el resultado.
+\item Halla el residuo de dividir \(x^{10}-1\) entre \(x-1\) y entre \(x+1\).
+\item Determina \(a\) para que \(x+2\) sea factor de \(x^3+ax^2-4x+4\).
+\item Factoriza \(x^3-7x+6\) probando valores enteros.
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (2021). Sección 5.4, \guillemotleft{}Dividing Polynomials\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/5-4-dividing-polynomials}
+\item Abramson, J. et al. (2021). Sección 5.5, \guillemotleft{}Zeros of Polynomial Functions\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions}
+\item Abramson, J. et al. (2021). Sección 3.6, \guillemotleft{}Zeros of Polynomial Functions\guillemotright{}. En \emph{Precalculus 2e}. OpenStax. \url{https://openstax.org/books/precalculus-2e/pages/3-6-zeros-of-polynomial-functions}
+\end{itemize}
+
+\end{document}

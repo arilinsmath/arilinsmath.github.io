@@ -1,0 +1,75 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{2}{9}
+
+\title{Números racionales: definición, operaciones, expansión decimal y densidad}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Definen los racionales, demuestran que sus decimales son finitos o periódicos y prueban su densidad.
+\normalsize
+
+Con los enteros no siempre se puede dividir: \(3\div4\) no es entero. Los racionales \(\mathbb Q\) lo resuelven, y su escritura decimal tiene una forma muy particular.
+
+\section*{1. Definición y operaciones}
+
+\begin{defn}[Número racional]
+Un número racional es uno de la forma \(\dfrac pq\) con \(p,q\in\mathbb Z\) y \(q\ne0\). Dos fracciones son iguales cuando \(\dfrac pq=\dfrac rs\iff ps=qr\). Toda fracción tiene una forma irreducible, con \(p\) y \(q\) sin factores comunes y \(q>0\).
+\end{defn}
+
+\begin{defn}[Operaciones]
+\(\dfrac pq+\dfrac rs=\dfrac{ps+qr}{qs}\), \(\dfrac pq\cdot\dfrac rs=\dfrac{pr}{qs}\) y, si \(r\ne0\), \(\dfrac pq\div\dfrac rs=\dfrac{ps}{qr}\). Con ellas \(\mathbb Q\) cumple las propiedades de los enteros, y además todo racional \(\ne0\) tiene inverso multiplicativo.
+\end{defn}
+
+\section*{2. Expansión decimal}
+
+\begin{teo}[Racionales y decimales]
+Un número es racional si y solo si su expansión decimal es finita o periódica.
+\end{teo}
+
+\begin{proof}[Demostración]
+(\(\Rightarrow\)) Al dividir \(p\) entre \(q\) cada residuo está entre \(0\) y \(q-1\); como solo hay \(q\) residuos posibles, alguno se repite en a lo sumo \(q\) pasos, y desde ahí las cifras se repiten. (\(\Leftarrow\)) Si \(x=0.\overline{a_1\dots a_k}\), entonces \(10^kx-x=a_1\dots a_k\), así que \(x\) es una fracción. Un decimal finito es una fracción con denominador \(10^m\).
+\end{proof}
+
+\begin{ejem}[De decimal a fracción]
+Si \(x=0.\overline{36}\), entonces \(100x=36.\overline{36}\), luego \(99x=36\) y \(x=\tfrac{36}{99}=\tfrac4{11}\). Si \(y=2.1\overline{6}\), entonces \(100y-10y=216.\overline6-21.\overline6=195\), y \(y=\tfrac{195}{90}=\tfrac{13}6\).
+\end{ejem}
+
+\begin{ejem}[De fracción a decimal]
+\(\tfrac38=0.375\) (finito) y \(\tfrac17=0.\overline{142857}\) (periodo de longitud 6). Una fracción irreducible tiene decimal finito exactamente cuando su denominador solo tiene los factores primos \(2\) y \(5\).
+\end{ejem}
+
+\section*{3. Densidad}
+
+\begin{teo}[Densidad de los racionales]
+Entre dos racionales distintos hay otro racional; por tanto hay una infinidad de ellos.
+\end{teo}
+
+\begin{proof}[Demostración]
+Si \(a<b\) son racionales, el promedio \(c=\dfrac{a+b}2\) es racional y cumple \(a<c<b\), pues \(c-a=\dfrac{b-a}2>0\) y \(b-c=\dfrac{b-a}2>0\). Repitiendo el argumento con \(a\) y \(c\), y así sucesivamente, se obtienen infinitos racionales entre \(a\) y \(b\).
+\end{proof}
+
+Densidad no significa que \(\mathbb Q\) llene la recta: faltan puntos, como \(\sqrt2\), que se estudiará en la nota siguiente.
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Convierte \(0.\overline{27}\) y \(1.4\overline{3}\) en fracciones.
+\item Escribe \(\tfrac5{16}\) y \(\tfrac2{13}\) en forma decimal e indica cuál es periódico.
+\item Halla tres racionales entre \(\tfrac13\) y \(\tfrac12\).
+\item ?`Es \(0.999\ldots=1\)? Justifica con el método de la fracción.
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Rational number}. \url{https://en.wikipedia.org/wiki/Rational_number}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Repeating decimal}. \url{https://en.wikipedia.org/wiki/Repeating_decimal}
+\item Abramson, J. et al. (s. f.). Sección 1.1, \guillemotleft{}Real Numbers: Algebra Essentials\guillemotright{}. En \emph{College Algebra}. OpenStax. \url{https://openstax.org/books/college-algebra/pages/1-1-real-numbers-algebra-essentials}
+\end{itemize}
+
+\end{document}

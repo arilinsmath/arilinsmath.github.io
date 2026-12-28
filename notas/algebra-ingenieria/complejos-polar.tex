@@ -1,0 +1,89 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{3}{5}
+
+\title{Forma polar o trigonométrica: módulo, argumento, operaciones, potencias y raíces}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Escriben los complejos con módulo y argumento y obtienen productos, cocientes, potencias y raíces con el teorema de De Moivre.
+\normalsize
+
+Con coordenadas polares los productos, potencias y raíces de complejos se vuelven sencillos: los módulos se multiplican y los ángulos se suman.
+
+\section*{1. Módulo y argumento}
+
+\begin{defn}[Forma polar]
+Si \(z=a+bi\ne0\), su módulo es \(r=|z|=\sqrt{a^2+b^2}\) y un \emph{argumento} es un ángulo \(\theta\) con \(a=r\cos\theta\) y \(b=r\operatorname{sen}\theta\). Entonces \(z=r(\cos\theta+i\operatorname{sen}\theta)\), forma polar o trigonométrica, que suele abreviarse \(r\operatorname{cis}\theta\).
+\end{defn}
+
+El argumento no es único: \(\theta\) y \(\theta+2\pi k\) dan el mismo complejo. El \emph{argumento principal} es el único en \((-\pi,\pi]\). Se calcula con \(\tan\theta=b/a\) eligiendo el cuadrante según los signos de \(a\) y \(b\) (nota sobre los signos en los cuadrantes).
+
+\section*{2. Producto, cociente, potencias}
+
+\begin{teo}[Producto y cociente]
+Si \(z_1=r_1(\cos\theta_1+i\operatorname{sen}\theta_1)\) y \(z_2=r_2(\cos\theta_2+i\operatorname{sen}\theta_2)\), entonces \(z_1z_2=r_1r_2\big(\cos(\theta_1+\theta_2)+i\operatorname{sen}(\theta_1+\theta_2)\big)\) y, si \(z_2\ne0\), \(\dfrac{z_1}{z_2}=\dfrac{r_1}{r_2}\big(\cos(\theta_1-\theta_2)+i\operatorname{sen}(\theta_1-\theta_2)\big)\).
+\end{teo}
+
+\begin{proof}[Demostración]
+Al multiplicar, la parte real es \(r_1r_2(\cos\theta_1\cos\theta_2-\operatorname{sen}\theta_1\operatorname{sen}\theta_2)=r_1r_2\cos(\theta_1+\theta_2)\) y la imaginaria es \(r_1r_2(\operatorname{sen}\theta_1\cos\theta_2+\cos\theta_1\operatorname{sen}\theta_2)=r_1r_2\operatorname{sen}(\theta_1+\theta_2)\), por las fórmulas de suma de ángulos. El cociente se obtiene porque el recíproco de \(r(\cos\theta+i\operatorname{sen}\theta)\) es \(\frac1r(\cos\theta-i\operatorname{sen}\theta)=\frac1r(\cos(-\theta)+i\operatorname{sen}(-\theta))\).
+\end{proof}
+
+\begin{teo}[Teorema de De Moivre]
+Para todo entero \(n\), \(\big[r(\cos\theta+i\operatorname{sen}\theta)\big]^n=r^n(\cos n\theta+i\operatorname{sen}n\theta)\).
+\end{teo}
+
+\begin{proof}[Demostración]
+Para \(n\ge1\), se usa inducción con el teorema del producto: la base es trivial y \(z^{n+1}=z^n\cdot z\) suma ángulos, \(n\theta+\theta\). Para \(n=0\) el resultado es \(1\), y para \(n<0\) se aplica el recíproco.
+\end{proof}
+
+\section*{3. Raíces}
+
+\begin{teo}[Raíces \(n\)-ésimas]
+Si \(w=\rho(\cos\varphi+i\operatorname{sen}\varphi)\ne0\), la ecuación \(z^n=w\) tiene exactamente \(n\) soluciones: \(z_k=\sqrt[n]{\rho}\left(\cos\dfrac{\varphi+2\pi k}n+i\operatorname{sen}\dfrac{\varphi+2\pi k}n\right)\), \(k=0,1,\dots,n-1\).
+\end{teo}
+
+\begin{proof}[Demostración]
+Por De Moivre, \(z=r(\cos\theta+i\operatorname{sen}\theta)\) cumple \(z^n=w\) si y solo si \(r^n=\rho\) y \(n\theta=\varphi+2\pi k\) para algún entero \(k\). Los valores \(k=0,\dots,n-1\) dan ángulos distintos y a partir de \(k=n\) los ángulos se repiten módulo \(2\pi\).
+\end{proof}
+
+Las \(n\) raíces están en una circunferencia de radio \(\sqrt[n]\rho\) y son los vértices de un polígono regular de \(n\) lados.
+
+\begin{ejem}[Pasar a polar]
+\(z=1+i\): \(r=\sqrt2\) y \(\theta=\tfrac\pi4\), así que \(z=\sqrt2(\cos\tfrac\pi4+i\operatorname{sen}\tfrac\pi4)\). Para \(z=-\sqrt3+i\): \(r=2\) y el punto está en el segundo cuadrante con ángulo de referencia \(\tfrac\pi6\), de modo que \(\theta=\tfrac{5\pi}6\).
+\end{ejem}
+
+\begin{ejem}[Potencia]
+\((1+i)^{8}=(\sqrt2)^8\big(\cos2\pi+i\operatorname{sen}2\pi\big)=16\).
+\end{ejem}
+
+\begin{ejem}[Raíces cúbicas de la unidad]
+Para \(z^3=1\): \(\rho=1\), \(\varphi=0\), luego \(z_k=\cos\tfrac{2\pi k}3+i\operatorname{sen}\tfrac{2\pi k}3\): \(z_0=1\), \(z_1=-\tfrac12+\tfrac{\sqrt3}2i\), \(z_2=-\tfrac12-\tfrac{\sqrt3}2i\).
+\end{ejem}
+
+\begin{ejem}[Raíces de un complejo]
+Las raíces cuartas de \(-16\): \(\rho=16\), \(\varphi=\pi\), así que \(z_k=2\big(\cos\tfrac{\pi+2\pi k}4+i\operatorname{sen}\tfrac{\pi+2\pi k}4\big)\), es decir, \(\pm\sqrt2\pm\sqrt2\,i\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Escribe en forma polar \(-2\), \(3i\) y \(1-\sqrt3\,i\).
+\item Calcula \((\sqrt3+i)^{6}\) con De Moivre.
+\item Halla las raíces quintas de \(32\) y localízalas en el plano.
+\item Con \(z_1=2\operatorname{cis}\tfrac\pi3\) y \(z_2=3\operatorname{cis}\tfrac\pi6\), calcula \(z_1z_2\) y \(z_1/z_2\).
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (2021). Sección 8.5, \guillemotleft{}Polar Form of Complex Numbers\guillemotright{}. En \emph{Precalculus 2e}. OpenStax. \url{https://openstax.org/books/precalculus-2e/pages/8-5-polar-form-of-complex-numbers}
+\item Abramson, J. et al. (2021). Sección 2.4, \guillemotleft{}Complex Numbers\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/2-4-complex-numbers}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Euler's formula}. \url{https://en.wikipedia.org/wiki/Euler%27s_formula}
+\end{itemize}
+
+\end{document}

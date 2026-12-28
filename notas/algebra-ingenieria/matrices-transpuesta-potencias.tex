@@ -1,0 +1,111 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{6}{13}
+
+\title{Transpuesta, simétricas, antisimétricas, ortogonales, hermitianas y unitarias; potencias de matrices}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Definen la transpuesta y las matrices simétricas, antisimétricas, ortogonales, hermitianas y unitarias, y calculan potencias de matrices.
+\normalsize
+
+Varias familias de matrices cuadradas se definen por cómo se relacionan con su transpuesta. Aquí se ven todas, y también las potencias de matrices.
+
+\section*{1. Transpuesta}
+
+\begin{defn}[Transpuesta y conjugada transpuesta]
+La transpuesta de \(A=(a_{ij})\) de \(m\times n\) es \(A^{T}=(a_{ji})\) de \(n\times m\): los renglones pasan a ser columnas. Para matrices complejas, la \emph{conjugada transpuesta} es \(A^{*}=\overline{A}^{T}\), con las entradas conjugadas.
+\end{defn}
+
+\begin{prop}[Propiedades]
+\((A^T)^T=A\); \((A+B)^T=A^T+B^T\); \((cA)^T=cA^T\); \((AB)^T=B^TA^T\). Análogamente, \((AB)^{*}=B^{*}A^{*}\).
+\end{prop}
+
+\begin{proof}[Demostración]
+Para el producto: \(((AB)^T)_{ij}=(AB)_{ji}=\sum_ka_{jk}b_{ki}=\sum_k(B^T)_{ik}(A^T)_{kj}=(B^TA^T)_{ij}\).
+\end{proof}
+
+\section*{2. Matrices con nombre}
+
+\begin{defn}[Simétrica y antisimétrica]
+Una matriz cuadrada real es \emph{simétrica} si \(A^T=A\) y \emph{antisimétrica} si \(A^T=-A\). En una antisimétrica la diagonal es cero, pues \(a_{ii}=-a_{ii}\).
+\end{defn}
+
+\begin{defn}[Ortogonal]
+Una matriz real \(Q\) es \emph{ortogonal} si \(Q^TQ=I\); es decir, \(Q\) es invertible y \(Q^{-1}=Q^T\).
+\end{defn}
+
+\begin{defn}[Hermitiana y unitaria]
+Una matriz compleja \(H\) es \emph{hermitiana} si \(H^{*}=H\) (diagonal real). Una matriz compleja \(U\) es \emph{unitaria} si \(U^{*}U=I\), esto es, \(U^{-1}=U^{*}\). Las hermitianas y las unitarias extienden a las simétricas y las ortogonales.
+\end{defn}
+
+\begin{prop}[Descomposición]
+Toda matriz cuadrada real es suma de una simétrica y una antisimétrica: \(A=\tfrac12(A+A^T)+\tfrac12(A-A^T)\).
+\end{prop}
+
+\begin{proof}[Demostración]
+\((A+A^T)^T=A^T+A\), así que la primera es simétrica; \((A-A^T)^T=A^T-A=-(A-A^T)\), así que la segunda es antisimétrica. La suma de ambas es \(A\).
+\end{proof}
+
+\begin{prop}[Determinante de una ortogonal]
+Si \(Q\) es ortogonal, \(\det Q=\pm1\).
+\end{prop}
+
+\begin{proof}[Demostración]
+\(1=\det I=\det(Q^TQ)=\det(Q^T)\det Q=(\det Q)^2\).
+\end{proof}
+
+\begin{ejem}[Rotación]
+\(Q=\)\(\begin{pmatrix}\cos\theta&-\operatorname{sen}\theta\\\operatorname{sen}\theta&\cos\theta\end{pmatrix}\) es ortogonal: \(Q^TQ=\)\(\begin{pmatrix}\cos^2\theta+\operatorname{sen}^2\theta&0\\0&\cos^2\theta+\operatorname{sen}^2\theta\end{pmatrix}\)\(=I\), y \(\det Q=1\).
+\end{ejem}
+
+\begin{ejem}[Hermitiana]
+\(H=\)\(\begin{pmatrix}2&1-i\\1+i&3\end{pmatrix}\) es hermitiana: la diagonal es real y \(h_{21}=\overline{h_{12}}\).
+\end{ejem}
+
+\begin{ejem}[Unitaria]
+\(U=\tfrac1{\sqrt2}\)\(\begin{pmatrix}1&i\\i&1\end{pmatrix}\). Entonces \(U^{*}U=\tfrac12\)\(\begin{pmatrix}1&-i\\-i&1\end{pmatrix}\)\(\begin{pmatrix}1&i\\i&1\end{pmatrix}\)\(=\tfrac12\)\(\begin{pmatrix}2&0\\0&2\end{pmatrix}\)\(=I\).
+\end{ejem}
+
+\begin{ejem}[Antisimétrica]
+\(K=\)\(\begin{pmatrix}0&2\\-2&0\end{pmatrix}\) es antisimétrica. Para \(A=\)\(\begin{pmatrix}1&4\\2&3\end{pmatrix}\): \(\tfrac12(A+A^T)=\)\(\begin{pmatrix}1&3\\3&3\end{pmatrix}\) y \(\tfrac12(A-A^T)=\)\(\begin{pmatrix}0&1\\-1&0\end{pmatrix}\).
+\end{ejem}
+
+\section*{3. Potencias de matrices}
+
+\begin{defn}[Potencias]
+Para \(A\) cuadrada: \(A^0=I\), \(A^{k+1}=A^kA\). Si \(A\) es invertible, \(A^{-k}=(A^{-1})^k\). Valen \(A^mA^k=A^{m+k}\) y \((A^m)^k=A^{mk}\). En general \((AB)^k\ne A^kB^k\), a menos que \(AB=BA\).
+\end{defn}
+
+\begin{ejem}[Potencia con inducción]
+Para \(A=\)\(\begin{pmatrix}1&1\\0&1\end{pmatrix}\), \(A^n=\)\(\begin{pmatrix}1&n\\0&1\end{pmatrix}\). Base: \(n=1\). Paso: \(A^{n+1}=A^nA=\)\(\begin{pmatrix}1&n\\0&1\end{pmatrix}\)\(\begin{pmatrix}1&1\\0&1\end{pmatrix}\)\(=\)\(\begin{pmatrix}1&n+1\\0&1\end{pmatrix}\).
+\end{ejem}
+
+\begin{ejem}[Potencias que se repiten]
+Con \(J=\)\(\begin{pmatrix}0&-1\\1&0\end{pmatrix}\): \(J^2=-I\), \(J^3=-J\), \(J^4=I\). Las potencias se repiten con periodo \(4\) (es una rotación de \(90^\circ\)).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Demuestra que \(AA^T\) es simétrica para toda \(A\).
+\item Descompón \(\begin{pmatrix}2&5\\1&-1\end{pmatrix}\) en simétrica más antisimétrica.
+\item Comprueba que \(\tfrac13\)\(\begin{pmatrix}2&-1&2\\2&2&-1\\-1&2&2\end{pmatrix}\) es ortogonal (verifica que las columnas tienen norma \(1\) y son perpendiculares).
+\item Calcula \(A^3\) para \(A=\)\(\begin{pmatrix}1&1\\1&0\end{pmatrix}\).
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Symmetric matrix}. \url{https://en.wikipedia.org/wiki/Symmetric_matrix}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Skew-symmetric matrix}. \url{https://en.wikipedia.org/wiki/Skew-symmetric_matrix}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Hermitian matrix}. \url{https://en.wikipedia.org/wiki/Hermitian_matrix}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Unitary matrix}. \url{https://en.wikipedia.org/wiki/Unitary_matrix}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Orthogonal matrix}. \url{https://en.wikipedia.org/wiki/Orthogonal_matrix}
+\end{itemize}
+
+\end{document}

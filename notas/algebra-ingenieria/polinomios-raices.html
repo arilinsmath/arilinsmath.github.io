@@ -1,0 +1,32 @@
+<!-- Fragmento de las notas de polinomios-raices (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Un polinomio de grado \(n\) puede tener a lo sumo \(n\) raíces. Sobre los complejos, tiene exactamente \(n\) contadas con su multiplicidad.</p>
+<h4>1. Cuántas raíces hay</h4>
+<div class="thm"><b>Teorema 4.7 (Cota para el número de raíces).</b> <i>Un polinomio no nulo de grado \(n\) tiene a lo sumo \(n\) raíces distintas.</i></div>
+<p><i>Demostración.</i> Por inducción en \(n\). Si \(n=0\), el polinomio es una constante no nula y no tiene raíces. Para \(n\ge1\), si \(k\) es una raíz, el teorema del factor da \(f=(x-k)g\) con \(\operatorname{gr}g=n-1\). Cualquier otra raíz \(j\ne k\) cumple \((j-k)g(j)=0\), luego \(g(j)=0\). Como \(g\) tiene a lo sumo \(n-1\) raíces, \(f\) tiene a lo sumo \(n\). &#8718;</p>
+<div class="def"><b>Definición 4.8 (Multiplicidad).</b> Una raíz \(k\) de \(f\) tiene multiplicidad \(m\) si \((x-k)^m\) divide a \(f\) pero \((x-k)^{m+1}\) no. Una raíz de multiplicidad \(1\) es simple.</div>
+<h4>2. Teorema fundamental del álgebra</h4>
+<div class="thm"><b>Teorema 4.9 (Teorema fundamental del álgebra).</b> <i>Todo polinomio con coeficientes complejos y grado \(n\ge1\) tiene al menos una raíz en \(\mathbb C\).</i></div>
+<p>Su demostración requiere herramientas que van más allá de este curso (análisis complejo o topología), y aquí se usa como hecho conocido. Combinado con el teorema del factor, dice que \(f\) se factoriza por completo: \(f=a_n(x-z_1)(x-z_2)\cdots(x-z_n)\), con \(z_1,\dots,z_n\) las raíces complejas contadas con su multiplicidad. Entonces un polinomio de grado \(n\) tiene exactamente \(n\) raíces complejas, contando multiplicidades.</p>
+<p>Explicación de la factorización: por el teorema fundamental hay una raíz \(z_1\) y \(f=(x-z_1)g\), con \(g\) de grado \(n-1\). Se repite el argumento con \(g\), y así hasta llegar a un factor constante \(a_n\).</p>
+<h4>3. Raíces conjugadas</h4>
+<div class="thm"><b>Teorema 4.10 (Raíces complejas de polinomios reales).</b> <i>Si los coeficientes de \(f\) son reales y \(z\) es una raíz, entonces \(\bar z\) también lo es, con la misma multiplicidad.</i></div>
+<p><i>Demostración.</i> Como \(\overline{a}=a\) para cada coeficiente real, \(\overline{f(z)}=\overline{a_nz^n+\cdots+a_0}=a_n\bar z^{\,n}+\cdots+a_0=f(\bar z)\). Si \(f(z)=0\), entonces \(f(\bar z)=\bar0=0\). &#8718;</p>
+<p>Consecuencia: un polinomio real de grado impar tiene al menos una raíz real, porque las raíces no reales vienen en pares conjugados. Y todo polinomio real se factoriza en factores lineales y cuadráticos irreducibles con coeficientes reales.</p>
+<div class="ej"><b>Ejemplo 1 (Contar raíces).</b> \(f=(x-1)^2(x+2)\) tiene grado \(3\): la raíz \(1\) con multiplicidad \(2\) y la raíz \(-2\) con multiplicidad \(1\); en total, \(3\).</div>
+<div class="ej"><b>Ejemplo 2 (Construir un polinomio).</b> Se busca un polinomio real mónico de grado \(3\) con raíces \(2\) y \(1+i\). Debe tener también \(1-i\), y entonces \(f=(x-2)(x-(1+i))(x-(1-i))=(x-2)(x^2-2x+2)=x^3-4x^2+6x-4\).</div>
+<div class="ej"><b>Ejemplo 3 (Factorización real).</b> \(x^4-1=(x-1)(x+1)(x^2+1)\) sobre \(\mathbb R\), y \(=(x-1)(x+1)(x-i)(x+i)\) sobre \(\mathbb C\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Construye un polinomio real de grado \(4\) con raíces \(i\) y \(1-2i\).</li>
+<li>Si \(f\) es real y \(f(2+3i)=0\), ¿qué factor cuadrático real divide a \(f\)?</li>
+<li>Escribe \(x^4+4\) como producto de dos cuadráticas reales, sabiendo que \(x^4+4=(x^2+2)^2-4x^2\).</li>
+<li>Explica por qué \(x^3-2\) tiene exactamente una raíz real.</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (2021). Sección 5.5, «Zeros of Polynomial Functions». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions</li>
+<li>Abramson, J. et al. (2021). Sección 3.6, «Zeros of Polynomial Functions». En <i>Precalculus 2e</i>. OpenStax. https://openstax.org/books/precalculus-2e/pages/3-6-zeros-of-polynomial-functions</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/polinomios-raices.tex" target="_blank" rel="noopener">polinomios-raices.tex</a>.</p>

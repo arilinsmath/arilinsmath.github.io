@@ -1,0 +1,27 @@
+<!-- Fragmento de las notas de matrices-ecuaciones (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Con las matrices un sistema de ecuaciones se escribe como una sola ecuación, y las ecuaciones entre matrices se resuelven despejando con la inversa.</p>
+<h4>1. Forma matricial de un sistema</h4>
+<p>El sistema \(a_{11}x_1+\cdots+a_{1n}x_n=b_1,\ \dots,\ a_{m1}x_1+\cdots+a_{mn}x_n=b_m\) equivale a \(AX=B\), donde \(A=(a_{ij})\) es la matriz de coeficientes, \(X\) es la columna de incógnitas y \(B\) la columna de términos independientes. Esto es así por la definición del producto: la entrada \(i\) de \(AX\) es \(\sum_ja_{ij}x_j\).</p>
+<div class="thm"><b>Teorema 6.8 (Solución con la inversa).</b> <i>Si \(A\) es cuadrada e invertible, el sistema \(AX=B\) tiene exactamente una solución, \(X=A^{-1}B\).</i></div>
+<p><i>Demostración.</i> Si \(AX=B\), al multiplicar por \(A^{-1}\) a la izquierda queda \(X=A^{-1}B\). Recíprocamente, \(A(A^{-1}B)=B\). &#8718;</p>
+<div class="ej"><b>Ejemplo 1 (Sistema de \(2\times2\)).</b> \(2x+y=5\), \(5x+3y=13\) es \(AX=B\) con \(A=\)\(\begin{pmatrix}2&amp;1\\5&amp;3\end{pmatrix}\) y \(B=\)\(\begin{pmatrix}5\\13\end{pmatrix}\). Como \(A^{-1}=\)\(\begin{pmatrix}3&amp;-1\\-5&amp;2\end{pmatrix}\), \(X=\)\(\begin{pmatrix}3\cdot5-13\\-5\cdot5+2\cdot13\end{pmatrix}=\begin{pmatrix}2\\1\end{pmatrix}\). Es decir, \(x=2\), \(y=1\).</div>
+<div class="ej"><b>Ejemplo 2 (Sistema de \(3\times3\)).</b> \(x+2y+3z=1\), \(y+4z=0\), \(5x+6y=1\) tiene la matriz de coeficientes \(\begin{pmatrix}1&amp;2&amp;3\\0&amp;1&amp;4\\5&amp;6&amp;0\end{pmatrix}\), cuya inversa se calculó en la nota anterior. Entonces \(X=A^{-1}B=\)\(\begin{pmatrix}-24&amp;18&amp;5\\20&amp;-15&amp;-4\\-5&amp;4&amp;1\end{pmatrix}\begin{pmatrix}1\\0\\1\end{pmatrix}=\begin{pmatrix}-19\\16\\-4\end{pmatrix}\). Se verifica: \(-19+32-12=1\), \(16-16=0\), \(-95+96=1\).</div>
+<h4>2. Ecuaciones matriciales</h4>
+<p>Como el producto no conmuta, hay que multiplicar por la inversa del mismo lado en los dos miembros. Si \(A\) es invertible: \(AX=B\Rightarrow X=A^{-1}B\); \(XA=B\Rightarrow X=BA^{-1}\); \(AX+B=C\Rightarrow X=A^{-1}(C-B)\); \(AXA=B\) con \(A\) invertible \(\Rightarrow X=A^{-1}BA^{-1}\).</p>
+<div class="ej"><b>Ejemplo 3 (Ecuación \(XA=B\)).</b> Con \(A=\)\(\begin{pmatrix}2&amp;1\\5&amp;3\end{pmatrix}\) y \(B=\)\(\begin{pmatrix}1&amp;2\\3&amp;4\end{pmatrix}\): \(X=BA^{-1}=\)\(\begin{pmatrix}-7&amp;3\\-11&amp;5\end{pmatrix}\). Comprobación: \(XA=\)\(\begin{pmatrix}1&amp;2\\3&amp;4\end{pmatrix}\).</div>
+<div class="ej"><b>Ejemplo 4 (Despeje general).</b> Si \(A\) y \(B\) son invertibles y \(A(X+B)=C\), entonces \(X+B=A^{-1}C\) y \(X=A^{-1}C-B\). No se puede escribir \(X=C A^{-1}-B\), porque el orden importa.</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Escribe en forma matricial y resuelve \(x+y=3\), \(2x+3y=8\).</li>
+<li>Resuelve \(XA=B\) con \(A=\)\(\begin{pmatrix}1&amp;1\\0&amp;1\end{pmatrix}\) y \(B=\)\(\begin{pmatrix}2&amp;3\\1&amp;0\end{pmatrix}\).</li>
+<li>Despeja \(X\) en \(3X-A=B\) y en \(AXB=C\) (con \(A,B\) invertibles).</li>
+<li>Si \(A\) no es invertible, ¿puede \(AX=B\) tener solución? Da un ejemplo.</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (2021). Sección 7.7, «Solving Systems with Inverses». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/7-7-solving-systems-with-inverses</li>
+<li>Abramson, J. et al. (2021). Sección 7.5, «Matrices and Matrix Operations». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/7-5-matrices-and-matrix-operations</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/matrices-ecuaciones.tex" target="_blank" rel="noopener">matrices-ecuaciones.tex</a>.</p>

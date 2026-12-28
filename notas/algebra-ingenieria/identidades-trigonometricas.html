@@ -1,0 +1,43 @@
+<!-- Fragmento de las notas de identidades-trigonometricas (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Una <i>identidad trigonométrica</i> es una igualdad entre expresiones con funciones trigonométricas que se cumple para todos los ángulos en que ambos lados están definidos. Se usan para simplificar expresiones, calcular valores exactos y resolver ecuaciones.</p>
+<div class="def"><b>Definición 1.11 (Identidad trigonométrica).</b> Una igualdad entre expresiones trigonométricas es una <i>identidad</i> si es verdadera para todo ángulo en que ambos miembros están definidos. Una igualdad que solo se cumple para algunos ángulos es una <i>ecuación</i> (se estudia en la última nota de la unidad).</div>
+<h4>1. Identidades básicas</h4>
+<div class="thm"><b>Proposición 1.12 (Recíprocas y cociente).</b> <i>Donde los denominadores no se anulan,
+\[ \csc\theta=\frac1{\operatorname{sen}\,\theta},\quad \sec\theta=\frac1{\cos\theta},\quad \cot\theta=\frac1{\tan\theta},\quad \tan\theta=\frac{\operatorname{sen}\,\theta}{\cos\theta},\quad \cot\theta=\frac{\cos\theta}{\operatorname{sen}\,\theta}. \]</i></div>
+<p><i>Demostración.</i> Se obtienen directamente de las definiciones: \(\csc\theta=r/y=1/(y/r)\), \(\tan\theta=y/x=(y/r)/(x/r)\), y análogamente las demás. &#8718;</p>
+<div class="thm"><b>Teorema 1.13 (Identidad pitagórica).</b> <i>Para todo ángulo \(\theta\), \(\operatorname{sen}^2\theta+\cos^2\theta=1\). Además, \(1+\tan^2\theta=\sec^2\theta\) y \(1+\cot^2\theta=\csc^2\theta\) donde estén definidas.</i></div>
+<p><i>Demostración.</i> Con \(P=(x,y)\) en el lado terminal, \(x^2+y^2=r^2\). Al dividir entre \(r^2\) queda \((y/r)^2+(x/r)^2=1\). Dividiendo \(\operatorname{sen}^2\theta+\cos^2\theta=1\) entre \(\cos^2\theta\) se obtiene \(\tan^2\theta+1=\sec^2\theta\); dividiéndola entre \(\operatorname{sen}^2\theta\), la tercera. &#8718;</p>
+<div class="thm"><b>Proposición 1.14 (Paridad).</b> <i>\(\operatorname{sen}(-\theta)=-\operatorname{sen}\,\theta\), \(\cos(-\theta)=\cos\theta\), \(\tan(-\theta)=-\tan\theta\). Es decir, el coseno es una función par y el seno y la tangente son impares.</i></div>
+<h4>2. Suma y diferencia de ángulos</h4>
+<div class="thm"><b>Teorema 1.15 (Coseno de una diferencia).</b> <i>Para todos los ángulos \(\alpha\) y \(\beta\), \(\cos(\alpha-\beta)=\cos\alpha\cos\beta+\operatorname{sen}\,\alpha\,\operatorname{sen}\,\beta\).</i></div>
+<p><i>Demostración.</i> Sean \(P=(\cos\alpha,\operatorname{sen}\,\alpha)\) y \(Q=(\cos\beta,\operatorname{sen}\,\beta)\) puntos del círculo unitario. Por la fórmula de la distancia, \(|PQ|^2=(\cos\alpha-\cos\beta)^2+(\operatorname{sen}\,\alpha-\operatorname{sen}\,\beta)^2=2-2(\cos\alpha\cos\beta+\operatorname{sen}\,\alpha\,\operatorname{sen}\,\beta)\), usando la identidad pitagórica. Si se gira la figura \(\beta\) grados, \(Q\) va a \((1,0)\) y \(P\) al punto de ángulo \(\alpha-\beta\); como un giro conserva las distancias, \(|PQ|^2=(\cos(\alpha-\beta)-1)^2+\operatorname{sen}^2(\alpha-\beta)=2-2\cos(\alpha-\beta)\). Igualando las dos expresiones sale la fórmula. &#8718;</p>
+<div class="thm"><b>Corolario 1.16 (Suma y diferencia).</b> <i>\[ \cos(\alpha+\beta)=\cos\alpha\cos\beta-\operatorname{sen}\,\alpha\,\operatorname{sen}\,\beta,\qquad \operatorname{sen}(\alpha\pm\beta)=\operatorname{sen}\,\alpha\cos\beta\pm\cos\alpha\,\operatorname{sen}\,\beta,\qquad \tan(\alpha\pm\beta)=\frac{\tan\alpha\pm\tan\beta}{1\mp\tan\alpha\tan\beta}. \]</i></div>
+<p><i>Demostración.</i> El coseno de la suma sale de escribir \(\alpha+\beta=\alpha-(-\beta)\) y usar la paridad. Con \(\operatorname{sen}\,\theta=\cos(90^\circ-\theta)\) (que sale del teorema anterior con \(\alpha=90^\circ\)) se deduce el seno de la suma, y la tangente es el cociente de seno y coseno. &#8718;</p>
+<div class="thm"><b>Corolario 1.17 (Ángulo doble y ángulo mitad).</b> <i>\[ \operatorname{sen}\,2\theta=2\,\operatorname{sen}\,\theta\cos\theta,\qquad \cos2\theta=\cos^2\theta-\operatorname{sen}^2\theta=2\cos^2\theta-1=1-2\,\operatorname{sen}^2\theta, \]
+\[ \tan2\theta=\frac{2\tan\theta}{1-\tan^2\theta},\qquad \operatorname{sen}^2\tfrac\theta2=\frac{1-\cos\theta}2,\qquad \cos^2\tfrac\theta2=\frac{1+\cos\theta}2. \]</i></div>
+<p><i>Demostración.</i> Las fórmulas del ángulo doble son las de la suma con \(\alpha=\beta=\theta\); las formas alternativas del coseno salen de \(\operatorname{sen}^2\theta+\cos^2\theta=1\). Las del ángulo mitad se despejan de \(\cos\theta=1-2\,\operatorname{sen}^2\tfrac\theta2=2\cos^2\tfrac\theta2-1\). &#8718;</p>
+<h4>3. Cómo demostrar una identidad</h4>
+<p>Para probar que una igualdad es identidad se trabaja con un solo miembro, normalmente el más complicado, hasta llegar al otro. Conviene escribir todo en senos y cosenos, buscar denominadores comunes y usar \(\operatorname{sen}^2\theta+\cos^2\theta=1\). No se vale pasar términos de un miembro al otro, porque eso supone la igualdad que se quiere probar.</p>
+<div class="ej"><b>Ejemplo 1 (Identidad con secante).</b> Se quiere probar que \(\sec\theta-\cos\theta=\operatorname{sen}\,\theta\tan\theta\). Partiendo del miembro izquierdo,
+\[ \sec\theta-\cos\theta=\frac1{\cos\theta}-\cos\theta=\frac{1-\cos^2\theta}{\cos\theta}=\frac{\operatorname{sen}^2\theta}{\cos\theta}=\operatorname{sen}\,\theta\cdot\frac{\operatorname{sen}\,\theta}{\cos\theta}=\operatorname{sen}\,\theta\tan\theta. \]</div>
+<div class="ej"><b>Ejemplo 2 (Suma de fracciones).</b> Se quiere probar que \(\dfrac{1+\operatorname{sen}\,\theta}{\cos\theta}+\dfrac{\cos\theta}{1+\operatorname{sen}\,\theta}=2\sec\theta\). Con denominador común,
+\[ \frac{(1+\operatorname{sen}\,\theta)^2+\cos^2\theta}{\cos\theta\,(1+\operatorname{sen}\,\theta)}=\frac{1+2\,\operatorname{sen}\,\theta+\operatorname{sen}^2\theta+\cos^2\theta}{\cos\theta\,(1+\operatorname{sen}\,\theta)}=\frac{2+2\,\operatorname{sen}\,\theta}{\cos\theta\,(1+\operatorname{sen}\,\theta)}=\frac2{\cos\theta}. \]</div>
+<div class="ej"><b>Ejemplo 3 (Valor exacto de \(\cos75^\circ\)).</b> Como \(75^\circ=45^\circ+30^\circ\),
+\[ \cos75^\circ=\cos45^\circ\cos30^\circ-\operatorname{sen}\,45^\circ\,\operatorname{sen}\,30^\circ=\tfrac{\sqrt2}2\cdot\tfrac{\sqrt3}2-\tfrac{\sqrt2}2\cdot\tfrac12=\frac{\sqrt6-\sqrt2}4. \]</div>
+<div class="ej"><b>Ejemplo 4 (Ángulo doble con un dato).</b> Si \(\operatorname{sen}\,\theta=\tfrac35\) y \(\theta\) está en el cuadrante II, entonces \(\cos\theta=-\tfrac45\). Así, \(\operatorname{sen}\,2\theta=2\cdot\tfrac35\cdot(-\tfrac45)=-\tfrac{24}{25}\) y \(\cos2\theta=\tfrac{16}{25}-\tfrac9{25}=\tfrac7{25}\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Demuestra que \(\dfrac{\operatorname{sen}\,\theta}{1+\cos\theta}+\dfrac{1+\cos\theta}{\operatorname{sen}\,\theta}=2\csc\theta\).</li>
+<li>Calcula el valor exacto de \(\operatorname{sen}\,15^\circ\) usando \(15^\circ=45^\circ-30^\circ\).</li>
+<li>Demuestra que \(\cos4\theta=8\cos^4\theta-8\cos^2\theta+1\) usando dos veces el ángulo doble.</li>
+<li>¿Por qué \(\sqrt{\operatorname{sen}^2\theta}\) no es siempre igual a \(\operatorname{sen}\,\theta\)?</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (2021). Sección 7.1, «Simplifying and Verifying Trigonometric Identities». En <i>Precalculus 2e</i>. OpenStax. https://openstax.org/books/precalculus-2e/pages/7-1-solving-trigonometric-equations-with-identities</li>
+<li>Abramson, J. et al. (2021). Sección 7.2, «Sum and Difference Identities». En <i>Precalculus 2e</i>. OpenStax. https://openstax.org/books/precalculus-2e/pages/7-2-sum-and-difference-identities</li>
+<li>Abramson, J. et al. (s. f.). Sección 7.3, «Unit Circle». En <i>Algebra and Trigonometry</i>. OpenStax. https://openstax.org/books/algebra-and-trigonometry/pages/7-3-unit-circle</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/identidades-trigonometricas.tex" target="_blank" rel="noopener">identidades-trigonometricas.tex</a>.</p>

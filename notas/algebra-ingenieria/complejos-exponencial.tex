@@ -1,0 +1,76 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{3}{9}
+
+\title{Forma exponencial (Euler): operaciones, potencias y raíces}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Introducen la fórmula de Euler y reescriben con ella las operaciones, potencias y raíces de los complejos.
+\normalsize
+
+La forma exponencial abrevia la forma polar con la fórmula de Euler y hace que las reglas de los complejos sean las de los exponentes.
+
+\section*{1. Fórmula de Euler}
+
+\begin{teo}[Fórmula de Euler]
+Para todo real \(\theta\), \(e^{i\theta}=\cos\theta+i\operatorname{sen}\theta\).
+\end{teo}
+
+\begin{proof}[Demostración]
+(Esbozo.) Se sustituye \(x=i\theta\) en la serie \(e^x=\sum x^k/k!\). Las potencias de \(i\) se repiten con periodo 4, de modo que los términos pares dan \(1-\tfrac{\theta^2}{2!}+\tfrac{\theta^4}{4!}-\cdots=\cos\theta\) y los impares dan \(i\big(\theta-\tfrac{\theta^3}{3!}+\cdots\big)=i\operatorname{sen}\theta\).
+\end{proof}
+
+En particular \(e^{i\pi}=-1\), \(e^{i\pi/2}=i\) y \(|e^{i\theta}|=1\). De la fórmula, con \(e^{-i\theta}=\cos\theta-i\operatorname{sen}\theta\), se despejan \(\cos\theta=\dfrac{e^{i\theta}+e^{-i\theta}}2\) y \(\operatorname{sen}\theta=\dfrac{e^{i\theta}-e^{-i\theta}}{2i}\).
+
+\begin{defn}[Forma exponencial]
+Todo complejo \(z\ne0\) se escribe \(z=re^{i\theta}\), con \(r=|z|\) y \(\theta\) un argumento.
+\end{defn}
+
+\section*{2. Operaciones}
+
+\begin{prop}[Reglas]
+Si \(z_1=r_1e^{i\theta_1}\) y \(z_2=r_2e^{i\theta_2}\): \(z_1z_2=r_1r_2e^{i(\theta_1+\theta_2)}\), \(\dfrac{z_1}{z_2}=\dfrac{r_1}{r_2}e^{i(\theta_1-\theta_2)}\), \(z_1^n=r_1^ne^{in\theta_1}\), \(\bar z_1=r_1e^{-i\theta_1}\) y las raíces de \(z^n=\rho e^{i\varphi}\) son \(z_k=\sqrt[n]\rho\,e^{i(\varphi+2\pi k)/n}\), \(k=0,\dots,n-1\).
+\end{prop}
+
+\begin{proof}[Demostración]
+Son las propias reglas del producto, cociente, potencias y raíces de la forma polar, escritas con \(e^{i\theta}=\cos\theta+i\operatorname{sen}\theta\). Para el conjugado, \(\overline{\cos\theta+i\operatorname{sen}\theta}=\cos\theta-i\operatorname{sen}\theta=e^{-i\theta}\).
+\end{proof}
+
+\begin{ejem}[Producto]
+\((2e^{i\pi/6})(3e^{i\pi/3})=6e^{i\pi/2}=6i\).
+\end{ejem}
+
+\begin{ejem}[Potencia]
+\(\big(\sqrt3+i\big)^{6}\): como \(\sqrt3+i=2e^{i\pi/6}\), resulta \(2^6e^{i\pi}=-64\).
+\end{ejem}
+
+\begin{ejem}[Raíz cuadrada de \(i\)]
+\(i=e^{i\pi/2}\), así que las raíces son \(e^{i\pi/4}=\tfrac{\sqrt2}2(1+i)\) y \(e^{i5\pi/4}=-\tfrac{\sqrt2}2(1+i)\).
+\end{ejem}
+
+\begin{ejem}[Identidades trigonométricas]
+\(\cos3\theta\) se obtiene de \((e^{i\theta})^3=e^{3i\theta}\): \((\cos\theta+i\operatorname{sen}\theta)^3=\cos3\theta+i\operatorname{sen}3\theta\); al desarrollar y comparar partes reales, \(\cos3\theta=\cos^3\theta-3\cos\theta\operatorname{sen}^2\theta=4\cos^3\theta-3\cos\theta\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Escribe en forma exponencial \(-1+i\) y \(-4\).
+\item Calcula \((1-i)^{10}\) con la forma exponencial.
+\item Halla las raíces sextas de \(-1\).
+\item Deduce \(\operatorname{sen}3\theta\) en términos de \(\operatorname{sen}\theta\) comparando partes imaginarias.
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Wikipedia (consultado en diciembre de 2026). \emph{Euler's formula}. \url{https://en.wikipedia.org/wiki/Euler%27s_formula}
+\item Abramson, J. et al. (2021). Sección 8.5, \guillemotleft{}Polar Form of Complex Numbers\guillemotright{}. En \emph{Precalculus 2e}. OpenStax. \url{https://openstax.org/books/precalculus-2e/pages/8-5-polar-form-of-complex-numbers}
+\end{itemize}
+
+\end{document}

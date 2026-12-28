@@ -1,0 +1,31 @@
+<!-- Fragmento de las notas de complejos-rectangular (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>La ecuación \(x^2+1=0\) no tiene solución real. Se introduce un número nuevo \(i\) con \(i^2=-1\) y con él se forman los números complejos.</p>
+<h4>1. Definición y operaciones</h4>
+<div class="def"><b>Definición 3.1 (Número complejo).</b> Un número complejo es una expresión \(z=a+bi\) con \(a,b\in\mathbb R\) e \(i^2=-1\). Se llama \(a=\operatorname{Re}z\) la parte real y \(b=\operatorname{Im}z\) la parte imaginaria. Dos complejos son iguales cuando coinciden sus partes real e imaginaria. El conjunto de todos ellos es \(\mathbb C\).</div>
+<div class="def"><b>Definición 3.2 (Suma y producto).</b> \((a+bi)+(c+di)=(a+c)+(b+d)i\) y \((a+bi)(c+di)=(ac-bd)+(ad+bc)i\). El producto resulta de multiplicar como binomios y usar \(i^2=-1\).</div>
+<p>Las potencias de \(i\) se repiten con periodo 4: \(i^1=i\), \(i^2=-1\), \(i^3=-i\), \(i^4=1\), y de nuevo \(i^5=i\). Así \(i^{n}=i^{r}\) donde \(r\) es el residuo de \(n\) entre \(4\).</p>
+<h4>2. Conjugado y división</h4>
+<div class="def"><b>Definición 3.3 (Conjugado y módulo).</b> El conjugado de \(z=a+bi\) es \(\bar z=a-bi\). Su módulo es \(|z|=\sqrt{a^2+b^2}\).</div>
+<div class="thm"><b>Proposición 3.4 (Propiedades del conjugado).</b> <i>Para \(z,w\in\mathbb C\): \(\overline{z+w}=\bar z+\bar w\), \(\overline{zw}=\bar z\,\bar w\), \(\bar{\bar z}=z\), \(z\bar z=|z|^2\), \(z+\bar z=2\operatorname{Re}z\) y \(z-\bar z=2i\operatorname{Im}z\).</i></div>
+<p><i>Demostración.</i> Con \(z=a+bi\): \(z\bar z=(a+bi)(a-bi)=a^2-abi+abi-b^2i^2=a^2+b^2\). Las demás se comprueban al escribir \(z\) y \(w\) en forma rectangular y comparar partes real e imaginaria. &#8718;</p>
+<p>Para dividir, se multiplica numerador y denominador por el conjugado del denominador: si \(w\ne0\), \(\dfrac zw=\dfrac{z\bar w}{w\bar w}=\dfrac{z\bar w}{|w|^2}\), con denominador real.</p>
+<h4>3. El plano complejo</h4>
+<p>El complejo \(a+bi\) se representa con el punto \((a,b)\) del plano: el eje horizontal es el eje real y el vertical es el eje imaginario. El módulo es la distancia al origen; el conjugado es el reflejo respecto al eje real; y la suma corresponde a la suma de vectores.</p>
+<figure><svg viewBox="0 0 300 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano complejo con z y su conjugado"><line class="s-tinta" x1="20" y1="115" x2="280" y2="115"/><line class="s-tinta" x1="60" y1="10" x2="60" y2="220"/><circle class="s-oro" cx="180" cy="55" r="4"/><circle class="s-rosa" cx="180" cy="175" r="4"/><line class="s-verdeazul" x1="60" y1="115" x2="180" y2="55"/><line class="s-verdeazul" x1="60" y1="115" x2="180" y2="175"/><text class="t-tinta" x="188" y="50" font-size="13">z = 3 + 2i</text><text class="t-tinta" x="188" y="192" font-size="13">conjugado = 3 − 2i</text><text class="t-tinta" x="262" y="108" font-size="12">Re</text><text class="t-tinta" x="68" y="20" font-size="12">Im</text></svg><figcaption>Un complejo y su conjugado en el plano.</figcaption></figure>
+<div class="ej"><b>Ejemplo 1 (Operaciones).</b> \((2+3i)+(1-5i)=3-2i\). \((2+3i)(1-5i)=2-10i+3i-15i^2=17-7i\). \(i^{27}=i^3=-i\).</div>
+<div class="ej"><b>Ejemplo 2 (División).</b> \(\dfrac{1+2i}{3-i}=\dfrac{(1+2i)(3+i)}{(3-i)(3+i)}=\dfrac{3+i+6i+2i^2}{10}=\dfrac{1+7i}{10}\).</div>
+<div class="ej"><b>Ejemplo 3 (Módulo y conjugado).</b> Si \(z=-3+4i\), \(|z|=5\), \(\bar z=-3-4i\) y \(z\bar z=25\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Calcula \((3-2i)^2\) y \(\dfrac{2-i}{1+3i}\).</li>
+<li>Demuestra que \(\overline{zw}=\bar z\,\bar w\).</li>
+<li>Calcula \(i^{102}\) y \(i^{-3}\).</li>
+<li>Representa \(1+i\), \(-2+i\) y sus conjugados en el plano.</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (2021). Sección 2.4, «Complex Numbers». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/2-4-complex-numbers</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/complejos-rectangular.tex" target="_blank" rel="noopener">complejos-rectangular.tex</a>.</p>

@@ -1,0 +1,39 @@
+<!-- Fragmento de las notas de leyes-senos-cosenos (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Los triángulos que no son rectángulos también se resuelven con trigonometría. Dos fórmulas, la ley de los senos y la ley de los cosenos, relacionan sus lados con sus ángulos. En todo el texto los ángulos \(\alpha,\beta,\gamma\) son opuestos a los lados \(a,b,c\).</p>
+<h4>1. Ley de los senos</h4>
+<div class="thm"><b>Teorema 1.27 (Ley de los senos).</b> <i>En todo triángulo, \(\dfrac{\operatorname{sen}\alpha}a=\dfrac{\operatorname{sen}\beta}b=\dfrac{\operatorname{sen}\gamma}c\).</i></div>
+<p><i>Demostración.</i> Se traza la altura \(h\) desde el vértice \(C\) hasta el lado \(c\). En los dos triángulos rectángulos que resultan, \(h=b\operatorname{sen}\alpha\) y \(h=a\operatorname{sen}\beta\). Entonces \(b\operatorname{sen}\alpha=a\operatorname{sen}\beta\), o sea \(\operatorname{sen}\alpha/a=\operatorname{sen}\beta/b\). Con otra altura se obtiene la igualdad con \(\gamma\). &#8718;</p>
+<div class="thm"><b>Proposición 1.28 (Área de un triángulo).</b> <i>El área es \(\tfrac12ab\operatorname{sen}\gamma=\tfrac12bc\operatorname{sen}\alpha=\tfrac12ac\operatorname{sen}\beta\): la mitad del producto de dos lados por el seno del ángulo que forman.</i></div>
+<p><i>Demostración.</i> Con la altura \(h=b\operatorname{sen}\alpha\) sobre el lado \(c\), el área es \(\tfrac12ch=\tfrac12bc\operatorname{sen}\alpha\). &#8718;</p>
+<h4>2. Ley de los cosenos</h4>
+<div class="thm"><b>Teorema 1.29 (Ley de los cosenos).</b> <i>En todo triángulo, \(a^2=b^2+c^2-2bc\cos\alpha\), y de igual forma \(b^2=a^2+c^2-2ac\cos\beta\), \(c^2=a^2+b^2-2ab\cos\gamma\).</i></div>
+<p><i>Demostración.</i> Se coloca el vértice \(A\) en el origen y el lado \(c\) sobre el eje \(x\): \(B=(c,0)\) y \(C=(b\cos\alpha,\ b\operatorname{sen}\alpha)\). Por la fórmula de la distancia, \(a^2=(b\cos\alpha-c)^2+(b\operatorname{sen}\alpha)^2=b^2(\cos^2\alpha+\operatorname{sen}^2\alpha)-2bc\cos\alpha+c^2\), que es la fórmula. &#8718;</p>
+<p>Si \(\alpha=90^\circ\), \(\cos\alpha=0\) y la ley de los cosenos se reduce al teorema de Pitágoras. Despejando, \(\cos\alpha=\dfrac{b^2+c^2-a^2}{2bc}\).</p>
+<h4>3. Qué caso se resuelve con cuál</h4>
+<ul>
+<li><i>ASA o AAS</i> (dos ángulos y un lado): ley de los senos; el tercer ángulo sale de que suman \(180^\circ\).</li>
+<li><i>SAS</i> (dos lados y el ángulo entre ellos): primero ley de los cosenos para el lado que falta.</li>
+<li><i>SSS</i> (tres lados): ley de los cosenos despejando un ángulo; la respuesta es única porque el coseno es inyectivo entre \(0^\circ\) y \(180^\circ\).</li>
+<li><i>SSA</i> (dos lados y un ángulo no comprendido): ley de los senos, con cuidado, porque puede haber ninguna, una o dos soluciones.</li>
+</ul>
+<p>En el caso SSA, con \(\alpha\) dado, \(a\) el lado opuesto y \(b\) el otro lado conocido, sea \(h=b\operatorname{sen}\alpha\) la altura. Si \(a&lt;h\) no hay triángulo; si \(a=h\) hay uno rectángulo; si \(h&lt;a&lt;b\) hay dos triángulos (uno con \(\beta\) agudo y otro con \(\beta\) obtuso); si \(a\ge b\) hay uno.</p>
+<h4>4. Ejemplos</h4>
+<div class="ej"><b>Ejemplo 1 (ASA).</b> Con \(\alpha=40^\circ\), \(\beta=60^\circ\) y \(c=10\): \(\gamma=80^\circ\). Entonces \(a=\dfrac{10\operatorname{sen}40^\circ}{\operatorname{sen}80^\circ}\approx6.53\) y \(b=\dfrac{10\operatorname{sen}60^\circ}{\operatorname{sen}80^\circ}\approx8.79\).</div>
+<div class="ej"><b>Ejemplo 2 (SAS).</b> Con \(b=7\), \(c=5\) y \(\alpha=60^\circ\): \(a^2=49+25-2(7)(5)\tfrac12=39\), así que \(a=\sqrt{39}\approx6.24\).</div>
+<div class="ej"><b>Ejemplo 3 (SSS).</b> Con lados 7, 8 y 9, el ángulo opuesto al lado 9 cumple \(\cos\gamma=\dfrac{49+64-81}{2\cdot7\cdot8}=\dfrac{32}{112}\approx0.2857\), de donde \(\gamma\approx73.4^\circ\).</div>
+<div class="ej"><b>Ejemplo 4 (SSA con dos soluciones).</b> Sean \(a=6\), \(b=8\) y \(\alpha=30^\circ\). La altura es \(h=8\operatorname{sen}30^\circ=4\) y \(4&lt;6&lt;8\): hay dos triángulos. Por la ley de los senos \(\operatorname{sen}\beta=\tfrac{8(0.5)}6\approx0.667\), así que \(\beta\approx41.8^\circ\) o \(\beta\approx138.2^\circ\), con \(\gamma\approx108.2^\circ\) o \(\gamma\approx11.8^\circ\).</div>
+<div class="ej"><b>Ejemplo 5 (Área).</b> Un triángulo con lados 7 y 8 que forman un ángulo de \(30^\circ\) tiene área \(\tfrac12(7)(8)\operatorname{sen}30^\circ=14\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Resuelve el triángulo con \(a=12\), \(\alpha=50^\circ\) y \(\beta=70^\circ\).</li>
+<li>Halla los ángulos de un triángulo de lados 5, 6 y 7.</li>
+<li>Decide cuántos triángulos hay con \(a=5\), \(b=9\) y \(\alpha=30^\circ\).</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (s. f.). Sección 8.1, «Non-right Triangles: Law of Sines». En <i>Precalculus</i>. OpenStax. https://openstax.org/books/precalculus/pages/8-1-non-right-triangles-law-of-sines</li>
+<li>Abramson, J. et al. (s. f.). Sección 8.2, «Non-right Triangles: Law of Cosines». En <i>Precalculus</i>. OpenStax. https://openstax.org/books/precalculus/pages/8-2-non-right-triangles-law-of-cosines</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/leyes-senos-cosenos.tex" target="_blank" rel="noopener">leyes-senos-cosenos.tex</a>.</p>

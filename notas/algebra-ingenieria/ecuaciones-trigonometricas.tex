@@ -1,0 +1,100 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{1}{22}
+
+\title{Ecuaciones trigonométricas de primer y segundo grado}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Resuelven ecuaciones trigonométricas básicas y de segundo grado con una incógnita, con un método general y ejemplos.
+\normalsize
+
+Una \emph{ecuación trigonométrica} tiene la incógnita dentro de funciones trigonométricas y, a diferencia de una identidad, se cumple solo para algunos ángulos. Resolverla es encontrar todos esos ángulos; como las funciones son periódicas, suele haber infinitas soluciones, y se pide dar las que están en un intervalo o la solución general.
+
+\section*{1. Ecuaciones básicas}
+
+\begin{prop}[Soluciones de las ecuaciones básicas]
+Sea \(a\) un número real y \(k\) un entero.
+(a) \(\operatorname{sen}\,\theta=a\) tiene solución solo si \(|a|\le1\). Si \(\alpha\) es el ángulo de \([-90^\circ,90^\circ]\) con \(\operatorname{sen}\,\alpha=a\), las soluciones son \(\theta=\alpha+360^\circ k\) y \(\theta=180^\circ-\alpha+360^\circ k\).
+(b) \(\cos\theta=a\) tiene solución solo si \(|a|\le1\). Si \(\alpha\in[0^\circ,180^\circ]\) cumple \(\cos\alpha=a\), las soluciones son \(\theta=\pm\alpha+360^\circ k\).
+(c) \(\tan\theta=a\) tiene solución para todo \(a\). Si \(\alpha\in(-90^\circ,90^\circ)\) cumple \(\tan\alpha=a\), las soluciones son \(\theta=\alpha+180^\circ k\).
+En radianes se cambia \(360^\circ\) por \(2\pi\), \(180^\circ\) por \(\pi\) y \(90^\circ\) por \(\pi/2\).
+\end{prop}
+
+\begin{proof}[Demostración]
+Se usa el círculo unitario. La coordenada \(y\) vale \(a\) en dos puntos de la circunferencia (simétricos respecto al eje \(y\)), que corresponden a \(\alpha\) y \(180^\circ-\alpha\); sumar vueltas completas da el resto. La coordenada \(x\) vale \(a\) en dos puntos simétricos respecto al eje \(x\), que corresponden a \(\alpha\) y \(-\alpha\). La tangente tiene periodo \(180^\circ\) y toma cada valor una vez en \((-90^\circ,90^\circ)\).
+\end{proof}
+
+En las listas del tipo \guillemotleft{}hallar \(\theta\) con \(0^\circ\le\theta<360^\circ\)\guillemotright{}, se dan los valores de la solución general que caen en ese intervalo. Una forma práctica de encontrarlos: usar el ángulo de referencia y los signos por cuadrante.
+
+\section*{2. Método general}
+
+\begin{enumerate}
+\item Escribir la ecuación con una sola función trigonométrica del mismo ángulo (con identidades si hace falta).
+\item Despejar esa función, o tratarla como incógnita \(u\) si queda una ecuación de segundo grado en \(u\); resolver con factorización o con la fórmula cuadrática.
+\item Descartar los valores de \(u\) fuera del rango (por ejemplo, \(\operatorname{sen}\,\theta=2\) no tiene solución).
+\item Resolver cada ecuación básica y escribir los ángulos pedidos.
+\item Comprobar en la ecuación original, sobre todo si se elevó al cuadrado.
+\end{enumerate}
+
+Una advertencia importante: no se debe dividir entre una función trigonométrica que pueda valer cero, porque se pierden soluciones. Se pasa todo a un miembro y se factoriza.
+
+\section*{3. Ejemplos (con \(0^\circ\le\theta<360^\circ\))}
+
+\begin{ejem}[Primer grado]
+\(2\,\operatorname{sen}\,\theta-1=0\) da \(\operatorname{sen}\,\theta=\tfrac12\), con referencia \(30^\circ\) y seno positivo: \(\theta=30^\circ\) o \(\theta=150^\circ\).
+\end{ejem}
+
+\begin{ejem}[Coseno negativo]
+\(\cos\theta=-\tfrac{\sqrt2}2\): referencia \(45^\circ\) y coseno negativo (cuadrantes II y III): \(\theta=135^\circ\) o \(\theta=225^\circ\).
+\end{ejem}
+
+\begin{ejem}[Tangente]
+\(\tan\theta=-1\): referencia \(45^\circ\) y tangente negativa (II y IV): \(\theta=135^\circ\) o \(\theta=315^\circ\). La solución general es \(\theta=135^\circ+180^\circ k\).
+\end{ejem}
+
+\begin{ejem}[Segundo grado en el seno]
+\(2\,\operatorname{sen}^2\theta-\operatorname{sen}\,\theta-1=0\). Con \(u=\operatorname{sen}\,\theta\), \(2u^2-u-1=(2u+1)(u-1)=0\), así que \(u=-\tfrac12\) o \(u=1\). Si \(\operatorname{sen}\,\theta=1\), \(\theta=90^\circ\). Si \(\operatorname{sen}\,\theta=-\tfrac12\), \(\theta=210^\circ\) o \(\theta=330^\circ\).
+\end{ejem}
+
+\begin{ejem}[Cambiar a una sola función]
+\(2\cos^2\theta+3\,\operatorname{sen}\,\theta=3\). Como \(\cos^2\theta=1-\operatorname{sen}^2\theta\), queda \(2-2\,\operatorname{sen}^2\theta+3\,\operatorname{sen}\,\theta=3\), es decir, \(2\,\operatorname{sen}^2\theta-3\,\operatorname{sen}\,\theta+1=0\), que se factoriza como \((2\,\operatorname{sen}\,\theta-1)(\operatorname{sen}\,\theta-1)=0\). Las soluciones son \(30^\circ\), \(150^\circ\) y \(90^\circ\).
+\end{ejem}
+
+\begin{ejem}[Factorizar, no dividir]
+\(\operatorname{sen}\,\theta\cos\theta=\cos\theta\). Se escribe \(\cos\theta\,(\operatorname{sen}\,\theta-1)=0\). Si \(\cos\theta=0\), \(\theta=90^\circ\) o \(270^\circ\); si \(\operatorname{sen}\,\theta=1\), \(\theta=90^\circ\). Las soluciones son \(90^\circ\) y \(270^\circ\). Dividir entre \(\cos\theta\) habría perdido el \(270^\circ\).
+\end{ejem}
+
+\begin{ejem}[Ángulo doble]
+\(\operatorname{sen}\,2\theta=\operatorname{sen}\,\theta\) equivale a \(2\,\operatorname{sen}\,\theta\cos\theta-\operatorname{sen}\,\theta=0\), o sea \(\operatorname{sen}\,\theta\,(2\cos\theta-1)=0\). Entonces \(\operatorname{sen}\,\theta=0\) (\(\theta=0^\circ,180^\circ\)) o \(\cos\theta=\tfrac12\) (\(\theta=60^\circ,300^\circ\)).
+\end{ejem}
+
+\begin{ejem}[Múltiplo del ángulo]
+\(\operatorname{sen}\,2\theta=\tfrac{\sqrt3}2\): \(2\theta=60^\circ+360^\circ k\) o \(2\theta=120^\circ+360^\circ k\), de donde \(\theta=30^\circ+180^\circ k\) o \(\theta=60^\circ+180^\circ k\). En el intervalo: \(30^\circ,\ 60^\circ,\ 210^\circ,\ 240^\circ\). (Al duplicar el ángulo, el intervalo de \(2\theta\) es \([0^\circ,720^\circ)\).)
+\end{ejem}
+
+\begin{ejem}[Sin solución]
+\(\cos\theta=\tfrac32\) no tiene solución, porque el coseno está entre \(-1\) y \(1\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Resuelve \(2\cos\theta+\sqrt3=0\) para \(0^\circ\le\theta<360^\circ\).
+\item Resuelve \(2\,\operatorname{sen}^2\theta+3\,\operatorname{sen}\,\theta+1=0\).
+\item Resuelve \(\tan^2\theta=3\) y da la solución general.
+\item Resuelve \(\cos2\theta+3\,\operatorname{sen}\,\theta=2\) usando \(\cos2\theta=1-2\,\operatorname{sen}^2\theta\).
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (s. f.). Sección 9.5, \guillemotleft{}Solving Trigonometric Equations\guillemotright{}. En \emph{Algebra and Trigonometry}. OpenStax. \url{https://openstax.org/books/algebra-and-trigonometry/pages/9-5-solving-trigonometric-equations}
+\item Abramson, J. et al. (2021). Sección 7.1, \guillemotleft{}Simplifying and Verifying Trigonometric Identities\guillemotright{}. En \emph{Precalculus 2e}. OpenStax. \url{https://openstax.org/books/precalculus-2e/pages/7-1-solving-trigonometric-equations-with-identities}
+\end{itemize}
+
+\end{document}

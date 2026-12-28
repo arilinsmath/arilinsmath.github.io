@@ -1,0 +1,29 @@
+<!-- Fragmento de las notas de sistemas-gauss (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>La eliminación de Gauss transforma un sistema en otro más fácil de resolver con las mismas soluciones. Las operaciones permitidas se llaman elementales.</p>
+<h4>1. Sistemas equivalentes y operaciones elementales</h4>
+<div class="def"><b>Definición 5.7 (Sistemas equivalentes).</b> Dos sistemas son equivalentes si tienen exactamente las mismas soluciones.</div>
+<div class="def"><b>Definición 5.8 (Operaciones elementales por renglón).</b> (1) Intercambiar dos ecuaciones; (2) multiplicar una ecuación por un número \(c\ne0\); (3) sumar a una ecuación un múltiplo de otra.</div>
+<div class="thm"><b>Teorema 5.9 (Las operaciones elementales conservan las soluciones).</b> <i>Si un sistema se obtiene de otro con una operación elemental, ambos son equivalentes.</i></div>
+<p><i>Demostración.</i> Cada operación se puede deshacer con otra del mismo tipo: (1) intercambiando de nuevo; (2) multiplicando por \(1/c\); (3) restando el mismo múltiplo. Una solución del sistema original satisface todas las ecuaciones nuevas, pues son combinaciones de las anteriores; y como se puede volver al original, vale lo mismo en sentido contrario. &#8718;</p>
+<p>Para ahorrar escritura, el sistema se representa con su <i>matriz aumentada</i>: cada renglón son los coeficientes de una ecuación y el término independiente, separado por una línea. Por ejemplo, \(x+2y=5\), \(3x-y=1\) es \(\left(\begin{array}{cc|c}1&amp;2&amp;5\\3&amp;-1&amp;1\end{array}\right)\).</p>
+<h4>2. Eliminación de Gauss</h4>
+<p>El método tiene dos fases. En la <i>eliminación hacia adelante</i> se usan las operaciones para que cada renglón empiece con más ceros que el anterior (forma escalonada). En la <i>sustitución hacia atrás</i> se despejan las incógnitas de abajo hacia arriba. Si se continúa hasta que cada columna pivote tenga un solo \(1\), se obtiene la forma reducida (eliminación de Gauss-Jordan).</p>
+<div class="ej"><b>Ejemplo 1 (Solución única).</b> \(x+y+z=6\), \(2x-y+z=3\), \(x+2y-z=2\). Con \(R_2\leftarrow R_2-2R_1\) y \(R_3\leftarrow R_3-R_1\): \(-3y-z=-9\) y \(y-2z=-4\). De la última, \(y=2z-4\); al sustituir, \(-6z+12-z=-9\), \(z=3\), \(y=2\), \(x=1\). Se comprueba: \(1+2+3=6\), \(2-2+3=3\), \(1+4-3=2\).</div>
+<div class="ej"><b>Ejemplo 2 (Inconsistente).</b> \(x+y-z=1\), \(2x+2y-2z=5\): \(R_2\leftarrow R_2-2R_1\) da \(0=3\), imposible. No hay solución.</div>
+<div class="ej"><b>Ejemplo 3 (Infinitas soluciones).</b> \(x-y+2z=1\), \(2x-2y+5z=4\): \(R_2\leftarrow R_2-2R_1\) da \(z=2\), y la primera queda \(x-y=-3\). Con \(y=t\): \(x=t-3\). Las soluciones son \((t-3,\ t,\ 2)\).</div>
+<div class="thm"><b>Proposición 5.10 (Más incógnitas que ecuaciones (sistemas homogéneos)).</b> <i>Un sistema homogéneo con \(m\) ecuaciones y \(n&gt;m\) incógnitas tiene soluciones no triviales.</i></div>
+<p><i>Demostración.</i> En la forma escalonada hay a lo más \(m\) renglones no nulos, y cada uno tiene un pivote en una columna distinta; como \(n&gt;m\), alguna columna no tiene pivote y su incógnita es libre. Dándole un valor distinto de \(0\) se obtiene una solución no trivial. &#8718;</p>
+<h4>Para practicar</h4>
+<ol>
+<li>Resuelve con Gauss: \(x+2y+3z=14\), \(2x-y+z=3\), \(3x+y-2z=-1\).</li>
+<li>Determina para qué valores de \(k\) el sistema \(x+y=2\), \(2x+2y=k\) es consistente.</li>
+<li>Escribe la matriz aumentada de \(x-z=2\), \(y+2z=0\), \(2x+y=1\) y redúcela.</li>
+<li>Resuelve el sistema homogéneo \(x+y+z=0\), \(2x+2y+2z=0\) e indica cuántos parámetros libres tiene.</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (2021). Sección 7.6, «Solving Systems with Gaussian Elimination». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/7-6-solving-systems-with-gaussian-elimination</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/sistemas-gauss.tex" target="_blank" rel="noopener">sistemas-gauss.tex</a>.</p>

@@ -1,0 +1,134 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{1}{1}
+
+\title{Funciones trigonométricas de un ángulo cualquiera}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Extienden las funciones trigonométricas de los ángulos agudos a cualquier ángulo mediante un punto de su lado terminal.
+\normalsize
+
+Para un ángulo agudo, el seno, el coseno y las demás funciones trigonométricas se definen con los lados de un triángulo rectángulo. Pero un ángulo puede medir más de \(90^\circ\), ser negativo o dar varias vueltas. Esta nota extiende las definiciones a cualquier ángulo colocándolo en el plano cartesiano; la definición con triángulos queda como caso particular.
+
+\section*{1. Ángulos en posición estándar}
+
+\begin{defn}[Ángulo en posición estándar]
+Un ángulo está en \emph{posición estándar} si su vértice es el origen y su lado inicial es el semieje positivo de las \(x\). El lado terminal se obtiene girando el lado inicial: en sentido contrario a las manecillas del reloj si la medida es positiva y en el mismo sentido si es negativa. Dos ángulos en posición estándar con el mismo lado terminal se llaman \emph{coterminales}.
+\end{defn}
+
+La medida puede darse en grados o en radianes, con \(180^\circ=\pi\) radianes. Los ángulos \(\theta\) y \(\theta+360^\circ k\), con \(k\) entero, son coterminales.
+
+\section*{2. Las seis funciones}
+
+\begin{defn}[Funciones trigonométricas]
+Sea \(\theta\) un ángulo en posición estándar y sea \(P=(x,y)\) un punto de su lado terminal distinto del origen. Si \(r=\sqrt{x^2+y^2}\), se definen
+\[ \operatorname{sen}\,\theta=\frac{y}{r},\quad \cos\theta=\frac{x}{r},\quad \tan\theta=\frac{y}{x},\quad \csc\theta=\frac{r}{y},\quad \sec\theta=\frac{r}{x},\quad \cot\theta=\frac{x}{y}, \]
+siempre que el denominador no sea cero.
+\end{defn}
+
+\begin{prop}[Independencia del punto]
+Los valores de las seis funciones no dependen del punto \(P\) elegido en el lado terminal.
+\end{prop}
+
+\begin{proof}[Demostración]
+Si \(P=(x,y)\) y \(P'=(x',y')\) están en el mismo lado terminal, los triángulos rectángulos que forman con el eje \(x\) son semejantes. Por eso \(y/r=y'/r'\), \(x/r=x'/r'\) y los demás cocientes también coinciden.
+\end{proof}
+
+En particular, se puede escoger \(P\) con \(r=1\), es decir, en la circunferencia de radio 1 con centro en el origen (el \emph{círculo unitario}). Entonces las coordenadas de \(P\) son directamente el coseno y el seno del ángulo.
+
+\begin{center}
+\begin{tikzpicture}[scale=2.4]
+  \draw[tinta,-{Stealth}] (-1.3,0) -- (1.35,0) node[right]{$x$};
+  \draw[tinta,-{Stealth}] (0,-1.3) -- (0,1.35) node[above]{$y$};
+  \draw[verdeazul,thick] (0,0) circle (1);
+  \draw[oro,very thick] (0,0) -- (50:1) coordinate (P);
+  \draw[rosa,thick,dashed] (P) -- (P |- 0,0);
+  \draw[rosa,very thick] (0,0) -- (P |- 0,0);
+  \draw[oro,thick] (0.3,0) arc (0:50:0.3) node[midway,right,xshift=1pt]{\small $\theta$};
+  \fill[oro] (P) circle (1.2pt);
+  \node[above right,font=\small] at (P) {$P=(\cos\theta,\operatorname{sen}\theta)$};
+  \node[below,font=\small,rosa] at (0.32,0) {$\cos\theta$};
+  \node[right,font=\small,rosa] at (0.64,0.3) {$\operatorname{sen}\theta$};
+  \node[below right,font=\scriptsize] at (1,0) {$1$};
+  \node[below left,font=\scriptsize] at (-1,0) {$-1$};
+  \node[above right,font=\scriptsize] at (0,1) {$1$};
+  \node[below right,font=\scriptsize] at (0,-1) {$-1$};
+\end{tikzpicture}
+\\[2pt]{\small\emph{El punto del círculo unitario que corresponde al ángulo \(\theta\) tiene coordenadas \((\cos\theta,\operatorname{sen}\theta)\).}}
+\end{center}
+
+\begin{cor}[Valores acotados]
+Para todo ángulo \(\theta\) se cumple \(-1\le \operatorname{sen}\,\theta\le 1\) y \(-1\le\cos\theta\le 1\).
+\end{cor}
+
+\begin{proof}[Demostración]
+En el círculo unitario \(\cos\theta\) y \(\operatorname{sen}\,\theta\) son las coordenadas de un punto de la circunferencia, y estas están entre \(-1\) y \(1\).
+\end{proof}
+
+\section*{3. Ejemplos}
+
+\begin{ejem}[Un punto cualquiera del lado terminal]
+El lado terminal de \(\theta\) pasa por \(P=(-3,4)\). Entonces \(r=\sqrt{9+16}=5\) y
+\[ \operatorname{sen}\,\theta=\tfrac45,\ \cos\theta=-\tfrac35,\ \tan\theta=-\tfrac43,\ \csc\theta=\tfrac54,\ \sec\theta=-\tfrac53,\ \cot\theta=-\tfrac34. \]
+\end{ejem}
+
+\begin{ejem}[Ángulos sobre los ejes]
+Si \(\theta=90^\circ\), se puede tomar \(P=(0,1)\) y \(r=1\): \(\operatorname{sen}\,\theta=1\), \(\cos\theta=0\) y \(\cot\theta=0\). La tangente y la secante no están definidas, porque tendrían denominador \(x=0\). Procediendo igual con los otros ángulos de los ejes:
+\end{ejem}
+
+\begin{center}\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|c|c|}\hline
+\textbf{\(\theta\)} & \textbf{\(0^\circ\)} & \textbf{\(90^\circ\)} & \textbf{\(180^\circ\)} & \textbf{\(270^\circ\)} \\ \hline
+\(\operatorname{sen}\,\theta\) & 0 & 1 & 0 & \(-1\) \\ \hline
+\(\cos\theta\) & 1 & 0 & \(-1\) & 0 \\ \hline
+\(\tan\theta\) & 0 & no definida & 0 & no definida \\ \hline
+\end{tabular}\end{center}
+
+\section*{4. Ángulos coterminales y ángulos negativos}
+
+\begin{prop}[Periodicidad]
+Si \(k\) es un entero, \(\operatorname{sen}(\theta+360^\circ k)=\operatorname{sen}\,\theta\) y \(\cos(\theta+360^\circ k)=\cos\theta\). Además \(\tan(\theta+180^\circ k)=\tan\theta\).
+\end{prop}
+
+\begin{proof}[Demostración]
+Los ángulos \(\theta\) y \(\theta+360^\circ k\) tienen el mismo lado terminal, así que se calculan con el mismo punto \(P\). Para la tangente, un giro de \(180^\circ\) lleva \((x,y)\) a \((-x,-y)\) y el cociente \(y/x\) no cambia.
+\end{proof}
+
+\begin{prop}[Ángulos opuestos]
+\(\operatorname{sen}(-\theta)=-\operatorname{sen}\,\theta\), \(\cos(-\theta)=\cos\theta\) y \(\tan(-\theta)=-\tan\theta\).
+\end{prop}
+
+\begin{proof}[Demostración]
+Los lados terminales de \(\theta\) y de \(-\theta\) son simétricos respecto al eje \(x\): si uno pasa por \((x,y)\), el otro pasa por \((x,-y)\), con el mismo \(r\).
+\end{proof}
+
+\begin{ejem}[Un ángulo de varias vueltas]
+Como \(750^\circ=30^\circ+2\cdot360^\circ\), se cumple \(\operatorname{sen}\,750^\circ=\operatorname{sen}\,30^\circ=\tfrac12\). Y \(\cos(-60^\circ)=\cos60^\circ=\tfrac12\).
+\end{ejem}
+
+\begin{ejem}[Conocer una función y el signo de otra]
+Si \(\tan\theta=-\tfrac34\) y \(\cos\theta>0\), entonces \(x>0\) y \(y<0\), así que se puede tomar \(P=(4,-3)\) con \(r=5\). Resulta \(\operatorname{sen}\,\theta=-\tfrac35\) y \(\cos\theta=\tfrac45\). La siguiente nota explica por qué los signos de \(x\) y \(y\) determinan los signos de las funciones.
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Calcula las seis funciones de un ángulo cuyo lado terminal pasa por \((5,-12)\).
+\item Explica con tus palabras por qué la definición con el círculo unitario coincide con la del triángulo rectángulo cuando \(\theta\) es agudo.
+\item ?`Por qué \(\operatorname{sen}\,\theta=2\) no puede cumplirse para ningún ángulo?
+\item Calcula \(\operatorname{sen}\,(-390^\circ)\) y \(\cos 540^\circ\).
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (s. f.). Sección 7.3, \guillemotleft{}Unit Circle\guillemotright{}. En \emph{Algebra and Trigonometry}. OpenStax. \url{https://openstax.org/books/algebra-and-trigonometry/pages/7-3-unit-circle}
+\item Abramson, J. et al. (2021). Sección 5.4, \guillemotleft{}Right Triangle Trigonometry\guillemotright{}. En \emph{Precalculus 2e}. OpenStax. \url{https://openstax.org/books/precalculus-2e/pages/5-4-right-triangle-trigonometry}
+\end{itemize}
+
+\end{document}

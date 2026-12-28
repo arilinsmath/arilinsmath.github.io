@@ -1,0 +1,37 @@
+<!-- Fragmento de las notas de determinantes (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>El determinante asigna a cada matriz cuadrada un número que dice, entre otras cosas, si la matriz es invertible. Aquí se ven sus propiedades y tres formas de calcularlo.</p>
+<h4>1. Definición por cofactores</h4>
+<div class="def"><b>Definición 6.21 (Determinante de orden 1, 2 y 3).</b> \(\det(a)=a\) y \(\det\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}=ad-bc\). Para \(n\ge2\), el <i>menor</i> \(M_{ij}\) es el determinante de la submatriz que resulta de quitar el renglón \(i\) y la columna \(j\), y el <i>cofactor</i> es \(C_{ij}=(-1)^{i+j}M_{ij}\). El determinante se define como la expansión por cofactores del primer renglón: \(\det A=\sum_{j=1}^na_{1j}C_{1j}\).</div>
+<div class="thm"><b>Teorema 6.22 (Expansión por cualquier renglón o columna).</b> <i>Para cualquier \(i\): \(\det A=\sum_ja_{ij}C_{ij}\), y para cualquier columna \(j\): \(\det A=\sum_ia_{ij}C_{ij}\).</i></div>
+<p>Este resultado se acepta sin demostración. Permite elegir el renglón o la columna con más ceros, lo que reduce el trabajo.</p>
+<div class="ej"><b>Ejemplo 1 (Expansión por una columna).</b> Se calcula \(\begin{vmatrix}2&amp;0&amp;1\\1&amp;1&amp;0\\0&amp;1&amp;2\end{vmatrix}\) desarrollando por la tercera columna, donde hay un cero: \(1\cdot(+1)\)\(\begin{vmatrix}1&amp;1\\0&amp;1\end{vmatrix}\)\(+0+2\cdot(+1)\)\(\begin{vmatrix}2&amp;0\\1&amp;1\end{vmatrix}\)\(=1\cdot1+2\cdot2=5\).</div>
+<h4>2. Regla de Sarrus</h4>
+<p>Solo para matrices de \(3\times3\): se suman los productos de las tres diagonales que bajan hacia la derecha (\(a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}\)) y se restan los de las tres que suben (\(a_{13}a_{22}a_{31}+a_{11}a_{23}a_{32}+a_{12}a_{21}a_{33}\)). Equivale a desarrollar por cofactores.</p>
+<div class="ej"><b>Ejemplo 2 (Sarrus).</b> Para la misma matriz: suman \(2\cdot1\cdot2+0\cdot0\cdot0+1\cdot1\cdot1=5\) y restan \(1\cdot1\cdot0+2\cdot0\cdot1+0\cdot1\cdot2=0\). El determinante es \(5\), igual que antes. La regla no se extiende a \(4\times4\).</div>
+<h4>3. Propiedades</h4>
+<div class="thm"><b>Teorema 6.23 (Propiedades del determinante).</b> <i>Sea \(A\) cuadrada. (1) \(\det A^T=\det A\). (2) Intercambiar dos renglones cambia el signo. (3) Multiplicar un renglón por \(c\) multiplica el determinante por \(c\); por tanto \(\det(cA)=c^n\det A\). (4) Sumar a un renglón un múltiplo de otro no cambia el determinante. (5) Si dos renglones son iguales o hay un renglón de ceros, \(\det A=0\). (6) \(\det(AB)=\det A\det B\). (7) \(A\) es invertible si y solo si \(\det A\ne0\), y entonces \(\det A^{-1}=1/\det A\). (8) El determinante de una matriz triangular es el producto de su diagonal.</i></div>
+<p>Estas propiedades valen igual para columnas. Se verifica (5) a partir de (2): si dos renglones son iguales, al intercambiarlos la matriz no cambia pero el determinante cambia de signo, así que \(\det A=-\det A\) y \(\det A=0\). De (6) y (7): si \(A\) es invertible, \(\det A\cdot\det A^{-1}=\det I=1\), así que \(\det A\ne0\).</p>
+<div class="ej"><b>Ejemplo 3 (Calcular con operaciones elementales).</b> Para \(A=\)\(\begin{pmatrix}1&amp;2&amp;3\\0&amp;1&amp;4\\5&amp;6&amp;0\end{pmatrix}\): \(R_3\leftarrow R_3-5R_1\) da \((0,-4,-15)\); \(R_3\leftarrow R_3+4R_2\) da \((0,0,1)\). Como solo se sumaron múltiplos, \(\det A=1\cdot1\cdot1=1\) (producto de la diagonal triangular).</div>
+<div class="ej"><b>Ejemplo 4 (Propiedad multiplicativa).</b> Si \(\det A=3\) y \(\det B=-2\) con \(A,B\) de \(3\times3\): \(\det(AB)=-6\), \(\det(2A)=8\cdot3=24\), \(\det(A^{-1})=\tfrac13\).</div>
+<h4>4. Condensación</h4>
+<p>Es una familia de métodos que reducen un determinante de orden \(n\) a otro de orden \(n-1\). <i>Condensación de Chió:</i> si \(a_{11}\ne0\), se forma la matriz \(B\) de \((n-1)\times(n-1)\) con \(b_{ij}=a_{11}a_{i+1,j+1}-a_{1,j+1}a_{i+1,1}\), y entonces \(\det A=\dfrac{\det B}{a_{11}^{\,n-2}}\).</p>
+<div class="ej"><b>Ejemplo 5 (Chió).</b> Sea \(A=\)\(\begin{pmatrix}2&amp;1&amp;3\\1&amp;4&amp;2\\3&amp;1&amp;5\end{pmatrix}\). Con \(a_{11}=2\): \(b_{11}=2\cdot4-1\cdot1=7\), \(b_{12}=2\cdot2-3\cdot1=1\), \(b_{21}=2\cdot1-1\cdot3=-1\), \(b_{22}=2\cdot5-3\cdot3=1\). Entonces \(\det B=7\cdot1-1\cdot(-1)=8\) y \(\det A=\dfrac8{2^{3-2}}=4\). Se comprueba por cofactores: \(2(18)-1(-1)+3(-11)=36+1-33=4\).</div>
+<p><i>Condensación de Dodgson</i> (1866, atribuida a Lewis Carroll): se forma la matriz de los determinantes \(2\times2\) de submatrices consecutivas, se reduce una vez más y se divide cada entrada por la entrada central correspondiente de la matriz de dos pasos antes; sirve cuando no hay ceros en el interior.</p>
+<div class="ej"><b>Ejemplo 6 (Dodgson).</b> Con la misma \(A\): los menores \(2\times2\) consecutivos dan la matriz \(\begin{pmatrix}7&amp;-10\\-11&amp;18\end{pmatrix}\). El siguiente paso calcula su determinante, \(7\cdot18-(-10)(-11)=16\), y lo divide entre la entrada central de \(A\), \(a_{22}=4\): \(16/4=4=\det A\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Calcula \(\begin{vmatrix}1&amp;2&amp;0\\3&amp;-1&amp;4\\2&amp;0&amp;1\end{vmatrix}\) por Sarrus y por cofactores.</li>
+<li>Usa operaciones elementales para calcular \(\begin{vmatrix}1&amp;2&amp;3&amp;4\\0&amp;1&amp;2&amp;3\\0&amp;0&amp;1&amp;2\\2&amp;4&amp;6&amp;9\end{vmatrix}\).</li>
+<li>Si \(\det A=5\) con \(A\) de \(4\times4\), ¿cuánto vale \(\det(3A)\)?</li>
+<li>Calcula con Chió \(\begin{vmatrix}1&amp;2&amp;1\\3&amp;1&amp;2\\2&amp;4&amp;1\end{vmatrix}\).</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Wikipedia (consultado en diciembre de 2026). <i>Determinant</i>. https://en.wikipedia.org/wiki/Determinant</li>
+<li>Wikipedia (consultado en diciembre de 2026). <i>Minor (linear algebra)</i>. https://en.wikipedia.org/wiki/Minor_(linear_algebra)</li>
+<li>Wikipedia (consultado en diciembre de 2026). <i>Dodgson condensation</i>. https://en.wikipedia.org/wiki/Dodgson_condensation</li>
+<li>Wolfram MathWorld (s. f.). <i>Chió Pivotal Condensation</i>. https://mathworld.wolfram.com/ChioPivotalCondensation.html</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/determinantes.tex" target="_blank" rel="noopener">determinantes.tex</a>.</p>

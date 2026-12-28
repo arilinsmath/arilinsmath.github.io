@@ -1,0 +1,44 @@
+<!-- Fragmento de las notas de signos-cuadrantes (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Una vez que se definen las funciones trigonométricas con un punto \(P=(x,y)\) del lado terminal, sus signos se deducen sin calcular nada: solo hay que saber en qué cuadrante cae el lado terminal. Con eso también se calculan valores de ángulos mayores que \(90^\circ\) a partir de los de los ángulos agudos.</p>
+<h4>1. Signos por cuadrante</h4>
+<div class="def"><b>Definición 1.7 (Cuadrante de un ángulo).</b> Un ángulo en posición estándar está en el <i>cuadrante I, II, III o IV</i> según el cuadrante del plano donde cae su lado terminal. Si el lado terminal está sobre un eje, se dice que el ángulo es <i>cuadrantal</i> y no pertenece a ningún cuadrante.</div>
+<div class="thm"><b>Proposición 1.8 (Signos de las funciones).</b> <i>Los signos de las seis funciones trigonométricas en cada cuadrante son los de la tabla siguiente.</i></div>
+<table>
+<tr><td><b>Cuadrante</b></td><td><b>\(x\)</b></td><td><b>\(y\)</b></td><td><b>\(\operatorname{sen},\csc\)</b></td><td><b>\(\cos,\sec\)</b></td><td><b>\(\tan,\cot\)</b></td></tr>
+<tr><td>I</td><td>\(+\)</td><td>\(+\)</td><td>\(+\)</td><td>\(+\)</td><td>\(+\)</td></tr>
+<tr><td>II</td><td>\(-\)</td><td>\(+\)</td><td>\(+\)</td><td>\(-\)</td><td>\(-\)</td></tr>
+<tr><td>III</td><td>\(-\)</td><td>\(-\)</td><td>\(-\)</td><td>\(-\)</td><td>\(+\)</td></tr>
+<tr><td>IV</td><td>\(+\)</td><td>\(-\)</td><td>\(-\)</td><td>\(+\)</td><td>\(-\)</td></tr>
+</table>
+<p><i>Demostración.</i> Para \(P=(x,y)\) en el lado terminal, \(r=\sqrt{x^2+y^2}&gt;0\). Entonces \(\operatorname{sen}\,\theta=y/r\) tiene el signo de \(y\), \(\cos\theta=x/r\) tiene el signo de \(x\) y \(\tan\theta=y/x\) es positiva exactamente cuando \(x\) y \(y\) tienen el mismo signo. Las recíprocas \(\csc\), \(\sec\) y \(\cot\) conservan el signo de \(\operatorname{sen}\), \(\cos\) y \(\tan\). Basta recordar los signos de \(x\) y \(y\) en cada cuadrante. &#8718;</p>
+<figure><svg viewBox="0 0 320 270" width="320" role="img" aria-label="Los cuatro cuadrantes y las funciones positivas en cada uno">
+<line x1="15" y1="135" x2="305" y2="135" class="s-tinta" stroke-width="1.5"/><line x1="160" y1="262" x2="160" y2="8" class="s-tinta" stroke-width="1.5"/>
+<text x="296" y="127" font-size="13" class="t-tinta">x</text><text x="168" y="18" font-size="13" class="t-tinta">y</text>
+<text x="225" y="60" font-size="13" text-anchor="middle" class="t-verdeazul" font-weight="bold">I</text><text x="225" y="82" font-size="13" text-anchor="middle" class="t-tinta">todas positivas</text>
+<text x="95" y="60" font-size="13" text-anchor="middle" class="t-oro" font-weight="bold">II</text><text x="95" y="82" font-size="13" text-anchor="middle" class="t-tinta">sen y csc positivas</text>
+<text x="95" y="180" font-size="13" text-anchor="middle" class="t-rosa" font-weight="bold">III</text><text x="95" y="202" font-size="13" text-anchor="middle" class="t-tinta">tan y cot positivas</text>
+<text x="225" y="180" font-size="13" text-anchor="middle" class="t-verdeazul" font-weight="bold">IV</text><text x="225" y="202" font-size="13" text-anchor="middle" class="t-tinta">cos y sec positivas</text>
+</svg><figcaption>En cada cuadrante, las funciones que se muestran son las positivas; las demás son negativas.</figcaption></figure>
+<p>Una regla para recordarlo: yendo de I a IV en sentido contrario a las manecillas del reloj, las funciones positivas son «todas», «seno», «tangente» y «coseno» (con sus recíprocas). Cada quien puede inventar su frase con esas cuatro palabras.</p>
+<h4>2. Ángulo de referencia</h4>
+<div class="def"><b>Definición 1.9 (Ángulo de referencia).</b> Si \(\theta\) no es cuadrantal, su <i>ángulo de referencia</i> \(\alpha\) es el ángulo agudo que forma el lado terminal con el eje \(x\). Para \(0^\circ&lt;\theta&lt;360^\circ\):
+\[ \alpha=\theta\ (\text{I}),\qquad \alpha=180^\circ-\theta\ (\text{II}),\qquad \alpha=\theta-180^\circ\ (\text{III}),\qquad \alpha=360^\circ-\theta\ (\text{IV}). \]</div>
+<div class="thm"><b>Proposición 1.10 (Reducción al ángulo de referencia).</b> <i>Si \(\alpha\) es el ángulo de referencia de \(\theta\), cada función de \(\theta\) es igual, en valor absoluto, a la misma función de \(\alpha\); su signo es el del cuadrante de \(\theta\). Por ejemplo, \(\operatorname{sen}\,\theta=\pm\operatorname{sen}\,\alpha\).</i></div>
+<p><i>Demostración.</i> Los puntos \((x,y)\) del lado terminal de \(\theta\) y \((\pm x,\pm y)\) del de \(\alpha\) se obtienen reflejando respecto a los ejes, así que tienen las mismas coordenadas en valor absoluto y el mismo \(r\). Los cocientes difieren solo en el signo. &#8718;</p>
+<h4>3. Ejemplos</h4>
+<div class="ej"><b>Ejemplo 1 (Valores de ángulos grandes).</b> \(150^\circ\) está en II y su referencia es \(30^\circ\); como el seno es positivo en II, \(\operatorname{sen}\,150^\circ=\operatorname{sen}\,30^\circ=\tfrac12\). \(225^\circ\) está en III con referencia \(45^\circ\); el coseno es negativo, así que \(\cos225^\circ=-\tfrac{\sqrt2}{2}\). \(300^\circ\) está en IV con referencia \(60^\circ\); la tangente es negativa y \(\tan300^\circ=-\sqrt3\).</div>
+<div class="ej"><b>Ejemplo 2 (Localizar el cuadrante).</b> Si \(\operatorname{sen}\,\theta&lt;0\) y \(\cos\theta&lt;0\), el seno solo es negativo en III y IV y el coseno solo es negativo en II y III. Por eso \(\theta\) está en el cuadrante III.</div>
+<div class="ej"><b>Ejemplo 3 (Calcular con un dato y un signo).</b> Si \(\operatorname{sen}\,\theta=\tfrac35\) y \(\tan\theta&lt;0\): el seno es positivo en I y II y la tangente es negativa en II y IV, así que \(\theta\) está en II. Con \(y=3\) y \(r=5\) queda \(x=-4\) (negativo, por estar en II). Entonces \(\cos\theta=-\tfrac45\) y \(\tan\theta=-\tfrac34\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Indica el cuadrante de \(\theta\) si \(\cos\theta&gt;0\) y \(\tan\theta&lt;0\).</li>
+<li>Calcula \(\operatorname{sen}\,210^\circ\), \(\cos 120^\circ\) y \(\tan 315^\circ\) con ángulos de referencia.</li>
+<li>Si \(\cos\theta=-\tfrac{5}{13}\) y \(\operatorname{sen}\,\theta&gt;0\), halla las otras cinco funciones.</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (s. f.). Sección 7.3, «Unit Circle». En <i>Algebra and Trigonometry</i>. OpenStax. https://openstax.org/books/algebra-and-trigonometry/pages/7-3-unit-circle</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/signos-cuadrantes.tex" target="_blank" rel="noopener">signos-cuadrantes.tex</a>.</p>

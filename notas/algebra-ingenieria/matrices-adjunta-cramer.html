@@ -1,0 +1,30 @@
+<!-- Fragmento de las notas de matrices-adjunta-cramer (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>El determinante y los cofactores dan una fórmula explícita para la inversa y para la solución de un sistema cuadrado.</p>
+<h4>1. La adjunta</h4>
+<div class="def"><b>Definición 6.24 (Matriz adjunta).</b> La adjunta de \(A\) es la transpuesta de la matriz de cofactores: \(\operatorname{adj}A=(C_{ij})^T\), es decir, \((\operatorname{adj}A)_{ij}=C_{ji}\).</div>
+<div class="thm"><b>Teorema 6.25 (Inversa por la adjunta).</b> <i>Para toda matriz cuadrada, \(A\cdot\operatorname{adj}A=\operatorname{adj}A\cdot A=\det A\cdot I\). Por tanto, si \(\det A\ne0\), \(A^{-1}=\dfrac1{\det A}\operatorname{adj}A\).</i></div>
+<p><i>Demostración.</i> La entrada \((i,j)\) de \(A\operatorname{adj}A\) es \(\sum_ka_{ik}C_{jk}\). Si \(i=j\), es la expansión de \(\det A\) por el renglón \(i\). Si \(i\ne j\), es la expansión por cofactores del renglón \(j\) de la matriz que resulta de reemplazar el renglón \(j\) por una copia del renglón \(i\); esa matriz tiene dos renglones iguales, y su determinante es \(0\). &#8718;</p>
+<div class="ej"><b>Ejemplo 1 (Matriz de \(2\times2\)).</b> Para \(A=\)\(\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\): \(C_{11}=d\), \(C_{12}=-c\), \(C_{21}=-b\), \(C_{22}=a\), de modo que \(\operatorname{adj}A=\)\(\begin{pmatrix}d&amp;-b\\-c&amp;a\end{pmatrix}\) y \(A^{-1}=\dfrac1{ad-bc}\operatorname{adj}A\).</div>
+<div class="ej"><b>Ejemplo 2 (Matriz de \(3\times3\)).</b> Para \(A=\)\(\begin{pmatrix}2&amp;0&amp;1\\1&amp;1&amp;0\\0&amp;1&amp;2\end{pmatrix}\) con \(\det A=5\), los cofactores dan \(\operatorname{adj}A=\)\(\begin{pmatrix}2&amp;1&amp;-1\\-2&amp;4&amp;1\\1&amp;-2&amp;2\end{pmatrix}\), así que \(A^{-1}=\tfrac15\)\(\begin{pmatrix}2&amp;1&amp;-1\\-2&amp;4&amp;1\\1&amp;-2&amp;2\end{pmatrix}\). Por ejemplo, \(C_{11}=\)\(\begin{vmatrix}1&amp;0\\1&amp;2\end{vmatrix}\)\(=2\) y \(C_{12}=-\)\(\begin{vmatrix}1&amp;0\\0&amp;2\end{vmatrix}\)\(=-2\), y este último ocupa la entrada \((2,1)\) de la adjunta.</div>
+<h4>2. Regla de Cramer</h4>
+<div class="thm"><b>Teorema 6.26 (Regla de Cramer).</b> <i>Si \(A\) es de \(n\times n\) con \(\det A\ne0\), el sistema \(AX=B\) tiene la solución única \(x_i=\dfrac{\det A_i}{\det A}\), donde \(A_i\) es la matriz \(A\) con la columna \(i\) reemplazada por \(B\).</i></div>
+<p><i>Demostración.</i> Se sabe que \(X=A^{-1}B=\dfrac1{\det A}\operatorname{adj}(A)B\). La entrada \(i\) de \(\operatorname{adj}(A)B\) es \(\sum_jC_{ji}b_j\), que es justamente la expansión por cofactores de la columna \(i\) del determinante de \(A_i\) (los cofactores de esa columna no dependen de ella). Entonces \(x_i=\det A_i/\det A\). &#8718;</p>
+<div class="ej"><b>Ejemplo 3 (Sistema de \(2\times2\)).</b> \(2x+y=5\), \(5x+3y=13\): \(\det A=1\). \(x=\dfrac{\begin{vmatrix}5&amp;1\\13&amp;3\end{vmatrix}}1=15-13=2\), \(y=\dfrac{\begin{vmatrix}2&amp;5\\5&amp;13\end{vmatrix}}1=26-25=1\).</div>
+<div class="ej"><b>Ejemplo 4 (Sistema de \(3\times3\)).</b> \(2x+y+z=4\), \(x+3y+2z=5\), \(x=1\). Aquí \(\det A=-1\). Los tres determinantes son \(\begin{vmatrix}4&amp;1&amp;1\\5&amp;3&amp;2\\1&amp;0&amp;0\end{vmatrix}\)\(=-1\), \(\begin{vmatrix}2&amp;4&amp;1\\1&amp;5&amp;2\\1&amp;1&amp;0\end{vmatrix}\)\(=0\) y \(\begin{vmatrix}2&amp;1&amp;4\\1&amp;3&amp;5\\1&amp;0&amp;1\end{vmatrix}\)\(=-2\). Luego \(x=1\), \(y=0\), \(z=2\). Se verifica: \(2+0+2=4\), \(1+0+4=5\).</div>
+<p>La regla de Cramer es útil para sistemas pequeños o para una sola incógnita, y para razonar con fórmulas; para sistemas grandes es mucho más eficiente la eliminación de Gauss. Si \(\det A=0\), la regla no se aplica, y el sistema no tiene solución o tiene infinitas.</p>
+<h4>Para practicar</h4>
+<ol>
+<li>Calcula la inversa de \(\begin{pmatrix}1&amp;2\\3&amp;4\end{pmatrix}\) por la adjunta.</li>
+<li>Calcula \(A^{-1}\) por la adjunta para \(A=\)\(\begin{pmatrix}1&amp;2&amp;3\\0&amp;1&amp;4\\5&amp;6&amp;0\end{pmatrix}\); compara con el resultado de la nota de la inversa.</li>
+<li>Resuelve con Cramer: \(3x-2y=4\), \(x+5y=7\).</li>
+<li>Demuestra que \(\det(\operatorname{adj}A)=(\det A)^{n-1}\) si \(A\) es invertible de \(n\times n\).</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Wikipedia (consultado en diciembre de 2026). <i>Adjugate matrix</i>. https://en.wikipedia.org/wiki/Adjugate_matrix</li>
+<li>Abramson, J. et al. (2021). Sección 7.8, «Solving Systems with Cramer's Rule». En <i>College Algebra 2e</i>. OpenStax. https://openstax.org/books/college-algebra-2e/pages/7-8-solving-systems-with-cramers-rule</li>
+<li>Wikipedia (consultado en diciembre de 2026). <i>Determinant</i>. https://en.wikipedia.org/wiki/Determinant</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/matrices-adjunta-cramer.tex" target="_blank" rel="noopener">matrices-adjunta-cramer.tex</a>.</p>

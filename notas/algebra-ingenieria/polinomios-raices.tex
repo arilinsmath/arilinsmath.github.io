@@ -1,0 +1,82 @@
+\documentclass[11pt]{article}
+\input{../preambulo}
+\curso{algebra-ingenieria}
+\unidad{4}{7}
+
+\title{Raíces, teorema fundamental del álgebra y número de raíces}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\small Notas del curso de Álgebra para Ingeniería (sin video). Cuentan las raíces de un polinomio, enuncian el teorema fundamental del álgebra y prueban que las raíces complejas de un polinomio real vienen en pares conjugados.
+\normalsize
+
+Un polinomio de grado \(n\) puede tener a lo sumo \(n\) raíces. Sobre los complejos, tiene exactamente \(n\) contadas con su multiplicidad.
+
+\section*{1. Cuántas raíces hay}
+
+\begin{teo}[Cota para el número de raíces]
+Un polinomio no nulo de grado \(n\) tiene a lo sumo \(n\) raíces distintas.
+\end{teo}
+
+\begin{proof}[Demostración]
+Por inducción en \(n\). Si \(n=0\), el polinomio es una constante no nula y no tiene raíces. Para \(n\ge1\), si \(k\) es una raíz, el teorema del factor da \(f=(x-k)g\) con \(\operatorname{gr}g=n-1\). Cualquier otra raíz \(j\ne k\) cumple \((j-k)g(j)=0\), luego \(g(j)=0\). Como \(g\) tiene a lo sumo \(n-1\) raíces, \(f\) tiene a lo sumo \(n\).
+\end{proof}
+
+\begin{defn}[Multiplicidad]
+Una raíz \(k\) de \(f\) tiene multiplicidad \(m\) si \((x-k)^m\) divide a \(f\) pero \((x-k)^{m+1}\) no. Una raíz de multiplicidad \(1\) es simple.
+\end{defn}
+
+\section*{2. Teorema fundamental del álgebra}
+
+\begin{teo}[Teorema fundamental del álgebra]
+Todo polinomio con coeficientes complejos y grado \(n\ge1\) tiene al menos una raíz en \(\mathbb C\).
+\end{teo}
+
+Su demostración requiere herramientas que van más allá de este curso (análisis complejo o topología), y aquí se usa como hecho conocido. Combinado con el teorema del factor, dice que \(f\) se factoriza por completo: \(f=a_n(x-z_1)(x-z_2)\cdots(x-z_n)\), con \(z_1,\dots,z_n\) las raíces complejas contadas con su multiplicidad. Entonces un polinomio de grado \(n\) tiene exactamente \(n\) raíces complejas, contando multiplicidades.
+
+Explicación de la factorización: por el teorema fundamental hay una raíz \(z_1\) y \(f=(x-z_1)g\), con \(g\) de grado \(n-1\). Se repite el argumento con \(g\), y así hasta llegar a un factor constante \(a_n\).
+
+\section*{3. Raíces conjugadas}
+
+\begin{teo}[Raíces complejas de polinomios reales]
+Si los coeficientes de \(f\) son reales y \(z\) es una raíz, entonces \(\bar z\) también lo es, con la misma multiplicidad.
+\end{teo}
+
+\begin{proof}[Demostración]
+Como \(\overline{a}=a\) para cada coeficiente real, \(\overline{f(z)}=\overline{a_nz^n+\cdots+a_0}=a_n\bar z^{\,n}+\cdots+a_0=f(\bar z)\). Si \(f(z)=0\), entonces \(f(\bar z)=\bar0=0\).
+\end{proof}
+
+Consecuencia: un polinomio real de grado impar tiene al menos una raíz real, porque las raíces no reales vienen en pares conjugados. Y todo polinomio real se factoriza en factores lineales y cuadráticos irreducibles con coeficientes reales.
+
+\begin{ejem}[Contar raíces]
+\(f=(x-1)^2(x+2)\) tiene grado \(3\): la raíz \(1\) con multiplicidad \(2\) y la raíz \(-2\) con multiplicidad \(1\); en total, \(3\).
+\end{ejem}
+
+\begin{ejem}[Construir un polinomio]
+Se busca un polinomio real mónico de grado \(3\) con raíces \(2\) y \(1+i\). Debe tener también \(1-i\), y entonces \(f=(x-2)(x-(1+i))(x-(1-i))=(x-2)(x^2-2x+2)=x^3-4x^2+6x-4\).
+\end{ejem}
+
+\begin{ejem}[Factorización real]
+\(x^4-1=(x-1)(x+1)(x^2+1)\) sobre \(\mathbb R\), y \(=(x-1)(x+1)(x-i)(x+i)\) sobre \(\mathbb C\).
+\end{ejem}
+
+\section*{Para practicar}
+
+\begin{enumerate}
+\item Construye un polinomio real de grado \(4\) con raíces \(i\) y \(1-2i\).
+\item Si \(f\) es real y \(f(2+3i)=0\), ?`qué factor cuadrático real divide a \(f\)?
+\item Escribe \(x^4+4\) como producto de dos cuadráticas reales, sabiendo que \(x^4+4=(x^2+2)^2-4x^2\).
+\item Explica por qué \(x^3-2\) tiene exactamente una raíz real.
+\end{enumerate}
+
+\section*{Referencias}
+Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):
+\begin{itemize}
+\item Abramson, J. et al. (2021). Sección 5.5, \guillemotleft{}Zeros of Polynomial Functions\guillemotright{}. En \emph{College Algebra 2e}. OpenStax. \url{https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions}
+\item Abramson, J. et al. (2021). Sección 3.6, \guillemotleft{}Zeros of Polynomial Functions\guillemotright{}. En \emph{Precalculus 2e}. OpenStax. \url{https://openstax.org/books/precalculus-2e/pages/3-6-zeros-of-polynomial-functions}
+\end{itemize}
+
+\end{document}

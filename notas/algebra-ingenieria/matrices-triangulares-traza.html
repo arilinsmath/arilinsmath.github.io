@@ -1,0 +1,30 @@
+<!-- Fragmento de las notas de matrices-triangulares-traza (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>Hay matrices cuya forma hace más fáciles los cálculos: las diagonales y las triangulares. La traza, además, resume la diagonal en un solo número.</p>
+<h4>1. Matrices diagonales y triangulares</h4>
+<div class="def"><b>Definición 6.9 (Diagonal y triangulares).</b> Una matriz cuadrada \(A=(a_{ij})\) es <i>diagonal</i> si \(a_{ij}=0\) para \(i\ne j\); <i>triangular superior</i> si \(a_{ij}=0\) para \(i&gt;j\); y <i>triangular inferior</i> si \(a_{ij}=0\) para \(i&lt;j\).</div>
+<div class="thm"><b>Proposición 6.10 (Producto de triangulares).</b> <i>El producto de dos matrices triangulares superiores es triangular superior, y su diagonal es el producto de las diagonales. Lo mismo vale para las inferiores. En particular, para matrices diagonales, \(\operatorname{diag}(d_1,\dots,d_n)\operatorname{diag}(e_1,\dots,e_n)=\operatorname{diag}(d_1e_1,\dots,d_ne_n)\), y las diagonales conmutan entre sí.</i></div>
+<p><i>Demostración.</i> Si \(A,B\) son triangulares superiores y \(i&gt;j\), \((AB)_{ij}=\sum_ka_{ik}b_{kj}\). Para que \(a_{ik}\ne0\) hace falta \(k\ge i\), y para que \(b_{kj}\ne0\) hace falta \(k\le j\); como \(i&gt;j\), ningún \(k\) cumple las dos y la suma es \(0\). Para \(i=j\) solo sobrevive \(k=i\), con \((AB)_{ii}=a_{ii}b_{ii}\). &#8718;</p>
+<p>Una consecuencia: las potencias de una diagonal son diagonales, \(\operatorname{diag}(d_i)^m=\operatorname{diag}(d_i^m)\). Además, el determinante de una matriz triangular o diagonal es el producto de las entradas de su diagonal, y por tanto es invertible si y solo si ninguna de ellas es \(0\).</p>
+<div class="ej"><b>Ejemplo 1 (Producto de triangulares).</b> \(\begin{pmatrix}1&amp;2\\0&amp;3\end{pmatrix}\)\(\begin{pmatrix}4&amp;1\\0&amp;-2\end{pmatrix}\)\(=\)\(\begin{pmatrix}4&amp;-3\\0&amp;-6\end{pmatrix}\). La diagonal es \((1\cdot4,\ 3\cdot(-2))\).</div>
+<div class="ej"><b>Ejemplo 2 (Potencia de diagonal).</b> \(\operatorname{diag}(2,-1,3)^4=\operatorname{diag}(16,1,81)\).</div>
+<h4>2. Traza</h4>
+<div class="def"><b>Definición 6.11 (Traza).</b> La traza de una matriz cuadrada es la suma de los elementos de su diagonal principal, \(\operatorname{tr}A=\sum_{i=1}^na_{ii}\).</div>
+<div class="thm"><b>Proposición 6.12 (Propiedades de la traza).</b> <i>Para matrices cuadradas \(A,B\) del mismo tamaño y un número \(c\): \(\operatorname{tr}(A+B)=\operatorname{tr}A+\operatorname{tr}B\), \(\operatorname{tr}(cA)=c\operatorname{tr}A\), \(\operatorname{tr}(A^{T})=\operatorname{tr}A\) y \(\operatorname{tr}(AB)=\operatorname{tr}(BA)\).</i></div>
+<p><i>Demostración.</i> Las tres primeras salen de la definición. Para la última, \(\operatorname{tr}(AB)=\sum_i\sum_ka_{ik}b_{ki}\) y \(\operatorname{tr}(BA)=\sum_k\sum_ib_{ki}a_{ik}\); son la misma suma doble, con el orden de los sumandos cambiado. &#8718;</p>
+<p>Aunque \(AB\ne BA\) en general, sus trazas coinciden. Por eso no existen matrices con \(AB-BA=I_n\) sobre los reales: la traza del primer miembro sería \(0\) y la del segundo \(n\).</p>
+<div class="ej"><b>Ejemplo 3 (Calcular trazas).</b> Para \(A=\)\(\begin{pmatrix}2&amp;1\\5&amp;3\end{pmatrix}\) se tiene \(\operatorname{tr}A=5\). Con \(B=\)\(\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}\) resulta \(AB=\)\(\begin{pmatrix}1&amp;2\\3&amp;5\end{pmatrix}\) y \(BA=\)\(\begin{pmatrix}5&amp;3\\2&amp;1\end{pmatrix}\), y ambas trazas valen \(6\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Calcula el producto de las dos triangulares inferiores \(\begin{pmatrix}2&amp;0\\1&amp;1\end{pmatrix}\) y \(\begin{pmatrix}3&amp;0\\5&amp;-1\end{pmatrix}\).</li>
+<li>Demuestra que la inversa de una triangular superior invertible es triangular superior (sugerencia: usa la reducción de \([A\mid I]\)).</li>
+<li>Halla \(\operatorname{tr}(A^2)\) si \(A=\)\(\begin{pmatrix}1&amp;2\\3&amp;4\end{pmatrix}\).</li>
+<li>Demuestra que \(\operatorname{tr}(ABC)=\operatorname{tr}(CAB)\).</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Wikipedia (consultado en diciembre de 2026). <i>Trace (linear algebra)</i>. https://en.wikipedia.org/wiki/Trace_(linear_algebra)</li>
+<li>Wikipedia (consultado en diciembre de 2026). <i>Determinant</i>. https://en.wikipedia.org/wiki/Determinant</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/matrices-triangulares-traza.tex" target="_blank" rel="noopener">matrices-triangulares-traza.tex</a>.</p>

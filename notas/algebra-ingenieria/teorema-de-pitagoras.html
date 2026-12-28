@@ -1,0 +1,42 @@
+<!-- Fragmento de las notas de teorema-de-pitagoras (curso algebra-ingenieria, sin video). Mismo contenido que el .tex. -->
+<p>El teorema de Pitágoras relaciona los lados de un triángulo rectángulo. Es la base de la trigonometría de triángulos, de la fórmula de la distancia y, como se vio en la nota de identidades, de la identidad \(\operatorname{sen}^2\theta+\cos^2\theta=1\).</p>
+<h4>1. Enunciado y demostración</h4>
+<div class="thm"><b>Teorema 1.18 (Teorema de Pitágoras).</b> <i>En un triángulo rectángulo con catetos \(a\) y \(b\) e hipotenusa \(c\) se cumple \(a^2+b^2=c^2\).</i></div>
+<p><i>Demostración.</i> Se toma un cuadrado de lado \(a+b\) y se colocan en sus esquinas cuatro copias del triángulo, como en la figura. Lo que queda en el centro es un cuadrado de lado \(c\) (sus lados son hipotenusas y sus ángulos suman \(180^\circ\) con los agudos de los triángulos, es decir, son rectos). Comparando áreas, \((a+b)^2=c^2+4\cdot\tfrac{ab}2\). Al desarrollar, \(a^2+2ab+b^2=c^2+2ab\), y cancelando \(2ab\) resulta \(a^2+b^2=c^2\). &#8718;</p>
+<figure><svg viewBox="0 0 270 230" width="270" role="img" aria-label="Un cuadrado de lado a más b dividido en cuatro triángulos rectángulos y un cuadrado inclinado de lado c">
+<polygon points="40,202 222,202 222,20 40,20" fill="none" class="s-tinta" stroke-width="2"/>
+<polygon points="118,202 222,124 144,20 40,98" fill="none" class="s-oro" stroke-width="2.5"/>
+<text x="79" y="218" font-size="14" text-anchor="middle" class="t-verdeazul">a</text>
+<text x="170" y="218" font-size="14" text-anchor="middle" class="t-rosa">b</text>
+<text x="232" y="168" font-size="14" class="t-verdeazul">a</text>
+<text x="232" y="77" font-size="14" class="t-rosa">b</text>
+<text x="172" y="179" font-size="15" class="t-oro" font-weight="bold">c</text>
+</svg><figcaption>El cuadrado grande tiene lado a + b; el cuadrado inclinado del centro tiene lado c.</figcaption></figure>
+<div class="thm"><b>Teorema 1.19 (Recíproco del teorema de Pitágoras).</b> <i>Si los lados de un triángulo cumplen \(a^2+b^2=c^2\), el ángulo opuesto al lado \(c\) es recto.</i></div>
+<p><i>Demostración.</i> Se construye un triángulo rectángulo con catetos \(a\) y \(b\); por el teorema, su hipotenusa \(c'\) cumple \(c'^2=a^2+b^2=c^2\), así que \(c'=c\). Los dos triángulos tienen los tres lados iguales y por lo tanto son congruentes: el original también es rectángulo. &#8718;</p>
+<h4>2. Consecuencias</h4>
+<div class="thm"><b>Proposición 1.20 (Fórmula de la distancia).</b> <i>La distancia entre \(A=(x_1,y_1)\) y \(B=(x_2,y_2)\) es \(d(A,B)=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\).</i></div>
+<p><i>Demostración.</i> Los puntos \(A\), \(B\) y \(C=(x_2,y_1)\) forman un triángulo rectángulo con catetos de longitud \(|x_2-x_1|\) y \(|y_2-y_1|\) e hipotenusa \(AB\). Se aplica el teorema. &#8718;</p>
+<div class="thm"><b>Proposición 1.21 (Ternas pitagóricas).</b> <i>Para enteros positivos \(m&gt;n\), los números \(m^2-n^2\), \(2mn\) y \(m^2+n^2\) cumplen el teorema de Pitágoras.</i></div>
+<p><i>Demostración.</i> \((m^2-n^2)^2+(2mn)^2=m^4-2m^2n^2+n^4+4m^2n^2=m^4+2m^2n^2+n^4=(m^2+n^2)^2\). &#8718;</p>
+<h4>3. Ejemplos</h4>
+<div class="ej"><b>Ejemplo 1 (Una escalera).</b> Una escalera de 5 m se apoya en una pared con su base a 1.5 m de ella. La altura alcanzada es \(h=\sqrt{5^2-1.5^2}=\sqrt{22.75}\approx4.77\) m.</div>
+<div class="ej"><b>Ejemplo 2 (Distancia entre dos puntos).</b> Entre \((-1,2)\) y \((3,5)\): \(d=\sqrt{4^2+3^2}=\sqrt{25}=5\).</div>
+<div class="ej"><b>Ejemplo 3 (Ternas).</b> Con \(m=2,\ n=1\) sale \((3,4,5)\); con \(m=3,\ n=2\) sale \((5,12,13)\); con \(m=4,\ n=1\) sale \((15,8,17)\).</div>
+<div class="ej"><b>Ejemplo 4 (Diagonal de un cubo).</b> La diagonal de una cara de un cubo de arista \(s\) mide \(s\sqrt2\); la diagonal del cubo es la hipotenusa de un triángulo con catetos \(s\sqrt2\) y \(s\), es decir, \(\sqrt{2s^2+s^2}=s\sqrt3\).</div>
+<div class="ej"><b>Ejemplo 5 (Triángulo de 30° y 60°).</b> Un triángulo equilátero de lado 2 se corta con una altura en dos triángulos rectángulos de hipotenusa 2 y un cateto de longitud 1. El otro cateto mide \(\sqrt{4-1}=\sqrt3\), de donde \(\operatorname{sen}\,60^\circ=\tfrac{\sqrt3}2\) y \(\cos60^\circ=\tfrac12\).</div>
+<h4>Para practicar</h4>
+<ol>
+<li>Decide si un triángulo de lados 8, 15 y 17 es rectángulo.</li>
+<li>Halla la distancia entre \((2,-3)\) y \((-4,5)\).</li>
+<li>Encuentra otra terna pitagórica con la fórmula de la proposición y verifica que cumple el teorema.</li>
+<li>Calcula la diagonal de una caja de \(2\times3\times6\).</li>
+</ol>
+<h4>Referencias</h4>
+<p>Fuentes consultadas para contrastar los enunciados de esta nota (las demostraciones, los ejemplos y los ejercicios son propios de esta nota):</p>
+<ul>
+<li>Abramson, J. et al. (s. f.). Sección 2.1, «The Rectangular Coordinate Systems and Graphs». En <i>Algebra and Trigonometry</i>. OpenStax. https://openstax.org/books/algebra-and-trigonometry/pages/2-1-the-rectangular-coordinate-systems-and-graphs</li>
+<li>Abramson, J. et al. (2021). Sección 5.4, «Right Triangle Trigonometry». En <i>Precalculus 2e</i>. OpenStax. https://openstax.org/books/precalculus-2e/pages/5-4-right-triangle-trigonometry</li>
+</ul>
+
+<p class="nbsrc">Fuente en LaTeX: <a href="notas/algebra-ingenieria/teorema-de-pitagoras.tex" target="_blank" rel="noopener">teorema-de-pitagoras.tex</a>.</p>
