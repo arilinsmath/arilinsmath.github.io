@@ -1,0 +1,349 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{teoria-de-grupos}
+\title{Respuestas del examen de la Unidad 3}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Teoría de Grupos, Unidad 3. Los teoremas de isomorfismo. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+\textbf{Colores.} Cada paso está en un recuadro del color de su
+categoría y lleva su nombre entre corchetes; la guía de colores explica
+el código.
+
+En cada paso se indica entre corchetes la categoría de la taxonomía MATH
+que se pone en juego. \textbf{Grupo A:} conocimiento factual,
+comprensión, uso rutinario de procedimientos. \textbf{Grupo B:}
+transferencia de información, aplicación en situaciones nuevas.
+\textbf{Grupo C:} justificar e interpretar, implicaciones, conjeturas y
+comparaciones, evaluación.
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Problema & Categoría predominante & Grupo & Puntos \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Conocimiento factual & A & 20 \\
+2 & Uso rutinario de procedimientos & A & 20 \\
+3 & Transferencia de información & B & 20 \\
+4 & Aplicación en situaciones nuevas & B & 20 \\
+5 & Justificar y evaluar & C & 20 \\
+\end{longtable}
+
+La categoría de un problema depende de lo practicado en clase: si un
+problema idéntico se resolvió en el aula, baja a uso rutinario.
+
+\hypertarget{problema-1}{%
+\section{Problema 1}\label{problema-1}}
+
+\begin{paso}{factual}
+\textbf{(a) 4 puntos.} \nivel{Conocimiento factual} \(N\le G\) es normal
+si \(gNg^{-1}=N\) para todo \(g\in G\); equivalentemente, \(gN=Ng\) para
+todo \(g\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(b) 4 puntos.} \nivel{Conocimiento factual}
+\(G/N=\{gN:g\in G\}\) con \((aN)(bN)=(ab)N\), que está bien definida
+porque \(N\) es normal.
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(c) 4 puntos.} \nivel{Conocimiento factual} Sea
+\(f\colon G\to H\) y \(g\in G\), \(n\in\ker f\). Entonces
+\(f(gng^{-1})=f(g)f(n)f(g)^{-1}=f(g)f(g)^{-1}=e\), así que
+\(gng^{-1}\in\ker f\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(d) 4 puntos.} \nivel{Conocimiento factual} Si
+\(f\colon G\to H\) es homomorfismo, \(G/\ker f\cong f(G)\) mediante
+\(g\ker f\mapsto f(g)\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(e) 4 puntos.} \nivel{Conocimiento factual} \(G\times H\) con
+\((g,h)(g',h')=(gg',hh')\). Su orden es \(|G||H|\).
+\end{paso}
+
+\hypertarget{problema-2}{%
+\section{Problema 2}\label{problema-2}}
+
+\textbf{(a) 8 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(H=\langle4\rangle=\{0,4,8\}\) tiene índice
+  \(4\), así que el cociente tiene \(4\) elementos:
+  \(H,\ 1+H,\ 2+H,\ 3+H\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} \(1+H\) tiene orden \(4\): \(k(1+H)=k+H\) es \(H\)
+  solo si \(4\mid k\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Entonces el cociente es cíclico de
+  orden \(4\): \(\mathbb Z_{12}/\langle4\rangle\cong\mathbb Z_4\). (2
+  puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(|S_3:A_3|=2\), y un subgrupo de índice \(2\)
+  es normal. (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(S_3/A_3\) tiene \(2\) elementos: \(A_3\)
+  (pares) y las transposiciones. Es \(\cong\mathbb Z_2\). (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(c) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} El orden de \(1\) en \(\mathbb Z_4\) es \(4\).
+  El orden de \(2\) en \(\mathbb Z_6\) es \(6/\gcd(2,6)=3\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} El orden de \((1,2)\) es
+  \(\operatorname{mcm}(4,3)=12\). (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-3}{%
+\section{Problema 3}\label{problema-3}}
+
+\textbf{(a) 12 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de la regla a la buena definición}
+  Si \(x\equiv x'\pmod{12}\), entonces \(3x-3x'=3(x-x')\) es múltiplo de
+  \(36\), y \(36\) es múltiplo de \(18\): \(3x\equiv3x'\pmod{18}\). (3
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(f(x+y)=3(x+y)=3x+3y=f(x)+f(y)\): es
+  homomorfismo. (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Núcleo: \(3x\equiv0\pmod{18}\) si y solo si
+  \(6\mid x\): \(\ker f=\{0,6\}\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Imagen: \(\{0,3,6,9,12,15\}=\langle3\rangle\),
+  de orden \(6\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Por el primer teorema,
+  \(\mathbb Z_{12}/\{0,6\}\cong\langle3\rangle\cong\mathbb Z_6\). (2
+  puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 8 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: del cociente a los subgrupos} Los
+  subgrupos de \(\mathbb Z_{12}\) son
+  \(\langle1\rangle,\langle2\rangle,\langle3\rangle,\langle4\rangle,\langle6\rangle,\langle12\rangle=\{0\}\).
+  Contienen a \(\langle6\rangle\) los que cumplen
+  \(6\in\langle d\rangle\), es decir, \(d\mid6\):
+  \(\langle1\rangle,\langle2\rangle,\langle3\rangle,\langle6\rangle\).
+  (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Son \(4\), y \(\mathbb Z_6\) tiene
+  \(4\) subgrupos (de órdenes \(1,2,3,6\)): corresponden
+  \(\langle6\rangle\leftrightarrow1\),
+  \(\langle3\rangle\leftrightarrow2\),
+  \(\langle2\rangle\leftrightarrow3\),
+  \(\langle1\rangle\leftrightarrow6\). (4 puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-4}{%
+\section{Problema 4}\label{problema-4}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} (i) \((1,1)\) tiene orden
+  \(\operatorname{mcm}(3,4)=12\) en un grupo de orden \(12\): genera
+  todo, así que es cíclico y
+  \(\mathbb Z_3\times\mathbb Z_4\cong\mathbb Z_{12}\). (5 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} (ii) El orden de
+  \((a,b)\in\mathbb Z_2\times\mathbb Z_6\) divide a
+  \(\operatorname{mcm}(2,6)=6\), así que ningún elemento tiene orden
+  \(12\). \(\mathbb Z_{12}\) sí tiene uno. No son isomorfos. (5 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas}
+  \(H+K=4\mathbb Z+6\mathbb Z=\gcd(4,6)\mathbb Z=2\mathbb Z\). (3
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas}
+  \(H\cap K=\operatorname{mcm}(4,6)\mathbb Z=12\mathbb Z\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} \((H+K)/H=2\mathbb Z/4\mathbb Z\)
+  tiene \(2\) elementos. \(K/(H\cap K)=6\mathbb Z/12\mathbb Z\) también:
+  ambos \(\cong\mathbb Z_2\). (4 puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-5}{%
+\section{Problema 5}\label{problema-5}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Sea \([G:H]=2\) y \(g\in G\). Si \(g\in H\),
+  entonces \(gH=H=Hg\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Si \(g\notin H\), las clases
+  izquierdas son \(H\) y \(gH\), que son disjuntas y cubren \(G\); así
+  \(gH=G\setminus H\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Igualmente las clases derechas son
+  \(H\) y \(Hg=G\setminus H\). Entonces \(gH=Hg\) para todo \(g\), y
+  \(H\) es normal. (4 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} La afirmación es falsa: la normalidad no es
+  transitiva. (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} \(K\trianglelefteq V\): \(V\) es
+  abeliano (sus elementos son \(e\) y los tres productos de
+  transposiciones disjuntas), y en un grupo abeliano todo subgrupo es
+  normal. (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} \(V\trianglelefteq A_4\): \(V\) es un
+  subgrupo formado por \(e\) y todos los elementos de tipo
+  \((a\ b)(c\ d)\); la conjugación conserva el tipo de ciclos. (2
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{implicaciones}
+\nivel{Implicaciones, conjeturas y comparaciones} Pero \(K\) no es
+  normal en \(A_4\): con \(\sigma=(1\ 2\ 3)\in A_4\),
+  \(\sigma(1\ 2)(3\ 4)\sigma^{-1}=(\sigma1\ \sigma2)(\sigma3\ \sigma4)=(2\ 3)(1\ 4)\notin K\).
+  (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\end{document}

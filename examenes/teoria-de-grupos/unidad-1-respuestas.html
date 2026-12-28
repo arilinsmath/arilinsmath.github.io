@@ -1,0 +1,111 @@
+<!-- Fragmento de unidad-1-respuestas (curso teoria-de-grupos). Mismo contenido que el .tex. -->
+<p><strong>Colores.</strong> Cada paso está en un recuadro del color de su categoría y lleva su nombre entre corchetes; la guía de colores explica el código.</p>
+<p>En cada paso se indica entre corchetes la categoría de la taxonomía MATH que se pone en juego. <strong>Grupo A:</strong> conocimiento factual, comprensión, uso rutinario de procedimientos. <strong>Grupo B:</strong> transferencia de información, aplicación en situaciones nuevas. <strong>Grupo C:</strong> justificar e interpretar, implicaciones, conjeturas y comparaciones, evaluación.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Problema</th>
+<th>Categoría predominante</th>
+<th>Grupo</th>
+<th>Puntos</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Conocimiento factual</td>
+<td>A</td>
+<td>20</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Uso rutinario de procedimientos</td>
+<td>A</td>
+<td>20</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Transferencia de información</td>
+<td>B</td>
+<td>20</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Aplicación en situaciones nuevas</td>
+<td>B</td>
+<td>20</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Justificar y evaluar</td>
+<td>C</td>
+<td>20</td>
+</tr>
+</tbody>
+</table>
+<p>La categoría de un problema depende de lo practicado en clase: si un problema idéntico se resolvió en el aula, baja a uso rutinario.</p>
+<h4 id="problema-1">Problema 1</h4>
+<p class="lv lv-factual"><strong>(a) 4 puntos.</strong> <span class="nivel lv-t-factual">[Conocimiento factual]</span> Una permutación de <span class="math inline">\(X\)</span> es una función biyectiva <span class="math inline">\(X\to X\)</span>. <span class="math inline">\(S_n\)</span> es el grupo de permutaciones de <span class="math inline">\(\{1,\dots,n\}\)</span> con la composición, y tiene <span class="math inline">\(n!\)</span> elementos.</p>
+<p class="lv lv-factual"><strong>(b) 4 puntos.</strong> <span class="nivel lv-t-factual">[Conocimiento factual]</span> Un ciclo <span class="math inline">\((a_1\ a_2\ \cdots\ a_k)\)</span> manda <span class="math inline">\(a_i\mapsto a_{i+1}\)</span>, <span class="math inline">\(a_k\mapsto a_1\)</span> y fija los demás elementos. Una transposición es un ciclo de longitud <span class="math inline">\(2\)</span>.</p>
+<p class="lv lv-factual"><strong>(c) 4 puntos.</strong> <span class="nivel lv-t-factual">[Conocimiento factual]</span> Los ciclos disjuntos conmutan.</p>
+<p class="lv lv-factual"><strong>(d) 4 puntos.</strong> <span class="nivel lv-t-factual">[Conocimiento factual]</span> Es par si se puede escribir como producto de un número par de transposiciones; es impar si se escribe con un número impar (y no puede ser ambas cosas).</p>
+<p class="lv lv-factual"><strong>(e) 4 puntos.</strong> <span class="nivel lv-t-factual">[Conocimiento factual]</span> Se necesitan <span class="math inline">\(k-1\)</span> transposiciones, así que el signo del ciclo es <span class="math inline">\((-1)^{k-1}\)</span>.</p>
+<h4 id="problema-2">Problema 2</h4>
+<p><strong>(a) 8 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-comprension"><span class="nivel lv-t-comprension">[Comprensión]</span> Se aplica primero <span class="math inline">\(\tau\)</span> y luego <span class="math inline">\(\sigma\)</span>. Se tiene <span class="math inline">\(\tau\)</span>: <span class="math inline">\(1\to2\)</span>, <span class="math inline">\(2\to1\)</span>, <span class="math inline">\(3\to4\)</span>, <span class="math inline">\(4\to5\)</span>, <span class="math inline">\(5\to3\)</span>; y <span class="math inline">\(\sigma\)</span>: <span class="math inline">\(1\to3\)</span>, <span class="math inline">\(3\to5\)</span>, <span class="math inline">\(5\to1\)</span>, <span class="math inline">\(2\to4\)</span>, <span class="math inline">\(4\to2\)</span>. (2 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> <span class="math inline">\(1\to2\to4\)</span>; <span class="math inline">\(4\to5\to1\)</span>. (2 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> <span class="math inline">\(2\to1\to3\)</span>; <span class="math inline">\(3\to4\to2\)</span>. (2 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> <span class="math inline">\(5\to3\to5\)</span>: queda fijo. Entonces <span class="math inline">\(\sigma\tau=(1\ 4)(2\ 3)\)</span>. (2 puntos)</li>
+</ol>
+<p><strong>(b) 6 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> <span class="math inline">\(\sigma^{-1}=(1\ 5\ 3)(2\ 4)\)</span> (se invierte cada ciclo). (2 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> El orden es el mínimo común múltiplo de las longitudes: <span class="math inline">\(\operatorname{mcm}(3,2)=6\)</span>. (2 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> Un <span class="math inline">\(3\)</span>-ciclo es par y una transposición es impar, así que <span class="math inline">\(\sigma\)</span> es impar. (2 puntos)</li>
+</ol>
+<p><strong>(c) 6 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-aplicacion"><span class="nivel lv-t-aplicacion">[Aplicación en situaciones nuevas]</span> Como <span class="math inline">\(\sigma^6=e\)</span> y <span class="math inline">\(100=6\cdot16+4\)</span>, se tiene <span class="math inline">\(\sigma^{100}=\sigma^4\)</span>. (3 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> Los ciclos disjuntos conmutan, así que <span class="math inline">\(\sigma^4=(1\ 3\ 5)^4(2\ 4)^4=(1\ 3\ 5)\cdot e\)</span>, pues <span class="math inline">\((1\ 3\ 5)^3=e\)</span> y <span class="math inline">\((2\ 4)^2=e\)</span>. Entonces <span class="math inline">\(\sigma^{100}=(1\ 3\ 5)\)</span>. (3 puntos)</li>
+</ol>
+<h4 id="problema-3">Problema 3</h4>
+<p><strong>(a) 12 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-transferencia"><span class="nivel lv-t-transferencia">[Transferencia de información: de la tabla a los ciclos]</span> <span class="math inline">\(1\to3\to2\to1\)</span>; <span class="math inline">\(4\to5\to4\)</span>; <span class="math inline">\(6\to7\to6\)</span>. Entonces <span class="math inline">\(\pi=(1\ 3\ 2)(4\ 5)(6\ 7)\)</span>. (4 puntos)</li>
+<li class="lv lv-transferencia"><span class="nivel lv-t-transferencia">[Transferencia de información: de los ciclos a las transposiciones]</span> <span class="math inline">\((1\ 3\ 2)=(1\ 2)(1\ 3)\)</span>, así que <span class="math inline">\(\pi=(1\ 2)(1\ 3)(4\ 5)(6\ 7)\)</span>, cuatro transposiciones. (4 puntos)</li>
+<li class="lv lv-justificacion"><span class="nivel lv-t-justificacion">[Justificar e interpretar]</span> Un número par de transposiciones: <span class="math inline">\(\pi\)</span> es par. Se confirma con ciclos: <span class="math inline">\((-1)^{2}(-1)^{1}(-1)^{1}=1\)</span>. (4 puntos)</li>
+</ol>
+<p><strong>(b) 8 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-transferencia"><span class="nivel lv-t-transferencia">[Transferencia de información: de lo verbal a lo simbólico]</span> El movimiento es <span class="math inline">\(\mu=(1\ 2)(3\ 4\ 5)\)</span>. (4 puntos)</li>
+<li class="lv lv-justificacion"><span class="nivel lv-t-justificacion">[Justificar e interpretar]</span> El orden es <span class="math inline">\(\operatorname{mcm}(2,3)=6\)</span>: hay que repetirlo <span class="math inline">\(6\)</span> veces, y no antes. (4 puntos)</li>
+</ol>
+<h4 id="problema-4">Problema 4</h4>
+<p><strong>(a) 12 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-comprension"><span class="nivel lv-t-comprension">[Comprensión]</span> Los tipos de ciclos corresponden a las particiones de <span class="math inline">\(4\)</span>: <span class="math inline">\(1+1+1+1\)</span>, <span class="math inline">\(2+1+1\)</span>, <span class="math inline">\(2+2\)</span>, <span class="math inline">\(3+1\)</span>, <span class="math inline">\(4\)</span>. (3 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> Identidad: <span class="math inline">\(1\)</span> elemento, orden <span class="math inline">\(1\)</span>. Transposiciones: <span class="math inline">\(\binom42=6\)</span>, orden <span class="math inline">\(2\)</span>. Productos <span class="math inline">\((a\ b)(c\ d)\)</span>: <span class="math inline">\(3\)</span>, orden <span class="math inline">\(2\)</span>. (4 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> <span class="math inline">\(3\)</span>-ciclos: <span class="math inline">\(4\cdot2=8\)</span> (se eligen <span class="math inline">\(3\)</span> elementos y hay <span class="math inline">\(2\)</span> ciclos distintos), orden <span class="math inline">\(3\)</span>. <span class="math inline">\(4\)</span>-ciclos: <span class="math inline">\(3!=6\)</span>, orden <span class="math inline">\(4\)</span>. (3 puntos)</li>
+<li class="lv lv-evaluacion"><span class="nivel lv-t-evaluacion">[Evaluación: revisar el propio resultado]</span> <span class="math inline">\(1+6+3+8+6=24=4!\)</span>. (2 puntos)</li>
+</ol>
+<p><strong>(b) 8 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-aplicacion"><span class="nivel lv-t-aplicacion">[Aplicación en situaciones nuevas]</span> El orden es el mcm de las longitudes de ciclos disjuntos, que forman una partición de <span class="math inline">\(7\)</span> (o menos). (2 puntos)</li>
+<li class="lv lv-aplicacion"><span class="nivel lv-t-aplicacion">[Aplicación en situaciones nuevas]</span> Se comparan: <span class="math inline">\(7\to7\)</span>; <span class="math inline">\(6+1\to6\)</span>; <span class="math inline">\(5+2\to10\)</span>; <span class="math inline">\(4+3\to12\)</span>; <span class="math inline">\(3+2+2\to6\)</span>; <span class="math inline">\(4+2+1\to4\)</span>; <span class="math inline">\(3+3+1\to3\)</span>; <span class="math inline">\(5+1+1\to5\)</span>. (4 puntos)</li>
+<li class="lv lv-justificacion"><span class="nivel lv-t-justificacion">[Justificar e interpretar]</span> El máximo es <span class="math inline">\(12\)</span>, con un <span class="math inline">\(4\)</span>-ciclo y un <span class="math inline">\(3\)</span>-ciclo disjuntos, por ejemplo <span class="math inline">\((1\ 2\ 3\ 4)(5\ 6\ 7)\)</span>. (2 puntos)</li>
+</ol>
+<h4 id="problema-5">Problema 5</h4>
+<p><strong>(a) 10 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-comprension"><span class="nivel lv-t-comprension">[Comprensión]</span> Se aplica primero <span class="math inline">\((a_{k-1}\ a_k)\)</span> y luego el ciclo corto. Para <span class="math inline">\(a_k\)</span>: <span class="math inline">\(a_k\to a_{k-1}\to a_1\)</span>. (3 puntos)</li>
+<li class="lv lv-justificacion"><span class="nivel lv-t-justificacion">[Justificar e interpretar]</span> Para <span class="math inline">\(a_{k-1}\)</span>: <span class="math inline">\(a_{k-1}\to a_k\)</span>, que el ciclo corto deja fijo. Para <span class="math inline">\(i&lt;k-1\)</span>: <span class="math inline">\(a_i\to a_i\to a_{i+1}\)</span>. Así coincide con <span class="math inline">\((a_1\ \cdots\ a_k)\)</span>. (4 puntos)</li>
+<li class="lv lv-justificacion"><span class="nivel lv-t-justificacion">[Justificar e interpretar]</span> Por inducción en <span class="math inline">\(k\)</span>: un <span class="math inline">\(2\)</span>-ciclo es una transposición (<span class="math inline">\(1\)</span> transposición); si un <span class="math inline">\((k-1)\)</span>-ciclo es producto de <span class="math inline">\(k-2\)</span> transposiciones, el <span class="math inline">\(k\)</span>-ciclo es producto de <span class="math inline">\(k-2+1=k-1\)</span>. (3 puntos)</li>
+</ol>
+<p><strong>(b) 10 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-evaluacion"><span class="nivel lv-t-evaluacion">[Evaluación]</span> La afirmación es falsa. (2 puntos)</li>
+<li class="lv lv-implicaciones"><span class="nivel lv-t-implicaciones">[Implicaciones, conjeturas y comparaciones]</span> Contraejemplo: <span class="math inline">\((1\ 2)(3\ 4)\)</span> es par (dos transposiciones) y tiene orden <span class="math inline">\(2\)</span>, que es par. (3 puntos)</li>
+<li class="lv lv-implicaciones"><span class="nivel lv-t-implicaciones">[Implicaciones, conjeturas y comparaciones]</span> La paridad depende de las longitudes de los ciclos, <span class="math inline">\((-1)^{\sum(k_i-1)}\)</span>, no de la paridad del orden: <span class="math inline">\((1\ 2\ 3\ 4)\)</span> tiene orden <span class="math inline">\(4\)</span> y es impar, mientras que <span class="math inline">\((1\ 2)(3\ 4)\)</span> tiene orden <span class="math inline">\(2\)</span> y es par. (2 puntos)</li>
+<li class="lv lv-justificacion"><span class="nivel lv-t-justificacion">[Justificar e interpretar]</span> Lo que sí es cierto es: si el orden de <span class="math inline">\(\sigma\)</span> es impar, entonces <span class="math inline">\(\sigma\)</span> es par. Todas las longitudes de ciclos dividen al orden, así que son impares; cada ciclo de longitud impar es par (<span class="math inline">\(k-1\)</span> par) y el producto de permutaciones pares es par. (3 puntos)</li>
+</ol>

@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paleta import CATS, COHERENCIA, clave
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CURSOS = {'geometria-analitica-1': 'Geometría analítica 1', 'algebra-ingenieria': 'Álgebra para Ingeniería', 'algebra-superior-2': 'Álgebra Superior II', 'algebra-superior-1': 'Álgebra Superior I', 'algebra-fisica': 'Álgebra para Física'}
+CURSOS = {'geometria-analitica-1': 'Geometría analítica 1', 'algebra-ingenieria': 'Álgebra para Ingeniería', 'algebra-superior-2': 'Álgebra Superior II', 'algebra-superior-1': 'Álgebra Superior I', 'algebra-fisica': 'Álgebra para Física', 'teoria-de-grupos': 'Teoría de Grupos'}
 FM = '-f markdown+tex_math_single_backslash-smart'
 
 

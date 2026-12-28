@@ -1,0 +1,98 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{teoria-de-grupos}
+\title{Examen de la Unidad 3}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Teoría de Grupos, Unidad 3. Los teoremas de isomorfismo. Examen de la unidad, con cinco problemas que cubren categorías distintas de la taxonomía MATH.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\bigskip\par\noindent Nombre: \underline{\hspace{6cm}}\quad Grupo: \underline{\hspace{1.6cm}}\quad Fecha: \underline{\hspace{2.2cm}}\par\medskip
+
+\textbf{Duración:} 120 minutos. \textbf{Valor:} 5 problemas de 20 puntos
+(100 puntos). Justifica cada procedimiento; una respuesta sin desarrollo
+no recibe puntaje completo. No se permite calculadora.
+
+\hypertarget{problema-1-20-puntos}{%
+\section{Problema 1 (20 puntos)}\label{problema-1-20-puntos}}
+
+\textbf{(a)} Define subgrupo normal. (4 puntos)
+
+\textbf{(b)} Define el grupo cociente \(G/N\) y su operación. (4 puntos)
+
+\textbf{(c)} Demuestra que el núcleo de un homomorfismo es un subgrupo
+normal. (4 puntos)
+
+\textbf{(d)} Enuncia el primer teorema de isomorfismo. (4 puntos)
+
+\textbf{(e)} Define el producto directo \(G\times H\) y da su orden si
+\(G\) y \(H\) son finitos. (4 puntos)
+
+\hypertarget{problema-2-20-puntos}{%
+\section{Problema 2 (20 puntos)}\label{problema-2-20-puntos}}
+
+\textbf{(a)} Describe \(\mathbb Z_{12}/\langle4\rangle\): lista sus
+elementos y decide a qué grupo cíclico es isomorfo. (8 puntos)
+
+\textbf{(b)} Muestra que \(A_3\) es normal en \(S_3\) y describe
+\(S_3/A_3\). (6 puntos)
+
+\textbf{(c)} Calcula el orden de
+\((1,2)\in\mathbb Z_4\times\mathbb Z_6\). (6 puntos)
+
+\hypertarget{problema-3-20-puntos}{%
+\section{Problema 3 (20 puntos)}\label{problema-3-20-puntos}}
+
+\textbf{(a)} Sea \(f\colon\mathbb Z_{12}\to\mathbb Z_{18}\),
+\(f(x)=3x\). Muestra que está bien definida y es homomorfismo, calcula
+su núcleo y su imagen y usa el primer teorema de isomorfismo. (12
+puntos)
+
+\textbf{(b)} Con el isomorfismo
+\(\mathbb Z_{12}/\langle6\rangle\cong\mathbb Z_6\) y el teorema de la
+correspondencia, ?`cuántos subgrupos de \(\mathbb Z_{12}\) contienen a
+\(\langle6\rangle\)? Compáralos con los subgrupos de \(\mathbb Z_6\). (8
+puntos)
+
+\hypertarget{problema-4-20-puntos}{%
+\section{Problema 4 (20 puntos)}\label{problema-4-20-puntos}}
+
+\textbf{(a)} Decide si son isomorfos: (i)
+\(\mathbb Z_3\times\mathbb Z_4\) y \(\mathbb Z_{12}\); (ii)
+\(\mathbb Z_2\times\mathbb Z_6\) y \(\mathbb Z_{12}\). (10 puntos)
+
+\textbf{(b)} En \(\mathbb Z\) sean \(H=4\mathbb Z\) y \(K=6\mathbb Z\).
+Calcula \(H+K\) y \(H\cap K\) y comprueba con el segundo teorema de
+isomorfismo que \((H+K)/H\cong K/(H\cap K)\). (10 puntos)
+
+\hypertarget{problema-5-20-puntos}{%
+\section{Problema 5 (20 puntos)}\label{problema-5-20-puntos}}
+
+\textbf{(a)} Demuestra que un subgrupo de índice \(2\) es normal. (10
+puntos)
+
+\textbf{(b)} Un estudiante afirma: \guillemotleft{}si \(N\trianglelefteq H\) y
+\(H\trianglelefteq G\), entonces \(N\trianglelefteq G\)\guillemotright{}. Evalúa la
+afirmación con \(K=\{e,(1\ 2)(3\ 4)\}\),
+\(V=\{e,(1\ 2)(3\ 4),(1\ 3)(2\ 4),(1\ 4)(2\ 3)\}\) y \(G=A_4\). (10
+puntos)
+
+\end{document}

@@ -1,0 +1,98 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{teoria-de-grupos}
+\title{Examen de la Unidad 4}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Teoría de Grupos, Unidad 4. Acciones de grupos. Examen de la unidad, con cinco problemas que cubren categorías distintas de la taxonomía MATH.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\bigskip\par\noindent Nombre: \underline{\hspace{6cm}}\quad Grupo: \underline{\hspace{1.6cm}}\quad Fecha: \underline{\hspace{2.2cm}}\par\medskip
+
+\textbf{Duración:} 120 minutos. \textbf{Valor:} 5 problemas de 20 puntos
+(100 puntos). Justifica cada procedimiento; una respuesta sin desarrollo
+no recibe puntaje completo. No se permite calculadora.
+
+\hypertarget{problema-1-20-puntos}{%
+\section{Problema 1 (20 puntos)}\label{problema-1-20-puntos}}
+
+\textbf{(a)} Define acción de un grupo \(G\) sobre un conjunto \(X\). (4
+puntos)
+
+\textbf{(b)} Define órbita y estabilizador de \(x\in X\). (4 puntos)
+
+\textbf{(c)} Enuncia el teorema órbita-estabilizador. (4 puntos)
+
+\textbf{(d)} Define la clase de conjugación y el centralizador de
+\(a\in G\), y relaciona sus tamaños. (4 puntos)
+
+\textbf{(e)} Enuncia el teorema de Cayley. (4 puntos)
+
+\hypertarget{problema-2-20-puntos}{%
+\section{Problema 2 (20 puntos)}\label{problema-2-20-puntos}}
+
+\textbf{(a)} En \(S_5\), sean \(\sigma=(1\ 2\ 3\ 4\ 5)\) y
+\(\tau=(1\ 2)(3\ 4\ 5)\). Calcula \(\sigma\tau\sigma^{-1}\). (8 puntos)
+
+\textbf{(b)} ?`Cuántos elementos tiene la clase de conjugación de
+\((1\ 2\ 3)\) en \(S_4\) y cuál es el orden de su centralizador? (6
+puntos)
+
+\textbf{(c)} En \(S_4\), ?`son conjugados \((1\ 2)(3\ 4)\) y
+\((1\ 3)(2\ 4)\)? ?`Y \((1\ 2)(3\ 4)\) con \((1\ 2\ 3)\)? Justifica. (6
+puntos)
+
+\hypertarget{problema-3-20-puntos}{%
+\section{Problema 3 (20 puntos)}\label{problema-3-20-puntos}}
+
+\textbf{(a)} Se pintan las \(4\) cuentas de un collar con \(2\) colores
+y dos collares se consideran iguales si uno se obtiene del otro con una
+rotación de \(0^\circ,90^\circ,180^\circ,270^\circ\). Cuenta los
+collares distintos con el conteo de órbitas (lema de Burnside). (12
+puntos)
+
+\textbf{(b)} El grupo \(G=\langle\pi\rangle\), con
+\(\pi=(1\ 2\ 3)(4\ 5\ 6)\), actúa sobre \(X=\{1,\dots,6\}\). Calcula las
+órbitas, los estabilizadores y comprueba el teorema
+órbita-estabilizador. (8 puntos)
+
+\hypertarget{problema-4-20-puntos}{%
+\section{Problema 4 (20 puntos)}\label{problema-4-20-puntos}}
+
+\textbf{(a)} Con el teorema de Cayley, representa \(\mathbb Z_3\) como
+subgrupo de \(S_3\) y el grupo de Klein \(V=\{e,a,b,c\}\) (con \(ab=c\),
+\(a^2=b^2=c^2=e\)) como subgrupo de \(S_4\). (10 puntos)
+
+\textbf{(b)} Los vértices de un triángulo equilátero se pintan con \(3\)
+colores y se consideran iguales dos coloraciones que difieren por una
+simetría del triángulo (\(6\) simetrías: la identidad, \(2\) rotaciones
+y \(3\) reflexiones). Cuenta las coloraciones distintas. (10 puntos)
+
+\hypertarget{problema-5-20-puntos}{%
+\section{Problema 5 (20 puntos)}\label{problema-5-20-puntos}}
+
+\textbf{(a)} Demuestra el teorema órbita-estabilizador: para \(G\)
+finito, \(|G\cdot x|=[G:G_x]\). (10 puntos)
+
+\textbf{(b)} Un estudiante afirma: \guillemotleft{}\(A_n\) es simple para todo \(n\)\guillemotright{}.
+Evalúa la afirmación. (10 puntos)
+
+\end{document}

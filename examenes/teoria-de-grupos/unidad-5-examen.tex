@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{teoria-de-grupos}
+\title{Examen de la Unidad 5}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Teoría de Grupos, Unidad 5. Los teoremas de Sylow. Examen de la unidad, con cinco problemas que cubren categorías distintas de la taxonomía MATH.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\bigskip\par\noindent Nombre: \underline{\hspace{6cm}}\quad Grupo: \underline{\hspace{1.6cm}}\quad Fecha: \underline{\hspace{2.2cm}}\par\medskip
+
+\textbf{Duración:} 120 minutos. \textbf{Valor:} 5 problemas de 20 puntos
+(100 puntos). Justifica cada procedimiento; una respuesta sin desarrollo
+no recibe puntaje completo. No se permite calculadora.
+
+\hypertarget{problema-1-20-puntos}{%
+\section{Problema 1 (20 puntos)}\label{problema-1-20-puntos}}
+
+\textbf{(a)} Define \(p\)-grupo. (4 puntos)
+
+\textbf{(b)} Define \(p\)-subgrupo de Sylow. (4 puntos)
+
+\textbf{(c)} Enuncia los teoremas de existencia y de conjugación de
+Sylow. (4 puntos)
+
+\textbf{(d)} Enuncia las condiciones que cumple el número \(n_p\) de
+\(p\)-subgrupos de Sylow. (4 puntos)
+
+\textbf{(e)} ?`Qué se sabe del centro de un \(p\)-grupo no trivial? (4
+puntos)
+
+\hypertarget{problema-2-20-puntos}{%
+\section{Problema 2 (20 puntos)}\label{problema-2-20-puntos}}
+
+\textbf{(a)} Para un grupo de orden \(12\), ?`qué valores pueden tomar
+\(n_2\) y \(n_3\)? (6 puntos)
+
+\textbf{(b)} Para un grupo de orden \(15\), calcula \(n_3\) y \(n_5\) y
+concluye. (8 puntos)
+
+\textbf{(c)} Para un grupo de orden \(56\), ?`qué valores pueden tomar
+\(n_7\) y \(n_2\)? (6 puntos)
+
+\hypertarget{problema-3-20-puntos}{%
+\section{Problema 3 (20 puntos)}\label{problema-3-20-puntos}}
+
+\textbf{(a)} En \(S_3\), halla los subgrupos de Sylow para \(p=3\) y
+\(p=2\). Comprueba las condiciones sobre \(n_p\) y verifica que los
+\(2\)-subgrupos son conjugados. (10 puntos)
+
+\textbf{(b)} Sea \(|G|=21\). Demuestra que su subgrupo de Sylow para
+\(p=7\) es normal y lista los valores posibles de \(n_3\). (10 puntos)
+
+\hypertarget{problema-4-20-puntos}{%
+\section{Problema 4 (20 puntos)}\label{problema-4-20-puntos}}
+
+\textbf{(a)} Demuestra que todo grupo de orden \(99\) es abeliano y da,
+salvo isomorfismo, los grupos de orden \(99\). (12 puntos)
+
+\textbf{(b)} Demuestra que ningún grupo de orden \(20\) es simple. (8
+puntos)
+
+\hypertarget{problema-5-20-puntos}{%
+\section{Problema 5 (20 puntos)}\label{problema-5-20-puntos}}
+
+\textbf{(a)} Demuestra que todo grupo de orden \(p^2\) es abeliano
+(puedes suponer que el centro de un \(p\)-grupo no trivial es no
+trivial). (10 puntos)
+
+\textbf{(b)} Un estudiante argumenta: \guillemotleft{}un grupo de orden \(30\) tiene un
+único subgrupo de Sylow para \(p=5\), porque \(n_5\equiv1\pmod5\)\guillemotright{}.
+Evalúa el razonamiento. (10 puntos)
+
+\end{document}
