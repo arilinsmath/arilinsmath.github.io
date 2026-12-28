@@ -1,0 +1,246 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{\textcolor{verdeazul}{[#1]}}\,}
+\curso{geometria-analitica-1}
+\title{Respuestas del examen de la Unidad 1}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Geometría analítica 1, Unidad 1. El plano y el espacio cartesiano. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+En cada paso se indica entre corchetes la categoría de la taxonomía MATH
+que se pone en juego. \textbf{Grupo A:} conocimiento factual,
+comprensión, uso rutinario de procedimientos. \textbf{Grupo B:}
+transferencia de información, aplicación en situaciones nuevas.
+\textbf{Grupo C:} justificar e interpretar, implicaciones, conjeturas y
+comparaciones, evaluación.
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Problema & Categoría predominante & Grupo & Puntos \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Conocimiento factual & A & 20 \\
+2 & Uso rutinario de procedimientos & A & 20 \\
+3 & Transferencia de información & B & 20 \\
+4 & Aplicación en situaciones nuevas & B & 20 \\
+5 & Justificar e interpretar & C & 20 \\
+\end{longtable}
+
+La categoría de un problema depende de lo practicado en clase: si un
+problema idéntico se resolvió en el aula, baja a uso rutinario.
+
+\hypertarget{problema-1}{%
+\section{Problema 1}\label{problema-1}}
+
+\textbf{(a) 10 puntos.} \nivel{Conocimiento factual} Recordar la
+fórmula:
+
+\[
+d(P,Q)=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}
+\]
+
+\textbf{(b) 10 puntos.}
+
+\begin{itemize}
+\tightlist
+\item
+  \nivel{Conocimiento factual} El plano \(xz\) es el plano \(y=0\);
+  reflejar respecto a él cambia el signo de la coordenada \(y\). El
+  simétrico es \((x,-y,z)\). (5 puntos)
+\item
+  \nivel{Comprensión} El origen es el punto donde las tres coordenadas
+  son cero; la simetría respecto a él cambia el signo de las tres. El
+  simétrico es \((-x,-y,-z)\). Se puede explicar que el origen es el
+  punto medio entre cada punto y su simétrico. (5 puntos)
+\end{itemize}
+
+\hypertarget{problema-2}{%
+\section{Problema 2}\label{problema-2}}
+
+\textbf{(a) 5 puntos.} \nivel{Uso rutinario} Se sustituye en la fórmula:
+\[
+d(A,B)=\sqrt{(5-(-1))^2+(-2-2)^2}=\sqrt{36+16}=\sqrt{52}=2\sqrt{13}.
+\]
+
+\textbf{(b) 5 puntos.} \nivel{Uso rutinario} Punto medio
+\(=\left(\tfrac{-1+5}{2},\tfrac{2+(-2)}{2}\right)=(2,0)\).
+
+\textbf{(c) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Comprensión} \guillemotleft{}Equidistar\guillemotright{} se traduce en \(d(P,A)=d(P,B)\) para
+  \(P=(x,y)\). Se igualan los cuadrados para evitar raíces: \[
+  (x+1)^2+(y-2)^2=(x-5)^2+(y+2)^2.
+  \]
+\item
+  \nivel{Uso rutinario} Se desarrolla:
+  \(x^2+2x+1+y^2-4y+4=x^2-10x+25+y^2+4y+4\). Se cancelan \(x^2\) y
+  \(y^2\) y se agrupa: \(12x-8y-24=0\), es decir, \(3x-2y-6=0\).
+\item
+  \nivel{Comprensión} Se interpreta: es la recta mediatriz del segmento
+  \(AB\). Su pendiente es \(3/2\), y es perpendicular a \(AB\), cuya
+  pendiente es \(\frac{-2-2}{5+1}=-\frac23\), porque
+  \(\frac32\cdot\left(-\frac23\right)=-1\).
+\item
+  \nivel{Uso rutinario} Comprobación con el punto medio:
+  \(3(2)-2(0)-6=0\). Se cumple.
+\end{enumerate}
+
+\hypertarget{problema-3}{%
+\section{Problema 3}\label{problema-3}}
+
+\textbf{(a) 8 puntos.}
+\nivel{Transferencia de información: de lo simbólico a lo verbal}
+
+\begin{itemize}
+\tightlist
+\item
+  La desigualdad \(x^2+y^2\le 9\) describe el disco cerrado de centro
+  \((0,0)\) y radio \(3\), con todo su borde (la circunferencia).
+\item
+  La desigualdad \(y>x\) describe el semiplano que queda arriba de la
+  recta \(y=x\). La recta no pertenece al conjunto porque la desigualdad
+  es estricta.
+\item
+  \(S\) es la intersección: la mitad del disco que queda sobre la
+  diagonal. Su arco de circunferencia sí pertenece a \(S\), salvo los
+  dos extremos, que están sobre la recta; el diámetro sobre \(y=x\) no
+  pertenece a \(S\). Por ejemplo, \((0,1)\in S\) y \((1,0)\notin S\).
+\end{itemize}
+
+\textbf{(b) 6 puntos.}
+\nivel{Transferencia de información: de lo simbólico a lo gráfico} El
+bosquejo muestra el disco de radio \(3\), la recta \(y=x\) trazada con
+línea punteada (no incluida) y sombreada la mitad superior izquierda. El
+arco se traza con línea continua y el diámetro con línea punteada.
+
+\textbf{(c) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Comprensión} La recta \(y=x\) pasa por el centro \((0,0)\), por
+  lo que es un diámetro del disco y lo divide en dos mitades de la misma
+  área.
+\item
+  \nivel{Uso rutinario} Área de
+  \(S=\tfrac12\left(\pi\cdot 3^2\right)=\tfrac{9\pi}{2}\). Que la recta
+  sea punteada no cambia el área, porque una recta tiene área cero.
+\end{enumerate}
+
+\hypertarget{problema-4}{%
+\section{Problema 4}\label{problema-4}}
+
+\textbf{(a) 5 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Uso rutinario} \(Q-C=(3,4,12)\). Entonces
+  \(d(C,Q)=\sqrt{9+16+144}=\sqrt{169}=13\).
+\item
+  \nivel{Comprensión} Como \(13>5\) (el radio), el dron está fuera de la
+  esfera.
+\end{enumerate}
+
+\textbf{(b) 7 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Aplicación en situaciones nuevas} Se decide la estrategia: el
+  punto de la esfera más cercano a un punto exterior está sobre el
+  segmento \(CQ\).
+\item
+  \nivel{Justificar e interpretar} Se fundamenta con la desigualdad del
+  triángulo: para cualquier punto \(R\) de la esfera,
+  \(d(Q,R)\ge d(C,Q)-d(C,R)=13-5=8\), y la igualdad se da cuando \(R\)
+  está sobre el segmento \(CQ\).
+\item
+  \nivel{Aplicación en situaciones nuevas} La distancia mínima es
+  \(13-5=8\) metros.
+\end{enumerate}
+
+\textbf{(c) 8 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Aplicación en situaciones nuevas} El punto buscado es el que
+  está a distancia \(5\) de \(C\) en dirección de \(Q\): \[
+  R=C+\tfrac{5}{13}(Q-C)=(1,-2,3)+\tfrac{5}{13}(3,4,12).
+  \]
+\item
+  \nivel{Uso rutinario} Se calcula:
+  \(R=\left(1+\tfrac{15}{13},\,-2+\tfrac{20}{13},\,3+\tfrac{60}{13}\right)=\left(\tfrac{28}{13},-\tfrac{6}{13},\tfrac{99}{13}\right)\).
+\item
+  \nivel{Evaluación: revisar el propio resultado} Verificación:
+  \(R-C=\left(\tfrac{15}{13},\tfrac{20}{13},\tfrac{60}{13}\right)\)
+  tiene longitud \(\tfrac{\sqrt{225+400+3600}}{13}=\tfrac{65}{13}=5\), y
+  \(Q-R=\left(\tfrac{24}{13},\tfrac{32}{13},\tfrac{96}{13}\right)\)
+  tiene longitud \(\tfrac{\sqrt{576+1024+9216}}{13}=\tfrac{104}{13}=8\).
+  Suman \(13\), así que \(R\) está sobre el segmento y sobre la esfera.
+\end{enumerate}
+
+\hypertarget{problema-5}{%
+\section{Problema 5}\label{problema-5}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Comprensión} \guillemotleft{}\(G\) simétrica respecto al eje \(y\)\guillemotright{} significa:
+  si \((x,y)\in G\), entonces \((-x,y)\in G\).
+\item
+  \nivel{Justificar e interpretar} Sea \(x\) cualquiera. Como
+  \((x,f(x))\in G\), también \((-x,f(x))\in G\).
+\item
+  \nivel{Justificar e interpretar} Como \(f\) es una función, el único
+  punto de \(G\) con primera coordenada \(-x\) es \((-x,f(-x))\). Por lo
+  tanto \((-x,f(x))=(-x,f(-x))\), es decir, \(f(-x)=f(x)\). Esto vale
+  para todo \(x\). \(\blacksquare\)
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Comprensión} \guillemotleft{}\(G\) simétrica respecto al eje \(x\)\guillemotright{} significa:
+  si \((x,y)\in G\), entonces \((x,-y)\in G\).
+\item
+  \nivel{Justificar e interpretar} Para cualquier \(x\), los puntos
+  \((x,f(x))\) y \((x,-f(x))\) están en \(G\) y tienen la misma primera
+  coordenada. Como \(f\) es función, ambos son el mismo punto:
+  \(f(x)=-f(x)\), de donde \(f(x)=0\).
+\item
+  \nivel{Justificar e interpretar} Respuesta: sí, pero solo la función
+  constante cero, cuya gráfica es el propio eje \(x\).
+\item
+  \nivel{Justificar e interpretar} Interpretación geométrica: una
+  función asigna un único valor a cada \(x\), así que toda recta
+  vertical corta su gráfica en a lo más un punto. Una gráfica simétrica
+  respecto al eje \(x\) tendría dos puntos \((x,y)\) y \((x,-y)\) sobre
+  la misma recta vertical, salvo que \(y=0\).
+\end{enumerate}
+
+\end{document}
