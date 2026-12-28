@@ -1,0 +1,221 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{\textcolor{verdeazul}{[#1]}}\,}
+\curso{algebra-superior-2}
+\title{Respuestas del examen de la Unidad 1}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Álgebra Superior II, Unidad 1. Números enteros. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+En cada paso se indica entre corchetes la categoría de la taxonomía MATH
+que se pone en juego. \textbf{Grupo A:} conocimiento factual,
+comprensión, uso rutinario de procedimientos. \textbf{Grupo B:}
+transferencia de información, aplicación en situaciones nuevas.
+\textbf{Grupo C:} justificar e interpretar, implicaciones, conjeturas y
+comparaciones, evaluación.
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Problema & Categoría predominante & Grupo & Puntos \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Conocimiento factual & A & 20 \\
+2 & Uso rutinario de procedimientos & A & 20 \\
+3 & Transferencia de información & B & 20 \\
+4 & Aplicación en situaciones nuevas & B & 20 \\
+5 & Justificar y evaluar & C & 20 \\
+\end{longtable}
+
+La categoría de un problema depende de lo practicado en clase: si un
+problema idéntico se resolvió en el aula, baja a uso rutinario.
+
+\hypertarget{problema-1}{%
+\section{Problema 1}\label{problema-1}}
+
+\textbf{(a) 6 puntos.} \nivel{Conocimiento factual} Un dominio entero es
+un anillo conmutativo con unidad \(1\ne0\) sin divisores de cero: si
+\(ab=0\), entonces \(a=0\) o \(b=0\).
+
+\textbf{(b) 7 puntos.} \nivel{Conocimiento factual} Si \(P(n)\) es una
+afirmación sobre los naturales, \(P(1)\) es cierta y para todo \(n\) se
+cumple \(P(n)\Rightarrow P(n+1)\), entonces \(P(n)\) es cierta para todo
+\(n\in\mathbb N\).
+
+\textbf{(c) 7 puntos.} \nivel{Conocimiento factual} Todo subconjunto no
+vacío de \(\mathbb N\) tiene un elemento mínimo.
+
+\hypertarget{problema-2}{%
+\section{Problema 2}\label{problema-2}}
+
+\textbf{(a) 14 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Comprensión} Caso base: para \(n=1\), el lado izquierdo es
+  \(1\) y el derecho es \(\tfrac{1\cdot2\cdot3}6=1\). (3 puntos)
+\item
+  \nivel{Comprensión} Hipótesis de inducción:
+  \(\sum_{k=1}^{n}k^2=\tfrac{n(n+1)(2n+1)}6\). (2 puntos)
+\item
+  \nivel{Uso rutinario} Paso inductivo:
+  \(\sum_{k=1}^{n+1}k^2=\tfrac{n(n+1)(2n+1)}6+(n+1)^2=\tfrac{(n+1)\left[n(2n+1)+6(n+1)\right]}6=\tfrac{(n+1)(2n^2+7n+6)}6\).
+  (6 puntos)
+\item
+  \nivel{Uso rutinario} Como \(2n^2+7n+6=(n+2)(2n+3)\), se obtiene
+  \(\tfrac{(n+1)(n+2)(2n+3)}6\), que es la fórmula para \(n+1\). Por el
+  principio de inducción, es válida para todo \(n\ge1\). (3 puntos)
+\end{enumerate}
+
+\textbf{(b) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Uso rutinario} \(\tfrac{10\cdot11\cdot21}6=\tfrac{2310}6=385\).
+  (4 puntos)
+\item
+  \nivel{Evaluación: revisar el propio resultado} Se verifica sumando:
+  \(1+4+9+16+25+36+49+64+81+100=385\). (2 puntos)
+\end{enumerate}
+
+\hypertarget{problema-3}{%
+\section{Problema 3}\label{problema-3}}
+
+\textbf{(a) 8 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Transferencia de información: de lo verbal a lo simbólico}
+  \(\forall a,b\in\mathbb Z\ (ab=0\Rightarrow a=0\ \lor\ b=0)\), junto
+  con que \(\mathbb Z\) es un anillo conmutativo con \(1\ne0\). (4
+  puntos)
+\item
+  \nivel{Transferencia de información: de lo verbal a lo simbólico}
+  \(\forall S\subseteq\mathbb N\ (S\ne\varnothing\Rightarrow\exists m\in S\ \forall s\in S\ (m\le s))\).
+  (4 puntos)
+\end{enumerate}
+
+\textbf{(b) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Uso rutinario} Se factoriza: \((x-3)(x+2)=0\). (2 puntos)
+\item
+  \nivel{Comprensión} Como \(\mathbb Z\) es dominio entero, el producto
+  es cero solo si algún factor es cero: \(x=3\) o \(x=-2\). (4 puntos)
+\end{enumerate}
+
+\textbf{(c) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Transferencia de información: de \(\mathbb Z\) a \(\mathbb Z_6\)}
+  \(2\) y \(3\) son distintos de cero en \(\mathbb Z_6\), pero su
+  producto es \(0\): son divisores de cero. (3 puntos)
+\item
+  \nivel{Justificar e interpretar} Por lo tanto, \(\mathbb Z_6\) no es
+  un dominio entero. La propiedad que usamos en (b) no se puede usar
+  ahí: la ecuación \((x-3)(x+2)=0\) tendría más soluciones. (3 puntos)
+\end{enumerate}
+
+\hypertarget{problema-4}{%
+\section{Problema 4}\label{problema-4}}
+
+\textbf{(a) 12 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Aplicación en situaciones nuevas} Se adapta la inducción para
+  empezar en \(5\). Caso base: \(2^5=32>25=5^2\). (3 puntos)
+\item
+  \nivel{Comprensión} Hipótesis: para algún \(n\ge5\), \(2^n>n^2\). (2
+  puntos)
+\item
+  \nivel{Aplicación en situaciones nuevas} Paso:
+  \(2^{n+1}=2\cdot2^n>2n^2\). (3 puntos)
+\item
+  \nivel{Justificar e interpretar} Falta ver que \(2n^2\ge(n+1)^2\), es
+  decir, \(n^2\ge2n+1\). Para \(n\ge5\):
+  \(n^2=n\cdot n\ge5n=2n+3n\ge2n+15>2n+1\). Entonces
+  \(2^{n+1}>(n+1)^2\). (4 puntos)
+\end{enumerate}
+
+\textbf{(b) 8 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Aplicación en situaciones nuevas} Se supone, por contradicción,
+  que \(S=\{x\in\mathbb Z:0<x<1\}\) no es vacío. Como
+  \(S\subseteq\mathbb N\), por el buen orden tiene un mínimo \(m\). (3
+  puntos)
+\item
+  \nivel{Justificar e interpretar} Como \(0<m<1\), al multiplicar por
+  \(m>0\) se tiene \(0<m^2<m\), y \(m^2\) es entero. Entonces
+  \(m^2\in S\) y \(m^2<m\), lo que contradice que \(m\) sea el mínimo.
+  Por tanto, \(S=\varnothing\). (5 puntos)
+\end{enumerate}
+
+\hypertarget{problema-5}{%
+\section{Problema 5}\label{problema-5}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Evaluación} El razonamiento es incorrecto: verificar algunos
+  casos no demuestra una afirmación para todos los naturales; sirve para
+  formular una conjetura, no para probarla. (4 puntos)
+\item
+  \nivel{Implicaciones, conjeturas y comparaciones} Para refutarla basta
+  un contraejemplo. Con \(n=40\): \(40^2+40+41=1681=41^2\), que no es
+  primo. (4 puntos)
+\item
+  \nivel{Justificar e interpretar} De hecho, para \(n=41\) el valor
+  \(41(41+1+1)\) también es compuesto. Una prueba por inducción
+  requeriría un paso \(P(n)\Rightarrow P(n+1)\) válido, y aquí no
+  existe. (2 puntos)
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Comprensión} Si \(u=\pm1\), entonces \(u\cdot u=1\), así que
+  \(u\) es unidad. (2 puntos)
+\item
+  \nivel{Aplicación en situaciones nuevas} Recíprocamente, si \(uv=1\),
+  entonces \(u\ne0\) y \(v\ne0\), así que \(|u|\ge1\) y \(|v|\ge1\). (3
+  puntos)
+\item
+  \nivel{Justificar e interpretar} Entonces \(1=|u||v|\ge|u|\cdot1\), de
+  donde \(|u|\le1\). Junto con \(|u|\ge1\) se tiene \(|u|=1\), es decir,
+  \(u=1\) o \(u=-1\). (5 puntos)
+\end{enumerate}
+
+\end{document}

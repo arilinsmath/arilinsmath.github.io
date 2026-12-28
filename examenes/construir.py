@@ -9,7 +9,7 @@ Se compila con xelatex si LuaLaTeX no está disponible (el PDF sale igual con lm
 import os, re, subprocess, sys, shutil
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CURSOS = {'geometria-analitica-1': 'Geometría analítica 1', 'algebra-ingenieria': 'Álgebra para Ingeniería'}
+CURSOS = {'geometria-analitica-1': 'Geometría analítica 1', 'algebra-ingenieria': 'Álgebra para Ingeniería', 'algebra-superior-2': 'Álgebra Superior II'}
 FM = '-f markdown+tex_math_single_backslash-smart'
 
 
