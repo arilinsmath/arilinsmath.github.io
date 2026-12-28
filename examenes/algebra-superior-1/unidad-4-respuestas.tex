@@ -1,0 +1,323 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{algebra-superior-1}
+\title{Respuestas del examen de la Unidad 4}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Álgebra Superior I, Unidad 4. Inducción y combinatoria. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+\textbf{Colores.} Cada paso está en un recuadro del color de su
+categoría y lleva su nombre entre corchetes; la guía de colores explica
+el código.
+
+En cada paso se indica entre corchetes la categoría de la taxonomía MATH
+que se pone en juego. \textbf{Grupo A:} conocimiento factual,
+comprensión, uso rutinario de procedimientos. \textbf{Grupo B:}
+transferencia de información, aplicación en situaciones nuevas.
+\textbf{Grupo C:} justificar e interpretar, implicaciones, conjeturas y
+comparaciones, evaluación.
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Problema & Categoría predominante & Grupo & Puntos \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Conocimiento factual & A & 20 \\
+2 & Uso rutinario de procedimientos & A & 20 \\
+3 & Transferencia de información & B & 20 \\
+4 & Aplicación en situaciones nuevas & B & 20 \\
+5 & Justificar y evaluar & C & 20 \\
+\end{longtable}
+
+La categoría de un problema depende de lo practicado en clase: si un
+problema idéntico se resolvió en el aula, baja a uso rutinario.
+
+\hypertarget{problema-1}{%
+\section{Problema 1}\label{problema-1}}
+
+\begin{paso}{factual}
+\textbf{(a) 4 puntos.} \nivel{Conocimiento factual} Si \(P(1)\) es
+cierta y \(P(n)\Rightarrow P(n+1)\) para todo \(n\ge1\), entonces
+\(P(n)\) es cierta para todo \(n\in\mathbb N\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(b) 4 puntos.} \nivel{Conocimiento factual}
+\(P(n,r)=\dfrac{n!}{(n-r)!}\) y \(\dbinom nr=\dfrac{n!}{r!(n-r)!}\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(c) 4 puntos.} \nivel{Conocimiento factual} \(n^r\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(d) 4 puntos.} \nivel{Conocimiento factual}
+\((a+b)^n=\sum_{k=0}^{n}\binom nk a^{n-k}b^k\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(e) 4 puntos.} \nivel{Conocimiento factual}
+\(\binom nk=\binom{n-1}{k-1}+\binom{n-1}{k}\) para \(1\le k\le n-1\).
+\end{paso}
+
+\hypertarget{problema-2}{%
+\section{Problema 2}\label{problema-2}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Caso base: para \(n=1\), \(1=\tfrac{1\cdot2}2\).
+  (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Hipótesis de inducción:
+  \(1+\cdots+n=\tfrac{n(n+1)}2\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Paso:
+  \(1+\cdots+n+(n+1)=\tfrac{n(n+1)}2+(n+1)=\tfrac{(n+1)(n+2)}2\). (4
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Esta es la fórmula para \(n+1\); por
+  el principio de inducción vale para todo \(n\ge1\). (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(5!=120\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(P(8,3)=8\cdot7\cdot6=336\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
+  \(\binom83=\tfrac{8\cdot7\cdot6}{3\cdot2\cdot1}=56\). (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\begin{paso}{comprension}
+\textbf{(c) 4 puntos.} \nivel{Comprensión} Por el teorema del binomio,
+el coeficiente de \(x^3\) en \((1+x)^6\) es \(\binom63=20\).
+\end{paso}
+
+\hypertarget{problema-3}{%
+\section{Problema 3}\label{problema-3}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo verbal a lo simbólico} Un
+  comité no distingue orden: son combinaciones,
+  \(\binom{10}3=\tfrac{10\cdot9\cdot8}6=120\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo verbal a lo simbólico} Los
+  cargos sí distinguen orden: son ordenaciones,
+  \(P(10,3)=10\cdot9\cdot8=720\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Difieren por el factor \(3!=6\): cada
+  comité de \(3\) personas se puede asignar a los cargos de \(6\)
+  maneras (\(720=6\cdot120\)). (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo simbólico a lo tabular}
+  Filas: \(1\); \(1,1\); \(1,2,1\); \(1,3,3,1\); \(1,4,6,4,1\);
+  \(1,5,10,10,5,1\). Cada número es la suma de los dos de arriba. (4
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(\binom52\) es el tercer número de la fila
+  \(5\): \(10\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de la fila a la expansión} Con la
+  fila \(4\): \((a+b)^4=a^4+4a^3b+6a^2b^2+4ab^3+b^4\). (4 puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-4}{%
+\section{Problema 4}\label{problema-4}}
+
+\textbf{(a) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} Son \(5\) posiciones
+  independientes: cada letra tiene \(26\) opciones y cada dígito,
+  \(10\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(26^3\cdot10^2=17\,576\cdot100=1\,757\,600\)
+  placas. (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 14 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Caso base: \(n=1\): \(1\cdot1!=1\) y
+  \((1+1)!-1=1\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Hipótesis: \(\sum_{k=1}^{n}k\cdot k!=(n+1)!-1\).
+  (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} Paso:
+  \(\sum_{k=1}^{n+1}k\cdot k!=(n+1)!-1+(n+1)(n+1)!\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar}
+  \((n+1)!\,[1+(n+1)]-1=(n+1)!(n+2)-1=(n+2)!-1\), que es la fórmula para
+  \(n+1\). Por inducción, vale para todo \(n\ge1\). (5 puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-5}{%
+\section{Problema 5}\label{problema-5}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se escribe el lado derecho con factoriales:
+  \(\tfrac{(n-1)!}{(k-1)!(n-k)!}+\tfrac{(n-1)!}{k!(n-1-k)!}\). (3
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Denominador común \(k!(n-k)!\): el primer
+  sumando queda \(\tfrac{k(n-1)!}{k!(n-k)!}\) y el segundo
+  \(\tfrac{(n-k)(n-1)!}{k!(n-k)!}\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Su suma es
+  \(\tfrac{(n-1)!\,[k+(n-k)]}{k!(n-k)!}=\tfrac{n!}{k!(n-k)!}=\binom nk\).
+  (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} La conclusión es absurda, así que hay un error en
+  el argumento. El caso base y la estructura del paso inductivo están
+  bien planteados; el fallo está en el paso. (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} El paso supone que los dos grupos de
+  \(n\) caballos comparten algún caballo. Para \(n+1\ge3\) sí comparten
+  (\(n-1\ge1\)), pero para \(n=1\) (de \(1\) a \(2\) caballos) cada
+  grupo tiene un solo caballo y no comparten ninguno. (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{implicaciones}
+\nivel{Implicaciones, conjeturas y comparaciones} Así
+  \(P(1)\Rightarrow P(2)\) es falsa, y la cadena de implicaciones no
+  arranca. Una inducción exige que el paso \(P(n)\Rightarrow P(n+1)\)
+  valga para \emph{todo} \(n\) desde la base, incluido el primero. (3
+  puntos)
+\end{paso}
+\end{enumerate}
+
+\end{document}

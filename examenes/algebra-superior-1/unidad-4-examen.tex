@@ -1,0 +1,95 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{algebra-superior-1}
+\title{Examen de la Unidad 4}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Álgebra Superior I, Unidad 4. Inducción y combinatoria. Examen de la unidad, con cinco problemas que cubren categorías distintas de la taxonomía MATH.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\bigskip\par\noindent Nombre: \underline{\hspace{6cm}}\quad Grupo: \underline{\hspace{1.6cm}}\quad Fecha: \underline{\hspace{2.2cm}}\par\medskip
+
+\textbf{Duración:} 120 minutos. \textbf{Valor:} 5 problemas de 20 puntos
+(100 puntos). Justifica cada procedimiento; una respuesta sin desarrollo
+no recibe puntaje completo. No se permite calculadora.
+
+\hypertarget{problema-1-20-puntos}{%
+\section{Problema 1 (20 puntos)}\label{problema-1-20-puntos}}
+
+\textbf{(a)} Enuncia el principio de inducción matemática. (4 puntos)
+
+\textbf{(b)} Escribe las fórmulas de \(P(n,r)\) y de \(\binom nr\). (4
+puntos)
+
+\textbf{(c)} ?`Cuántas ordenaciones con repetición de longitud \(r\) hay
+con \(n\) símbolos? (4 puntos)
+
+\textbf{(d)} Enuncia el teorema del binomio. (4 puntos)
+
+\textbf{(e)} Enuncia la identidad de Pascal. (4 puntos)
+
+\hypertarget{problema-2-20-puntos}{%
+\section{Problema 2 (20 puntos)}\label{problema-2-20-puntos}}
+
+\textbf{(a)} Demuestra por inducción que
+\(1+2+\cdots+n=\dfrac{n(n+1)}2\) para todo \(n\ge1\). (10 puntos)
+
+\textbf{(b)} Calcula \(5!\), \(P(8,3)\) y \(\binom83\). (6 puntos)
+
+\textbf{(c)} Calcula el coeficiente de \(x^3\) en \((1+x)^6\). (4
+puntos)
+
+\hypertarget{problema-3-20-puntos}{%
+\section{Problema 3 (20 puntos)}\label{problema-3-20-puntos}}
+
+\textbf{(a)} De \(10\) estudiantes: (i) ?`de cuántas formas se elige un
+comité de \(3\)? (ii) ?`de cuántas formas se eligen presidente,
+secretario y tesorero? Explica por qué los resultados difieren. (10
+puntos)
+
+\textbf{(b)} Escribe las filas \(0\) a \(5\) del triángulo de Pascal,
+lee \(\binom52\) y desarrolla \((a+b)^4\). (10 puntos)
+
+\hypertarget{problema-4-20-puntos}{%
+\section{Problema 4 (20 puntos)}\label{problema-4-20-puntos}}
+
+\textbf{(a)} Una placa tiene \(3\) letras (de \(26\)) seguidas de \(2\)
+dígitos. ?`Cuántas placas distintas hay si se permiten repeticiones? (6
+puntos)
+
+\textbf{(b)} Demuestra por inducción que
+\(\sum_{k=1}^{n}k\cdot k!=(n+1)!-1\) para todo \(n\ge1\). (14 puntos)
+
+\hypertarget{problema-5-20-puntos}{%
+\section{Problema 5 (20 puntos)}\label{problema-5-20-puntos}}
+
+\textbf{(a)} Demuestra algebraicamente que
+\(\binom nk=\binom{n-1}{k-1}+\binom{n-1}{k}\) para \(1\le k\le n-1\).
+(10 puntos)
+
+\textbf{(b)} Considera esta \guillemotleft{}demostración\guillemotright{} de que en cualquier conjunto
+de \(n\) caballos todos tienen el mismo color. Base: \(n=1\), trivial.
+Paso: se supone cierto para \(n\) caballos; en un conjunto de \(n+1\)
+caballos, quitar uno deja \(n\) del mismo color; quitar otro también;
+como los dos grupos comparten caballos, los \(n+1\) son del mismo color.
+Evalúa la demostración. (10 puntos)
+
+\end{document}

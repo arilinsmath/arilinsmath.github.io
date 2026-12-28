@@ -1,0 +1,117 @@
+<!-- Fragmento de unidad-5-respuestas (curso algebra-superior-1). Mismo contenido que el .tex. -->
+<p><strong>Colores.</strong> Cada paso está en un recuadro del color de su categoría y lleva su nombre entre corchetes; la guía de colores explica el código.</p>
+<p>En cada paso se indica entre corchetes la categoría de la taxonomía MATH que se pone en juego. <strong>Grupo A:</strong> conocimiento factual, comprensión, uso rutinario de procedimientos. <strong>Grupo B:</strong> transferencia de información, aplicación en situaciones nuevas. <strong>Grupo C:</strong> justificar e interpretar, implicaciones, conjeturas y comparaciones, evaluación.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Problema</th>
+<th>Categoría predominante</th>
+<th>Grupo</th>
+<th>Puntos</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Conocimiento factual</td>
+<td>A</td>
+<td>20</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Uso rutinario de procedimientos</td>
+<td>A</td>
+<td>20</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Transferencia de información</td>
+<td>B</td>
+<td>20</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Aplicación en situaciones nuevas</td>
+<td>B</td>
+<td>20</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Justificar y evaluar</td>
+<td>C</td>
+<td>20</td>
+</tr>
+</tbody>
+</table>
+<p>La categoría de un problema depende de lo practicado en clase: si un problema idéntico se resolvió en el aula, baja a uso rutinario.</p>
+<h4 id="problema-1">Problema 1</h4>
+<p class="lv lv-factual"><strong>(a) 4 puntos.</strong> <span class="nivel lv-t-factual">[Conocimiento factual]</span> Un sistema lineal puede no tener solución (inconsistente), tener exactamente una o tener infinitas.</p>
+<p class="lv lv-factual"><strong>(b) 4 puntos.</strong> <span class="nivel lv-t-factual">[Conocimiento factual]</span> (1) Intercambiar dos renglones. (2) Multiplicar un renglón por un número distinto de cero. (3) Sumar a un renglón un múltiplo de otro.</p>
+<p class="lv lv-factual"><strong>(c) 4 puntos.</strong> <span class="nivel lv-t-factual">[Conocimiento factual]</span> <span class="math inline">\(AB\)</span> está definido cuando el número de columnas de <span class="math inline">\(A\)</span> es igual al de renglones de <span class="math inline">\(B\)</span>; si <span class="math inline">\(A\)</span> es <span class="math inline">\(m\times n\)</span> y <span class="math inline">\(B\)</span> es <span class="math inline">\(n\times p\)</span>, <span class="math inline">\(AB\)</span> es <span class="math inline">\(m\times p\)</span>.</p>
+<p class="lv lv-factual"><strong>(d) 4 puntos.</strong> <span class="nivel lv-t-factual">[Conocimiento factual]</span> <span class="math inline">\(\det(AB)=\det A\cdot\det B\)</span>; <span class="math inline">\(\det(A^T)=\det A\)</span>; intercambiar dos renglones cambia el signo del determinante.</p>
+<p class="lv lv-factual"><strong>(e) 4 puntos.</strong> <span class="nivel lv-t-factual">[Conocimiento factual]</span> Una combinación lineal de <span class="math inline">\(v_1,\dots,v_k\)</span> es <span class="math inline">\(c_1v_1+\cdots+c_kv_k\)</span> con <span class="math inline">\(c_i\in\mathbb R\)</span>. Los vectores son linealmente dependientes si alguna combinación lineal con coeficientes no todos cero es el vector cero; si solo la trivial lo da, son independientes.</p>
+<h4 id="problema-2">Problema 2</h4>
+<p><strong>(a) 10 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-comprension"><span class="nivel lv-t-comprension">[Comprensión]</span> Matriz aumentada <span class="math inline">\(\left(\begin{array}{ccc|c}1&amp;1&amp;1&amp;6\\2&amp;-1&amp;1&amp;3\\1&amp;2&amp;-1&amp;2\end{array}\right)\)</span>; el pivote del primer renglón es <span class="math inline">\(1\)</span>. (2 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> <span class="math inline">\(R_2\leftarrow R_2-2R_1\)</span> da <span class="math inline">\((0,-3,-1\mid-9)\)</span> y <span class="math inline">\(R_3\leftarrow R_3-R_1\)</span> da <span class="math inline">\((0,1,-2\mid-4)\)</span>. (3 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> Se intercambian <span class="math inline">\(R_2\)</span> y <span class="math inline">\(R_3\)</span> para tener pivote <span class="math inline">\(1\)</span> en la segunda columna, y <span class="math inline">\(R_3\leftarrow R_3+3R_2\)</span> da <span class="math inline">\((0,0,-7\mid-21)\)</span>, es decir, <span class="math inline">\(z=3\)</span>. (3 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> Se hacen ceros arriba: <span class="math inline">\(y=-4+2z=2\)</span> y <span class="math inline">\(x=6-y-z=1\)</span>. Solución: <span class="math inline">\((1,2,3)\)</span>. (2 puntos)</li>
+</ol>
+<p><strong>(b) 5 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> Desarrollo por el primer renglón: <span class="math inline">\(1\cdot(0-24)-2\cdot(0-20)+3\cdot(0-5)\)</span>. (3 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> <span class="math inline">\(=-24+40-15=1\)</span>. (2 puntos)</li>
+</ol>
+<p><strong>(c) 5 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> <span class="math inline">\(AB=\begin{pmatrix}2&amp;1\\4&amp;3\end{pmatrix}\)</span> (intercambia las columnas de <span class="math inline">\(A\)</span>). (2 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> <span class="math inline">\(BA=\begin{pmatrix}3&amp;4\\1&amp;2\end{pmatrix}\)</span> (intercambia los renglones de <span class="math inline">\(A\)</span>). (2 puntos)</li>
+<li class="lv lv-comprension"><span class="nivel lv-t-comprension">[Comprensión]</span> <span class="math inline">\(AB\ne BA\)</span>: el producto de matrices no es conmutativo. (1 punto)</li>
+</ol>
+<h4 id="problema-3">Problema 3</h4>
+<p><strong>(a) 10 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-transferencia"><span class="nivel lv-t-transferencia">[Transferencia de información: de las ecuaciones a la matriz aumentada]</span> <span class="math inline">\(\left(\begin{array}{cc|c}1&amp;1&amp;3\\2&amp;2&amp;6\end{array}\right)\)</span>. (2 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> <span class="math inline">\(R_2\leftarrow R_2-2R_1\)</span> da <span class="math inline">\(\left(\begin{array}{cc|c}1&amp;1&amp;3\\0&amp;0&amp;0\end{array}\right)\)</span>. (2 puntos)</li>
+<li class="lv lv-transferencia"><span class="nivel lv-t-transferencia">[Transferencia de información: de lo simbólico a lo geométrico]</span> Las dos ecuaciones son la misma recta <span class="math inline">\(x+y=3\)</span> en <span class="math inline">\(\mathbb R^2\)</span>: las rectas coinciden. (3 puntos)</li>
+<li class="lv lv-transferencia"><span class="nivel lv-t-transferencia">[Transferencia de información: de la matriz al conjunto solución]</span> Con <span class="math inline">\(y=t\)</span> libre, <span class="math inline">\(x=3-t\)</span>: <span class="math inline">\(\{(3-t,\,t):t\in\mathbb R\}\)</span>, infinitas soluciones. (3 puntos)</li>
+</ol>
+<p><strong>(b) 5 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> <span class="math inline">\(u+v=(2,6)\)</span> y <span class="math inline">\(2u=(6,4)\)</span>. (2 puntos)</li>
+<li class="lv lv-transferencia"><span class="nivel lv-t-transferencia">[Transferencia de información: de lo simbólico a lo gráfico]</span> Se dibujan <span class="math inline">\(u\)</span> y <span class="math inline">\(v\)</span> desde el origen; <span class="math inline">\(u+v\)</span> es la diagonal del paralelogramo que ellos forman, y <span class="math inline">\(2u\)</span> es el vector con la misma dirección que <span class="math inline">\(u\)</span> y doble longitud. (3 puntos)</li>
+</ol>
+<p><strong>(c) 5 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-transferencia"><span class="nivel lv-t-transferencia">[Transferencia de información: de la pregunta a un sistema]</span> Se busca <span class="math inline">\(a,b\)</span> con <span class="math inline">\(a(1,2,3)+b(4,5,6)=(5,7,9)\)</span>: <span class="math inline">\(a+4b=5\)</span>, <span class="math inline">\(2a+5b=7\)</span>, <span class="math inline">\(3a+6b=9\)</span>. (2 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> De las dos primeras, <span class="math inline">\(a=5-4b\)</span> y <span class="math inline">\(10-8b+5b=7\)</span>, así que <span class="math inline">\(b=1\)</span> y <span class="math inline">\(a=1\)</span>. Con la tercera: <span class="math inline">\(3+6=9\)</span>. (3 puntos)</li>
+</ol>
+<p>Entonces <span class="math inline">\(w=u+v\)</span> y sí es combinación lineal.</p>
+<h4 id="problema-4">Problema 4</h4>
+<p><strong>(a) 12 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-aplicacion"><span class="nivel lv-t-aplicacion">[Aplicación en situaciones nuevas]</span> Sean <span class="math inline">\(a,n,j\)</span> los boletos de adulto, niño y jubilado. <span class="math inline">\(a+n+j=100\)</span>; <span class="math inline">\(5a+3n+4j=405\)</span>; <span class="math inline">\(a-j=15\)</span>. (4 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> De la tercera, <span class="math inline">\(j=a-15\)</span>. En la primera: <span class="math inline">\(2a+n=115\)</span>. En la segunda: <span class="math inline">\(9a+3n=465\)</span>, es decir, <span class="math inline">\(3a+n=155\)</span>. (4 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> Al restar, <span class="math inline">\(a=40\)</span>; entonces <span class="math inline">\(n=35\)</span> y <span class="math inline">\(j=25\)</span>. (2 puntos)</li>
+<li class="lv lv-evaluacion"><span class="nivel lv-t-evaluacion">[Evaluación: revisar el propio resultado]</span> <span class="math inline">\(40+35+25=100\)</span>; <span class="math inline">\(200+105+100=405\)</span>; <span class="math inline">\(40-25=15\)</span>. (2 puntos)</li>
+</ol>
+<p><strong>(b) 8 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-aplicacion"><span class="nivel lv-t-aplicacion">[Aplicación en situaciones nuevas]</span> El área del paralelogramo generado por <span class="math inline">\(u\)</span> y <span class="math inline">\(v\)</span> es el valor absoluto del determinante de la matriz que tiene a <span class="math inline">\(u\)</span> y <span class="math inline">\(v\)</span> como renglones. (4 puntos)</li>
+<li class="lv lv-rutinario"><span class="nivel lv-t-rutinario">[Uso rutinario]</span> <span class="math inline">\(\left|\det\begin{pmatrix}3&amp;1\\1&amp;2\end{pmatrix}\right|=|6-1|=5\)</span>. (2 puntos)</li>
+<li class="lv lv-justificacion"><span class="nivel lv-t-justificacion">[Justificar e interpretar]</span> El área es <span class="math inline">\(5\)</span>. Si el determinante fuera <span class="math inline">\(0\)</span>, los vectores serían paralelos y el «paralelogramo» tendría área <span class="math inline">\(0\)</span>. (2 puntos)</li>
+</ol>
+<h4 id="problema-5">Problema 5</h4>
+<p><strong>(a) 10 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-comprension"><span class="nivel lv-t-comprension">[Comprensión]</span> Si <span class="math inline">\(A\)</span> es invertible, existe <span class="math inline">\(A^{-1}\)</span> con <span class="math inline">\(AA^{-1}=I\)</span>. (2 puntos)</li>
+<li class="lv lv-justificacion"><span class="nivel lv-t-justificacion">[Justificar e interpretar]</span> Se toma el determinante: <span class="math inline">\(\det A\cdot\det(A^{-1})=\det(AA^{-1})=\det I=1\)</span>. (4 puntos)</li>
+<li class="lv lv-justificacion"><span class="nivel lv-t-justificacion">[Justificar e interpretar]</span> Como el producto es <span class="math inline">\(1\)</span>, ningún factor es <span class="math inline">\(0\)</span>: <span class="math inline">\(\det A\ne0\)</span>, y <span class="math inline">\(\det(A^{-1})=\tfrac1{\det A}\)</span>. (4 puntos)</li>
+</ol>
+<p><strong>(b) 10 puntos.</strong></p>
+<ol type="1">
+<li class="lv lv-evaluacion"><span class="nivel lv-t-evaluacion">[Evaluación]</span> La afirmación es falsa: que ningún vector sea el cero no basta para la independencia. (3 puntos)</li>
+<li class="lv lv-implicaciones"><span class="nivel lv-t-implicaciones">[Implicaciones, conjeturas y comparaciones]</span> Contraejemplo: <span class="math inline">\((1,2,3)\)</span> y <span class="math inline">\((2,4,6)\)</span> son no nulos, pero <span class="math inline">\(2(1,2,3)-(2,4,6)=(0,0,0)\)</span>, así que son linealmente dependientes. (4 puntos)</li>
+<li class="lv lv-justificacion"><span class="nivel lv-t-justificacion">[Justificar e interpretar]</span> Dos vectores no nulos son independientes si y solo si ninguno es múltiplo del otro (en <span class="math inline">\(\mathbb R^3\)</span>, si no son paralelos). (3 puntos)</li>
+</ol>

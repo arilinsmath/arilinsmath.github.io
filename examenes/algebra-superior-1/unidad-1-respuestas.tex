@@ -1,0 +1,335 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{algebra-superior-1}
+\title{Respuestas del examen de la Unidad 1}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Álgebra Superior I, Unidad 1. Lógica y demostraciones. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+\textbf{Colores.} Cada paso está en un recuadro del color de su
+categoría y lleva su nombre entre corchetes; la guía de colores explica
+el código.
+
+En cada paso se indica entre corchetes la categoría de la taxonomía MATH
+que se pone en juego. \textbf{Grupo A:} conocimiento factual,
+comprensión, uso rutinario de procedimientos. \textbf{Grupo B:}
+transferencia de información, aplicación en situaciones nuevas.
+\textbf{Grupo C:} justificar e interpretar, implicaciones, conjeturas y
+comparaciones, evaluación.
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Problema & Categoría predominante & Grupo & Puntos \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Conocimiento factual & A & 20 \\
+2 & Uso rutinario de procedimientos & A & 20 \\
+3 & Transferencia de información & B & 20 \\
+4 & Aplicación en situaciones nuevas & B & 20 \\
+5 & Justificar y evaluar & C & 20 \\
+\end{longtable}
+
+La categoría de un problema depende de lo practicado en clase: si un
+problema idéntico se resolvió en el aula, baja a uso rutinario.
+
+\hypertarget{problema-1}{%
+\section{Problema 1}\label{problema-1}}
+
+\begin{paso}{factual}
+\textbf{(a) 4 puntos.} \nivel{Conocimiento factual} Una proposición es
+una oración declarativa que es verdadera o falsa, pero no ambas cosas a
+la vez.
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(b) 4 puntos.} \nivel{Conocimiento factual} \(p\Rightarrow q\)
+es falsa únicamente cuando \(p\) es verdadera y \(q\) es falsa.
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(c) 4 puntos.} \nivel{Conocimiento factual}
+\(\lnot(p\land q)\equiv\lnot p\lor\lnot q\) y
+\(\lnot(p\lor q)\equiv\lnot p\land\lnot q\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(d) 4 puntos.} \nivel{Conocimiento factual}
+\(\lnot\forall x\,P(x)\equiv\exists x\,\lnot P(x)\) y
+\(\lnot\exists x\,P(x)\equiv\forall x\,\lnot P(x)\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(e) 4 puntos.} \nivel{Conocimiento factual} La contrapositiva de
+\(p\Rightarrow q\) es \(\lnot q\Rightarrow\lnot p\) (equivalente a la
+original); la recíproca es \(q\Rightarrow p\) (no equivalente).
+\end{paso}
+
+\hypertarget{problema-2}{%
+\section{Problema 2}\label{problema-2}}
+
+\textbf{(a) 8 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se listan los cuatro casos de \((p,q)\) y las
+  columnas intermedias \(p\lor q\), \(p\land q\), \(\lnot(p\land q)\).
+  (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Para \((V,V)\): \(V,\ V,\ F\to F\). Para
+  \((V,F)\): \(V,\ F,\ V\to V\). Para \((F,V)\): \(V,\ F,\ V\to V\).
+  Para \((F,F)\): \(F,\ F,\ V\to F\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} La proposición es verdadera cuando \(p\) y \(q\)
+  tienen valores distintos: es la disyunción exclusiva. (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(\lnot\forall\) se vuelve \(\exists\) y
+  \(\lnot(p\Rightarrow q)\) equivale a \(p\land\lnot q\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Negación: existe un entero \(n\) tal que \(n\)
+  es par y \(n^2\) no es par (es impar). (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(c) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Contrapositiva: si \(x^2\le4\), entonces
+  \(x\le2\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Recíproca: si \(x^2>4\), entonces \(x>2\). (3
+  puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-3}{%
+\section{Problema 3}\label{problema-3}}
+
+\textbf{(a) 12 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo verbal a lo simbólico} (i)
+  \(\forall x\in\mathbb R\ \exists y\in\mathbb R\ (x+y=0)\). (ii)
+  \(\exists y\in\mathbb R\ \forall x\in\mathbb R\ (x+y=0)\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} (i) es verdadera: para cada \(x\) se
+  toma \(y=-x\); aquí \(y\) depende de \(x\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} (ii) es falsa: si existiera ese
+  \(y\), con \(x=0\) se tendría \(y=0\), y con \(x=1\) se tendría
+  \(1+0=0\), absurdo. El orden de los cuantificadores cambia el
+  significado. (4 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 8 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo simbólico a lo tabular} Se
+  arma la tabla con \(p,q\), \(p\Rightarrow q\), \(\lnot p\) y
+  \(\lnot p\lor q\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Para \((V,V)\): \(V\) y \(V\). Para \((V,F)\):
+  \(F\) y \(F\). Para \((F,V)\): \(V\) y \(V\). Para \((F,F)\): \(V\) y
+  \(V\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Las dos columnas coinciden en los
+  cuatro renglones, así que son equivalentes. (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-4}{%
+\section{Problema 4}\label{problema-4}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} La contrapositiva es: si
+  \(n\) es impar, entonces \(n^2\) es impar. Se demuestra esa. (3
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Sea \(n=2k+1\). Entonces
+  \(n^2=4k^2+4k+1=2(2k^2+2k)+1\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Como \(2k^2+2k\) es entero, \(n^2\)
+  es impar. Por la equivalencia entre una implicación y su
+  contrapositiva, queda probado el enunciado original. (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} La contrapositiva es: si
+  \(a<10\) y \(b<10\), entonces \(a+b<20\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Como \(a,b\) son enteros, \(a<10\)
+  implica \(a\le9\), y \(b\le9\). Entonces \(a+b\le18<20\). (5 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Esto prueba la contrapositiva y, por
+  tanto, el enunciado. (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-5}{%
+\section{Problema 5}\label{problema-5}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} La demostración es incorrecta: prueba que \(n\) par
+  implica \(n^2\) par, que es la recíproca de lo que se pedía. (4
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{implicaciones}
+\nivel{Implicaciones, conjeturas y comparaciones} Probar
+  \(q\Rightarrow p\) no prueba \(p\Rightarrow q\). Por ejemplo, \guillemotleft{}si
+  \(x>2\), entonces \(x^2>4\)\guillemotright{} es verdadera, pero su recíproca \guillemotleft{}si
+  \(x^2>4\), entonces \(x>2\)\guillemotright{} es falsa con \(x=-3\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Una demostración correcta sería la
+  del problema 4(a), por contrapositiva: si \(n\) es impar, \(n^2\) es
+  impar. (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se supone, por contradicción, que \(\sqrt2=p/q\)
+  con \(p,q\) enteros, \(q\ne0\), sin factores comunes. (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} Elevando al cuadrado, \(p^2=2q^2\), así que
+  \(p^2\) es par. (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Por el problema 4(a), \(p\) es par:
+  \(p=2k\). Entonces \(4k^2=2q^2\), es decir, \(q^2=2k^2\), así que
+  \(q^2\) es par y \(q\) es par. (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Entonces \(p\) y \(q\) son pares, lo
+  que contradice que no tengan factores comunes. Por tanto, \(\sqrt2\)
+  es irracional. (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\end{document}

@@ -1,0 +1,330 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{algebra-superior-1}
+\title{Respuestas del examen de la Unidad 2}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Álgebra Superior I, Unidad 2. Conjuntos y relaciones. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+\textbf{Colores.} Cada paso está en un recuadro del color de su
+categoría y lleva su nombre entre corchetes; la guía de colores explica
+el código.
+
+En cada paso se indica entre corchetes la categoría de la taxonomía MATH
+que se pone en juego. \textbf{Grupo A:} conocimiento factual,
+comprensión, uso rutinario de procedimientos. \textbf{Grupo B:}
+transferencia de información, aplicación en situaciones nuevas.
+\textbf{Grupo C:} justificar e interpretar, implicaciones, conjeturas y
+comparaciones, evaluación.
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Problema & Categoría predominante & Grupo & Puntos \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Conocimiento factual & A & 20 \\
+2 & Uso rutinario de procedimientos & A & 20 \\
+3 & Transferencia de información & B & 20 \\
+4 & Aplicación en situaciones nuevas & B & 20 \\
+5 & Justificar y evaluar & C & 20 \\
+\end{longtable}
+
+La categoría de un problema depende de lo practicado en clase: si un
+problema idéntico se resolvió en el aula, baja a uso rutinario.
+
+\hypertarget{problema-1}{%
+\section{Problema 1}\label{problema-1}}
+
+\begin{paso}{factual}
+\textbf{(a) 4 puntos.} \nivel{Conocimiento factual} \(A\subseteq B\) si
+todo elemento de \(A\) es elemento de \(B\). \(A=B\) si \(A\subseteq B\)
+y \(B\subseteq A\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(b) 6 puntos.} \nivel{Conocimiento factual}
+\(A\cup B=\{x:x\in A\lor x\in B\}\);
+\(A\cap B=\{x:x\in A\land x\in B\}\);
+\(A\setminus B=\{x:x\in A\land x\notin B\}\); \(A^c=U\setminus A\).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(c) 5 puntos.} \nivel{Conocimiento factual} Una relación \(R\)
+en \(X\) es de equivalencia si es reflexiva (\(aRa\) para todo \(a\)),
+simétrica (\(aRb\Rightarrow bRa\)) y transitiva (\(aRb\) y
+\(bRc\Rightarrow aRc\)).
+\end{paso}
+
+\begin{paso}{factual}
+\textbf{(d) 5 puntos.} \nivel{Conocimiento factual} Una partición de
+\(X\) es una familia de subconjuntos no vacíos, disjuntos dos a dos,
+cuya unión es \(X\).
+\end{paso}
+
+\hypertarget{problema-2}{%
+\section{Problema 2}\label{problema-2}}
+
+\textbf{(a) 8 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(A\cup B=\{1,2,3,4,5,6,7\}\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(A\cap B=\{4,5\}\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(A\setminus B=\{1,2,3\}\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario} \(A^c=\{6,7,8,9,10\}\). (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{rutinario}
+\nivel{Uso rutinario}
+  \(\mathcal P(\{a,b,c\})=\{\varnothing,\{a\},\{b\},\{c\},\{a,b\},\{a,c\},\{b,c\},\{a,b,c\}\}\).
+  (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Tiene \(8=2^3\) elementos: cada elemento está o no
+  en el subconjunto. (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\begin{paso}{rutinario}
+\textbf{(c) 6 puntos.} \nivel{Uso rutinario}
+\(\{1,2\}\times\{x,y\}=\{(1,x),(1,y),(2,x),(2,y)\}\), con \(2\cdot2=4\)
+pares.
+\end{paso}
+
+\hypertarget{problema-3}{%
+\section{Problema 3}\label{problema-3}}
+
+\textbf{(a) 12 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo simbólico a lo tabular} La
+  tabla (fila \(i\), columna \(j\), con \(1\) si \(iRj\)) es
+  \(\begin{pmatrix}1&1&0\\1&1&0\\0&0&1\end{pmatrix}\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de lo simbólico a lo gráfico}
+  Diagrama: un lazo en cada uno de \(1\), \(2\), \(3\) y flechas en
+  ambos sentidos entre \(1\) y \(2\). El \(3\) no se conecta con otro.
+  (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Es reflexiva: los tres lazos están.
+  Es simétrica: \((1,2)\) y \((2,1)\) están y los demás pares son lazos.
+  (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Es transitiva: los únicos casos con
+  \(aRb\), \(bRc\), \(a\ne c\) son \(1R2,2R1\) y \(2R1,1R2\), que dan
+  \(1R1\) y \(2R2\); los otros son lazos. (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 8 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{transferencia}
+\nivel{Transferencia de información: de la relación a las clases}
+  \([0]=\{\dots,-6,-3,0,3,6,\dots\}\),
+  \([1]=\{\dots,-5,-2,1,4,7,\dots\}\) y
+  \([2]=\{\dots,-4,-1,2,5,8,\dots\}\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Son no vacías, disjuntas dos a dos y
+  su unión es \(\mathbb Z\), porque cada entero tiene residuo \(0\),
+  \(1\) o \(2\) al dividir entre \(3\) y solo uno. Forman una partición
+  de \(\mathbb Z\). (4 puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-4}{%
+\section{Problema 4}\label{problema-4}}
+
+\textbf{(a) 8 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas} Sean \(A\) los de álgebra y
+  \(G\) los de geometría. Quienes estudian al menos una son
+  \(|A\cup G|\). (2 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{aplicacion}
+\nivel{Aplicación en situaciones nuevas}
+  \(|A\cup G|=|A|+|G|-|A\cap G|=25+18-8=35\), porque los \(8\) se
+  contaron dos veces. (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} No estudian ninguna: \(40-35=5\)
+  estudiantes. (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 12 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Reflexiva: \(x^2=x^2\), así que \(xRx\). (3
+  puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Simétrica: si \(x^2=y^2\), entonces \(y^2=x^2\).
+  (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Transitiva: si \(x^2=y^2\) y
+  \(y^2=z^2\), entonces \(x^2=z^2\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Clase de \(x\): \(y\in[x]\) si y solo
+  si \(y^2=x^2\), es decir, \(y=x\) o \(y=-x\). Entonces
+  \([x]=\{x,-x\}\) (y \([0]=\{0\}\)). (3 puntos)
+\end{paso}
+\end{enumerate}
+
+\hypertarget{problema-5}{%
+\section{Problema 5}\label{problema-5}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{comprension}
+\nivel{Comprensión} Se prueba la doble inclusión. Sea
+  \(x\in A\cap(B\cup C)\): \(x\in A\) y \(x\in B\cup C\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Si \(x\in B\), entonces
+  \(x\in A\cap B\); si \(x\in C\), entonces \(x\in A\cap C\). En ambos
+  casos \(x\in(A\cap B)\cup(A\cap C)\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Recíprocamente, si
+  \(x\in(A\cap B)\cup(A\cap C)\), entonces \(x\in A\) y además
+  \(x\in B\) o \(x\in C\); es decir, \(x\in A\cap(B\cup C)\). (3 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} Las dos inclusiones prueban la
+  igualdad. (1 punto)
+\end{paso}
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{evaluacion}
+\nivel{Evaluación} La afirmación es falsa. El argumento supone que
+  para cada \(a\) existe algún \(b\) con \(aRb\), cosa que la hipótesis
+  no garantiza. (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{implicaciones}
+\nivel{Implicaciones, conjeturas y comparaciones} Contraejemplo: en
+  \(X=\{1,2\}\), sea \(R=\{(1,1)\}\). Es simétrica y transitiva, pero no
+  reflexiva porque \((2,2)\notin R\). (4 puntos)
+\end{paso}
+\item
+  \leavevmode\vspace*{-\dimexpr\baselineskip+\parskip\relax}
+\begin{paso}{justificacion}
+\nivel{Justificar e interpretar} El argumento sí funciona para los
+  elementos \(a\) que están relacionados con algo: en ese caso \(aRa\).
+  (2 puntos)
+\end{paso}
+\end{enumerate}
+
+\end{document}

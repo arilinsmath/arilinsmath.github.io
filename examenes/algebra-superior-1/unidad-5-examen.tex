@@ -1,0 +1,100 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\usepackage[most]{tcolorbox}
+\definecolor{lvfactual}{HTML}{F2C200}\definecolor{lvfactualf}{HTML}{FFF8D0}
+\definecolor{lvcomprension}{HTML}{EE7FA2}\definecolor{lvcomprensionf}{HTML}{FDE6EE}
+\definecolor{lvrutinario}{HTML}{2340E0}\definecolor{lvrutinariof}{HTML}{E6EAFD}
+\definecolor{lvtransferencia}{HTML}{8E3BA8}\definecolor{lvtransferenciaf}{HTML}{F1E4F6}
+\definecolor{lvaplicacion}{HTML}{1E9E4F}\definecolor{lvaplicacionf}{HTML}{E3F5EA}
+\definecolor{lvjustificacion}{HTML}{F57C00}\definecolor{lvjustificacionf}{HTML}{FFEBD6}
+\definecolor{lvimplicaciones}{HTML}{1EA7E1}\definecolor{lvimplicacionesf}{HTML}{E0F4FC}
+\definecolor{lvevaluacion}{HTML}{6F7380}\definecolor{lvevaluacionf}{HTML}{ECEDF0}
+\definecolor{lvcoherencia}{HTML}{808000}\definecolor{lvcoherenciaf}{HTML}{F4F4D9}
+\newtcolorbox{paso}[1]{enhanced jigsaw,breakable,sharp corners,boxrule=0.4pt,colframe=lv#1,colback=lv#1f,
+  borderline west={2.4pt}{0pt}{lv#1},left=5pt,right=4pt,top=2pt,bottom=2pt,before skip=3pt,after skip=3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{[#1]}\,}
+\curso{algebra-superior-1}
+\title{Examen de la Unidad 5}
+\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Álgebra Superior I, Unidad 5. Sistemas de ecuaciones, determinantes y espacios vectoriales. Examen de la unidad, con cinco problemas que cubren categorías distintas de la taxonomía MATH.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\bigskip\par\noindent Nombre: \underline{\hspace{6cm}}\quad Grupo: \underline{\hspace{1.6cm}}\quad Fecha: \underline{\hspace{2.2cm}}\par\medskip
+
+\textbf{Duración:} 120 minutos. \textbf{Valor:} 5 problemas de 20 puntos
+(100 puntos). Justifica cada procedimiento; una respuesta sin desarrollo
+no recibe puntaje completo. No se permite calculadora.
+
+\hypertarget{problema-1-20-puntos}{%
+\section{Problema 1 (20 puntos)}\label{problema-1-20-puntos}}
+
+\textbf{(a)} ?`Qué casos hay para las soluciones de un sistema de
+ecuaciones lineales? (4 puntos)
+
+\textbf{(b)} Enuncia las tres operaciones elementales por renglón. (4
+puntos)
+
+\textbf{(c)} ?`Cuándo está definido el producto \(AB\) y de qué tamaño
+es? (4 puntos)
+
+\textbf{(d)} Enuncia tres propiedades de los determinantes:
+\(\det(AB)\), \(\det(A^T)\) y el efecto de intercambiar dos renglones.
+(4 puntos)
+
+\textbf{(e)} Define combinación lineal y dependencia lineal de vectores
+de \(\mathbb R^n\). (4 puntos)
+
+\hypertarget{problema-2-20-puntos}{%
+\section{Problema 2 (20 puntos)}\label{problema-2-20-puntos}}
+
+\textbf{(a)} Resuelve con Gauss-Jordan:
+\(x+y+z=6,\ 2x-y+z=3,\ x+2y-z=2\). (10 puntos)
+
+\textbf{(b)} Calcula
+\(\det\begin{pmatrix}1&2&3\\0&1&4\\5&6&0\end{pmatrix}\). (5 puntos)
+
+\textbf{(c)} Con \(A=\begin{pmatrix}1&2\\3&4\end{pmatrix}\) y
+\(B=\begin{pmatrix}0&1\\1&0\end{pmatrix}\), calcula \(AB\) y \(BA\). (5
+puntos)
+
+\hypertarget{problema-3-20-puntos}{%
+\section{Problema 3 (20 puntos)}\label{problema-3-20-puntos}}
+
+\textbf{(a)} Escribe la matriz aumentada de \(x+y=3,\ 2x+2y=6\),
+redúcela, describe geométricamente el sistema y da todas sus soluciones.
+(10 puntos)
+
+\textbf{(b)} En \(\mathbb R^2\), con \(u=(3,2)\) y \(v=(-1,4)\), calcula
+\(u+v\) y \(2u\), y represéntalos gráficamente. (5 puntos)
+
+\textbf{(c)} En \(\mathbb R^3\), decide si \(w=(5,7,9)\) es combinación
+lineal de \(u=(1,2,3)\) y \(v=(4,5,6)\). (5 puntos)
+
+\hypertarget{problema-4-20-puntos}{%
+\section{Problema 4 (20 puntos)}\label{problema-4-20-puntos}}
+
+\textbf{(a)} Una taquilla vende boletos de adulto (\(\$5\)), niño
+(\(\$3\)) y jubilado (\(\$4\)). Se vendieron \(100\) boletos por
+\(\$405\), y hubo \(15\) boletos de adulto más que de jubilado. ?`Cuántos
+boletos de cada tipo se vendieron? (12 puntos)
+
+\textbf{(b)} Calcula el área del paralelogramo generado por \((3,1)\) y
+\((1,2)\) con un determinante. (8 puntos)
+
+\hypertarget{problema-5-20-puntos}{%
+\section{Problema 5 (20 puntos)}\label{problema-5-20-puntos}}
+
+\textbf{(a)} Demuestra que si \(A\) es invertible, entonces
+\(\det A\ne0\) y \(\det(A^{-1})=\dfrac1{\det A}\). (10 puntos)
+
+\textbf{(b)} Un estudiante afirma: \guillemotleft{}dos vectores no nulos de
+\(\mathbb R^3\) siempre son linealmente independientes, porque ninguno
+es el vector cero\guillemotright{}. Evalúa la afirmación. (10 puntos)
+
+\end{document}
