@@ -14,6 +14,9 @@
 <div class="ej"><b>Ejemplo 1 (Suma de los primeros naturales).</b> Se demuestra que \(1+2+\cdots+n=\dfrac{n(n+1)}2\). <i>Base:</i> para \(n=1\), ambos lados valen \(1\). <i>Paso:</i> si es cierto para \(n\), entonces \(1+\cdots+n+(n+1)=\dfrac{n(n+1)}2+(n+1)=\dfrac{(n+1)(n+2)}2\), que es la fórmula para \(n+1\).</div>
 <div class="ej"><b>Ejemplo 2 (Una desigualdad).</b> Se demuestra que \(2^n&gt;n\) para todo \(n\). Base: \(2&gt;1\). Paso: si \(2^n&gt;n\), entonces \(2^{n+1}=2\cdot2^n&gt;2n\ge n+1\), pues \(n\ge1\).</div>
 <div class="ej"><b>Ejemplo 3 (Divisibilidad).</b> Se demuestra que \(6\) divide a \(n^3-n\). Base: \(1-1=0\). Paso: \((n+1)^3-(n+1)=(n^3-n)+3n(n+1)\), y \(n(n+1)\) es par, de modo que \(3n(n+1)\) es múltiplo de \(6\).</div>
+<h4>Ejemplos de aplicación</h4>
+<div class="ej"><b>Ejemplo 4 (Aplicación: Costo de un doble ciclo).</b> Un programa ejecuta un ciclo en el que el paso \(i\) cuesta \(i\) operaciones. El total es \(1+2+\cdots+n=\tfrac{n(n+1)}2\). Se demuestra por inducción: para \(n=1\), \(1=\tfrac{1\cdot2}2\); si vale para \(n\), \(\tfrac{n(n+1)}2+(n+1)=\tfrac{(n+1)(n+2)}2\). Para \(n=1000\) son \(500\,500\) operaciones: el costo crece como \(n^2\), no como \(n\).</div>
+<div class="ej"><b>Ejemplo 5 (Aplicación: Capas de un arreglo cuadrado).</b> Un arreglo cuadrado de \(n\times n\) paneles solares se arma agregando «capas» en forma de L, con \(1,3,5,\dots,2n-1\) paneles. La inducción prueba que \(1+3+\cdots+(2n-1)=n^2\): para \(n=1\) es \(1=1^2\), y si vale para \(n\), al agregar la capa de \(2n+1\) paneles se tiene \(n^2+2n+1=(n+1)^2\). Así, un arreglo de \(8\times8\) necesita \(1+3+\cdots+15=64\) paneles.</div>
 <h4>Para practicar</h4>
 <ol>
 <li>Demuestra por inducción que \(1+3+5+\cdots+(2n-1)=n^2\).</li>

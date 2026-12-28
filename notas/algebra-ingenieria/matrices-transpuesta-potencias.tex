@@ -93,6 +93,16 @@ Para \(A=\)\(\begin{pmatrix}1&1\\0&1\end{pmatrix}\), \(A^n=\)\(\begin{pmatrix}1&
 Con \(J=\)\(\begin{pmatrix}0&-1\\1&0\end{pmatrix}\): \(J^2=-I\), \(J^3=-J\), \(J^4=I\). Las potencias se repiten con periodo \(4\) (es una rotación de \(90^\circ\)).
 \end{ejem}
 
+\section*{Ejemplos de aplicación}
+
+\begin{ejem}[Aplicación: Giro como matriz ortogonal]
+La matriz de giro de \(30^\circ\) es \(R=\begin{pmatrix}\cos30^\circ&-\operatorname{sen}30^\circ\\\operatorname{sen}30^\circ&\cos30^\circ\end{pmatrix}=\begin{pmatrix}\tfrac{\sqrt3}2&-\tfrac12\\\tfrac12&\tfrac{\sqrt3}2\end{pmatrix}\) y cumple \(R^TR=I\) (por \(\cos^2+\operatorname{sen}^2=1\)), es decir, \(R\) es ortogonal y \(R^{-1}=R^T\), el giro de \(-30^\circ\). Aplicada a \((2,0)\) da \((\sqrt3,1)\), cuya longitud es \(\sqrt{3+1}=2\): el giro no deforma ni cambia longitudes.
+\end{ejem}
+
+\begin{ejem}[Aplicación: Una máquina que pasa de funcionar a reparación]
+Cada día, una máquina que funciona sigue funcionando con probabilidad \(0.9\), y una en reparación vuelve a funcionar con probabilidad \(0.6\). Con el estado \(x=(\text{funciona},\text{reparación})^T\) y \(P=\begin{pmatrix}0.9&0.6\\0.1&0.4\end{pmatrix}\), \(x_{n+1}=Px_n\). Si hoy funciona, \(x_0=(1,0)^T\): \(x_1=(0.9,0.1)^T\) y \(x_2=P^2x_0=(0.87,0.13)^T\). A largo plazo, el estado estacionario cumple \(0.1f=0.6r\), \(f+r=1\): \(f=\tfrac67\approx85.7\%\) del tiempo en funcionamiento.
+\end{ejem}
+
 \section*{Para practicar}
 
 \begin{enumerate}

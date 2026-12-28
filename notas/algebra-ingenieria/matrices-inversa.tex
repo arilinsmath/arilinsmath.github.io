@@ -53,6 +53,16 @@ La matriz \(A=\)\(\begin{pmatrix}1&2&3\\0&1&4\\5&6&0\end{pmatrix}\) se reduce co
 
 Para una matriz de \(2\times2\), \(A=\)\(\begin{pmatrix}a&b\\c&d\end{pmatrix}\) con \(ad-bc\ne0\), vale \(A^{-1}=\dfrac1{ad-bc}\)\(\begin{pmatrix}d&-b\\-c&a\end{pmatrix}\).
 
+\section*{Ejemplos de aplicación}
+
+\begin{ejem}[Aplicación: Cifrado con una matriz]
+En un cifrado de bloques (cifrado de Hill; en la práctica se trabaja módulo \(26\)) se codifica un par de letras con \(A=\begin{pmatrix}3&2\\1&1\end{pmatrix}\). Como \(\det A=1\), existe \(A^{-1}=\begin{pmatrix}1&-2\\-1&3\end{pmatrix}\). El mensaje \((7,4)\) se cifra como \(A\binom74=\binom{29}{11}\) y se descifra con \(A^{-1}\binom{29}{11}=\binom{29-22}{-29+33}=\binom74\). Sin inversa no habría forma de recuperar el mensaje.
+\end{ejem}
+
+\begin{ejem}[Aplicación: Recuperar causas a partir de lecturas]
+Dos sensores entregan \(y=Ax\) con \(A=\begin{pmatrix}2&1\\5&3\end{pmatrix}\) a partir de las cantidades \(x\) que se quieren conocer. Como \(\det A=1\), \(A^{-1}=\begin{pmatrix}3&-1\\-5&2\end{pmatrix}\). Si las lecturas son \(y=(7,18)\), entonces \(x=A^{-1}y=(21-18,\,-35+36)=(3,1)\), y se comprueba: \(A\binom31=\binom{7}{18}\).
+\end{ejem}
+
 \section*{Para practicar}
 
 \begin{enumerate}

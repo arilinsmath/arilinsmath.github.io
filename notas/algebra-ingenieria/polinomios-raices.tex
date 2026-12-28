@@ -67,6 +67,16 @@ Se busca un polinomio real mónico de grado \(3\) con raíces \(2\) y \(1+i\). D
 \(x^4-1=(x-1)(x+1)(x^2+1)\) sobre \(\mathbb R\), y \(=(x-1)(x+1)(x-i)(x+i)\) sobre \(\mathbb C\).
 \end{ejem}
 
+\section*{Ejemplos de aplicación}
+
+\begin{ejem}[Aplicación: Estabilidad de un sistema]
+Un sistema de control tiene ecuación característica \(s^3+6s^2+11s+6=0\). Como \((s+1)(s+2)(s+3)=s^3+6s^2+11s+6\), sus raíces son \(-1,-2,-3\): las tres reales y negativas. Cada una aporta un término \(e^{-t}\), \(e^{-2t}\), \(e^{-3t}\) que se apaga, por lo que el sistema es estable. El teorema fundamental asegura que no hay más raíces que el grado, \(3\).
+\end{ejem}
+
+\begin{ejem}[Aplicación: Raíces conjugadas en un sistema real]
+Si un sistema con coeficientes reales tiene la frecuencia natural \(s=-1+3j\), el teorema de las raíces conjugadas obliga a que \(-1-3j\) también sea raíz. El polinomio característico mínimo es \((s+1-3j)(s+1+3j)=(s+1)^2+9=s^2+2s+10\): oscila a \(3\) rad/s y se amortigua como \(e^{-t}\).
+\end{ejem}
+
 \section*{Para practicar}
 
 \begin{enumerate}

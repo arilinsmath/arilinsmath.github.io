@@ -12,6 +12,9 @@
 <p>Como el producto no conmuta, hay que multiplicar por la inversa del mismo lado en los dos miembros. Si \(A\) es invertible: \(AX=B\Rightarrow X=A^{-1}B\); \(XA=B\Rightarrow X=BA^{-1}\); \(AX+B=C\Rightarrow X=A^{-1}(C-B)\); \(AXA=B\) con \(A\) invertible \(\Rightarrow X=A^{-1}BA^{-1}\).</p>
 <div class="ej"><b>Ejemplo 3 (Ecuación \(XA=B\)).</b> Con \(A=\)\(\begin{pmatrix}2&amp;1\\5&amp;3\end{pmatrix}\) y \(B=\)\(\begin{pmatrix}1&amp;2\\3&amp;4\end{pmatrix}\): \(X=BA^{-1}=\)\(\begin{pmatrix}-7&amp;3\\-11&amp;5\end{pmatrix}\). Comprobación: \(XA=\)\(\begin{pmatrix}1&amp;2\\3&amp;4\end{pmatrix}\).</div>
 <div class="ej"><b>Ejemplo 4 (Despeje general).</b> Si \(A\) y \(B\) son invertibles y \(A(X+B)=C\), entonces \(X+B=A^{-1}C\) y \(X=A^{-1}C-B\). No se puede escribir \(X=C A^{-1}-B\), porque el orden importa.</div>
+<h4>Ejemplos de aplicación</h4>
+<div class="ej"><b>Ejemplo 5 (Aplicación: Reacciones de una viga).</b> Una viga de \(6\) m apoyada en sus extremos \(A\) y \(B\) soporta \(12\) kN a \(2\) m de \(A\). Las reacciones cumplen \(R_A+R_B=12\) (fuerzas) y \(6R_B=12\cdot2\) (momentos respecto de \(A\)). En forma matricial, \(\begin{pmatrix}1&amp;1\\0&amp;6\end{pmatrix}\binom{R_A}{R_B}=\binom{12}{24}\). Con \(A^{-1}=\tfrac16\begin{pmatrix}6&amp;-1\\0&amp;1\end{pmatrix}\), \(X=\tfrac16\binom{72-24}{24}=\binom84\): \(R_A=8\) kN y \(R_B=4\) kN.</div>
+<div class="ej"><b>Ejemplo 6 (Aplicación: Cambiar la carga sin repetir la eliminación).</b> Si la carga sube a \(15\) kN en el mismo punto, el lado derecho es \(\binom{15}{30}\) y la matriz es la misma, así que basta multiplicar: \(X=\tfrac16\binom{90-30}{30}=\binom{10}5\). Las nuevas reacciones son \(10\) y \(5\) kN, proporcionales a las anteriores porque el sistema es lineal.</div>
 <h4>Para practicar</h4>
 <ol>
 <li>Escribe en forma matricial y resuelve \(x+y=3\), \(2x+3y=8\).</li>

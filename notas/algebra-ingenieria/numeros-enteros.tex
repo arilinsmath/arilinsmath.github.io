@@ -62,6 +62,16 @@ De \(-3<2\), al multiplicar por \(-2\) queda \(6>-4\); la desigualdad se inviert
 El entero \(a\) divide a \(b\) (\(a\mid b\)) si \(b=ak\) para algún entero \(k\). Así, \(-4\mid12\) porque \(12=(-4)(-3)\). Si \(a\mid b\) y \(a\mid c\), entonces \(a\mid(b+c)\) porque \(b+c=a(k+l)\).
 \end{ejem}
 
+\section*{Ejemplos de aplicación}
+
+\begin{ejem}[Aplicación: Dígito verificador de un ISBN-10]
+Un ISBN-10 \(d_1d_2\cdots d_{10}\) es válido si \(10d_1+9d_2+\cdots+2d_9+d_{10}\) es múltiplo de \(11\). Para \(0\)-\(306\)-\(40615\)-\(2\) la suma es \(0+27+0+42+24+0+24+3+10+2=132=11\cdot12\), así que el código es válido. Si se cambiara un dígito por error, la suma dejaría de ser múltiplo de \(11\) y se detectaría la falla.
+\end{ejem}
+
+\begin{ejem}[Aplicación: Coincidencia de mantenimientos]
+Una máquina se revisa cada \(12\) días y otra cada \(18\) días, y hoy coinciden. Volverán a coincidir cuando pase un número de días que sea múltiplo de ambos números; el primero es el mínimo común múltiplo, \(\operatorname{mcm}(12,18)=36\). La próxima coincidencia ocurre en \(36\) días, y después cada \(36\) días.
+\end{ejem}
+
 \section*{Para practicar}
 
 \begin{enumerate}

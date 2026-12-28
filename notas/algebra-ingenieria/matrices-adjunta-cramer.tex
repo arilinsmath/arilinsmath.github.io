@@ -61,6 +61,16 @@ Se sabe que \(X=A^{-1}B=\dfrac1{\det A}\operatorname{adj}(A)B\). La entrada \(i\
 
 La regla de Cramer es útil para sistemas pequeños o para una sola incógnita, y para razonar con fórmulas; para sistemas grandes es mucho más eficiente la eliminación de Gauss. Si \(\det A=0\), la regla no se aplica, y el sistema no tiene solución o tiene infinitas.
 
+\section*{Ejemplos de aplicación}
+
+\begin{ejem}[Aplicación: Corrientes de un circuito con la regla de Cramer]
+Las corrientes de dos mallas cumplen \(5I_1-2I_2=12\) y \(-2I_1+6I_2=0\). El determinante es \(\Delta=5\cdot6-(-2)(-2)=26\). Entonces \(I_1=\dfrac{\begin{vmatrix}12&-2\\0&6\end{vmatrix}}{26}=\dfrac{72}{26}=\dfrac{36}{13}\approx2.77\) A e \(I_2=\dfrac{\begin{vmatrix}5&12\\-2&0\end{vmatrix}}{26}=\dfrac{24}{26}=\dfrac{12}{13}\approx0.92\) A.
+\end{ejem}
+
+\begin{ejem}[Aplicación: Cambiar el voltaje de la segunda malla]
+La adjunta da \(A^{-1}=\tfrac1{26}\begin{pmatrix}6&2\\2&5\end{pmatrix}\) para \(A=\begin{pmatrix}5&-2\\-2&6\end{pmatrix}\). Si la segunda malla pasa a tener una fuente de \(10\) V, el lado derecho es \(b=(12,10)\) y \(I=A^{-1}b=\tfrac1{26}(72+20,\,24+50)=\left(\tfrac{46}{13},\tfrac{37}{13}\right)\) A. Se comprueba: \(5\cdot\tfrac{46}{13}-2\cdot\tfrac{37}{13}=\tfrac{156}{13}=12\).
+\end{ejem}
+
 \section*{Para practicar}
 
 \begin{enumerate}

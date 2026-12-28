@@ -61,6 +61,16 @@ Son las propias reglas del producto, cociente, potencias y raíces de la forma p
 \(\cos3\theta\) se obtiene de \((e^{i\theta})^3=e^{3i\theta}\): \((\cos\theta+i\operatorname{sen}\theta)^3=\cos3\theta+i\operatorname{sen}3\theta\); al desarrollar y comparar partes reales, \(\cos3\theta=\cos^3\theta-3\cos\theta\operatorname{sen}^2\theta=4\cos^3\theta-3\cos\theta\).
 \end{ejem}
 
+\section*{Ejemplos de aplicación}
+
+\begin{ejem}[Aplicación: Bobina en el dominio de los fasores]
+Si la corriente es \(i(t)=\operatorname{Re}\!\left(Ie^{j\omega t}\right)\), la derivada \(\tfrac{di}{dt}\) corresponde a multiplicar por \(j\omega\), porque \(\tfrac d{dt}e^{j\omega t}=j\omega e^{j\omega t}\). Para una bobina, \(v=L\tfrac{di}{dt}\) se vuelve \(V=j\omega L\,I\). Con \(L=0.1\) H y \(\omega=377\) rad/s (red de \(60\) Hz), \(X_L=\omega L=37.7\ \Omega\) y \(V=j\,37.7\,I\): el voltaje se adelanta \(90^\circ\) a la corriente, ya que \(j=e^{j\pi/2}\).
+\end{ejem}
+
+\begin{ejem}[Aplicación: Sistema trifásico]
+Las tres tensiones de un sistema trifásico están desfasadas \(120^\circ\): corresponden a \(1\), \(e^{j2\pi/3}=-\tfrac12+\tfrac{\sqrt3}2j\) y \(e^{j4\pi/3}=-\tfrac12-\tfrac{\sqrt3}2j\), que son las raíces cúbicas de \(1\). Su suma es \(1-\tfrac12-\tfrac12+\left(\tfrac{\sqrt3}2-\tfrac{\sqrt3}2\right)j=0\), por lo que, con cargas iguales, el neutro no lleva corriente.
+\end{ejem}
+
 \section*{Para practicar}
 
 \begin{enumerate}

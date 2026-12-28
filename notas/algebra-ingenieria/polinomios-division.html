@@ -16,6 +16,9 @@
 <div class="ej"><b>Ejemplo 2 (División sintética).</b> Dividir \(2x^3-3x^2+4x-5\) entre \(x-2\): los coeficientes son \(2,-3,4,-5\) y \(k=2\). Se baja el \(2\); \(-3+2\cdot2=1\); \(4+2\cdot1=6\); \(-5+2\cdot6=7\). Entonces \(q=2x^2+x+6\) y \(r=7\). Comprobación con el teorema del residuo: \(f(2)=16-12+8-5=7\).</div>
 <div class="ej"><b>Ejemplo 3 (Factorizar).</b> Como \(f=x^3-6x^2+11x-6\) cumple \(f(1)=1-6+11-6=0\), \(x-1\) es factor. La división sintética con \(k=1\) da \(1,-5,6,0\), así que \(f=(x-1)(x^2-5x+6)=(x-1)(x-2)(x-3)\).</div>
 <div class="ej"><b>Ejemplo 4 (Dividir entre \(x+3\)).</b> Se usa \(k=-3\). Para \(x^3+2x^2-5x+1\): \(1\); \(2-3=-1\); \(-5+3=-2\); \(1+6=7\). Cociente \(x^2-x-2\), residuo \(7=f(-3)\).</div>
+<h4>Ejemplos de aplicación</h4>
+<div class="ej"><b>Ejemplo 5 (Aplicación: Evaluar un polinomio con pocas operaciones).</b> Para evaluar \(p(x)=2x^3-6x^2+2x-1\) en \(x=3\) con división sintética se escriben los coeficientes \(2,-6,2,-1\): baja el \(2\); \(-6+3\cdot2=0\); \(2+3\cdot0=2\); \(-1+3\cdot2=5\). Por el teorema del residuo, \(p(3)=5\) (comprobación: \(54-54+6-1=5\)). Se usaron \(3\) multiplicaciones en lugar de las \(6\) de la forma directa; es la regla de Horner que usan los programas.</div>
+<div class="ej"><b>Ejemplo 6 (Aplicación: Simplificar una función de transferencia).</b> La función \(H(s)=\dfrac{s^2-5s+6}{s-2}\) tiene numerador que se anula en \(s=2\) (\(4-10+6=0\)), así que \(s-2\) divide al numerador por el teorema del factor. La división sintética con \(2\) da \(1,-3,0\): el cociente es \(s-3\) y el residuo es \(0\). Entonces \(H(s)=s-3\) para \(s\ne2\): el polo y el cero se cancelan.</div>
 <h4>Para practicar</h4>
 <ol>
 <li>Divide \(x^4-2x^3+x-1\) entre \(x^2-1\) y comprueba el resultado.</li>

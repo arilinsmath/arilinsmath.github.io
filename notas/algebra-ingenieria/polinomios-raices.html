@@ -17,6 +17,9 @@
 <div class="ej"><b>Ejemplo 1 (Contar raíces).</b> \(f=(x-1)^2(x+2)\) tiene grado \(3\): la raíz \(1\) con multiplicidad \(2\) y la raíz \(-2\) con multiplicidad \(1\); en total, \(3\).</div>
 <div class="ej"><b>Ejemplo 2 (Construir un polinomio).</b> Se busca un polinomio real mónico de grado \(3\) con raíces \(2\) y \(1+i\). Debe tener también \(1-i\), y entonces \(f=(x-2)(x-(1+i))(x-(1-i))=(x-2)(x^2-2x+2)=x^3-4x^2+6x-4\).</div>
 <div class="ej"><b>Ejemplo 3 (Factorización real).</b> \(x^4-1=(x-1)(x+1)(x^2+1)\) sobre \(\mathbb R\), y \(=(x-1)(x+1)(x-i)(x+i)\) sobre \(\mathbb C\).</div>
+<h4>Ejemplos de aplicación</h4>
+<div class="ej"><b>Ejemplo 4 (Aplicación: Estabilidad de un sistema).</b> Un sistema de control tiene ecuación característica \(s^3+6s^2+11s+6=0\). Como \((s+1)(s+2)(s+3)=s^3+6s^2+11s+6\), sus raíces son \(-1,-2,-3\): las tres reales y negativas. Cada una aporta un término \(e^{-t}\), \(e^{-2t}\), \(e^{-3t}\) que se apaga, por lo que el sistema es estable. El teorema fundamental asegura que no hay más raíces que el grado, \(3\).</div>
+<div class="ej"><b>Ejemplo 5 (Aplicación: Raíces conjugadas en un sistema real).</b> Si un sistema con coeficientes reales tiene la frecuencia natural \(s=-1+3j\), el teorema de las raíces conjugadas obliga a que \(-1-3j\) también sea raíz. El polinomio característico mínimo es \((s+1-3j)(s+1+3j)=(s+1)^2+9=s^2+2s+10\): oscila a \(3\) rad/s y se amortigua como \(e^{-t}\).</div>
 <h4>Para practicar</h4>
 <ol>
 <li>Construye un polinomio real de grado \(4\) con raíces \(i\) y \(1-2i\).</li>
