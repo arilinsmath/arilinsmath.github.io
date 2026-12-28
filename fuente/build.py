@@ -194,11 +194,11 @@ for c in d:
                 if not os.path.exists(P('../'+ruta+f+'.pdf')):raise SystemExit('Falta '+ruta+f+'.pdf')
                 auto.append({'t':lab,'u':ruta+f+'.pdf','k':k})
         ex=[]
-        if c['id']=='ga1':
-            n=len(units)+1;ruta='examenes/geometria-analitica-1/unidad-%d-'%n
+        if c['id'] in ('ga1','aing'):
+            n=len(units)+1;carpeta={'ga1':'geometria-analitica-1','aing':'algebra-ingenieria'}[c['id']];ruta='examenes/%s/unidad-%d-'%(carpeta,n)
             for f,lab,k in (('examen','Examen de la unidad','ex'),('respuestas','Respuestas del examen','rs')):
                 for ext in ('html','pdf'):
-                    if not os.path.exists(P('../'+ruta+f+'.'+ext)):raise SystemExit('Falta '+ruta+f+'.'+ext+' (python3 examenes/construir.py geometria-analitica-1)')
+                    if not os.path.exists(P('../'+ruta+f+'.'+ext)):raise SystemExit('Falta '+ruta+f+'.'+ext+' (python3 examenes/construir.py '+carpeta+')')
                 ex.append({'t':lab,'k':k,'src':ruta+f+'.html','pdf':ruta+f+'.pdf'})
         units.append({'title':re.sub(r'^Unidad \d+\.\s*','',u['title']),'topics':u['topics'],'mat':u['material'],'act':u['activities'],'notes':notes,'auto':auto,**({'ex':ex} if ex else {})})
     out.append({'id':m['slug'],'title':TITLES.get(c['id'],c['title']),'area':m['area'],'ico':m['ico'],'tag':m['tag'],'level':m['level'],'by':m['by'],

@@ -9,7 +9,7 @@ Se compila con xelatex si LuaLaTeX no está disponible (el PDF sale igual con lm
 import os, re, subprocess, sys, shutil
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CURSOS = {'geometria-analitica-1': 'Geometría analítica 1'}
+CURSOS = {'geometria-analitica-1': 'Geometría analítica 1', 'algebra-ingenieria': 'Álgebra para Ingeniería'}
 FM = '-f markdown+tex_math_single_backslash-smart'
 
 
@@ -52,7 +52,7 @@ WRAP = r'''\documentclass[11pt]{article}
 \newcommand{\nivel}[1]{\textbf{\textcolor{verdeazul}{[#1]}}\,}
 \curso{%(curso)s}
 \title{%(titulo)s}
-\author{Arilín Haro\\[2pt]\small Facultad de Ciencias, UNAM}
+\author{Arilín Haro\\[2pt]\small %(fac)s, UNAM}
 \date{}
 \begin{document}
 \maketitle
@@ -76,7 +76,7 @@ def construir(curso, n):
         ('respuestas', 'Respuestas del examen de la Unidad %d' % n, rs, '',
          '%s, %s. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.' % (CURSOS[curso], uni))):
         base = os.path.join(d, 'unidad-%d-%s' % (n, clave))
-        tex = WRAP % dict(curso=curso, titulo=titulo, nota=nota, nombre=nombre, cuerpo=a_tex(md))
+        tex = WRAP % dict(curso=curso, titulo=titulo, nota=nota, nombre=nombre, fac=('Facultad de Ingeniería' if 'ingenieria' in curso else 'Facultad de Ciencias'), cuerpo=a_tex(md))
         open(base + '.tex', 'w', encoding='utf-8').write(tex)
         motor = 'lualatex' if subprocess.run(['kpsewhich', 'luaotfload-main.lua'], capture_output=True, text=True).stdout.strip() else 'xelatex'
         for _ in range(2):

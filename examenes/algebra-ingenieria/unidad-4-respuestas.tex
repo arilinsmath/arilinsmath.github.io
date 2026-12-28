@@ -1,0 +1,220 @@
+\documentclass[11pt]{article}
+\input{../../notas/preambulo}
+\usepackage{longtable,booktabs,calc}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\newcommand{\nivel}[1]{\textbf{\textcolor{verdeazul}{[#1]}}\,}
+\curso{algebra-ingenieria}
+\title{Respuestas del examen de la Unidad 4}
+\author{Arilín Haro\\[2pt]\small Facultad de Ingeniería, UNAM}
+\date{}
+\begin{document}
+\maketitle
+{\small\noindent Álgebra para Ingeniería, Unidad 4. Polinomios. Clave con procedimientos completos; cada paso indica la categoría de la taxonomía MATH que se alcanza.\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+
+En cada paso se indica entre corchetes la categoría de la taxonomía MATH
+que se pone en juego. \textbf{Grupo A:} conocimiento factual,
+comprensión, uso rutinario de procedimientos. \textbf{Grupo B:}
+transferencia de información, aplicación en situaciones nuevas.
+\textbf{Grupo C:} justificar e interpretar, implicaciones, conjeturas y
+comparaciones, evaluación.
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Problema & Categoría predominante & Grupo & Puntos \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Conocimiento factual & A & 20 \\
+2 & Uso rutinario de procedimientos & A & 20 \\
+3 & Transferencia de información & B & 20 \\
+4 & Aplicación en situaciones nuevas & B & 20 \\
+5 & Justificar y evaluar & C & 20 \\
+\end{longtable}
+
+La categoría de un problema depende de lo practicado en clase: si un
+problema idéntico se resolvió en el aula, baja a uso rutinario.
+
+\hypertarget{problema-1}{%
+\section{Problema 1}\label{problema-1}}
+
+\textbf{(a) 7 puntos.} \nivel{Conocimiento factual} El residuo de
+dividir un polinomio \(f\) entre \(x-k\) es \(f(k)\).
+
+\textbf{(b) 6 puntos.} \nivel{Conocimiento factual} \(x-k\) es factor de
+\(f\) si y solo si \(f(k)=0\).
+
+\textbf{(c) 7 puntos.} \nivel{Conocimiento factual} Todo polinomio de
+grado \(n\ge1\) con coeficientes complejos tiene al menos una raíz en
+\(\mathbb C\) (y, por tanto, exactamente \(n\) raíces contando
+multiplicidades).
+
+\hypertarget{problema-2}{%
+\section{Problema 2}\label{problema-2}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Uso rutinario} Se divide el término principal:
+  \(x^4\div x^2=x^2\); se resta \(x^2(x^2+x+1)\) y queda
+  \(-x^3+2x^2-2x+1\). (4 puntos)
+\item
+  \nivel{Uso rutinario} \(-x^3\div x^2=-x\); se resta \(-x(x^2+x+1)\) y
+  queda \(3x^2-x+1\). (3 puntos)
+\item
+  \nivel{Uso rutinario} \(3x^2\div x^2=3\); se resta \(3(x^2+x+1)\) y
+  queda \(-4x-2\), de grado menor que \(2\). (2 puntos)
+\item
+  \nivel{Evaluación: revisar el propio resultado} Cociente \(x^2-x+3\),
+  residuo \(-4x-2\). Se comprueba que
+  \((x^2+x+1)(x^2-x+3)-4x-2=x^4+3x^2+2x+3-4x-2=x^4+3x^2-2x+1\). (1
+  punto)
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Comprensión} El divisor es \(x-2\), así que \(k=2\); los
+  coeficientes son \(2,-3,4,-5\). (3 puntos)
+\item
+  \nivel{Uso rutinario} Se baja el \(2\); \(-3+2\cdot2=1\);
+  \(4+2\cdot1=6\); \(-5+2\cdot6=7\). (5 puntos)
+\item
+  \nivel{Comprensión} Cociente \(2x^2+x+6\) y residuo \(7\), que
+  coincide con \(f(2)=16-12+8-5=7\) por el teorema del residuo. (2
+  puntos)
+\end{enumerate}
+
+\hypertarget{problema-3}{%
+\section{Problema 3}\label{problema-3}}
+
+\textbf{(a) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Implicaciones, conjeturas y comparaciones} Como los
+  coeficientes son reales, las raíces complejas vienen en pares
+  conjugados: \(1-i\) también es raíz. (3 puntos)
+\item
+  \nivel{Transferencia de información: de las raíces al polinomio} Se
+  escribe \(f=(x-2)\big(x-(1+i)\big)\big(x-(1-i)\big)\). (3 puntos)
+\item
+  \nivel{Uso rutinario} \((x-1-i)(x-1+i)=(x-1)^2+1=x^2-2x+2\), y
+  \((x-2)(x^2-2x+2)=x^3-4x^2+6x-4\). (4 puntos)
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Uso rutinario} Sobre \(\mathbb R\):
+  \(x^4-1=(x^2-1)(x^2+1)=(x-1)(x+1)(x^2+1)\), y \(x^2+1\) no tiene
+  raíces reales. (5 puntos)
+\item
+  \nivel{Transferencia de información: de los reales a los complejos}
+  Sobre \(\mathbb C\), \(x^2+1=(x-i)(x+i)\), así que
+  \(x^4-1=(x-1)(x+1)(x-i)(x+i)\). Hay cuatro raíces simples, como indica
+  el grado. (5 puntos)
+\end{enumerate}
+
+\hypertarget{problema-4}{%
+\section{Problema 4}\label{problema-4}}
+
+\textbf{(a) 6 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Aplicación en situaciones nuevas} Al recortar \(x\), la base
+  mide \(10-2x\) por \(16-2x\) y la altura es \(x\). Entonces
+  \(V(x)=x(10-2x)(16-2x)=4x^3-52x^2+160x\). (4 puntos)
+\item
+  \nivel{Comprensión} Se necesita \(x>0\) y \(10-2x>0\); entonces
+  \(0<x<5\). (2 puntos)
+\end{enumerate}
+
+\textbf{(b) 10 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Aplicación en situaciones nuevas} \(4x^3-52x^2+160x=144\)
+  equivale a \(x^3-13x^2+40x-36=0\). (2 puntos)
+\item
+  \nivel{Aplicación en situaciones nuevas} Por el teorema de las raíces
+  racionales, los candidatos son los divisores de \(36\). Con \(x=2\):
+  \(8-52+80-36=0\), así que \(2\) es raíz. (3 puntos)
+\item
+  \nivel{Uso rutinario} División sintética con \(k=2\): coeficientes
+  \(1,-13,40,-36\) dan \(1,-11,18,0\). El cociente es
+  \(x^2-11x+18=(x-2)(x-9)\). (3 puntos)
+\item
+  \nivel{Comprensión} Entonces \((x-2)^2(x-9)=0\): las raíces son
+  \(x=2\) (doble) y \(x=9\). (2 puntos)
+\end{enumerate}
+
+\textbf{(c) 4 puntos.} \nivel{Justificar e interpretar} Solo \(x=2\)
+está en el intervalo \((0,5)\). Con \(x=9\) las medidas \(10-2x\) y
+\(16-2x\) serían negativas, lo que es imposible. La caja mide \(6\) dm
+por \(12\) dm por \(2\) dm, y su volumen es \(144\) dm\(^3\).
+
+\hypertarget{problema-5}{%
+\section{Problema 5}\label{problema-5}}
+
+\textbf{(a) 8 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Aplicación en situaciones nuevas} \(\sqrt[3]2\) es raíz de
+  \(x^3-2\), que tiene coeficientes enteros. (2 puntos)
+\item
+  \nivel{Uso rutinario} Las posibles raíces racionales \(p/q\) cumplen
+  que \(p\) divide a \(2\) y \(q\) divide a \(1\): \(\pm1,\pm2\). (2
+  puntos)
+\item
+  \nivel{Justificar e interpretar} Se evalúa: \(1^3-2=-1\),
+  \((-1)^3-2=-3\), \(2^3-2=6\) y \((-2)^3-2=-10\); ninguno es cero. Como
+  \(\sqrt[3]2\) es raíz y no es ninguno de esos números, no es racional.
+  (4 puntos)
+\end{enumerate}
+
+\textbf{(b) 12 puntos.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \nivel{Comprensión} Se cuentan los cambios de signo de
+  \(f(x)=x^4+x^2+1\): los signos son \(+,+,+\) y no hay ninguno, así que
+  no hay raíces positivas. (4 puntos)
+\item
+  \nivel{Uso rutinario} \(f(-x)=x^4+x^2+1\) tampoco tiene cambios de
+  signo: no hay raíces negativas. (3 puntos)
+\item
+  \nivel{Justificar e interpretar} Además \(f(0)=1\ne0\). Entonces \(f\)
+  no tiene raíces reales y la afirmación del estudiante es falsa. (3
+  puntos)
+\item
+  \nivel{Justificar e interpretar} Se comprueba que las cuatro raíces
+  son complejas: \(x^4+x^2+1=(x^2+x+1)(x^2-x+1)\) y los dos factores
+  tienen discriminante \(-3<0\). (2 puntos)
+\end{enumerate}
+
+\end{document}
