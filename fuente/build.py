@@ -181,7 +181,13 @@ for c in d:
             for f,lab,k in (('1_Guia','Autoevaluación: guía','a'),('2_Ejercicios','Autoevaluación: ejercicios','e'),('3_Respuestas','Autoevaluación: respuestas','q')):
                 if not os.path.exists(P('../'+ruta+f+'.pdf')):raise SystemExit('Falta '+ruta+f+'.pdf')
                 auto.append({'t':lab,'u':ruta+f+'.pdf','k':k})
-        units.append({'title':re.sub(r'^Unidad \d+\.\s*','',u['title']),'topics':u['topics'],'mat':u['material'],'act':u['activities'],'notes':notes,'auto':auto})
+        mat=list(u['material'])
+        if c['id']=='ga1':
+            n=len(units)+1;ruta='recursos/geometria-analitica-1/examenes/unidad-%d-'%n
+            for f,lab in (('examen','Examen de la unidad'),('respuestas','Respuestas del examen')):
+                if not os.path.exists(P('../'+ruta+f+'.pdf')):raise SystemExit('Falta '+ruta+f+'.pdf')
+                mat.append({'t':lab,'u':ruta+f+'.pdf','k':'e'})
+        units.append({'title':re.sub(r'^Unidad \d+\.\s*','',u['title']),'topics':u['topics'],'mat':mat,'act':u['activities'],'notes':notes,'auto':auto})
     out.append({'id':m['slug'],'title':TITLES.get(c['id'],c['title']),'area':m['area'],'ico':m['ico'],'tag':m['tag'],'level':m['level'],'by':m['by'],
       'study':True,'intro':m['intro'],'video':c['video'],'src':m['src'],'credits':m.get('credits') or [md(x) for x in c['credits']],'units':units,'en':EN[c['id']],**({'gl':GL} if GL else {})})
 js=json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
