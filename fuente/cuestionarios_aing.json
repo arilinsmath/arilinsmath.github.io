@@ -1,0 +1,1712 @@
+{
+ "Funciones trigonométricas de un ángulo cualquiera": [
+  {
+   "q": "Si el lado terminal de un ángulo pasa por (3, 4), ¿cuánto vale sen θ?",
+   "o": [
+    "3/4",
+    "3/5",
+    "5/4",
+    "4/5"
+   ],
+   "a": 3,
+   "e": "Aquí r = √(3²+4²) = 5 y sen θ = y/r = 4/5."
+  },
+  {
+   "q": "En el círculo unitario, ¿qué coordenada de un punto representa cos θ?",
+   "o": [
+    "La coordenada y",
+    "La pendiente",
+    "La coordenada x",
+    "El radio"
+   ],
+   "a": 2,
+   "e": "El punto del círculo unitario es (cos θ, sen θ)."
+  },
+  {
+   "q": "¿Cuánto vale sen 750°?",
+   "o": [
+    "−1/2",
+    "1/2",
+    "√3/2",
+    "1"
+   ],
+   "a": 1,
+   "e": "750° = 30° + 2·360°, así que sen 750° = sen 30° = 1/2."
+  },
+  {
+   "q": "¿Por qué ningún ángulo cumple sen θ = 2?",
+   "o": [
+    "Porque θ debe ser agudo",
+    "Porque |y| ≤ r, así que |sen θ| ≤ 1",
+    "Porque r puede ser cero",
+    "Porque el seno es siempre negativo"
+   ],
+   "a": 1,
+   "e": "El seno es y/r y |y| no puede superar a r."
+  },
+  {
+   "q": "Si cos θ > 0 y tan θ = −3/4, ¿cuánto vale sen θ?",
+   "o": [
+    "3/5",
+    "−4/5",
+    "−3/5",
+    "4/5"
+   ],
+   "a": 2,
+   "e": "x > 0 y y < 0: se toma (4, −3), r = 5, así que sen θ = −3/5."
+  }
+ ],
+ "Funciones trigonométricas de ángulos agudos en triángulos rectángulos": [
+  {
+   "q": "En un triángulo rectángulo, ¿cuál es la razón que define el seno de un ángulo agudo?",
+   "o": [
+    "Cateto opuesto entre cateto adyacente",
+    "Cateto adyacente entre hipotenusa",
+    "Hipotenusa entre cateto opuesto",
+    "Cateto opuesto entre hipotenusa"
+   ],
+   "a": 3,
+   "e": "sen θ = opuesto/hipotenusa."
+  },
+  {
+   "q": "Un triángulo tiene catetos 5 y 12. ¿Cuánto vale tan del ángulo opuesto al cateto 5?",
+   "o": [
+    "12/5",
+    "12/13",
+    "5/13",
+    "5/12"
+   ],
+   "a": 3,
+   "e": "tan θ = opuesto/adyacente = 5/12."
+  },
+  {
+   "q": "Si θ es agudo, ¿a qué es igual sen θ?",
+   "o": [
+    "cos(90° − θ)",
+    "cos θ",
+    "sen(90° − θ)",
+    "tan(90° − θ)"
+   ],
+   "a": 0,
+   "e": "Seno y coseno son cofunciones de ángulos complementarios."
+  },
+  {
+   "q": "Un árbol proyecta una sombra de 12 m con el sol a 35° sobre el suelo. ¿Qué expresión da su altura?",
+   "o": [
+    "12 cos 35°",
+    "12 / tan 35°",
+    "12 sen 35°",
+    "12 tan 35°"
+   ],
+   "a": 3,
+   "e": "tan 35° = h/12, así que h = 12 tan 35° ≈ 8.4 m."
+  },
+  {
+   "q": "Con hipotenusa 10 y un ángulo de 40°, ¿cuánto mide el cateto adyacente a ese ángulo?",
+   "o": [
+    "10 cos 40°",
+    "10 sen 40°",
+    "10 tan 40°",
+    "10 / cos 40°"
+   ],
+   "a": 0,
+   "e": "cos 40° = adyacente/10."
+  }
+ ],
+ "Signos de las funciones trigonométricas en los cuatro cuadrantes": [
+  {
+   "q": "¿Qué funciones son positivas en el segundo cuadrante?",
+   "o": [
+    "Todas",
+    "Tangente y cotangente",
+    "Coseno y secante",
+    "Seno y cosecante"
+   ],
+   "a": 3,
+   "e": "En el cuadrante II, x < 0 y y > 0, así que solo son positivas el seno y su recíproca."
+  },
+  {
+   "q": "¿Cuál es el signo de la tangente en el cuarto cuadrante?",
+   "o": [
+    "Negativo",
+    "No existe",
+    "Positivo",
+    "Cero"
+   ],
+   "a": 0,
+   "e": "En IV, y < 0 y x > 0, por lo que y/x < 0."
+  },
+  {
+   "q": "Si sen θ < 0 y cos θ < 0, ¿en qué cuadrante está θ?",
+   "o": [
+    "Cuarto",
+    "Segundo",
+    "Primero",
+    "Tercero"
+   ],
+   "a": 3,
+   "e": "Ambas coordenadas son negativas en el cuadrante III."
+  },
+  {
+   "q": "¿Cuánto vale cos 135°?",
+   "o": [
+    "1/2",
+    "−1/2",
+    "−√2/2",
+    "√2/2"
+   ],
+   "a": 2,
+   "e": "El ángulo de referencia es 45° y el coseno es negativo en el cuadrante II."
+  },
+  {
+   "q": "¿En qué cuadrantes es positiva la tangente?",
+   "o": [
+    "Primero y tercero",
+    "Segundo y cuarto",
+    "Primero y segundo",
+    "Tercero y cuarto"
+   ],
+   "a": 0,
+   "e": "tan = y/x es positiva cuando x y y tienen el mismo signo."
+  }
+ ],
+ "Valores de las funciones para 30°, 45°, 60° y sus múltiplos": [
+  {
+   "q": "¿Cuánto vale sen 30°?",
+   "o": [
+    "√2/2",
+    "1/2",
+    "√3/2",
+    "1"
+   ],
+   "a": 1,
+   "e": "Se obtiene del triángulo equilátero de lado 2 cortado por su altura."
+  },
+  {
+   "q": "¿Cuánto vale tan 60°?",
+   "o": [
+    "√3",
+    "1/√3",
+    "1",
+    "√3/2"
+   ],
+   "a": 0,
+   "e": "tan 60° = sen 60°/cos 60° = (√3/2)/(1/2) = √3."
+  },
+  {
+   "q": "¿Cuánto vale cos 45°?",
+   "o": [
+    "√2/2",
+    "1",
+    "√3/2",
+    "1/2"
+   ],
+   "a": 0,
+   "e": "En el triángulo isósceles de catetos 1 la hipotenusa es √2."
+  },
+  {
+   "q": "¿Cuánto vale sen 210°?",
+   "o": [
+    "−√3/2",
+    "√3/2",
+    "−1/2",
+    "1/2"
+   ],
+   "a": 2,
+   "e": "El ángulo de referencia es 30° y el seno es negativo en el cuadrante III."
+  },
+  {
+   "q": "¿Cuánto vale sen²60° + cos²60°?",
+   "o": [
+    "√3/2",
+    "1",
+    "1/2",
+    "3/4"
+   ],
+   "a": 1,
+   "e": "3/4 + 1/4 = 1, como dice la identidad pitagórica."
+  }
+ ],
+ "Identidades trigonométricas": [
+  {
+   "q": "¿Cuál es la identidad pitagórica fundamental?",
+   "o": [
+    "sen²θ + cos²θ = 1",
+    "sen²θ − cos²θ = 1",
+    "tan²θ + cos²θ = 1",
+    "sen θ + cos θ = 1"
+   ],
+   "a": 0,
+   "e": "Sale de x² + y² = r² dividido entre r²."
+  },
+  {
+   "q": "¿A qué es igual 1 + tan²θ?",
+   "o": [
+    "sen²θ",
+    "sec²θ",
+    "cot²θ",
+    "csc²θ"
+   ],
+   "a": 1,
+   "e": "Se divide sen²θ + cos²θ = 1 entre cos²θ."
+  },
+  {
+   "q": "¿A qué es igual cos(α − β)?",
+   "o": [
+    "cos α cos β − sen α sen β",
+    "sen α cos β − cos α sen β",
+    "cos α − cos β",
+    "cos α cos β + sen α sen β"
+   ],
+   "a": 3,
+   "e": "Se demuestra con la distancia entre dos puntos del círculo unitario."
+  },
+  {
+   "q": "¿Cuál es el valor de sen(−θ)?",
+   "o": [
+    "sen θ",
+    "−sen θ",
+    "cos θ",
+    "−cos θ"
+   ],
+   "a": 1,
+   "e": "El seno es una función impar."
+  },
+  {
+   "q": "Al verificar una identidad, ¿qué conviene hacer?",
+   "o": [
+    "Elevar al cuadrado ambos lados",
+    "Pasar términos de un lado al otro",
+    "Sustituir un valor numérico y comparar",
+    "Transformar un lado hasta obtener el otro"
+   ],
+   "a": 3,
+   "e": "Se trabaja con un solo lado, sin suponer la igualdad."
+  }
+ ],
+ "Teorema de Pitágoras": [
+  {
+   "q": "En un triángulo rectángulo con catetos 6 y 8, ¿cuánto mide la hipotenusa?",
+   "o": [
+    "14",
+    "12",
+    "10",
+    "48"
+   ],
+   "a": 2,
+   "e": "6² + 8² = 100."
+  },
+  {
+   "q": "¿Qué dice el teorema de Pitágoras?",
+   "o": [
+    "Los ángulos suman 180°",
+    "El cuadrado de la hipotenusa es la suma de los cuadrados de los catetos",
+    "La hipotenusa es la suma de los catetos",
+    "El área es base por altura"
+   ],
+   "a": 1,
+   "e": "c² = a² + b²."
+  },
+  {
+   "q": "¿Qué fórmula se deduce de él para la distancia entre (x₁, y₁) y (x₂, y₂)?",
+   "o": [
+    "(x₂−x₁) + (y₂−y₁)",
+    "√[(x₂−x₁)² + (y₂−y₁)²]",
+    "|x₂−x₁|·|y₂−y₁|",
+    "(x₂−x₁)² + (y₂−y₁)²"
+   ],
+   "a": 1,
+   "e": "Es la hipotenusa de un triángulo rectángulo cuyos catetos son las diferencias de coordenadas."
+  },
+  {
+   "q": "¿Cuál de estas ternas puede ser la de los lados de un triángulo rectángulo?",
+   "o": [
+    "2, 3, 4",
+    "6, 7, 8",
+    "4, 5, 6",
+    "5, 12, 13"
+   ],
+   "a": 3,
+   "e": "5² + 12² = 169 = 13²."
+  },
+  {
+   "q": "Un cuadrado de lado 1 tiene diagonal de longitud…",
+   "o": [
+    "2",
+    "√3",
+    "1",
+    "√2"
+   ],
+   "a": 3,
+   "e": "d² = 1² + 1² = 2."
+  }
+ ],
+ "Leyes de los senos y de los cosenos": [
+  {
+   "q": "¿Qué dice la ley de los senos?",
+   "o": [
+    "a sen α = b cos β",
+    "sen α + sen β = sen γ",
+    "sen α / a = sen β / b = sen γ / c",
+    "a² = b² + c²"
+   ],
+   "a": 2,
+   "e": "Cada lado entre el seno de su ángulo opuesto es constante."
+  },
+  {
+   "q": "¿Cuándo conviene la ley de los cosenos como primer paso?",
+   "o": [
+    "Cuando se conocen tres ángulos",
+    "Cuando se conocen dos ángulos y un lado",
+    "Cuando se conocen dos lados y el ángulo entre ellos",
+    "Cuando el triángulo es rectángulo solo"
+   ],
+   "a": 2,
+   "e": "Es el caso LAL, donde no hay un par lado-ángulo opuesto."
+  },
+  {
+   "q": "La ley de los cosenos a² = b² + c² − 2bc cos α se reduce al teorema de Pitágoras cuando…",
+   "o": [
+    "α = 180°",
+    "α = 90°",
+    "α = 0°",
+    "α = 60°"
+   ],
+   "a": 1,
+   "e": "Con α = 90° el coseno vale 0."
+  },
+  {
+   "q": "Con b = 7, c = 5 y α = 60°, ¿cuánto vale a²?",
+   "o": [
+    "39",
+    "74",
+    "109",
+    "25"
+   ],
+   "a": 0,
+   "e": "a² = 49 + 25 − 2·7·5·(1/2) = 39."
+  },
+  {
+   "q": "¿Cuál es el área de un triángulo con lados 7 y 8 que forman un ángulo de 30°?",
+   "o": [
+    "7",
+    "28",
+    "14",
+    "56"
+   ],
+   "a": 2,
+   "e": "Área = ½·7·8·sen 30° = 14."
+  }
+ ],
+ "Ecuaciones trigonométricas de primer y segundo grado con una incógnita": [
+  {
+   "q": "¿Cuántas soluciones tiene sen x = 1/2 en [0°, 360°)?",
+   "o": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "a": 3,
+   "e": "x = 30° y x = 150°."
+  },
+  {
+   "q": "Al resolver 2 cos x − 1 = 0 en [0°, 360°), ¿qué soluciones salen?",
+   "o": [
+    "120° y 240°",
+    "60° y 120°",
+    "60° y 300°",
+    "30° y 330°"
+   ],
+   "a": 2,
+   "e": "cos x = 1/2 en los cuadrantes I y IV."
+  },
+  {
+   "q": "¿Por qué sen x = 3/2 no tiene solución?",
+   "o": [
+    "Porque el seno nunca supera a 1",
+    "Porque x sería obtuso",
+    "Porque la ecuación es de segundo grado",
+    "Porque 3/2 no es entero"
+   ],
+   "a": 0,
+   "e": "El rango del seno es [−1, 1]."
+  },
+  {
+   "q": "Para resolver 2sen²x − sen x − 1 = 0 se hace u = sen x y se obtiene…",
+   "o": [
+    "2u² + u + 1 = 0",
+    "2u − u − 1 = 0",
+    "2u² − u − 1 = 0",
+    "u² − u − 1 = 0"
+   ],
+   "a": 2,
+   "e": "Es una cuadrática en u, con soluciones u = 1 y u = −1/2."
+  },
+  {
+   "q": "¿Qué conviene hacer al terminar de resolver una ecuación trigonométrica?",
+   "o": [
+    "Comprobar las soluciones en la ecuación original",
+    "Cambiar de variable otra vez",
+    "Dividir entre el seno",
+    "Redondear a enteros"
+   ],
+   "a": 0,
+   "e": "Algunas transformaciones introducen soluciones falsas."
+  }
+ ],
+ "Números naturales: postulados de Peano, operaciones, orden e inducción": [
+  {
+   "q": "En los postulados de Peano, ¿cuál es el papel del axioma de inducción?",
+   "o": [
+    "Dice que 1 es sucesor de algún número",
+    "Define el orden",
+    "Asegura que no hay más naturales que 1 y sus sucesores",
+    "Define la suma"
+   ],
+   "a": 2,
+   "e": "Si un conjunto contiene a 1 y es cerrado bajo sucesor, es todo ℕ."
+  },
+  {
+   "q": "¿Qué dos pasos tiene una demostración por inducción?",
+   "o": [
+    "Existencia y unicidad",
+    "Ida y vuelta",
+    "Hipótesis y contradicción",
+    "Caso base y paso inductivo"
+   ],
+   "a": 3,
+   "e": "Se prueba P(1) y que P(n) implica P(n+1)."
+  },
+  {
+   "q": "¿Cuánto vale 1 + 2 + … + n?",
+   "o": [
+    "n²",
+    "n(n−1)/2",
+    "(n+1)²/2",
+    "n(n+1)/2"
+   ],
+   "a": 3,
+   "e": "Se demuestra por inducción."
+  },
+  {
+   "q": "¿Cómo se define la suma en los naturales de Peano?",
+   "o": [
+    "Por recursión: m + 1 = s(m) y m + s(n) = s(m + n)",
+    "Como producto de sucesores",
+    "Como resta inversa",
+    "Contando objetos"
+   ],
+   "a": 0,
+   "e": "Es una definición recursiva en el segundo sumando."
+  },
+  {
+   "q": "Si una demostración por inducción omite el caso base, ¿qué ocurre?",
+   "o": [
+    "No prueba nada, porque la cadena de implicaciones no tiene punto de partida",
+    "Sigue siendo válida",
+    "Prueba solo para n = 0",
+    "Prueba solo para n par"
+   ],
+   "a": 0,
+   "e": "Hace falta que P(1) sea cierta para arrancar."
+  }
+ ],
+ "Números enteros: operaciones, orden y recta numérica": [
+  {
+   "q": "¿Cuánto vale (−4)(−3)?",
+   "o": [
+    "12",
+    "−12",
+    "−7",
+    "7"
+   ],
+   "a": 0,
+   "e": "Menos por menos da más."
+  },
+  {
+   "q": "Si a < b y c < 0, ¿qué se cumple?",
+   "o": [
+    "a + c > b + c",
+    "ac < bc",
+    "ac > bc",
+    "ac = bc"
+   ],
+   "a": 2,
+   "e": "Al multiplicar por un negativo se invierte la desigualdad."
+  },
+  {
+   "q": "En la recta numérica, ¿cuál es la distancia entre −3 y 2?",
+   "o": [
+    "1",
+    "−5",
+    "5",
+    "6"
+   ],
+   "a": 2,
+   "e": "|2 − (−3)| = 5."
+  },
+  {
+   "q": "¿Cuál es el opuesto de −7?",
+   "o": [
+    "1/7",
+    "−7",
+    "7",
+    "0"
+   ],
+   "a": 2,
+   "e": "El opuesto de −a es a."
+  },
+  {
+   "q": "Si a divide a b y a divide a c, ¿qué más se cumple?",
+   "o": [
+    "a = b",
+    "b divide a c",
+    "a divide a b·c solo",
+    "a divide a b + c"
+   ],
+   "a": 3,
+   "e": "b + c = a(k + l)."
+  }
+ ],
+ "Números racionales: definición, operaciones, expansión decimal y densidad": [
+  {
+   "q": "¿Cuándo es racional un número?",
+   "o": [
+    "Cuando tiene decimales",
+    "Cuando se puede escribir como p/q con p, q enteros y q ≠ 0",
+    "Cuando es mayor que cero",
+    "Cuando es positivo"
+   ],
+   "a": 1,
+   "e": "Esa es la definición."
+  },
+  {
+   "q": "¿Cómo es la expansión decimal de un racional?",
+   "o": [
+    "Infinita sin patrón",
+    "Siempre finita",
+    "Finita o periódica",
+    "Siempre periódica de periodo 1"
+   ],
+   "a": 2,
+   "e": "Los residuos de la división se repiten."
+  },
+  {
+   "q": "¿A qué fracción equivale 0.333…?",
+   "o": [
+    "33/100",
+    "3/10",
+    "3/9 de 10",
+    "1/3"
+   ],
+   "a": 3,
+   "e": "x = 0.3̄ implica 10x − x = 3, así que x = 1/3."
+  },
+  {
+   "q": "¿Cuál de estos racionales está entre 1/3 y 1/2?",
+   "o": [
+    "3/5",
+    "1/4",
+    "5/12",
+    "2/3"
+   ],
+   "a": 2,
+   "e": "(1/3 + 1/2)/2 = 5/12."
+  },
+  {
+   "q": "La propiedad de que entre dos racionales siempre hay otro se llama…",
+   "o": [
+    "Completitud",
+    "Densidad",
+    "Cerradura",
+    "Inducción"
+   ],
+   "a": 1,
+   "e": "Se demuestra con el promedio."
+  }
+ ],
+ "Números reales: irracionales, completitud, valor absoluto y desigualdades": [
+  {
+   "q": "¿Qué se demuestra al suponer √2 = p/q irreducible y llegar a que p y q son pares?",
+   "o": [
+    "Que p = q",
+    "Que √2 es irracional",
+    "Que 2 es primo",
+    "Que √2 es racional"
+   ],
+   "a": 1,
+   "e": "La contradicción muestra que no existe tal fracción."
+  },
+  {
+   "q": "¿Cómo se resuelve |2x − 1| < 5?",
+   "o": [
+    "−2 < x < 3",
+    "x > −2",
+    "x < 3",
+    "x < −2 o x > 3"
+   ],
+   "a": 0,
+   "e": "Equivale a −5 < 2x − 1 < 5."
+  },
+  {
+   "q": "¿Qué dice la desigualdad del triángulo?",
+   "o": [
+    "|x + y| = |x| + |y|",
+    "|x + y| ≤ |x| + |y|",
+    "|x − y| ≥ |x| + |y|",
+    "|xy| ≤ |x| + |y|"
+   ],
+   "a": 1,
+   "e": "Se obtiene al sumar −|x| ≤ x ≤ |x| y −|y| ≤ y ≤ |y|."
+  },
+  {
+   "q": "¿Qué propiedad distingue a ℝ de ℚ?",
+   "o": [
+    "Es denso",
+    "Es infinito",
+    "Tiene orden total",
+    "Todo conjunto no vacío acotado superiormente tiene supremo"
+   ],
+   "a": 3,
+   "e": "Esa es la completitud."
+  },
+  {
+   "q": "¿Cuál es la solución de x² − x − 6 > 0?",
+   "o": [
+    "x < −2 o x > 3",
+    "−2 < x < 3",
+    "x > 3",
+    "x < −2"
+   ],
+   "a": 0,
+   "e": "(x − 3)(x + 2) > 0 si ambos factores tienen el mismo signo."
+  }
+ ],
+ "Forma rectangular: definiciones, operaciones, conjugado y gráfica": [
+  {
+   "q": "¿Cuánto vale i²?",
+   "o": [
+    "i",
+    "−1",
+    "1",
+    "−i"
+   ],
+   "a": 1,
+   "e": "Es la definición de la unidad imaginaria."
+  },
+  {
+   "q": "¿Cuánto vale (2 + 3i)(1 − 5i)?",
+   "o": [
+    "−13 − 7i",
+    "2 − 15i",
+    "17 + 7i",
+    "17 − 7i"
+   ],
+   "a": 3,
+   "e": "2 − 10i + 3i − 15i² = 17 − 7i."
+  },
+  {
+   "q": "¿Cuál es el módulo de −3 + 4i?",
+   "o": [
+    "7",
+    "√7",
+    "1",
+    "5"
+   ],
+   "a": 3,
+   "e": "√(9 + 16) = 5."
+  },
+  {
+   "q": "Para dividir z/w, se multiplica numerador y denominador por…",
+   "o": [
+    "i",
+    "w",
+    "El conjugado de z",
+    "El conjugado de w"
+   ],
+   "a": 3,
+   "e": "Así el denominador queda real: w·w̄ = |w|²."
+  },
+  {
+   "q": "¿Cuánto vale i²⁷?",
+   "o": [
+    "i",
+    "−i",
+    "−1",
+    "1"
+   ],
+   "a": 1,
+   "e": "27 deja residuo 3 al dividir entre 4, e i³ = −i."
+  }
+ ],
+ "Forma polar o trigonométrica: módulo, argumento, operaciones, potencias y raíces": [
+  {
+   "q": "¿Qué le pasa a los argumentos al multiplicar dos complejos en forma polar?",
+   "o": [
+    "Se dividen",
+    "Se restan",
+    "Se multiplican",
+    "Se suman"
+   ],
+   "a": 3,
+   "e": "Y los módulos se multiplican."
+  },
+  {
+   "q": "¿Cuánto vale (1 + i)⁸?",
+   "o": [
+    "16",
+    "256",
+    "16i",
+    "8"
+   ],
+   "a": 0,
+   "e": "(√2)⁸ · (cos 2π + i sen 2π) = 16."
+  },
+  {
+   "q": "¿Cuántas raíces cúbicas distintas tiene un complejo distinto de cero?",
+   "o": [
+    "3",
+    "2",
+    "6",
+    "1"
+   ],
+   "a": 0,
+   "e": "z³ = w tiene exactamente n = 3 soluciones."
+  },
+  {
+   "q": "¿Cómo se llama la fórmula [r(cos θ + i sen θ)]ⁿ = rⁿ(cos nθ + i sen nθ)?",
+   "o": [
+    "Teorema de De Moivre",
+    "Regla de Cramer",
+    "Teorema de Pitágoras",
+    "Fórmula de Euler"
+   ],
+   "a": 0,
+   "e": "Es la potencia de un complejo en forma polar."
+  },
+  {
+   "q": "¿Cuál es el argumento principal de −2?",
+   "o": [
+    "π",
+    "−π/2",
+    "π/2",
+    "0"
+   ],
+   "a": 0,
+   "e": "Está sobre el eje real negativo."
+  }
+ ],
+ "Forma exponencial (Euler): operaciones, potencias y raíces": [
+  {
+   "q": "¿Qué dice la fórmula de Euler?",
+   "o": [
+    "e^{iθ} = cos θ + i sen θ",
+    "e^{θ} = cos θ + i sen θ",
+    "e^{iθ} = i cos θ",
+    "e^{iθ} = cos θ − sen θ"
+   ],
+   "a": 0,
+   "e": "Relaciona la exponencial compleja con el seno y el coseno."
+  },
+  {
+   "q": "¿Cuánto vale e^{iπ}?",
+   "o": [
+    "0",
+    "1",
+    "i",
+    "−1"
+   ],
+   "a": 3,
+   "e": "cos π + i sen π = −1."
+  },
+  {
+   "q": "¿Cuánto vale (2e^{iπ/6})(3e^{iπ/3})?",
+   "o": [
+    "6e^{iπ/18}",
+    "6i",
+    "5i",
+    "6"
+   ],
+   "a": 1,
+   "e": "6e^{iπ/2} = 6i."
+  },
+  {
+   "q": "¿Qué expresión es igual a cos θ?",
+   "o": [
+    "(e^{iθ} − e^{−iθ})/2",
+    "(e^{iθ} + e^{−iθ})/2",
+    "e^{iθ} + e^{−iθ}",
+    "(e^{iθ} − e^{−iθ})/(2i)"
+   ],
+   "a": 1,
+   "e": "Se obtiene al sumar e^{iθ} y e^{−iθ}."
+  },
+  {
+   "q": "¿Cuál es el módulo de e^{iθ}?",
+   "o": [
+    "1",
+    "i",
+    "e",
+    "θ"
+   ],
+   "a": 0,
+   "e": "cos²θ + sen²θ = 1."
+  }
+ ],
+ "Ecuaciones con una incógnita en los números complejos": [
+  {
+   "q": "¿Cuáles son las soluciones de z² − 2z + 5 = 0?",
+   "o": [
+    "−1 ± 2i",
+    "1 + 2i y 1 − 2i",
+    "2 ± i",
+    "1 ± 4i"
+   ],
+   "a": 1,
+   "e": "Δ = −16 y z = (2 ± 4i)/2."
+  },
+  {
+   "q": "Si una ecuación polinomial de coeficientes reales tiene la raíz 2 + 3i, ¿qué otra tiene?",
+   "o": [
+    "−2 − 3i",
+    "3 + 2i",
+    "−2 + 3i",
+    "2 − 3i"
+   ],
+   "a": 3,
+   "e": "Las raíces complejas vienen en pares conjugados."
+  },
+  {
+   "q": "¿Cuántas soluciones tiene z⁴ = −16?",
+   "o": [
+    "16",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": 3,
+   "e": "Una ecuación binomia de grado n tiene n soluciones."
+  },
+  {
+   "q": "¿Cuál es una raíz cuadrada de 3 + 4i?",
+   "o": [
+    "3 + i",
+    "2 + i",
+    "2 − 2i",
+    "1 + 2i"
+   ],
+   "a": 1,
+   "e": "(2 + i)² = 3 + 4i."
+  },
+  {
+   "q": "¿Para qué sirve escribir z = x + yi al resolver z² = z̄?",
+   "o": [
+    "Para evitar el conjugado",
+    "Para eliminar i",
+    "Para igualar partes real e imaginaria",
+    "Para convertir en ecuación lineal siempre"
+   ],
+   "a": 2,
+   "e": "Se obtiene un sistema de dos ecuaciones reales."
+  }
+ ],
+ "Definición de polinomio y operaciones": [
+  {
+   "q": "¿Cuál es el grado de 2x⁵ − 3x² + 7?",
+   "o": [
+    "5",
+    "7",
+    "2",
+    "3"
+   ],
+   "a": 0,
+   "e": "Es el mayor exponente con coeficiente distinto de cero."
+  },
+  {
+   "q": "Si gr p = 3 y gr q = 2, ¿cuál es el grado de p·q?",
+   "o": [
+    "1",
+    "6",
+    "3",
+    "5"
+   ],
+   "a": 3,
+   "e": "El grado de un producto es la suma de los grados."
+  },
+  {
+   "q": "¿Cuál es el valor de p(2) si p(x) = x³ − 4x + 2?",
+   "o": [
+    "−2",
+    "2",
+    "10",
+    "6"
+   ],
+   "a": 1,
+   "e": "8 − 8 + 2 = 2."
+  },
+  {
+   "q": "¿Qué puede pasar con el grado de p + q?",
+   "o": [
+    "Puede ser menor que el de ambos si se cancelan los coeficientes principales",
+    "Siempre es el mayor",
+    "Siempre es cero",
+    "Siempre es la suma de grados"
+   ],
+   "a": 0,
+   "e": "Por ejemplo (x³ + x) + (−x³ + 2) = x + 2."
+  },
+  {
+   "q": "¿Cuándo son iguales dos polinomios?",
+   "o": [
+    "Cuando tienen los mismos coeficientes término a término",
+    "Cuando tienen el mismo grado",
+    "Cuando valen lo mismo en x = 0",
+    "Cuando tienen las mismas raíces"
+   ],
+   "a": 0,
+   "e": "Eso permite comparar coeficientes."
+  }
+ ],
+ "División de polinomios, teoremas del residuo y del factor, división sintética": [
+  {
+   "q": "¿Qué dice el teorema del residuo?",
+   "o": [
+    "El residuo siempre es cero",
+    "El cociente es f(k)",
+    "El residuo es k",
+    "El residuo de dividir f entre x − k es f(k)"
+   ],
+   "a": 3,
+   "e": "f = (x − k)q + r y al evaluar en k queda r = f(k)."
+  },
+  {
+   "q": "Si f(3) = 0, ¿qué se concluye?",
+   "o": [
+    "f es constante",
+    "x − 3 es factor de f",
+    "x + 3 es factor",
+    "3 es el coeficiente principal"
+   ],
+   "a": 1,
+   "e": "Es el teorema del factor."
+  },
+  {
+   "q": "Al dividir 2x³ − 3x² + 4x − 5 entre x − 2 con división sintética, ¿cuál es el residuo?",
+   "o": [
+    "2",
+    "7",
+    "0",
+    "−5"
+   ],
+   "a": 1,
+   "e": "Equivale a f(2) = 16 − 12 + 8 − 5 = 7."
+  },
+  {
+   "q": "En la división sintética con x − 2 se usa el número…",
+   "o": [
+    "0",
+    "1",
+    "−2",
+    "2"
+   ],
+   "a": 3,
+   "e": "Se usa k = 2 cuando el divisor es x − 2."
+  },
+  {
+   "q": "En la división f = d·q + r, ¿cómo es el grado de r?",
+   "o": [
+    "Menor que el grado de d, o r = 0",
+    "Igual al de q",
+    "Mayor que el de d",
+    "Igual al de d"
+   ],
+   "a": 0,
+   "e": "Esa es la condición del algoritmo de la división."
+  }
+ ],
+ "Raíces, teorema fundamental del álgebra y número de raíces": [
+  {
+   "q": "¿Cuántas raíces complejas tiene un polinomio de grado 5, contando multiplicidades?",
+   "o": [
+    "1",
+    "2",
+    "5",
+    "Hasta 5, pero puede ser menos"
+   ],
+   "a": 2,
+   "e": "Es el teorema fundamental del álgebra con el teorema del factor."
+  },
+  {
+   "q": "Un polinomio real tiene la raíz 1 + i. ¿Qué otra raíz tiene?",
+   "o": [
+    "1 − i",
+    "i",
+    "−1 − i",
+    "−1 + i"
+   ],
+   "a": 0,
+   "e": "Las raíces complejas de polinomios reales vienen en pares conjugados."
+  },
+  {
+   "q": "¿Cuál es la multiplicidad de la raíz 1 en (x − 1)²(x + 2)?",
+   "o": [
+    "0",
+    "2",
+    "1",
+    "3"
+   ],
+   "a": 1,
+   "e": "(x − 1)² divide al polinomio, pero (x − 1)³ no."
+  },
+  {
+   "q": "¿Cuántas raíces reales tiene seguro un polinomio real de grado impar?",
+   "o": [
+    "Exactamente una",
+    "Ninguna",
+    "Al menos una",
+    "Exactamente tres"
+   ],
+   "a": 2,
+   "e": "Las raíces no reales vienen en pares."
+  },
+  {
+   "q": "¿Cuál es el polinomio mónico real de grado 3 con raíces 2 y 1 ± i?",
+   "o": [
+    "x³ + 4x² + 6x + 4",
+    "x³ − 2x + 2",
+    "x³ − 2x² + 4",
+    "x³ − 4x² + 6x − 4"
+   ],
+   "a": 3,
+   "e": "(x − 2)(x² − 2x + 2)."
+  }
+ ],
+ "Métodos para hallar raíces: raíces racionales y regla de los signos de Descartes": [
+  {
+   "q": "Si p/q es raíz racional de un polinomio de coeficientes enteros, ¿qué divide a p?",
+   "o": [
+    "El grado",
+    "El término independiente",
+    "El coeficiente principal",
+    "La suma de coeficientes"
+   ],
+   "a": 1,
+   "e": "p divide a a₀ y q divide a aₙ."
+  },
+  {
+   "q": "¿Cuáles son los candidatos a raíz racional de 2x³ − 3x² − 11x + 6?",
+   "o": [
+    "±1, ±2, ±3, ±6, ±1/2, ±3/2",
+    "±1, ±2",
+    "±1/2, ±1/3",
+    "Solo los enteros"
+   ],
+   "a": 0,
+   "e": "p divide a 6 y q divide a 2."
+  },
+  {
+   "q": "¿Cuántos cambios de signo tiene 2x³ − 3x² − 11x + 6?",
+   "o": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "a": 0,
+   "e": "Los signos son +, −, −, +."
+  },
+  {
+   "q": "Según Descartes, ¿qué indica el número de cambios de signo de f(x)?",
+   "o": [
+    "El número de raíces negativas",
+    "El número de raíces complejas",
+    "El número de raíces positivas, o ese número menos un par",
+    "El grado"
+   ],
+   "a": 2,
+   "e": "Para las negativas se usa f(−x)."
+  },
+  {
+   "q": "¿Cuáles son las raíces de 2x³ − 3x² − 11x + 6?",
+   "o": [
+    "1, 2 y 3",
+    "3, 2 y −1",
+    "3, 1/2 y −2",
+    "−3, −1/2 y 2"
+   ],
+   "a": 2,
+   "e": "Se factoriza como (x − 3)(2x − 1)(x + 2)."
+  }
+ ],
+ "Ecuaciones y sistemas lineales, clasificación de soluciones y sistemas homogéneos": [
+  {
+   "q": "¿Cuántas soluciones puede tener un sistema lineal?",
+   "o": [
+    "Ninguna, una o infinitas",
+    "Cualquier cantidad finita",
+    "Solo una",
+    "Una o dos"
+   ],
+   "a": 0,
+   "e": "Si tiene dos soluciones distintas, tiene infinitas."
+  },
+  {
+   "q": "¿Cómo se llama un sistema que no tiene solución?",
+   "o": [
+    "Homogéneo",
+    "Independiente",
+    "Dependiente",
+    "Inconsistente"
+   ],
+   "a": 3,
+   "e": "Es el caso de rectas paralelas distintas."
+  },
+  {
+   "q": "¿Qué solución tiene siempre un sistema homogéneo?",
+   "o": [
+    "Ninguna",
+    "La trivial, todas las incógnitas en cero",
+    "Solo x = 1",
+    "Una infinidad"
+   ],
+   "a": 1,
+   "e": "Cada ecuación queda 0 = 0."
+  },
+  {
+   "q": "El sistema x + y = 3, 2x + 2y = 6 es…",
+   "o": [
+    "Homogéneo",
+    "Inconsistente",
+    "Consistente independiente",
+    "Consistente dependiente"
+   ],
+   "a": 3,
+   "e": "Las dos ecuaciones describen la misma recta."
+  },
+  {
+   "q": "Un sistema homogéneo con más incógnitas que ecuaciones…",
+   "o": [
+    "No tiene solución",
+    "Solo tiene la trivial",
+    "Es inconsistente",
+    "Tiene soluciones no triviales"
+   ],
+   "a": 3,
+   "e": "Quedan variables libres."
+  }
+ ],
+ "Sistemas equivalentes, operaciones elementales por renglón y eliminación de Gauss": [
+  {
+   "q": "¿Cuál de estas NO es una operación elemental por renglón?",
+   "o": [
+    "Elevar un renglón al cuadrado",
+    "Sumar a un renglón un múltiplo de otro",
+    "Intercambiar dos renglones",
+    "Multiplicar un renglón por un número distinto de cero"
+   ],
+   "a": 0,
+   "e": "No es reversible ni lineal."
+  },
+  {
+   "q": "¿Qué conservan las operaciones elementales?",
+   "o": [
+    "El número de ceros",
+    "El orden de las ecuaciones",
+    "Los coeficientes",
+    "El conjunto de soluciones"
+   ],
+   "a": 3,
+   "e": "Producen sistemas equivalentes."
+  },
+  {
+   "q": "Si al eliminar aparece 0 = 3, el sistema…",
+   "o": [
+    "Tiene solución única",
+    "No tiene solución",
+    "Es homogéneo",
+    "Tiene infinitas soluciones"
+   ],
+   "a": 1,
+   "e": "Es una contradicción."
+  },
+  {
+   "q": "¿Cuál es la solución de x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2?",
+   "o": [
+    "(1, 1, 4)",
+    "(2, 2, 2)",
+    "(3, 2, 1)",
+    "(1, 2, 3)"
+   ],
+   "a": 3,
+   "e": "Se comprueba en las tres ecuaciones."
+  },
+  {
+   "q": "La matriz aumentada de un sistema incluye…",
+   "o": [
+    "Solo las incógnitas",
+    "Solo los coeficientes",
+    "Los determinantes",
+    "Los coeficientes y los términos independientes"
+   ],
+   "a": 3,
+   "e": "Se separan con una línea vertical."
+  }
+ ],
+ "Aplicaciones de los sistemas lineales a modelos físicos y matemáticos": [
+  {
+   "q": "¿Qué dice la ley de corrientes de Kirchhoff?",
+   "o": [
+    "V = IR en cada nodo",
+    "La suma de corrientes que entran a un nodo es igual a la que sale",
+    "La suma de voltajes es cero en un nodo",
+    "La corriente total es constante en un circuito"
+   ],
+   "a": 1,
+   "e": "Es una ecuación lineal por cada nodo."
+  },
+  {
+   "q": "Al balancear C₃H₈ + O₂ → CO₂ + H₂O, ¿cuántos O₂ se necesitan por propano?",
+   "o": [
+    "3",
+    "5",
+    "4",
+    "2"
+   ],
+   "a": 1,
+   "e": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O."
+  },
+  {
+   "q": "¿Cuál es la parábola por (1, 2), (2, 3) y (3, 6)?",
+   "o": [
+    "y = x² − x + 2",
+    "y = x² − 2x + 3",
+    "y = 2x² − x + 1",
+    "y = x² + 3"
+   ],
+   "a": 1,
+   "e": "Se plantea un sistema 3×3 para a, b y c."
+  },
+  {
+   "q": "¿Qué conviene hacer con la solución de un sistema modelado?",
+   "o": [
+    "Dividirla entre dos",
+    "Compararla con otro modelo siempre",
+    "Redondearla",
+    "Comprobar que cumple todas las condiciones y tiene sentido físico"
+   ],
+   "a": 3,
+   "e": "Por ejemplo, las corrientes o cantidades deben tener signo coherente."
+  },
+  {
+   "q": "Para mezclar 100 L al 30% usando soluciones al 20% y al 50%, ¿cuántos litros de la del 20% se necesitan?",
+   "o": [
+    "200/3",
+    "50",
+    "60",
+    "100/3"
+   ],
+   "a": 0,
+   "e": "x + y = 100 y 0.2x + 0.5y = 30."
+  }
+ ],
+ "Definición de matriz, operaciones y matriz identidad": [
+  {
+   "q": "Si A es de 2×3 y B es de 3×4, ¿de qué tamaño es AB?",
+   "o": [
+    "No existe",
+    "2×3",
+    "3×3",
+    "2×4"
+   ],
+   "a": 3,
+   "e": "El producto es de (renglones de A) × (columnas de B)."
+  },
+  {
+   "q": "¿Es siempre cierto que AB = BA?",
+   "o": [
+    "Solo si son simétricas",
+    "Solo si son cuadradas",
+    "Sí, siempre",
+    "No, el producto de matrices no conmuta en general"
+   ],
+   "a": 3,
+   "e": "Por ejemplo, con A = [[1,2],[3,4]] y B = [[0,1],[1,0]] resultan distintas."
+  },
+  {
+   "q": "¿Qué cumple la matriz identidad I?",
+   "o": [
+    "AI = I",
+    "AI = 0",
+    "A + I = A",
+    "AI = IA = A"
+   ],
+   "a": 3,
+   "e": "Es el neutro del producto."
+  },
+  {
+   "q": "¿Cuándo se pueden sumar dos matrices?",
+   "o": [
+    "Cuando son cuadradas",
+    "Siempre",
+    "Cuando tienen igual determinante",
+    "Cuando tienen el mismo tamaño"
+   ],
+   "a": 3,
+   "e": "Se suman entrada por entrada."
+  },
+  {
+   "q": "¿Cuál es la entrada (1,1) del producto [[1,0,2],[−1,3,1]]·[[2,1],[0,−1],[3,0]]?",
+   "o": [
+    "6",
+    "2",
+    "0",
+    "8"
+   ],
+   "a": 3,
+   "e": "1·2 + 0·0 + 2·3 = 8."
+  }
+ ],
+ "Matriz inversa y su cálculo por operaciones elementales": [
+  {
+   "q": "¿Cuál es la inversa de [[2,1],[5,3]]?",
+   "o": [
+    "[[1/2,1],[1/5,1/3]]",
+    "[[3,1],[5,2]]",
+    "[[3,−1],[−5,2]]",
+    "[[−3,1],[5,−2]]"
+   ],
+   "a": 2,
+   "e": "Su determinante es 1 y la fórmula da [[3,−1],[−5,2]]."
+  },
+  {
+   "q": "Para calcular A⁻¹ por operaciones elementales se reduce…",
+   "o": [
+    "[A | I] hasta obtener [I | A⁻¹]",
+    "[A | 0] hasta obtener [0 | A]",
+    "A hasta obtener su traza",
+    "I hasta obtener A"
+   ],
+   "a": 0,
+   "e": "Las mismas operaciones que llevan A a I llevan I a A⁻¹."
+  },
+  {
+   "q": "¿Cuánto vale (AB)⁻¹?",
+   "o": [
+    "A⁻¹ + B⁻¹",
+    "B⁻¹A⁻¹",
+    "(BA)⁻¹ siempre igual a AB",
+    "A⁻¹B⁻¹"
+   ],
+   "a": 1,
+   "e": "Se invierte el orden."
+  },
+  {
+   "q": "Si al reducir [A | I] aparece un renglón de ceros a la izquierda, entonces…",
+   "o": [
+    "A no es invertible",
+    "A es simétrica",
+    "A⁻¹ = A",
+    "A es la identidad"
+   ],
+   "a": 0,
+   "e": "No se puede llegar a I."
+  },
+  {
+   "q": "¿Cuántas inversas puede tener una matriz?",
+   "o": [
+    "Dos",
+    "Infinitas",
+    "Tres",
+    "A lo más una"
+   ],
+   "a": 3,
+   "e": "Si B y C son inversas, B = BAC = C."
+  }
+ ],
+ "Ecuaciones matriciales y forma matricial de un sistema lineal": [
+  {
+   "q": "¿Cómo se escribe un sistema lineal en forma matricial?",
+   "o": [
+    "A = XB",
+    "AX = B",
+    "A + X = B",
+    "XA = B²"
+   ],
+   "a": 1,
+   "e": "A es la matriz de coeficientes, X las incógnitas y B los términos independientes."
+  },
+  {
+   "q": "Si A es invertible y AX = B, entonces…",
+   "o": [
+    "X = B − A",
+    "X = A⁻¹B",
+    "X = A·B",
+    "X = BA⁻¹"
+   ],
+   "a": 1,
+   "e": "Se multiplica por A⁻¹ a la izquierda."
+  },
+  {
+   "q": "Si A es invertible y XA = B, entonces…",
+   "o": [
+    "X = A⁻¹B",
+    "X = BA⁻¹",
+    "X = B − A",
+    "X = A + B"
+   ],
+   "a": 1,
+   "e": "Se multiplica por A⁻¹ a la derecha."
+  },
+  {
+   "q": "Para 2x + y = 5, 5x + 3y = 13, ¿cuánto vale x?",
+   "o": [
+    "2",
+    "5",
+    "3",
+    "1"
+   ],
+   "a": 0,
+   "e": "X = A⁻¹B da (2, 1)."
+  },
+  {
+   "q": "¿Por qué importa el orden al multiplicar por la inversa?",
+   "o": [
+    "Porque el producto de matrices no es conmutativo",
+    "No importa",
+    "Porque la inversa no es única",
+    "Porque A⁻¹ puede ser cero"
+   ],
+   "a": 0,
+   "e": "A⁻¹B y BA⁻¹ suelen ser distintas."
+  }
+ ],
+ "Matrices triangulares y diagonales; traza": [
+  {
+   "q": "¿Qué es la traza de una matriz cuadrada?",
+   "o": [
+    "La suma de todas las entradas",
+    "El producto de la diagonal",
+    "La suma de los elementos de su diagonal principal",
+    "El determinante"
+   ],
+   "a": 2,
+   "e": "tr A = a11 + a22 + … + ann."
+  },
+  {
+   "q": "¿Qué propiedad cumple la traza?",
+   "o": [
+    "tr(AB) = tr(BA)",
+    "tr(AB) = tr(A)tr(B)",
+    "tr(cA) = c + tr(A)",
+    "tr(A + B) = tr(A)tr(B)"
+   ],
+   "a": 0,
+   "e": "Las dos son la misma suma doble."
+  },
+  {
+   "q": "¿Cuánto vale el determinante de una matriz triangular?",
+   "o": [
+    "La suma de la diagonal",
+    "El producto de las entradas de su diagonal",
+    "Siempre 0",
+    "Siempre 1"
+   ],
+   "a": 1,
+   "e": "Se aplica la expansión por cofactores."
+  },
+  {
+   "q": "El producto de dos triangulares superiores es…",
+   "o": [
+    "Triangular inferior",
+    "Diagonal siempre",
+    "Triangular superior",
+    "Simétrica siempre"
+   ],
+   "a": 2,
+   "e": "Los términos bajo la diagonal se anulan."
+  },
+  {
+   "q": "¿Cuánto vale diag(2, −1, 3)⁴?",
+   "o": [
+    "diag(16, −1, 81)",
+    "diag(8, −1, 12)",
+    "diag(2, 1, 3)",
+    "diag(16, 1, 81)"
+   ],
+   "a": 3,
+   "e": "Se eleva cada entrada de la diagonal."
+  }
+ ],
+ "Transpuesta, simétricas, antisimétricas, ortogonales, hermitianas y unitarias; potencias de matrices": [
+  {
+   "q": "¿Cuánto vale (AB)ᵀ?",
+   "o": [
+    "BᵀAᵀ",
+    "(A + B)ᵀ",
+    "ABᵀ",
+    "AᵀBᵀ"
+   ],
+   "a": 0,
+   "e": "La transpuesta invierte el orden del producto."
+  },
+  {
+   "q": "Una matriz real Q es ortogonal si…",
+   "o": [
+    "Q = Qᵀ",
+    "Q = −Qᵀ",
+    "QᵀQ = I",
+    "Q² = Q"
+   ],
+   "a": 2,
+   "e": "Entonces Q⁻¹ = Qᵀ."
+  },
+  {
+   "q": "¿Qué valores puede tener el determinante de una matriz ortogonal?",
+   "o": [
+    "1 o −1",
+    "Solo 0",
+    "Solo 1",
+    "Cualquier real"
+   ],
+   "a": 0,
+   "e": "(det Q)² = det(QᵀQ) = 1."
+  },
+  {
+   "q": "¿Cómo es la diagonal de una matriz antisimétrica real?",
+   "o": [
+    "Simétrica",
+    "Toda 1",
+    "Toda cero",
+    "Positiva"
+   ],
+   "a": 2,
+   "e": "aᵢᵢ = −aᵢᵢ implica aᵢᵢ = 0."
+  },
+  {
+   "q": "Para A = [[1,1],[0,1]], ¿cuánto vale Aⁿ?",
+   "o": [
+    "[[1,n],[0,1]]",
+    "[[1,1],[0,n]]",
+    "[[n,n],[0,n]]",
+    "[[1,1],[0,1]]"
+   ],
+   "a": 0,
+   "e": "Se demuestra por inducción."
+  }
+ ],
+ "Determinantes: propiedades, regla de Sarrus, cofactores y condensación": [
+  {
+   "q": "¿Cuál es el determinante de [[a,b],[c,d]]?",
+   "o": [
+    "ad + bc",
+    "ab − cd",
+    "ad − bc",
+    "ac − bd"
+   ],
+   "a": 2,
+   "e": "Es la definición para 2×2."
+  },
+  {
+   "q": "¿Qué ocurre con el determinante si se intercambian dos renglones?",
+   "o": [
+    "Se duplica",
+    "Cambia de signo",
+    "Se anula",
+    "No cambia"
+   ],
+   "a": 1,
+   "e": "Es una de sus propiedades fundamentales."
+  },
+  {
+   "q": "Si det A = 3 y det B = −2, ¿cuánto vale det(AB)?",
+   "o": [
+    "−5",
+    "6",
+    "1",
+    "−6"
+   ],
+   "a": 3,
+   "e": "det(AB) = det A · det B."
+  },
+  {
+   "q": "¿Cuál es el determinante de [[2,0,1],[1,1,0],[0,1,2]]?",
+   "o": [
+    "−5",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 3,
+   "e": "Se obtiene por Sarrus o por cofactores."
+  },
+  {
+   "q": "La regla de Sarrus sirve para matrices de…",
+   "o": [
+    "Cualquier tamaño",
+    "2×2 y 4×4",
+    "3×3",
+    "Solo triangulares"
+   ],
+   "a": 2,
+   "e": "No se generaliza a orden 4."
+  }
+ ],
+ "Inversa por la adjunta y regla de Cramer": [
+  {
+   "q": "¿Cuál es la fórmula de la inversa con la adjunta?",
+   "o": [
+    "A⁻¹ = det(A)·adj(A)",
+    "A⁻¹ = adj(A)/det(A)",
+    "A⁻¹ = adj(A) − det(A)",
+    "A⁻¹ = Aᵀ/det(A)"
+   ],
+   "a": 1,
+   "e": "Vale cuando det(A) ≠ 0."
+  },
+  {
+   "q": "La matriz adjunta de A es…",
+   "o": [
+    "La transpuesta de la matriz de cofactores",
+    "La matriz de menores",
+    "La inversa de A",
+    "La traza de A"
+   ],
+   "a": 0,
+   "e": "(adj A)ᵢⱼ = Cⱼᵢ."
+  },
+  {
+   "q": "En la regla de Cramer, xᵢ es igual a…",
+   "o": [
+    "det(Aᵢ)·det(A)",
+    "det(Aᵢ)/det(A)",
+    "det(A)/det(Aᵢ)",
+    "det(A) − det(Aᵢ)"
+   ],
+   "a": 1,
+   "e": "Aᵢ es A con la columna i reemplazada por B."
+  },
+  {
+   "q": "¿Cuándo se puede aplicar la regla de Cramer?",
+   "o": [
+    "Cuando det(A) = 0",
+    "Solo con matrices simétricas",
+    "Cuando det(A) ≠ 0",
+    "Siempre"
+   ],
+   "a": 2,
+   "e": "Si det(A) = 0 no hay solución única."
+  },
+  {
+   "q": "Para 2x + y = 5 y 5x + 3y = 13, ¿cuánto vale y con Cramer?",
+   "o": [
+    "−1",
+    "2",
+    "3",
+    "1"
+   ],
+   "a": 3,
+   "e": "y = (2·13 − 5·5)/1 = 1."
+  }
+ ]
+}

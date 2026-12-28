@@ -154,6 +154,12 @@ for c in d:
             for t in u['topics']:
                 if t['title'] in QZI:t['qz']=QZI[t['title']];_n+=1
         if _n!=len(QZI):raise SystemExit('cuestionarios_iime.json: hay temas que no existen en el curso')
+    if c['id']=='aing':
+        QZA=json.load(open(P('cuestionarios_aing.json'),encoding='utf-8'));_n=0
+        for u in c['units']:
+            for t in u['topics']:
+                if t['title'] in QZA:t['qz']=QZA[t['title']];_n+=1
+        if _n!=len(QZA):raise SystemExit('cuestionarios_aing.json: hay temas que no existen en el curso')
     if c['id']=='eval':
         GL=json.load(open(P('glosario_evaluacion.json'),encoding='utf-8'))  # glosario y mapa del curso
         for u in c['units']:
