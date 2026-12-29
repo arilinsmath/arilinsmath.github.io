@@ -14,6 +14,21 @@
 \usetikzlibrary{arrows.meta,babel}
 \usepackage[colorlinks=true,urlcolor=verdeazul,linkcolor=verdeazul]{hyperref}
 
+
+% Encabezado y pie de página de todo lo imprimible: logo, Arilín Haro, Arilín's Math World.
+% El logo (notas/logo-pdf.png) se busca en las carpetas de las notas, de los exámenes y de la guía.
+\usepackage{graphicx,fancyhdr}
+\graphicspath{{./}{../}{../../notas/}{../notas/}}
+\geometry{headheight=1.5cm,headsep=0.6cm}
+\newcommand{\marcaarilin}{\IfFileExists{logo-pdf.png}{\includegraphics[height=1.05cm]{logo-pdf.png}}{\IfFileExists{../logo-pdf.png}{\includegraphics[height=1.05cm]{../logo-pdf.png}}{\IfFileExists{../../notas/logo-pdf.png}{\includegraphics[height=1.05cm]{../../notas/logo-pdf.png}}{\IfFileExists{../notas/logo-pdf.png}{\includegraphics[height=1.05cm]{../notas/logo-pdf.png}}{\textbf{Arilín Haro}}}}}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\marcaarilin}
+\rhead{\small\color{tinta!70}Arilín Haro\ $\cdot$\ Arilín's Math World}
+\lfoot{\small\color{tinta!70}arilinsmath.github.io}
+\rfoot{\small\color{tinta!70}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\headrule}{\color{verdeazul!60}\hrule width\headwidth height 0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\lhead{\marcaarilin}\rhead{\small\color{tinta!70}Arilín Haro\ $\cdot$\ Arilín's Math World}\lfoot{\small\color{tinta!70}arilinsmath.github.io}\rfoot{\small\color{tinta!70}\thepage}\renewcommand{\headrulewidth}{0.4pt}}
 \hyphenpenalty=10000 \exhyphenpenalty=10000 \emergencystretch=3em
 
 % Colores de las figuras: los mismos de la página (arilinsmath.github.io)

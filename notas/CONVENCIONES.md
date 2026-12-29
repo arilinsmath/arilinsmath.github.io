@@ -123,3 +123,6 @@ La sección «Observaciones y erratas del video» **solo aparece si hay algún e
     <li><a href="https://www.youtube.com/watch?v=ID&amp;t=203" target="_blank" rel="noopener">3:23</a> Se dice ..., pero debe decir ...</li>
   </ul></div>
   ```
+
+## Encabezado y pie de los imprimibles
+Todo PDF que sale de `notas/preambulo.tex` (notas, exámenes, guía de colores) lleva en el encabezado el logo de la página (`notas/logo-pdf.png`) y «Arilín Haro · Arilín's Math World», y en el pie `arilinsmath.github.io` y el número de página. No hay que hacer nada en cada nota: viene del preámbulo. Los PDF de `recursos/` que no se generan aquí se sellan con el mismo encabezado (se reduce la página al 88 % y se superpone la marca). Los juegos imprimibles de la página (`printGame` en `fuente/template.html`) usan el mismo encabezado.
